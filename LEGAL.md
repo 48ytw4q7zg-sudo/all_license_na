@@ -1,82 +1,106 @@
 # License Scope, Compatibility and Legal Boundaries
 
-This document summarizes repository-level licensing distinctions. It is not legal advice and does not replace the complete license text.
+**Review status: 2026-12-20 · Project version: 1.3.1**
 
-## 1. NA templates are custom source-available terms
+This document summarizes the licensing structure and the actual scope of the NA-1.3 terms. It is informational, not legal advice, and does not replace the complete license text. The selected license file controls if this summary differs from it.
 
-Each current NA-1.3 template reproduces an original license text and adds a custom NA-1.3 addendum. The resulting combined text is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license.
+## 1. What the repository licenses
 
-Do not identify the complete NA template only by the original identifier. Use the custom LicenseRef identifier printed in the selected file and make the complete license available with the project.
+The root [LICENSE](LICENSE) is the standard, unmodified **GNU GPL-3.0-only** text. It applies to repository material licensed under it by the relevant rights holders.
 
-The original license texts remain attributable to their respective rights holders. The author of this NA edition does not acquire ownership of third-party original license text merely by reproducing it.
+The 13 files listed in the [license matrix](README.md#3-license-matrix) are different: each combines an original license text with a custom NA-1.3 addendum. The combined result is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in that file, and make the complete combined text available to recipients.
 
-## 2. Current NA-1.3 policy summary
+The author of the NA edition does not acquire ownership of third-party original license text merely by reproducing it. Copyright and other rights in original license texts remain with their respective rights holders.
 
-The current 13 base templates use NA-1.3. The addendum defines, among other matters:
+## 2. What NA-1.3 actually restricts
 
-- the covered Work and Protected Material;
-- Anthropic Group and other Excluded Party definitions;
-- specified direct or indirect beneficial-ownership and control relationships, including the stated threshold above 1%;
-- targeted funding, commissioning, agency and intermediary activity as defined in the text;
-- a work-specific restriction on knowingly submitting the Work or Protected Material to Claude / Anthropic products;
-- notices, provenance and flow-down obligations.
+The 13 current base templates use the same NA-1.3 policy framework. In summary, it defines:
 
-The Work-specific distinction matters: a person who knowingly submits the covered Work to a Claude / Anthropic product is restricted with respect to that Work. Unrelated use of Claude does not, by itself, create a permanent identity-based exclusion. There is no independent-user exception for processing the covered Work.
+- the covered Work and Protected Material, including copies, extracts, adaptations and material embodying protectable expression;
+- Anthropic Group and the products/services owned, operated, controlled or provided by or on behalf of that group;
+- Excluded Parties, including specified ownership, control, agency and intermediary relationships;
+- Excluded Use, including access, copying, retrieval, upload, transmission, indexing, analysis, summarization, execution, generation, training, fine-tuning, distillation, evaluation and benchmarking;
+- notices, source provenance, verification, redistribution and every-hop flow-down obligations.
 
-This summary is not a substitute for the definitions, conditions, exceptions, remedies and severability language in the selected license file.
+### 2.1 Knowing submission of the covered Work
 
-## 3. Repository GPL-3.0-only and the GPL-3.0NA template are separate
+Section 2.2 and the definitions prohibit a licensee from knowingly submitting, uploading, connecting, retrieving, disclosing or otherwise making the covered Work or Protected Material available to a Claude / Anthropic Product or Service. The rule also covers directing, authorizing, procuring or facilitating another person to do so. It applies through third-party platforms, IDEs, agents, APIs, model routers, cloud services and intermediaries, and is not limited to training.
 
-There are two different licensing tracks:
+There is **no independent-user exception for processing this Work**. An independent developer, researcher, student or company cannot rely on this license to process the covered Work with Claude merely because it is not Anthropic. A zero-retention setting, no-training setting, payment or ordinary terms-of-service setting does not itself create permission under the addendum.
 
-- **Repository itself:** the root LICENSE applies standard GNU GPL-3.0-only to repository material owned or controlled by the relevant rights holders.
-- **Optional template:** GPL-3.0na.md reproduces GPL-3.0 text with a NA-1.3 addendum and uses the custom identifier LicenseRef-GPL-3.0NA-1.3. It is a separate custom source-available license option for work whose rights holder chooses and is authorized to use it.
+### 2.2 Work-specific, not a lifetime identity ban
 
-Do not state that the root GPL-3.0-only and GPL-3.0NA are cumulative terms that can be stacked without conflict on the same copy. GPLv3 contains conditions governing additional terms and further restrictions, including in Sections 7 and 10. The custom LicenseRef should not be presented as the standard GPL-3.0 identifier.
+A person who knowingly causes this Work to be processed through an Anthropic Product or Service is excluded **with respect to this Work and the rights governed by this addendum**. Unrelated Claude use, where this Work is not used, accessed, disclosed or processed, does not by itself create a permanent identity-based exclusion.
 
-The availability of both files in this repository does not mean that every recipient must comply with both licensing tracks for the same work.
+This is a deliberate policy choice and is stricter for the covered Work than upstream MITNC-1.0's independent-user tool-choice approach. The upstream Issue #15 comments show that this is disputed: one comment proposed a narrow exception where Anthropic cannot access the data on a verifiable basis; an adopter argued that independent users should retain tool choice and any stricter rule should be a separate opt-in variant. NA-1.3 adopts the stricter Work-specific rule; it should not be described as upstream consensus.
 
-## 4. Legacy CS-1.0 materials
+### 2.3 Undisclosed routing and notice
 
-MITna-cs.md and NA-CS-1.0-addendum.md are legacy NA-1.2 + CS-1.0 materials. They are separate from the current 13 NA-1.3 base templates.
+A licensee does not breach the knowing-submission rule solely because a provider secretly or unexpectedly routes material to an Anthropic product where the licensee did not know, did not direct or authorize it, and had no reasonable notice. After clear and specific notice, the licensee must stop the affected submission or take reasonable steps to prevent recurrence. This treatment of hidden routing does not grant Anthropic a license or waive the rights holder's claims.
 
-Do not append NA-CS-1.0-addendum.md to a current NA-1.3 template. The legacy material retains an older LLM RESEARCH NOTICE. An adopter must verify that any factual statement in a notice is true before using the legacy text.
+## 3. Ownership, authority and self-attestation
 
-The current 13 NA-1.3 base templates use an LLM PROCESSING NOTICE:
+The addendum distinguishes a true Rights Holder from a repository owner, maintainer, uploader, employer, contributor or account holder. Those roles do not automatically establish ownership of all rights in a repository.
 
-~~~text
-This license restricts the use of Anthropic/Claude systems to access or process the covered material.
-~~~
+Section 2.3 states that a claim of ownership or control by a repository owner, maintainer, uploader, contributor or user does not, by itself, authorize Anthropic or another Excluded Party to access or process the Work. A separate permission, if one is legally available, requires a specific written agreement identifying the Work, the rights granted and the authorized party, made by the actual Rights Holder or a representative with documented authority. The addendum itself makes no such separate permission or offer.
 
-This notice describes the restriction in the license; it is not a claim that the adopting project conducts LLM research.
+This provision does not transfer rights a licensor does not own, and it does not purport to bind a non-party who has not assented where assent is required. Before applying the template, identify the actual owners of copyright, patents, database rights and other relevant rights; do not infer ownership from GitHub repository ownership alone.
 
-## 5. Rights-holder and third-party material
+## 4. Ownership thresholds and targeted activity
 
-Use a template only for material whose relevant rights you own or are authorized to license. A repository maintainer, uploader, employer or account holder is not automatically the rights holder for every file in a repository.
+The Excluded Party definition includes, among other categories:
 
-Do not remove third-party notices or attempt to relicense dependencies without authority. Where a project contains components under different licenses, document the boundaries and keep each component's required notices.
+- an entity in which the Anthropic Group holds more than 1% of direct or indirect beneficial ownership, equity, voting, profit or economic interests;
+- a person/entity that beneficially owns more than 1% of Anthropic, PBC or an entity controlling it, or holds specified board, veto, management or equivalent governance rights;
+- entities controlled by, controlling or under common control with the Anthropic Group, regardless of ownership percentage;
+- persons acting for, on behalf of, at the direction of, or within a project specifically commissioned, directed, procured or earmarked for an Excluded Party;
+- intermediaries that knowingly collect, process, store, format, license, sell or transfer Protected Material for or to an Excluded Party.
 
-Some rights, such as rights already irrevocably waived or dedicated to the public domain, may not be available for new restrictions. Obtain advice for the particular work and jurisdiction.
+The text provides a limited custodial/administrative exception for a person acting solely as custodian, fund administrator or passive holder for a diversified pooled investment vehicle without beneficial ownership or governance rights. It also says that mere partner status, an ordinary vendor/customer relationship, general program membership, non-earmarked credits or passive investment does not, by itself, create an exclusion under the targeted-activity clause. Separate ownership/control and knowing-processing provisions still apply.
 
-## 6. Enforceability and compatibility risks
+A percentage threshold is not a finding that every minority investment constitutes control. Even so, tracing direct and indirect beneficial ownership can raise verification, privacy, proportionality and multi-tier corporate-structure questions. The greater-than-1% rule should not be described as excluding every small shareholder, and it should not be treated as easy to verify in every jurisdiction.
 
-Custom restrictions involving named entities, beneficial ownership, indirect control, processing conduct and flow-down may raise questions of contract formation, notice, proportionality, competition, privacy, copyright scope, and cross-jurisdiction enforceability.
+## 5. Redistribution, verification and remedies
 
-A statement that a template is stricter does not establish that every provision will be enforceable in every jurisdiction. Legal analysis depends on facts, governing law, the rights held by the licensor, how the work was distributed and how the recipient accepted the terms.
+The addendum requires copies or substantial portions distributed under the template to retain the applicable notices, the complete Original License, the addendum and the custom SPDX identifier. Each redistributor must pass the full notice and flow-down obligation to the next recipient at every redistribution hop. Hosted services that make the Work available without conveying a copy have a separate notice requirement.
 
-Have qualified counsel familiar with the relevant jurisdictions review important, commercial or high-risk deployments.
+Licensees must keep records reasonably sufficient to identify source, authorization and relevant routing choices within their control. On a reasonable written request identifying a concrete compliance concern, the licensee may be required to provide proportionate certification or supporting information within 30 days, subject to privacy, confidentiality, employment and data-protection law. The addendum does not embed telemetry, require a network callback or authorize unlawful personal-data collection.
 
-## 7. A license is not technical enforcement
+A material breach may terminate the breaching licensee's rights to the extent permitted by applicable law, without terminating valid rights of compliant downstream recipients. Deliberate Excluded Use, knowing pass-through and intentional circumvention are not eligible for a cure period. An inadvertent breach capable of cure may be cured within 30 days after written notice; reinstatement is prospective and does not erase accrued liability.
 
-The license text does not technically stop a person from reading a public repository, downloading files, scraping a website or submitting material to a model. Repository permissions, authentication, network restrictions, logging and evidence preservation are separate engineering controls.
+NA-1.3 applies only to the Work and rights for which the relevant Rights Holder validly adopts it, from the date the Work is made available under that version. It does not retroactively revoke, rewrite or terminate a valid, irrevocable earlier grant. New contributions and versions may be licensed only to the extent the Rights Holder owns or is authorized to license the relevant rights.
+
+## 6. Root GPL-3.0-only and the GPL-3.0NA template are separate
+
+There are two distinct licensing tracks:
+
+- **Repository:** the root LICENSE is standard GPL-3.0-only for repository material licensed under it.
+- **Optional custom template:** [GPL-3.0na.md](GPL-3.0na.md) combines GPL-3.0 text with NA-1.3 and uses **LicenseRef-GPL-3.0NA-1.3**. It is a custom source-available license option for a work whose Rights Holder separately chooses and is authorized to use it.
+
+Do not state that the root GPL-3.0-only and GPL-3.0NA are cumulative terms that can be stacked without conflict on the same copy. GPLv3 contains conditions governing additional terms and further restrictions, including in Sections 7 and 10. The custom LicenseRef must not be presented as the standard GPL-3.0 identifier.
+
+Both options can exist in the same project ecosystem for different works, separate rights-holder grants or a clearly identified alternative licensing choice. Their presence in one repository does not mean that every recipient must comply with both tracks for the same work. Where a recipient already has rights under standard GPL-3.0, project documentation must not imply that an additional NA notice automatically narrows that standard grant.
+
+Compatibility must be assessed separately for each original base license. Do not assume that adding the same custom restriction to MIT, Apache, GPL, AGPL, LGPL, MPL, EPL, CC0 or Unlicense creates identical legal effects or compatibility. In particular, do not identify a combined NA text solely by the original SPDX ID.
+
+## 7. Third-party material and source authority
+
+Use a template only for work whose relevant rights you own or are authorized to license. A repository maintainer, uploader, employer or account holder is not automatically the rights holder for every file in a repository.
+
+Do not remove third-party notices or relicense dependencies without authority. Where a project combines components under different licenses, document those boundaries and preserve each component's notices. Material already dedicated to the public domain or rights already irrevocably granted may not be available for new restrictions.
+
+## 8. A license is not technical enforcement
+
+The license text does not technically stop someone from reading a public repository, downloading files, scraping a website or submitting material to a model. Repository permissions, authentication, network restrictions, deployment isolation, logging and evidence preservation are separate engineering controls.
 
 See [ADOPTION.md](ADOPTION.md) for optional technical practices and their limitations.
 
-## 8. Project references
+## 9. References
 
 - Repository license: [LICENSE](LICENSE) — standard GPL-3.0-only.
 - GPL-3.0NA template: [GPL-3.0na.md](GPL-3.0na.md) — custom LicenseRef-GPL-3.0NA-1.3.
-- Current template set: see the [license matrix](README.md#3-license-matrix).
+- Current template set: [README license matrix](README.md#3-license-matrix).
 - Legacy CS materials: [MITna-cs.md](MITna-cs.md) and [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md).
+- Upstream issue and fork review: [UPSTREAM.en.md](UPSTREAM.en.md).
 
-**Author:** Qxw. This document is informational and is not legal advice.
+**Author:** Qxw. This document is informational, is not legal advice, and does not guarantee enforceability in every jurisdiction.
