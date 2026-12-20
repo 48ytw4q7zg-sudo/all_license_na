@@ -101,22 +101,61 @@ def check_base_license(path: Path, spdx_id: str) -> None:
 
 def check_readme(path: Path) -> None:
     text = read_text(path)
+
+    minimum_length = 15000 if path.name not in ("README.md", "README.zh-CN.md") else 10000
+    if len(text) < minimum_length:
+        fail(
+            f"{path.name}: {len(text)} characters; expected at least "
+            f"{minimum_length} for a full README"
+        )
+
     if PROJECT_VERSION not in text:
         fail(f"{path.name}: missing project version {PROJECT_VERSION}")
     if "GPL-3.0-only" not in text:
         fail(f"{path.name}: missing project GPL-3.0-only statement")
     if "LicenseRef-GPL-3.0NA-1.3" not in text:
         fail(f"{path.name}: missing separate GPL-3.0NA-1.3 custom LicenseRef")
+    if "NA-1.3" not in text:
+        fail(f"{path.name}: current base-template edition is not documented")
+
     first = text.splitlines()[0] if text.splitlines() else ""
     for name in README_FILES:
-        if name not in first:
+        # The current language is bold text rather than a link to itself on localized pages.
+        if name != path.name and name not in first:
             fail(f"{path.name}: first-line language menu missing {name}")
+
+    section_numbers = set(re.findall(r"^##\\s+([1-7])\\.", text, re.M))
+    if section_numbers != set("1234567"):
+        missing = sorted(set("1234567") - section_numbers)
+        fail(f"{path.name}: expected all seven README sections; missing {missing}")
+
+    for name in BASE_LICENSES:
+        if name not in text:
+            fail(f"{path.name}: license matrix is missing {name}")
+
+    required_docs = (
+        "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
+        "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
+        "NA-CS-1.0-addendum.md",
+    )
+    for link in required_docs:
+        if link not in text:
+            fail(f"{path.name}: documentation/legacy link missing {link}")
+    if "UPSTREAM.md" not in text and "UPSTREAM.en.md" not in text:
+        fail(f"{path.name}: upstream review link missing")
+
+    if path.name not in ("README.md", "README.zh-CN.md"):
+        attribution = "Based on all_license_na: " + PROJECT_URL
+        if attribution not in text:
+            fail(f"{path.name}: missing canonical project attribution")
+        tail = text[-6000:]
+        if "Qxw" not in tail or "the-shop/mitnc" not in tail:
+            fail(f"{path.name}: final acknowledgements must credit Qxw and upstream")
+
     if path.name in ("README.md", "README.zh-CN.md"):
         for marker in (PROJECT_URL, UPSTREAM_URL, "Qxw"):
             if marker not in text:
                 fail(f"{path.name}: missing attribution marker {marker!r}")
-        if "NA-1.3" not in text:
-            fail(f"{path.name}: current base template version is not documented")
         if path.name == "README.md" and "two separate licensing tracks" not in text:
             fail("README.md: missing separate GPL/NA licensing explanation")
         if path.name == "README.zh-CN.md" and "两个独立授权轨道" not in text:
@@ -193,9 +232,30 @@ def main() -> int:
     elif "README.md" not in read_text(legacy_english):
         fail("README.en.md: compatibility entry point must link to README.md")
 
+    legal_path = ROOT / "LEGAL.md"
+    if not legal_path.is_file():
+        fail("LEGAL.md: missing")
+    else:
+        legal_text = read_text(legal_path)
+        for marker in (
+            "GPL-3.0-only",
+            "LicenseRef-GPL-3.0NA-1.3",
+            "Sections 7 and 10",
+            "cumulative terms that can be stacked without conflict",
+            "CS-1.0 is a separately opted-in source-sharing obligation",
+        ):
+            if marker not in legal_text:
+                fail(f"LEGAL.md: missing licensing-boundary marker {marker!r}")
+
     for name in ("UPSTREAM.md", "UPSTREAM.en.md"):
-        if not (ROOT / name).is_file():
+        path = ROOT / name
+        if not path.is_file():
             fail(f"{name}: missing")
+        else:
+            upstream_text = read_text(path)
+            for marker in ("#50", "#52", "#53", "#59", "#58", "#54", "#43"):
+                if marker not in upstream_text:
+                    fail(f"{name}: missing upstream review item {marker}")
 
     for warning in warnings:
         print(f"WARN: {warning}")
@@ -206,7 +266,7 @@ def main() -> int:
         return 1
     print(
         f"OK: {len(BASE_LICENSES)} NA-1.3 base templates, legacy CS-1.0/NA-1.2, "
-        f"{len(README_FILES)} localized introductions, VERSION and GPL-3.0-only LICENSE validated"
+        f"{len(README_FILES)} full localized READMEs, VERSION and GPL-3.0-only LICENSE validated"
     )
     return 0
 
