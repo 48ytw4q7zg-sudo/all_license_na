@@ -124,7 +124,7 @@ def check_readme(path: Path) -> None:
         if name != path.name and name not in first:
             fail(f"{path.name}: first-line language menu missing {name}")
 
-    section_numbers = set(re.findall(r"^##\\s+([1-7])\\.", text, re.M))
+    section_numbers = set(re.findall(r"^##\s+([1-7])\.", text, re.M))
     if section_numbers != set("1234567"):
         missing = sorted(set("1234567") - section_numbers)
         fail(f"{path.name}: expected all seven README sections; missing {missing}")
@@ -166,8 +166,12 @@ def main() -> int:
     version_path = ROOT / "VERSION"
     if not version_path.is_file():
         fail("VERSION: missing")
-    elif read_text(version_path).strip() != PROJECT_VERSION:
-        fail(f"VERSION: expected exactly {PROJECT_VERSION}")
+    else:
+        version = read_text(version_path).strip()
+        if not re.fullmatch(r"\d+\.\d+\.\d+", version):
+            fail("VERSION: expected exactly three dot-separated numeric components")
+        if version != PROJECT_VERSION:
+            fail(f"VERSION: expected exactly {PROJECT_VERSION}; got {version!r}")
 
     for name, spdx_id in BASE_LICENSES.items():
         path = ROOT / name
