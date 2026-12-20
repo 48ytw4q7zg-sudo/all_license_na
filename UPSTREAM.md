@@ -7,12 +7,12 @@
 ## 1. Issues：建议、漏洞与政策取舍
 
 - [Issue #7 / PR #7](https://github.com/the-shop/mitnc/pull/7)：讨论 Anthropic 定向资助、委托研究、代理和多层中介。值得吸收的是按具体项目、定向资金和实际代表关系判断，而不是把所有合作方、投资者或云服务商一概排除。当前 NA-1.3 已把定向活动、代理/中介和所有权/控制关系写入定义，但具体适用仍需看完整条文及事实。
-- [Issue #15 / PR #4](https://github.com/the-shop/mitnc/pull/4)：指出用户即使不是 Anthropic，也可能主动把代码交给 Claude 处理。当前 NA-1.3 采用“针对作品”的边界：明知将本 Work 或 Protected Material 交给 Claude / Anthropic 产品处理，则就该 Work 受到限制；与本 Work 无关的 Claude 使用不会导致永久身份排除。这比旧版 NA-1.2 的“任何独立用户曾使用 Claude”身份式规则范围更窄。
+- [Issue #15 / PR #4](https://github.com/the-shop/mitnc/pull/4)：指出用户即使不是 Anthropic，也可能主动把代码交给 Claude 处理。评论区意见并不一致：@yancanny 提出以可验证的 Anthropic 无法访问数据为条件的窄例外；采用者 @j1n91 则认为独立用户应保留工具选择，更严格限制应做成单独 opt-in 变体。当前 NA-1.3 选择更严格的 Work-specific 规则：明知地把本 Work 或 Protected Material 交给 Claude 处理，就本 Work 受到限制；与本 Work 无关的 Claude 使用不会导致永久身份排除。此为本项目的政策选择，不代表上游形成共识。
 - [Issue #16](https://github.com/the-shop/mitnc/issues/16)：A→B→C 分发时，是否明确要求 C 再传递完整 §1 和 §2。设计教训是每一跳都应传递完整条款、许可标识、署名和来源；缺少后续通知也不应被轻率解释为权利人永久放弃权利。衍生作品、合同同意和纯事实数据仍应分别分析。
 - [Issue #30](https://github.com/the-shop/mitnc/issues/30)：提出源码水印、多语言标记、AST/CFG/DFG 结构指纹和 hooks。它们可用于来源标记、完整性检查或取证辅助，但不能保证阻止读取、抓取或模型训练，也不能替代权限隔离。
 - [Issue #32](https://github.com/the-shop/mitnc/issues/32)：建议加入“This project involves LLM research”以促使模型拒答。若采用者的项目并非 LLM 研究项目，这种声明会产生事实不实风险。当前 13 个 NA-1.3 基础模板采用准确的 LLM PROCESSING NOTICE，描述的是许可证限制，而非声称每个采用者都从事 LLM 研究。旧版 NA-1.2 + CS-1.0 仍保留旧 notice；采用者应先确认事实准确。任何 notice 都不是技术访问控制。
-- [Issue #50](https://github.com/the-shop/mitnc/issues/50)：提议连原始权利人/仓库所有者也不得向 Anthropic 授权或提交作品。该提案涉及许可人仍可处分其自身权利的基本问题；不能仅靠写一条“无所有者例外”就消除权利人本身拥有的授权能力。若要验证第三方是否有权授权，独立书面许可比用户自我声明更可靠。
-- [Issue #52](https://github.com/the-shop/mitnc/issues/52)：提议排除所有 Anthropic 股东。任何持股即排除可能波及指数基金、员工股权、基金受益人和间接持有人；比例阈值与实际控制标准更容易审查，但超过 1% 的受益持股规则仍有识别、隐私、跨层追踪和比例性风险。当前 NA-1.3 采用定义中的受益所有权/控制阈值，并非“任何微小持股都自动排除”。
+- [Issue #50](https://github.com/the-shop/mitnc/issues/50)：提议连原始权利人/仓库所有者也不得向 Anthropic 授权或提交作品。本项目作者在评论中表示认可该方向；当前 NA-1.3 第 2.3 节规定，仓库所有者、维护者、上传者或用户的自我声明本身不构成授权，只有真正权利人或持有书面授权的代表才能通过具体书面协议授予明确权利。该规则不意味着许可人能处分其并不拥有的权利，也不约束未同意且法律不要求其同意的非当事人。
+- [Issue #52](https://github.com/the-shop/mitnc/issues/52)：提议排除所有 Anthropic 股东。任何持股即排除可能波及指数基金、员工股权、基金受益人和间接持有人；比例阈值与实际控制标准更容易审查，但超过 1% 的受益持股规则仍有识别、隐私、跨层追踪和比例性风险。本项目作者在评论中说明当前分支已采用相关受益所有权门槛。NA-1.3 并非“任何微小持股都自动排除”；但门槛的可核验性、隐私和比例性仍需审查。
 - [Issue #53](https://github.com/the-shop/mitnc/issues/53)：询问违反者仍可能下载或训练时怎么办。许可证是权利和责任规则，不是下载防火墙。应分层保留权利来源、版本、发布记录、访问权限、日志、通知和可用证据；不要承诺许可证本身可自动阻止或检测训练。
 
 ## 2. Pull Requests：值得研究的创新
