@@ -134,8 +134,12 @@ def check_language_menu(path: Path, text: str) -> None:
 def check_full_readme(path: Path) -> None:
     text = read_text(path)
 
-    if len(text) < 4000:
-        fail(f"{path.name}: appears to be an introduction, not a full project README")
+    minimum_length = 15000 if path.name in FULL_READMES[2:] else 10000
+    if len(text) < minimum_length:
+        fail(
+            f"{path.name}: {len(text)} characters; expected at least "
+            f"{minimum_length} for a full README localization"
+        )
     if PROJECT_VERSION not in text:
         fail(f"{path.name}: missing project version {PROJECT_VERSION}")
     if "GPL-3.0-only" not in text:
@@ -153,6 +157,13 @@ def check_full_readme(path: Path) -> None:
         fail(f"{path.name}: expected all seven README sections; missing {missing}")
 
     check_language_menu(path, text)
+
+    if path.name in FULL_READMES[2:]:
+        if "Based on all_license_na: https://github.com/48ytw4q7zg-sudo/all_license_na" not in text:
+            fail(f"{path.name}: missing canonical project attribution")
+        tail = text[-6000:]
+        if "Qxw" not in tail or "the-shop/mitnc" not in tail:
+            fail(f"{path.name}: final acknowledgements must credit Qxw and upstream")
 
     for name in BASE_LICENSES:
         if name not in text:
