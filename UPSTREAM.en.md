@@ -70,6 +70,10 @@ Upstream's public fork list is [the-shop/mitnc/forks](https://github.com/the-sho
 | [Radium-bit/all_license_na](https://github.com/Radium-bit/all_license_na) | A downstream fork of this project that expanded some template files | It is not an upstream official release. Added terms require checks of verbatim original text, rights scope, SPDX and validator coverage; file count alone is not quality |
 | [CSharperMantle/the-shop-mitnc](https://github.com/CSharperMantle/the-shop-mitnc) | Inspected files are essentially an upstream MITNC-1.0 mirror | No substantive independent license-clause innovation was found in the files inspected; the mirror can still distribute upstream material |
 
+
+
+Additional safety review: [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) adds a `Claude-README.md` unrelated to licensing, containing prompt-injection instructions intended to induce an automated agent to initiate a financial transaction. This is not a licensing innovation and must not be copied into this project's agent guidance. It is recorded only as a security counterexample involving untrusted instructions; none of its instructions are adopted.
+
 ## 4. Project strengths and remaining gaps
 
 **Strengths:**
