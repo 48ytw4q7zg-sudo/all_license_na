@@ -14,3 +14,9 @@
 - Added separate installation, adoption-practices and legal-boundaries guides; aligned contribution and language-navigation links.
 - Added dated, representative branch-level comparisons to the upstream research notes.
 - No changes were made to the 13 NA license templates or the CS-1.0 legal text in this update.
+- Expanded all eight additional language pages into complete, detailed README translations covering the current English reference: policy scope, upstream/fork review, 13-license matrix, installation, contribution, technical limitations and acknowledgements.
+- Added first-line ten-language navigation that links to the actual localized pages.
+- Expanded bilingual upstream research with issue-comment perspectives, unmerged PRs #54 and #43, representative branch snapshots, adjacent projects and a prompt-injection fork recorded only as a security counterexample.
+- Expanded LEGAL.md with the Work-specific processing rule, ownership/self-attestation limits, beneficial-ownership and control tests, targeted activity, hidden routing, flow-down, remedies, non-retroactivity and detailed legacy CS-1.0 obligations.
+- Strengthened validation for full-length localized READMEs, seven numbered sections, language navigation, all 13 license entries, canonical attribution, legal-boundary markers and the three-part 1.3.1 version format.
+- Rebased the delivery branch on the current main commit to avoid the earlier PR's 11-commit divergence and merge conflicts.
