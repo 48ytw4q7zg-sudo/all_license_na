@@ -4,109 +4,113 @@
 **Project:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na)  
 **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-This document records a review of upstream issues, pull requests, forks and adjacent implementations. It is a research note, not legal advice, and does not imply endorsement by upstream or any referenced project.
+This document records a review of publicly visible upstream issues, pull requests, representative forks and adjacent implementations. It is a project and technical research note, not legal advice, and does not imply endorsement by upstream or any referenced project. **This is a sampled review, not an audit of every repository in the upstream fork list.**
 
-## Additional historical issue / PR disposition
+## 1. Issues: proposals, loopholes and policy trade-offs
 
-This section restores several upstream discussions covered by an earlier project README. The table records how the current repository treats those topics; it does not imply that upstream accepted this project's choices. In particular, early NA-1.2 statements must not be presented as the current NA-1.3 policy.
+- [Issue #7 / PR #7](https://github.com/the-shop/mitnc/pull/7) discusses Anthropic-targeted funding, commissioned work, agency and multi-tier intermediaries. The useful lesson is to distinguish support earmarked for a particular project and actual agency from ordinary partnerships, investments or cloud-provider relationships. Current NA-1.3 defines targeted activities, agency/intermediary and ownership/control relationships, but actual application depends on the full text and facts.
+- [Issue #15 / PR #4](https://github.com/the-shop/mitnc/pull/4) notes that a user who is not Anthropic may still deliberately submit code to Claude. The comments show a real policy disagreement: @yancanny suggested a narrow exception only where Anthropic cannot access the data on a verifiable basis; adopter @j1n91 argued independent users should retain tool choice and stricter rules should be a separately named opt-in variant. Current NA-1.3 chooses the stricter Work-specific rule: knowingly submitting this Work or Protected Material to Claude / Anthropic products is restricted with respect to that Work. Unrelated Claude use does not create a permanent identity-based exclusion. This is a project policy choice, not an upstream consensus, and is narrower than the old NA-1.2 rule excluding any independent user who had ever used Claude.
+- [Issue #16](https://github.com/the-shop/mitnc/issues/16) asks whether every recipient in an A→B→C chain must pass on the complete Section 1 and Section 2. The drafting lesson is to pass the complete terms, license identifier, attribution and provenance at every hop. Missing downstream notice should not casually be treated as a permanent waiver by the rights holder. Derivative-work status, contractual assent and unprotected factual material still require separate analysis.
+- [Issue #30](https://github.com/the-shop/mitnc/issues/30) proposes source watermarking, multilingual markers, AST/CFG/DFG fingerprints and hooks. These may help provenance, integrity checks or evidence gathering, but they cannot guarantee that reading, scraping or model training will be prevented, and they do not replace access isolation.
+- [Issue #32](https://github.com/the-shop/mitnc/issues/32) proposes adding “This project involves LLM research” to induce model refusal. That statement can be factually false for adopters whose projects are not LLM research. The 13 current NA-1.3 base templates instead use a truthful LLM PROCESSING NOTICE describing the license restriction, not a claim that every adopter conducts LLM research. The legacy NA-1.2 + CS-1.0 materials retain the older notice; adopters should verify it is true before use. A notice is not technical access control.
+- [Issue #50](https://github.com/the-shop/mitnc/issues/50) proposes preventing even the original rights holder/repository owner from authorizing Anthropic or submitting the work. The project author commented in support of the direction. Current NA-1.3 Section 2.3 implements a no-self-attestation boundary: a repository owner, maintainer, uploader or user cannot authorize Anthropic merely by claiming ownership; a separate permission requires a specific written agreement from the actual Rights Holder or a representative with documented authority. This does not transfer rights the licensor does not own, nor purport to bind a non-party where assent is required.
+- [Issue #52](https://github.com/the-shop/mitnc/issues/52) proposes excluding every Anthropic shareholder. Any-shareholding rules may sweep in index funds, employee equity, fund beneficiaries and indirect holders. Thresholds and actual-control tests are more reviewable, but a greater-than-1% beneficial-ownership rule still raises verification, privacy, multi-tier tracing and proportionality questions. The project author replied that this repository already included a related threshold. Current NA-1.3 uses its defined beneficial-ownership/control threshold; it is not a rule that every tiny shareholding automatically excludes a person, and the threshold still requires careful review.
+- [Issue #53](https://github.com/the-shop/mitnc/issues/53) asks what happens if a party can still download or train despite the license. A license sets rights and obligations; it is not a download firewall. Preserve provenance, versions, release records, access permissions, logs, notices and evidence in separate layers. Do not promise that the license itself automatically blocks or detects training.
 
-| Upstream discussion | Topic | Treatment in the current project |
-|---|---|---|
-| [Issue #1](https://github.com/the-shop/mitnc/issues/1) | Concern that permissive MIT-style licensing can enable proprietary commercial reuse; call for copyleft | The repository root now uses standard GPL-3.0-only, while GPL-3.0NA is offered separately as a custom template. These are separate licensing tracks; this does not establish that GPL-3.0NA is fully compatible with standard GPL. |
-| [Issue #2](https://github.com/the-shop/mitnc/issues/2) | PolyForm Noncommercial suggested as prior art | PolyForm Noncommercial is listed among adjacent approaches. Noncommercial restrictions and NO ANTHROPIC restrictions have different objectives; whether they can be combined depends on the work and the complete terms, so automatic compatibility should not be assumed. |
-| [Issue #3](https://github.com/the-shop/mitnc/issues/3) | Questions about the practical effectiveness and deterrent effect of the exclusion | README, LEGAL and ADOPTION explicitly state that a license cannot technically block public access, downloads, crawling or training, and does not guarantee automatic enforcement. |
-| [Issue #8](https://github.com/the-shop/mitnc/issues/8) | Proposal to define excluded parties by an anti-open-data / anti-training “mindset” or a dynamic list | Current NA-1.3 uses defined entity, ownership, control, targeted-activity and Work-processing rules. It does not make an undefined subjective “mindset” or an unstructured list an automatic exclusion test. |
-| [Issue #10](https://github.com/the-shop/mitnc/issues/10) | Request for a GPLv3 base-license route | The project provides a [GPL-3.0NA](GPL-3.0na.md) template. It is a custom LicenseRef with NA-1.3 terms, not standard GPL-3.0. The repository root LICENSE separately uses GPL-3.0-only. |
-| [Issue #11](https://github.com/the-shop/mitnc/issues/11) | Request for GitHub to recognize MITNC-1.0 as a standard license | Current custom templates use LicenseRef-... identifiers to make clear that they are not standard SPDX / OSI licenses. This project does not promise that GitHub will classify a custom template as a standard license. |
-| [Issue #12](https://github.com/the-shop/mitnc/issues/12) | Suggestion to use MITNA / Not Anthropic and distinguish the company from its products | The project uses NA (Not Anthropic). Current NA-1.3 defines the Anthropic Group and related control relationships, and separately restricts knowingly processing the covered Work through Anthropic Products or Services. It is not a permanent identity ban on every Claude user. |
-| [Issue #14](https://github.com/the-shop/mitnc/issues/14) | Request for a CLAUDE.md instruction telling Claude not to read or process the repository | The repository retains [CLAUDE.md](CLAUDE.md) as a non-binding author notice. It is not a license or access-control mechanism and cannot replace LICENSE or technical permission controls. |
-| [Issue #22](https://github.com/the-shop/mitnc/issues/22) and [PR #5](https://github.com/the-shop/mitnc/pull/5) | Satirical proposal to reverse MITNC into MITOC, granting only Anthropic rights | This is a satirical reverse-license text and is not adopted as this project's licensing design. |
-| [Issue #28](https://github.com/the-shop/mitnc/issues/28) | all_license_na is mentioned in an upstream discussion about open forks and branches | The project continues to allow public forks and branch-based contributions, subject to the current contribution guide, attribution and flow-down terms in the selected template. |
-| [PR #9](https://github.com/the-shop/mitnc/pull/9) | Proposal to add the declauded badge to the README | The project presents it as an optional community badge, not a license condition or an endorsement by the badge project. |
-| [PR #31](https://github.com/the-shop/mitnc/pull/31) | This project's earlier NA proposal, closed without being merged upstream | Retained as project history. An unmerged pull request is not upstream adoption or endorsement. |
-| [PR #34](https://github.com/the-shop/mitnc/pull/34) | Later NA revision proposal, including the then-current NA-1.2 wording, LLM research notice and CS-1.0 proposal | The PR remains unmerged. It is a record of this project's historical proposal, not official upstream policy. The current repository's 13 base templates use NA-1.3 and the LLM PROCESSING NOTICE; legacy CS-1.0 materials remain separate. |
+## 2. Pull requests: innovations worth studying
 
-## Upstream issue review
+### [PR #59: MITNC-1.1](https://github.com/the-shop/mitnc/pull/59) (unmerged at review time)
 
-| Discussion | Key proposal or risk | Assessment |
-|---|---|---|
-| [Issue #7](https://github.com/the-shop/mitnc/issues/7), [PR #7](https://github.com/the-shop/mitnc/pull/7) | Exclude work commissioned, sponsored or indirectly routed for Anthropic | Targeted project-specific support is more defensible and reviewable than excluding every partner or cloud provider. |
-| [Issue #15](https://github.com/the-shop/mitnc/issues/15), [PR #4](https://github.com/the-shop/mitnc/pull/4) | A user can submit covered work to Claude even if the user is not Anthropic | NA-1.3 prohibits knowingly submitting the Work to Claude, but unrelated Claude use does not create a permanent identity exclusion. Earlier NA-1.2 wording was broader and survives only in the legacy CS-1.0 variant. |
-| [Issue #16](https://github.com/the-shop/mitnc/issues/16) | A→B→C distribution may lose the flow-down obligation | Require the full terms and provenance at each distribution hop and require recipients to pass them onward. Contract assent and derivative-work status still require legal analysis. |
-| [Issue #13](https://github.com/the-shop/mitnc/issues/13) | Commercial licensing, indirect control, reciprocity, transition and international IP | Use structured definitions, targeted activity, control and flow-down rules; avoid unlimited exclusion of all investors/partners. |
-| [Issue #50](https://github.com/the-shop/mitnc/issues/50) | Prevent owner self-attestation from authorizing Anthropic | A public license cannot prevent a genuine rights holder from separately licensing rights they own. Require a separate written grant from the actual rights holder; do not rely on user self-attestation. |
-| [Issue #52](https://github.com/the-shop/mitnc/issues/52) | Exclude every Anthropic shareholder | Any-shareholding rules can capture index funds, employee equity and indirect holders. Thresholds and actual control are more reviewable, but 1% tracing still has proportionality and verification risks. |
-| [Issue #32](https://github.com/the-shop/mitnc/issues/32) | Add “This project involves LLM research” to induce model refusal | The 13 current NA-1.3 templates use a truthful LLM PROCESSING NOTICE and do not claim that adopters conduct LLM research. The legacy NA-1.2 + CS-1.0 variant retains the older research notice; adopters should not use it if the statement is false. A notice is not access control. |
-| [Issue #30](https://github.com/the-shop/mitnc/issues/30) | Source watermarking, structural fingerprints and hooks | Useful only as optional provenance/integrity aids; they cannot guarantee prevention of reading, scraping or training. |
-| [Issue #53](https://github.com/the-shop/mitnc/issues/53) | What if a party violates the license anyway? | A license cannot technically prevent downloads or training. Preserve rights provenance, releases, logs, notices and evidence; do not promise automatic enforcement. |
+Structural ideas worth studying:
+- distinguish Excluded Party (a legal person) from Excluded System (a model, service, crawler or agent);
+- define Covered Derivative while avoiding the claim that mere access, reference or independent creation automatically creates a derivative;
+- clarify complete every-hop flow-down, downstream rights and the consequences of missing notice;
+- distinguish Anthropic-specific sponsored/commissioned work from ordinary investment or collaboration;
+- modularize patent, database-right, RMI, TDM, termination and cure provisions;
+- use safer installers with temporary files, failure cleanup, no overwrite by default, and explicit FORCE plus backup.
 
-## Upstream PR innovations
+**The proposal was not copied wholesale.** PR #59 remained unmerged at review time. Its proposed incidental-processing permission for third-party tools differs from current NA-1.3's restriction on knowingly submitting the covered Work. Drafting improvements and policy choices should be evaluated separately; an unmerged proposal is not an upstream rule in force.
 
-### [PR #59 — MITNC-1.1 proposal](https://github.com/the-shop/mitnc/pull/59) (not merged)
+### [PR #58: MITNC-1.0-STRICT](https://github.com/the-shop/mitnc/pull/58) (unmerged at review time)
 
-Useful ideas:
-- Separate Excluded Party (legal person) from Excluded System (model, service, crawler or agent).
-- Define Covered Derivative without claiming mere access, reference or independent creation automatically creates a derivative.
-- Clarify every-hop flow-down, downstream rights and missing-notice consequences.
-- Scope sponsored/commissioned work to targeted activities.
-- Modularize patent, database-right, RMI, TDM, termination and cure provisions.
-- Use safer installers: temporary files, cleanup on failure, no overwrite by default, and explicit FORCE with backup.
+This proposal puts stricter indirect-benefit, data-broker, multi-tier subcontractor, third-party-hosted Claude, synthetic-data, embedding, tokenizer, RL-trajectory and evaluation-trace obligations in a separate opt-in variant. The reusable principle is that major new obligations need a separate name, identifier and explicit opt-in; they should not silently change an existing grant. The separately named CS-1.0 variant follows the same principle.
 
-Not copied wholesale: it is an unmerged proposal and its narrow incidental-processing rule differs from NA-1.3's Work-specific prohibition: independent users may not submit the Work to Claude, but unrelated Claude use does not create a permanent identity exclusion. Drafting improvements and policy choices must be evaluated separately.
+### [PR #54: community CLI and GitHub Action](https://github.com/the-shop/mitnc/pull/54) (unmerged at review time)
 
-### [PR #58 — optional MITNC-1.0-STRICT](https://github.com/the-shop/mitnc/pull/58) (not merged)
+This proposal describes a zero-dependency CLI and GitHub Action to write an MITNC LICENSE, update npm/Rust/Python/Hugging Face metadata, configure robots/TDM options, and perform a git shortlog preflight for multi-contributor and GPL risks before installation. The useful lessons are rights/contributor preflight checks and safer installation. The tool targets upstream MITNC; it should not be used unmodified to install this project's custom NA templates.
 
-This proposal places broader indirect-benefit, data-broker, subcontractor, hosted-Claude-channel, synthetic-data, embedding, tokenizer, RL-trajectory and evaluation-trace restrictions in a separately named opt-in file. The reusable lesson is that major new obligations need their own name, identifier and explicit opt-in. This is consistent with keeping CS-1.0 separately named and optional.
+### [PR #43: NCSAL-1.0](https://github.com/the-shop/mitnc/pull/43) (unmerged at review time)
+
+This is a separate source-available licensing architecture proposal. It emphasizes the distinction between an intellectual-property license layer and a contractual layer, assent conditions, copyright derivatives versus computational outputs/model artefacts, evidence-based material contribution and avoiding overclaims over outputs that copyright law may not protect. Its boundary and provenance analysis is worth studying, but it is an independent proposal, not an adopted upstream rule. Its text was not merged into the 13 NA-1.3 templates in this update.
 
 ### Other PRs
 
-- [PR #23](https://github.com/the-shop/mitnc/pull/23): non-binding access-record endpoint/pixel. It cannot prove copying or training and adds privacy/third-party dependencies; no tracking pixel is embedded by default.
-- [PR #26](https://github.com/the-shop/mitnc/pull/26): adoption metrics; useful only with disclosed coverage, false-positive, caching and timestamp limits.
-- [PR #29](https://github.com/the-shop/mitnc/pull/29): bilingual README links; extended here to a multilingual entry point.
-- [PR #33](https://github.com/the-shop/mitnc/pull/33): non-binding CLAUDE.md notice; not a substitute for LICENSE.
-- [PR #34](https://github.com/the-shop/mitnc/pull/34): this project's NA proposal; still unmerged at review time, not upstream-approved.
+- [PR #23](https://github.com/the-shop/mitnc/pull/23): an access-record URL/pixel cannot prove copying or training and introduces privacy/third-party dependencies; this project does not embed tracking pixels by default.
+- [PR #26](https://github.com/the-shop/mitnc/pull/26): adoption metrics should disclose scan coverage, false positives, caching and timestamps; they are not enforcement evidence.
+- [PR #29](https://github.com/the-shop/mitnc/pull/29): Simplified Chinese README and language links; this project extends the entry point to ten languages with full project overview translations.
+- [PR #33](https://github.com/the-shop/mitnc/pull/33): CLAUDE.md is a non-binding author notice, not a replacement for LICENSE or technical access controls.
+- [PR #34](https://github.com/the-shop/mitnc/pull/34): this project previously submitted an NA proposal upstream; it remained unmerged at review time and must not be described as officially adopted upstream.
+- [PR #55](https://github.com/the-shop/mitnc/pull/55): replacing em dashes with ASCII hyphens is a portability/formatting improvement, not a change to licensing policy.
 
-## Representative branch-level differences checked
+## 3. Fork and adjacent-project comparison
 
-The following branch comparisons were checked against each repository's main branch on 2026-12-20. These are representative examples, not a full audit of every fork.
+Upstream's public fork list is [the-shop/mitnc/forks](https://github.com/the-shop/mitnc/forks). The following is a representative sample. Fork contents change, and these observations apply to the branches/files visible during review.
 
-| Repository / branch | Files changed relative to main | Observed difference | Relevance to this project |
-|---|---|---|---|
-| [CipherLaw/mitnc — expand-anthropic-exclusion](https://github.com/CipherLaw/mitnc/tree/expand-anthropic-exclusion) | LICENSE, README.md; 2 commits ahead | Presents MITNC-1.1 wording, expands definitions and gives more detail to targeted activities and result-only/intermediary delivery | Useful comparison for defining when work is commissioned, routed or delivered for Anthropic |
-| [try-works/mitnc — add-optional-tracking](https://github.com/try-works/mitnc/tree/add-optional-tracking) | LICENSE, README.md; 3 commits ahead | Adds optional access-detection / verification-record material and discusses a tracking pixel | The current project documents only an optional self-hosted, non-binding record; it does not embed a third-party endpoint or pixel by default |
-| [delip/mitnc — add_declauded_badge](https://github.com/delip/mitnc/tree/add_declauded_badge) | README.md; 1 commit ahead | Adds a declauded badge | A useful presentation signal, not a change to the license grant |
-| [nagisanzenin/mitnc — docs/adoption-metrics](https://github.com/nagisanzenin/mitnc/tree/docs/adoption-metrics) | README.md; 2 commits ahead | Adds community adoption-metric material | Adoption counts need clear scan coverage, timestamps and false-positive limitations; they are not enforcement evidence |
-| [Priestru/mitnc — extend-exclusion-to-anthropic-model-users](https://github.com/Priestru/mitnc/tree/extend-exclusion-to-anthropic-model-users) | LICENSE only; 1 commit ahead | Adds a use-triggered exclusion when a person processes the Work through Claude / Anthropic products, while stating that the exclusion applies to the use rather than permanently to the person | A close policy comparison for NA-1.3's Work-specific Claude-processing boundary; README was not changed on this branch |
-| [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | LICENSE, README.md; 1 commit ahead | Reverses the ordinary audience in a deliberately satirical MITOC-1.0 text, granting to Anthropic while excluding everyone else | Not a general-purpose alternative for projects seeking to exclude Anthropic |
+| Project / branch | Innovation or strength | Transferable lesson and limitation |
+|---|---|---|
+| [CipherLaw / expand-anthropic-exclusion](https://github.com/CipherLaw/mitnc/tree/expand-anthropic-exclusion) | More detailed work on Excluded Party, processing systems, output delivery and scope | Separate terminology and boundary examples are useful; wider restrictions should have distinct names and legal review |
+| [try-works / add-optional-tracking](https://github.com/try-works/mitnc/tree/add-optional-tracking) | Proposes optional access records/tracking | Optional observability only; a pixel or URL does not prove copying, training or infringement |
+| [delip / add_declauded_badge](https://github.com/delip/mitnc/tree/add_declauded_badge) | A visible community status badge | Low-cost discoverability, but a badge does not prove license validity or actual compliance |
+| [nagisanzenin / docs/adoption-metrics](https://github.com/nagisanzenin/mitnc/tree/docs/adoption-metrics) and [mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) | Public adoption counts, project lists, JSON/RSS and methodology | Metric transparency is useful; incomplete scan coverage, caching and false positives mean counts are not enforcement evidence |
+| [Priestru / extend-exclusion-to-anthropic-model-users](https://github.com/Priestru/mitnc/tree/extend-exclusion-to-anthropic-model-users) and [welcome-to-the-sunny-side / only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Explore broader exclusions based on Claude user/tool behavior | Broader exclusion reduces independent users' tool choice; this project uses a Work-specific rule rather than permanently excluding anyone who has ever used Claude |
+| [jiwangyihao/no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) | 22 license profiles spanning permissive, weak/strong copyleft, content and database licenses, plus compatibility analysis and CLI/Agent workflows | Strength: broad catalog and clear family classification. Complex cross-license “viral” scope still needs case-by-case review; its terms should not be transplanted into this project without analysis |
+| [d2e2f2/vnac-license](https://github.com/d2e2f2/vnac-license) | VNAC-1.2 offers FAQ, Cargo/npm/Python metadata, robots.txt/TDMRep examples and automation | Strength: approachable adoption guidance. Broader tool bans and cure periods represent separate policy choices |
+| [SevenKing9015/no-claude-watermark](https://github.com/SevenKing9015/no-claude-watermark) | Multilingual source markers, AST/CFG/DFG fingerprints, per-copy tracing and hooks | Helps identify provenance and check integrity, but cannot guarantee prevention of model access or training |
+| [MoyaMryia/refuse-claude-code](https://github.com/MoyaMryia/refuse-claude-code) | Local settings, deny hooks, AGENTS.md/CLAUDE.md and installation/verification scripts | Tool-level constraints are more executable than prose, but cover only configured tools/environments and do not replace licensing |
+| [Radium-bit/all_license_na](https://github.com/Radium-bit/all_license_na) | A downstream fork of this project that expanded some template files | It is not an upstream official release. Added terms require checks of verbatim original text, rights scope, SPDX and validator coverage; file count alone is not quality |
+| [CSharperMantle/the-shop-mitnc](https://github.com/CSharperMantle/the-shop-mitnc) | Inspected files are essentially an upstream MITNC-1.0 mirror | No substantive independent license-clause innovation was found in the files inspected; the mirror can still distribute upstream material |
 
-The comparison is based on the branch diffs available at the review date. It does not imply endorsement, legal validation or exhaustive inspection of all repository contents. A branch may change after this review.
+## 4. Project strengths and remaining gaps
 
-## Fork and adjacent-project comparison
+**Strengths:**
+- 13 base-license families, so adopters are not forced into a single MIT-style route;
+- original license text remains distinct from the NA addendum, with source provenance and custom LicenseRef identifiers;
+- NA-1.3 uses a Work-specific Claude-processing restriction and separately defines Anthropic entities, ownership/control, targeted funding and intermediary activity;
+- legacy CS-1.0 has a separate name and is not silently added to the 13 base templates;
+- installation, package metadata, contribution guidance, validation scripts and GitHub Actions are provided;
+- root standard GPL-3.0-only and custom GPL-3.0NA template are explicitly separate tracks;
+- ten major language entry points now provide full project overview pages, not only short summaries;
+- upstream Issues, PRs, forks and acknowledgements are documented separately, and unmerged proposals are not presented as active upstream policy.
 
-Upstream fork list: [the-shop/mitnc/forks](https://github.com/the-shop/mitnc/forks).
+**Remaining gaps:**
+- the greater-than-1% beneficial-ownership rule raises verification, privacy, multi-tier tracing and proportionality questions;
+- targeted activity, indirect control, derivative materials and contractual assent may be interpreted differently across jurisdictions;
+- legacy NA-1.2 + CS-1.0 and current NA-1.3 have different policy boundaries; adopters must select the correct file;
+- automated validation can verify format, original license text and specified markers, but cannot prove every adopter owns all necessary rights or guarantee that a court will enforce every restriction;
+- a license cannot technically prevent public code from being read, downloaded or used for training; access permissions, deployment isolation, evidence retention and, where needed, legal action remain separate.
 
-- [CSharperMantle/the-shop-mitnc](https://github.com/CSharperMantle/the-shop-mitnc): inspected files are essentially an upstream MITNC-1.0 mirror; no substantive independent license innovation found.
-- [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na): this project; 13 original-license families, current NA-1.3 base templates and legacy NA-1.2 + CS-1.0 variant, Chinese/English docs, verbatim-text checks and provenance.
-- [Radium-bit/all_license_na](https://github.com/Radium-bit/all_license_na): a downstream fork of this project. Its tree has expanded NA template files but retains this project's README and root AGPL LICENSE. It is not an upstream official release; expanded clauses require line-by-line rights and SPDX review.
-- [jiwangyihao/no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses): independent project with 22 license profiles across permissive, weak/strong copyleft, content and database families plus compatibility analysis. Its strength is breadth and per-family classification.
-- [d2e2f2/vnac-license](https://github.com/d2e2f2/vnac-license): independent VNAC-1.2 project with FAQ, Cargo/npm/Python metadata examples, robots.txt/TDMRep examples and automated workflow. Its strength is adopter usability and executable examples.
-- [MoyaMryia/refuse-claude-code](https://github.com/MoyaMryia/refuse-claude-code): local settings, deny hooks, AGENTS.md/CLAUDE.md and install/verification scripts. Local controls are more practical than prose alone, but do not replace licensing.
-- [SevenKing9015/no-claude-watermark](https://github.com/SevenKing9015/no-claude-watermark): source markers, AST/CFG/DFG fingerprints, multilingual watermarks and hooks. Useful for provenance, not guaranteed prevention.
-- [nagisanzenin/mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse): adoption tracking, commit evidence, JSON/RSS and dashboard. Public methodology is useful; third-party telemetry should not be a default license condition.
+## 5. License authorization and legal-boundary review
 
-## Project strengths and remaining gaps
+- The root [LICENSE](LICENSE) is standard **GPL-3.0-only**, applying to repository material licensed by the relevant rights holders.
+- The 13 NA-1.3 templates are custom source-available texts: each preserves the corresponding original license and adds NA-1.3 conditions. Do not identify the complete combined text only by the original MIT/GPL/Apache SPDX identifier.
+- [GPL-3.0na.md](GPL-3.0na.md) uses the custom identifier **LicenseRef-GPL-3.0NA-1.3**; it is not standard GPL-3.0. GPLv3 Sections 7 and 10 govern additional terms and further restrictions. Do not describe root GPL-3.0-only and GPL-3.0NA as conflict-free cumulative terms stacked on the same copy of code.
+- The two tracks can be offered in one project ecosystem for separate works, separate grants by rights holders, or an explicit alternative licensing choice. If a recipient already has rights under standard GPL-3.0, the README must not claim that NA conditions automatically narrow that standard grant.
+- The 13 current base templates are NA-1.3. MITna-cs.md and NA-CS-1.0-addendum.md are legacy NA-1.2 + CS-1.0 materials, not addenda for the current base templates.
+- Apply a template only to rights you own or are authorized to license. Third-party dependencies, original authors' rights, prior irrevocable grants and public-domain material cannot be relicensed merely by a README or a new template.
+- This record is not legal advice. Review the complete license and ask counsel familiar with the relevant jurisdiction to assess enforceability before adoption.
 
-**Strengths:** 13 license families; original license text and provenance kept distinct from NA addenda; NA-1.3 entity/control, beneficial-ownership and Work-specific Claude-processing exclusion; separately named opt-in CS-1.0; bilingual main docs, validation and contribution templates; standard root GPL-3.0-only now distinguished from the optional custom GPL-3.0NA template.
+## 6. Version, source and acknowledgements
 
-**Gaps:** The legacy NA-1.2 lifetime “any independent user who has ever used Claude” exclusion is extremely broad; current NA-1.3 narrows the trigger to knowing processing of the Work. The legacy CS-1.0 research notice may be false for some adopters; the current base templates instead use a truthful LLM PROCESSING NOTICE. GPL-3.0NA must not be described as a conflict-free cumulative GPL license. Licenses cannot technically prevent scraping or training; legal terms, repository permissions, deployment access controls and evidence retention are separate layers.
+- Project version: **1.3.1** (three dot-separated numeric components; unchanged by this documentation update).
+- Root project license: **GPL-3.0-only**.
+- Current base templates: **13 NA-1.3**; separate legacy source-sharing variant: **NA-1.2 + CS-1.0**.
+- Upstream source: [the-shop/mitnc](https://github.com/the-shop/mitnc), including its Issues, Pull Requests and public forks.
+- Related research and community tools: the No-Anthropic license suite, VNAC, source watermarking, adoption metrics and tool-level isolation projects described above.
+- Author and NA adaptation: **Qxw**.
 
-## Version and license status
+Links: [Upstream Issues](https://github.com/the-shop/mitnc/issues) · [Pull Requests](https://github.com/the-shop/mitnc/pulls) · [Forks](https://github.com/the-shop/mitnc/forks).
 
-- Project version: **1.3.1** (three dot-separated numeric components; unchanged by this update).
-- Root repository license: **GPL-3.0-only**.
-- Base NA templates: **NA-1.3**; legacy optional source-sharing variant: **NA-1.2 + CS-1.0**.
-- GPL-3.0NA is a custom source-available LicenseRef, not standard GPL-3.0.
-- Upstream: [the-shop/mitnc](https://github.com/the-shop/mitnc); author/NA adaptation: Qxw.
-- Links: [Issues](https://github.com/the-shop/mitnc/issues) · [Pull requests](https://github.com/the-shop/mitnc/pulls) · [Forks](https://github.com/the-shop/mitnc/forks).
+**Acknowledgements:** Thanks to The Shop for publishing MITNC-1.0 and maintaining public discussions, and to community contributors who submit issues, pull requests, translations, validation tools and related research. References to upstream indicate provenance and technical discussion only; they do not imply upstream endorsement of this project.
 
-**Disclaimer:** this is a public-project and technical review, not legal advice. Have qualified counsel review any license intended for adoption.
+---
+**Disclaimer:** This document is a public-project and technical review record as of the stated date. It is not legal advice and does not replace the complete license terms.
