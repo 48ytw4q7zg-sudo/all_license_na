@@ -62,7 +62,6 @@ DOC_LINKS = [
     "INSTALLATION.md",
     "ADOPTION.md",
     "LEGAL.md",
-    "UPSTREAM.en.md",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
     "LICENSE",
@@ -161,6 +160,8 @@ def check_full_readme(path: Path) -> None:
     for link in DOC_LINKS:
         if link not in text:
             fail(f"{path.name}: documentation/legacy link missing {link}")
+    if "UPSTREAM.md" not in text and "UPSTREAM.en.md" not in text:
+        fail(f"{path.name}: upstream review link missing")
 
     if path.name == "README.md":
         for marker in (PROJECT_URL, UPSTREAM_URL, "Qxw", "GPL-3.0NA", "GPL-3.0-only"):
