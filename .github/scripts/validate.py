@@ -1,3 +1,4 @@
+# Full localization parity checks run against the canonical English and Simplified Chinese READMEs.
 #!/usr/bin/env python3
 """Validate root GPL-3.0-only, current NA-1.3 templates, legacy CS-1.0 and full localized READMEs."""
 
