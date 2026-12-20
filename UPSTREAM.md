@@ -68,6 +68,10 @@
 | [Radium-bit/all_license_na](https://github.com/Radium-bit/all_license_na) | 本项目的下游 fork，扩展过若干模板文件 | 不是上游官方版本；增加条款应检查原始文本是否逐字保留、权利范围、SPDX 和验证器是否同步，不能仅凭文件数量判断质量 |
 | [CSharperMantle/the-shop-mitnc](https://github.com/CSharperMantle/the-shop-mitnc) | 检查到的文件基本是上游 MITNC-1.0 镜像 | 未发现实质性独立许可证条款创新；镜像仍可用于分发上游内容 |
 
+
+
+补充检查：[S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) 在其 fork 中增加了与许可证无关的 `Claude-README.md`，其中包含试图诱导自动化代理启动金融交易的 prompt-injection 指令。这不是许可证条款创新，也不应被复制到本项目的 agent 指引中；本项目只将其作为不可信指令输入的安全反例记录，不采纳其内容。
+
 ## 4. 本项目的优势与仍需改进之处
 
 **本项目的优势：**
