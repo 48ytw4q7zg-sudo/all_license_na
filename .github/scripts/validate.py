@@ -127,7 +127,8 @@ def check_base_license(path: Path, spdx_id: str) -> None:
 def check_language_menu(path: Path, text: str) -> None:
     first = text.splitlines()[0] if text.splitlines() else ""
     for name in LANGUAGE_MENU_FILES:
-        if name not in first:
+        # The currently open language is bold text, not a link to itself.
+        if name != path.name and name not in first:
             fail(f"{path.name}: first-line language menu missing {name}")
 
 
