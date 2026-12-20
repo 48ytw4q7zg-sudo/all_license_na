@@ -133,11 +133,18 @@ def check_readme(path: Path) -> None:
         if name not in text:
             fail(f"{path.name}: license matrix is missing {name}")
 
-    required_docs = (
-        "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
-        "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
-        "NA-CS-1.0-addendum.md",
-    )
+    if path.name == "README.zh-CN.md":
+        required_docs = (
+            "INSTALLATION.zh-CN.md", "ADOPTION.zh-CN.md", "LEGAL.zh-CN.md",
+            "UPSTREAM.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE",
+            "MITna-cs.md", "NA-CS-1.0-addendum.md",
+        )
+    else:
+        required_docs = (
+            "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
+            "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
+            "NA-CS-1.0-addendum.md",
+        )
     for link in required_docs:
         if link not in text:
             fail(f"{path.name}: documentation/legacy link missing {link}")
