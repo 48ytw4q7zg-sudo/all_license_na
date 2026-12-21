@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — strict-template integrity and upstream research refresh (project version remains 1.3.1)
+## Unreleased — evening community review and adopter guidance (project version remains 1.3.1)
 
 - Added a bilingual exclusion register recording scope, grounds, evidence labels, review/end status and verification limits; adopted the register structure from upstream PR #111 without importing its different entity-only exclusion policy.
 - Added bilingual policy-decision records for repository Issues #10 and #11. Preserved the deliberate Work-specific NA policy and recorded its telemetry/1% threshold trade-offs; prominently warned that the CC0 and Unlicense combinations are high-risk and not recommended when enforceable exclusion is the objective.
@@ -67,3 +67,9 @@
 - Updated the bilingual project map, adoption guide and primary README links; expanded CI to validate the network schedule and companion docs.
 - Reviewed current upstream additions through 2026-12-21, including the MITNA naming proposal, closed-model AI alternative, verified adoption dataset, reciprocity proposal, Human-Only request, and a PR proposing to reverse the license grant. Only compatible documentation/technical safeguards were adopted; unrelated or incompatible proposals remain separate.
 - The requested slug is all_license_na___the-shop_mitnc. GitHub rename is not available through the connected action set, so the repository slug remains unchanged and README titles remain all_license_na.
+
+- Added bilingual LICENSE-SCANNER-COMPATIBILITY guidance in response to the community-reported scanner/SBOM audit in upstream Issue #154; custom LicenseRef values must not be silently mapped to the preserved base license.
+- Added an optional bilingual PURPOSE-TEMPLATE worksheet for rights holders; it is not part of any license template and does not certify proportionality or enforceability.
+- Refreshed upstream research for PR #156 / Issue #155 (all-AI-training proposal), PR #59, PR #95, Issue #154 and Issue #15 discussion; recorded newly observed Fork branches and the Robotic gcore-exports branch.
+- Verified the Robotic gcore-exports rules use the same 19 IP/CIDR entries and five ASNs already covered; no new crawler-domain inventory or additional IP prefix was found.
+- Rechecked local branches: ten owner-attributed historical branches remain divergent/stale; no whole-branch merge was made because it would risk reverting newer main content. GitHub currently marks main protected, but detailed rules remain inaccessible to the connected integration.
