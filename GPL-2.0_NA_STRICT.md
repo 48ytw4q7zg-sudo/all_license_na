@@ -1,6 +1,6 @@
 # GNU General Public License v2.0 + NO ANTHROPIC License (GPL-2.0NA-Strict-1.0)
 
-SPDX-License-Identifier: LicenseRef-GPL-2.0NA-1.3
+SPDX-License-Identifier: LicenseRef-GPL-2.0NA-Strict-1.0
 
 Author of this NA edition: Qxw
 
