@@ -1,6 +1,6 @@
 # Eclipse Public License 2.0 + NO ANTHROPIC License (EPL-2.0NA-Strict-1.0)
 
-SPDX-License-Identifier: LicenseRef-EPL-2.0NA-1.3
+SPDX-License-Identifier: LicenseRef-EPL-2.0NA-Strict-1.0
 
 Author of this NA edition: Qxw
 
