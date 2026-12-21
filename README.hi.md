@@ -2,7 +2,7 @@
 
 # all_license_na
 
-**परिचित लाइसेंस परिवारों के लिए 13 कस्टम NA-1.3 टेम्पलेट। उन अधिकार-धारकों के लिए जो हर परियोजना को MIT-शैली लाइसेंस पर ले जाए बिना NO ANTHROPIC / कार्य-विशिष्ट NO CLAUDE प्रतिबंध तय करना चाहते हैं।**
+**13 परिचित आधिकारिक लाइसेंस परिवारों के लिए 26 पूर्ण कस्टम टेम्पलेट: 13 NA-1.3 और 13 वैकल्पिक, अधिक सख्त NA-STRICT-1.0 संस्करण।**
 
 [![रिपॉज़िटरी लाइसेंस: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![उदाहरण टेम्पलेट: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
@@ -14,6 +14,8 @@
 **रिपॉज़िटरी:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **अपस्ट्रीम:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > यह रिपॉज़िटरी लाइसेंस-पाठ और उन्हें अपनाने के दस्तावेज़ उपलब्ध कराती है। यह रनटाइम टूल, crawler blocker या तकनीकी access-control प्रणाली नहीं है। प्रत्येक NA टेम्पलेट कस्टम **source-available** लाइसेंस-पाठ है; यह न तो अपरिवर्तित मानक लाइसेंस है और न OSI द्वारा अनुमोदित open-source लाइसेंस। अपनाने से पहले चुनी गई पूरी फ़ाइल और [LEGAL.md](LEGAL.md) पढ़ें।
+
+**अतिरिक्त वैकल्पिक संस्करण:** अब प्रत्येक मूल लाइसेंस परिवार के लिए NA-STRICT-1.0 का एक पूरा टेम्पलेट भी उपलब्ध है। इसमें मूल आधिकारिक लाइसेंस-पाठ अपरिवर्तित रहता है और सभी 13 टेम्पलेट एक ही [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) का उपयोग करते हैं। पूरी सूची के लिए [English README](README.md#3-license-matrix) या [简体中文 README](README.zh-CN.md#3-许可证矩阵) देखें। एक ही प्रति के लिए NA-1.3 या NA-STRICT-1.0 में से केवल एक पूरा टेम्पलेट चुनें।
 
 ---
 
