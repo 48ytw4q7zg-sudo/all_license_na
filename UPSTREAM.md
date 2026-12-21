@@ -145,7 +145,7 @@
 
 ### 新增 PR 讨论：值得吸收与不宜照搬的内容
 
-- [PR #62](https://github.com/the-shop/mitnc/pull/62) 提供了安全安装改进：固定不可变提交、校验 SPDX 与版权占位符、拒绝覆盖已有 LICENSE、失败时清理临时文件，并用离线测试覆盖异常场景。本项目此前已有 POSIX 临时文件 + 硬链接拒绝覆盖、PowerShell `-NoClobber`、UTF-8 编辑和固定 SHA 说明；本轮进一步在 [INSTALLATION.md](INSTALLATION.md) / [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 加入 Hugging Face 自定义许可证元数据。**下一步真正值得继续做的是给下载样例加上明确的 SPDX/NA-1.3 标记核验和自动化回归测试，而不是重复现有的防覆盖说明。**
+- [PR #62](https://github.com/the-shop/mitnc/pull/62) 提供了安全安装改进：固定不可变提交、校验 SPDX 与版权占位符、拒绝覆盖已有 LICENSE、失败时清理临时文件，并用离线测试覆盖异常场景。本项目此前已有 POSIX 临时文件 + 硬链接拒绝覆盖、PowerShell `-NoClobber`、UTF-8 编辑和固定 SHA 说明；本轮进一步在 [INSTALLATION.md](INSTALLATION.md) / [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 加入 Hugging Face 自定义许可证元数据。**本轮已在 POSIX 与 PowerShell 示例中加入固定 40 位提交 SHA、下载后的自定义 SPDX/NA-1.3 标记核验和临时文件清理；仍值得继续补充的是针对这些安装示例的离线自动化回归测试。**
 - [PR #57](https://github.com/the-shop/mitnc/pull/57) 的 Hugging Face Model/Dataset Card 元数据值得采用。已在安装指南增加 `license: other`、完整 `license_name` 与 `license_link: LICENSE` 示例；具体采用者必须填写所选模板的 LicenseRef，不能把整个定制模板标成普通 MIT/GPL/Apache。
 - [PR #74](https://github.com/the-shop/mitnc/pull/74) 的审查评论指出，不应混淆 Open Source Definition §5 与 §6。准确说法是：按指定主体作排除的条款与 OSD §5 的主体歧视要求相关；§6 是独立的领域限制测试，不能拿 §6 来解释 §5。项目文档应准确说明本系列属于 source-available/custom license，而不是 OSI 认可的 Open Source License；不能夸大为已获法律审查。
 - [PR #73](https://github.com/the-shop/mitnc/pull/73) 的 ATTEST.log / Stop hook 只能记录会遵循项目配置的 Agent 自报信息，能够禁用或伪造；爬虫和预训练抓取不会运行 hook。它不能证明没有访问，也不能证明训练。项目不默认引入此类日志，以避免隐私和证据能力夸大。
