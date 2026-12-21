@@ -143,7 +143,7 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 
 ### 文件命名规则
 
-文件名由原始许可证 SPDX 短标识加 na 和 .md 构成。MIT、Apache-2.0、GPL-3.0、GPL-2.0、LGPL-2.1、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0 和 MPL-2.0 直接与 na 拼接。以完整单词结尾的名称则在 na 前加连字符，例如 BSD-2-Clause_NA.md、BSD-3-Clause_NA.md 和 Unlicense_NA.md。所有自定义 SPDX 标识均以 LicenseRef- 开头。
+文件名统一采用“原始许可证 SPDX 短标识 + `_NA.md`”的形式，让 NA 定制版与原始许可证名称在视觉上明确分开。例如：`MIT_NA.md`、`Apache-2.0_NA.md`、`GPL-3.0_NA.md`、`BSD-2-Clause_NA.md` 和 `Unlicense_NA.md`。自定义 SPDX 标识保持不变，仍以 `LicenseRef-` 开头。
 
 ### 独立的历史 CS-1.0（Claude 触发的源码共享）材料
 
