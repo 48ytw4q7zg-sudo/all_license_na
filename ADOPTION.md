@@ -123,7 +123,7 @@ A practical check should include:
 
 These measures are adopter-side precautions, not new terms added by this guide. A request to delete data does not prove the provider completed deletion. Avoid retaining prompts or personal data unnecessarily. See [STRICT-PROFILE.md](STRICT-PROFILE.md) for a proposed stricter design note; it is not an operative license.
 
-## 7. Practical adoption checklist
+## 8. Practical adoption checklist
 
 - Publish the complete selected license and accurate package metadata.
 - Keep original third-party license notices intact.
