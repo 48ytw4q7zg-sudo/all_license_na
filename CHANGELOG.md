@@ -1,6 +1,14 @@
 # Changelog
 
-## Unreleased — evening community review and adopter guidance (project version remains 1.3.1)
+## 1.3.2 — 2026-12-21
+
+- Refreshed the upstream MITNC review against the latest available public Issues, Pull Requests and official branch list; distinguished the all-AI-training proposal and the independent KCRL direction from this Anthropic-specific license family.
+- Re-audited all ten historical local branches against `main` by commit ancestry and changed-file lists. No branch was wholesale merged because each divergent snapshot is substantially behind current `main` and risks reverting newer canonical files; no new branch was created.
+- Rechecked the preserved `geri4/robotic` source files (`data/ips.txt`, `data/anthropic.json`, nftables and Cloudflare exports). Confirmed that Robotic publishes IP/CIDR and ASN-derived indicators, not an exhaustive crawler-domain inventory; the dated Schedule A already records the observed indicators with separate crawler, service, API-destination and routing categories.
+- Reconfirmed that the optional purpose worksheet remains adopter-authored documentation only, and that CC0/Unlicense combinations retain prominent compatibility warnings without altering their official source text.
+- This is a project-documentation and maintenance release. No official base-license text, NA-1.3 or NA-STRICT-1.0 addendum, LicenseRef identifier, legacy CS-1.0 text or root GPL-3.0-only license was changed.
+
+## Unreleased — future maintenance
 
 - Added a bilingual exclusion register recording scope, grounds, evidence labels, review/end status and verification limits; adopted the register structure from upstream PR #111 without importing its different entity-only exclusion policy.
 - Added bilingual policy-decision records for repository Issues #10 and #11. Preserved the deliberate Work-specific NA policy and recorded its telemetry/1% threshold trade-offs; prominently warned that the CC0 and Unlicense combinations are high-risk and not recommended when enforceable exclusion is the objective.
