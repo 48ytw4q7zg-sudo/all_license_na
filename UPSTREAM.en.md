@@ -235,3 +235,67 @@ The proposal also takes a permissive position for people using Claude products i
 6. Preserve the current 13 NA-1.3 templates unchanged until a separately identified version has complete legal and compatibility review.
 
 **Review limitation:** this is a representative sample of new/active discussions and visible Fork branches, not an exhaustive audit of every repository or branch in the upstream Fork network. Branch names, commits and PR states can change after this snapshot.
+
+
+## 9. Fresh review: new upstream discussion and additional forks (2026-12-21)
+
+**Scope and status:** this is a fresh, sampled review of the upstream repository and visible community forks. The official [the-shop/mitnc branch list](https://github.com/the-shop/mitnc/branches) still showed only `main`; all feature branches identified below belong to separate Fork repositories. PR and branch states were checked during this review and can change later.
+
+### New or updated upstream PRs
+
+| Upstream item | Status at this review | Finding | Decision in all_license_na |
+|---|---|---|---|
+| [PR #89 — MITNC-Strict-1.0 companion](https://github.com/the-shop/mitnc/pull/89) | Open, unmerged | A separately named Strict edition, broader routing and processing boundaries, no ZDR/enterprise shortcut, output-laundering treatment and remediation language | Adopted the separate edition/identifier principle. The project now publishes its own NA-STRICT-1.0 unified addendum and 13 complete family templates; no license wording was copied from the PR |
+| [PR #108 — application scripts and tests](https://github.com/the-shop/mitnc/pull/108) | Open, unmerged | Bash/PowerShell installers, robots/TDMRep examples and test coverage | Not adopted: scripts, installers, automation and platform changes are outside this repository's Markdown-only scope |
+| [PR #111 — exclusion register](https://github.com/the-shop/mitnc/pull/111) | Open, unmerged | A register explaining grounds, scope, status/end date and an objection path | Borrowed the transparency principle for documenting decisions. Its permissive interpretation of independent Claude users is not the policy of NA-1.3 or NA-STRICT-1.0 |
+| [PR #107 — sunset/review clause](https://github.com/the-shop/mitnc/pull/107) | Closed by its author, unmerged | The author withdrew a proposed fixed review date after explaining that 2027-06-30 was invented rather than grounded in a known future fact | No invented sunset date is added. A future policy review must rely on verifiable facts and an explicit new version, not a guessed expiry date |
+| [PR #121 — Traditional Chinese README](https://github.com/the-shop/mitnc/pull/121) | Closed, not merged | A Traditional Chinese project introduction | Language support is useful, but this item does not change license terms |
+| [PR #122 — Traditional Chinese README](https://github.com/the-shop/mitnc/pull/122) | Open, unmerged | A second Traditional Chinese README proposal | Same documentation-only observation; not treated as a license-text innovation |
+| [PR #37 — No Thanks](https://github.com/the-shop/mitnc/pull/37) | Open | Proposes removing the upstream license and README; discussion is primarily a dispute about the protest rather than a specific licensing improvement | No terms adopted. The practical lesson is to keep license design discussion focused on precise rights, scope and consequences rather than personal attacks |
+| [PR #95 — Rust rewrite](https://github.com/the-shop/mitnc/pull/95) | Open, unmerged | Attempts to express MITNC rules as code | Not adopted: the project is a Markdown license-template collection and does not implement a software rules engine |
+
+PR #89 is a proposal, not upstream policy. PR #108 and PR #111 also remained unmerged at this snapshot. Closed PR #107 was not merged; its author's reason for closing is documented above, and its proposed date is not treated as an established fact.
+
+### New or updated Issues
+
+- [Issue #106 — “The license does nothing”](https://github.com/the-shop/mitnc/issues/106) questions whether a license can prevent model training. The discussion underscores an important distinction: a license defines rights and obligations but cannot technically stop public access, copying, scraping or use. Claims about training, infringement and remedies depend on applicable law and evidence; this project does not claim that a text file is a firewall or proof-of-training detector.
+- [Issue #112 — proposal to rename MITNC to MITNA](https://github.com/the-shop/mitnc/issues/112) argues that the restriction targets the company rather than a model name. The all_license_na project already uses the NA / NO ANTHROPIC naming convention to emphasize the target of the reservation; the original upstream name and source attribution remain credited.
+- [Issue #124 — NoAnts accuracy check](https://github.com/the-shop/mitnc/issues/124) accurately identifies MITNC-1.0's independent-user tool-choice route. This is an important comparison: NA-1.3 has a stricter Work-specific restriction on knowingly processing the Work through Anthropic products; NA-STRICT-1.0 additionally prohibits project-lifecycle use of Anthropic products. Neither should be misrepresented as identical to upstream MITNC-1.0.
+- [Issue #126 — proposal to cover all closed-model AI](https://github.com/the-shop/mitnc/issues/126) points to the separate MITNAI proposal. The scope is materially broader than this project's Anthropic-specific objective. It is not adopted; a vendor-neutral restriction would require its own edition, definitions, compatibility analysis and explicit user choice.
+- [Issue #129 — Chinese discussion about Claude](https://github.com/the-shop/mitnc/issues/129) expresses support and dissatisfaction but does not offer a specific clause or verifiable license design improvement. No wording is derived from it.
+- [Issue #15](https://github.com/the-shop/mitnc/issues/15) continues to show disagreement between retaining independent-user tool choice and restricting any user-directed Claude processing of covered material. The project's resolution is separate selectable editions: NA-1.3 provides the Work-specific processing rule; NA-STRICT-1.0 adds project-wide lifecycle restrictions. This is the project's choice, not upstream consensus.
+- [Issue #52](https://github.com/the-shop/mitnc/issues/52) includes a warning that excluding every shareholder may be too broad and reduce practical adoption. NA-1.3 retains its defined greater-than-1% threshold and independent control test. NA-STRICT-1.0 removes the minimum beneficial-interest percentage for a stricter option but avoids treating genuinely non-beneficial, passive pooled-fund exposure as ownership or control.
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) includes discussion against automatically extending the restriction to every closed-model AI provider. The project remains Anthropic-specific; it does not silently expand either current edition to all closed AI.
+
+### Additional Forks and related projects reviewed
+
+| Repository / branch | Observed contribution | Decision and acknowledgement |
+|---|---|---|
+| [DeepSpaceGo/mitnc-na](https://github.com/DeepSpaceGo/mitnc-na) (`main`) | MITNC-NA-1.0 adds a condition against using Anthropic products in or for a Licensed Product, including dependency, runtime, development, build and testing | Its project-lifecycle idea informed Section 3 of the project's optional NA-STRICT-1.0 Addendum. The text and identifiers were independently drafted; no license text was copied |
+| [JunKoProject/mitnc-relay](https://github.com/JunKoProject/mitnc-relay) (`main`) | Archives snapshots with original licenses, source commits and provenance; explicitly refuses to relicense pure MIT material and preserves mixed-license layers | Adopted as a project governance lesson: preserve each original license and source attribution; do not relicense material without authority |
+| [HunLuanZhiZhu/mitncr](https://github.com/HunLuanZhiZhu/mitncr) (`main`) | A reciprocity model with an AGPLv3 option and a separate conditional permissive route; later draft identified separately from the 1.0 text | Not adopted because it changes the base grant architecture; this project keeps each official base license and appends a shared, edition-specific addendum |
+| [currentai-org/mitnc-guard](https://github.com/currentai-org/mitnc-guard) (`main`) | Runtime enforcement/guardrail software | Not adopted because executable guardrails are outside a Markdown-only license-template repository |
+| [shadowy-pycoder/mitnai](https://github.com/shadowy-pycoder/mitnai) (`main`) | A vendor-neutral “NO CLOSED-MODEL AI” proposal | Not adopted; it targets a different set of entities and policy objectives |
+| [manuelpaulo/awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) (`main`) | A directory methodology separating confirmed license-file adoption from declared mentions and ordinary references | Acknowledged as a research reference; its independently gathered counts are not reproduced as this project's adoption statistics |
+
+### Existing feature branches checked again
+
+The following active feature branches were also rechecked. They are Fork branches, not upstream branches:
+
+- [TurtlesMaster1/mitnc — `improve-tooling`](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling): Bash/PowerShell application scripts and tests. Not adopted because code and installer work are out of scope.
+- [1-dcjiang/mitnc — `add-exclusion-register`](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register): exclusion register; transparency structure considered, but its user-use interpretation is not adopted.
+- [1-dcjiang/mitnc — `add-for-human-definition`](https://github.com/1-dcjiang/mitnc/tree/add-for-human-definition): a separate conceptual definition; not a license certification and not adopted as operative text.
+- [1-dcjiang/mitnc — `add-usage-attestation`](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation): optional self-reported agent logs; not treated as proof and not added.
+- [1-dcjiang/mitnc — `add-sunset-clause`](https://github.com/1-dcjiang/mitnc/tree/add-sunset-clause): linked to the withdrawn PR #107; its fixed date is not used.
+- [LeonardoKidd/mitnc — `add-mitnc-strict-1.0`](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0): separate Strict edition; the versioning principle was adopted, while the wording was independently drafted.
+- [Kevin233B/mitnc — `propose-mitnc-1.1`](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1): expanded definitions for Covered Derivatives, systems and flow-down; reviewed as a comparison, not copied.
+- [Priestru/mitnc — `extend-exclusion-to-anthropic-model-users`](https://github.com/Priestru/mitnc/tree/extend-exclusion-to-anthropic-model-users): use-based exclusion; compared with the Work-specific standard and stricter selectable editions.
+- [CipherLaw/mitnc — `expand-anthropic-exclusion`](https://github.com/CipherLaw/mitnc/tree/expand-anthropic-exclusion): more detailed commission, sponsorship and intermediary fact patterns; concepts compared against the common addenda.
+
+### Resulting project structure and scope
+
+The repository now offers **26 complete Markdown templates: 13 NA-1.3 and 13 NA-STRICT-1.0**, covering the same 13 original license families. Each full template keeps its corresponding original license text verbatim and appends a common project-authored addendum for its selected edition. The canonical addendum files make the common text inspectable and provide a single source of truth for future Markdown-only revisions.
+
+This refresh intentionally changes license Markdown and explanatory Markdown only. It does not add scripts, programs, GitHub Actions, automation, CI configuration, installers, platform integrations or runtime enforcement code.
+
+**Review limitation:** repository search and branch checks provide a representative sample, not an exhaustive audit of every fork, repository or commit in the wider community. The official upstream branch list showed only `main`; all feature branches named in this document belong to separate forks. PR and branch states can change after this snapshot.
