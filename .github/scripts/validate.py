@@ -140,10 +140,16 @@ def check_readme(path: Path) -> None:
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md",
         )
-    else:
+    elif path.name == "README.md":
         required_docs = (
             "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
             "PROJECT-OVERVIEW.md", "STRICT-PROFILE.md",
+            "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
+            "NA-CS-1.0-addendum.md",
+        )
+    else:
+        required_docs = (
+            "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md",
         )
