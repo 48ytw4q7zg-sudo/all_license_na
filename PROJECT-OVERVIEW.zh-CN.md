@@ -146,3 +146,11 @@ all_license_na/
 ## 7. 新增治理与决策记录
 
 项目使用 [POLICY-DECISIONS.zh-CN.md](POLICY-DECISIONS.zh-CN.md) 和 [EXCLUSION-REGISTER.zh-CN.md](EXCLUSION-REGISTER.zh-CN.md) 记录政策取舍、证据标签、排除范围、审查/结束状态及核验局限。CC0 和 Unlicense 组合因保留官方公有领域奉献/权利放弃原文而被标记为高风险；追求可执行排除限制时不建议采用。[GOVERNANCE.md](GOVERNANCE.md) 说明公开 Fork/PR 贡献方式、维护者控制的 main，以及仍需仓库所有者在 GitHub 设置中完成的技术保护。
+
+
+## 8. 采用者补充资源与项目优势
+
+- [LICENSE-SCANNER-COMPATIBILITY.zh-CN.md](LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) 说明自定义 LicenseRef、SBOM 记录、扫描器误判风险和人工复核要求。
+- [PURPOSE-TEMPLATE.zh-CN.md](PURPOSE-TEMPLATE.zh-CN.md) 是采用者可选的空白自查表，供权利人自行说明受益者、成本、失败证据、较窄替代方案和审查/退出触发条件。它不是许可证条款或认证。
+- 本项目的主要优势：覆盖面（13 种官方许可证家族，每种提供标准版与更严格版）、一致性（每个版本只有一个规范附加条款母本）、来源可追溯（独立核对官方原文）、采用安全（固定版本安装示例和离线回归测试）、透明度（政策决策、排除登记册和网络指标局限）、可复用性（提供完整模板，权利人可按自身项目需要替换署名并选择采用）。
+- 严格版比标准 NA 版限制更强，但仍是 Anthropic 专项限制。上游 PR #156 提出的“所有 AI 训练一律禁止”属于不同许可范围，不会被静默拼接进现有严格版；如要提供，必须另行命名、版本化并审查兼容性。
