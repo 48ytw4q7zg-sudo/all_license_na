@@ -2,14 +2,14 @@
 
 # all_license_na
 
-**13 custom NA-1.3 templates across familiar license families, for rights holders who want to define a NO ANTHROPIC / Work-specific NO CLAUDE restriction without first moving every project to an MIT-style license.**
+**26 complete, opt-in custom templates across 13 official license families: 13 NA-1.3 editions and 13 stricter NA-STRICT-1.0 editions. Each keeps the corresponding official license text unchanged and appends a project-maintained, unified restriction addendum.**
 
 [![Repository license: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Example template: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
 [![Version](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Project version:** 1.3.1 · **Current base templates:** NA-1.3 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **Author of this NA edition:** Qxw · [Changelog](CHANGELOG.md)
+**Project version:** 1.3.1 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](CHANGELOG.md)
 
 **Repository:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -148,6 +148,32 @@ The 13 current base templates use **NA-1.3**. The original SPDX identifier descr
 ### Naming convention
 
 File names now use the original SPDX short identifier followed by `_NA.md`, making the custom edition visually distinct from the unmodified base license. Examples include `MIT_NA.md`, `Apache-2.0_NA.md`, `GPL-3.0_NA.md`, `BSD-2-Clause_NA.md` and `Unlicense_NA.md`. The custom SPDX identifiers remain unchanged and begin with `LicenseRef-`.
+
+### Optional stricter edition: NA-STRICT-1.0
+
+The project now provides a second, opt-in edition for each of the same 13 original license families. Select **one complete template** according to the policy you want: the existing `*_NA.md` file (NA-1.3) or its stricter `*_NA_STRICT.md` counterpart (NA-STRICT-1.0). Do not combine both editions on the same copy.
+
+All 13 strict templates reproduce the same corresponding original license section without changing its wording, then append the exact same project-authored [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md). The standalone addendum file is the canonical source copy; the complete license to adopt is one of the 13 full `*_NA_STRICT.md` files.
+
+| Original license family | Complete strict template | Custom identifier |
+|---|---|---|
+| MIT | [MIT_NA_STRICT.md](MIT_NA_STRICT.md) | `LicenseRef-MITNA-Strict-1.0` |
+| Apache-2.0 | [Apache-2.0_NA_STRICT.md](Apache-2.0_NA_STRICT.md) | `LicenseRef-Apache-2.0NA-Strict-1.0` |
+| BSD-2-Clause | [BSD-2-Clause_NA_STRICT.md](BSD-2-Clause_NA_STRICT.md) | `LicenseRef-BSD-2-Clause-NA-Strict-1.0` |
+| BSD-3-Clause | [BSD-3-Clause_NA_STRICT.md](BSD-3-Clause_NA_STRICT.md) | `LicenseRef-BSD-3-Clause-NA-Strict-1.0` |
+| BSL-1.0 | [BSL-1.0_NA_STRICT.md](BSL-1.0_NA_STRICT.md) | `LicenseRef-BSL-1.0NA-Strict-1.0` |
+| CC0-1.0 | [CC0-1.0_NA_STRICT.md](CC0-1.0_NA_STRICT.md) | `LicenseRef-CC0-1.0NA-Strict-1.0` |
+| EPL-2.0 | [EPL-2.0_NA_STRICT.md](EPL-2.0_NA_STRICT.md) | `LicenseRef-EPL-2.0NA-Strict-1.0` |
+| AGPL-3.0 | [AGPL-3.0_NA_STRICT.md](AGPL-3.0_NA_STRICT.md) | `LicenseRef-AGPL-3.0NA-Strict-1.0` |
+| GPL-2.0 | [GPL-2.0_NA_STRICT.md](GPL-2.0_NA_STRICT.md) | `LicenseRef-GPL-2.0NA-Strict-1.0` |
+| GPL-3.0 | [GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) | `LicenseRef-GPL-3.0NA-Strict-1.0` |
+| LGPL-2.1 | [LGPL-2.1_NA_STRICT.md](LGPL-2.1_NA_STRICT.md) | `LicenseRef-LGPL-2.1NA-Strict-1.0` |
+| MPL-2.0 | [MPL-2.0_NA_STRICT.md](MPL-2.0_NA_STRICT.md) | `LicenseRef-MPL-2.0NA-Strict-1.0` |
+| Unlicense | [Unlicense_NA_STRICT.md](Unlicense_NA_STRICT.md) | `LicenseRef-Unlicense-NA-Strict-1.0` |
+
+NA-STRICT-1.0 adds a separate project-lifecycle condition: no Anthropic product or service may be used in, by, for or in connection with the Licensed Project, including development, code review, build, test, deployment, runtime, hosting, maintenance and support. It also covers knowing third-party routing, has no ZDR/no-training/enterprise-plan shortcut, and uses no 1% minimum beneficial-ownership threshold. Unrelated use of Claude on unrelated material remains outside the Work-specific license restriction.
+
+This is a custom source-available option, not an unmodified MIT/Apache/GPL/BSD/CC0/Unlicense license and not an OSI-approved open-source license. Additional restrictions may conflict with the Original License—especially GPL restrictions on additional terms and the public-domain dedication nature of CC0/Unlicense. Read [LEGAL.md](LEGAL.md) and obtain qualified legal review before adoption.
 
 ### Separate legacy CS-1.0 materials
 
