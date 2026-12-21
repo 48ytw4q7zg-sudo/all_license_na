@@ -123,7 +123,7 @@ Optional verification record (non-binding): https://your-domain.example/verify?r
 
 这些是采用者的预防措施，不是本指南新增的许可证条款。提出删除申请不能证明服务商已经完成删除。避免不必要地保留提示词或个人数据。更严格的未来设计说明见 [STRICT-PROFILE.zh-CN.md](STRICT-PROFILE.zh-CN.md)；该文件不是现行许可证。
 
-## 7. 实际采用检查清单
+## 8. 实际采用检查清单
 
 - 发布所选完整许可证，并填写准确的包元数据。
 - 保留第三方原始许可证声明。
