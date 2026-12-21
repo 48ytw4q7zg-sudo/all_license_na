@@ -96,7 +96,7 @@ all_license_na Anthropic کے خلاف حقوق محفوظ رکھنے کا اپ 
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | طنزیہ MITOC-1.0 متن میں مطلوبہ audience کو الٹ دیتا ہے | Anthropic کو خارج کرنے کے خواہش مند Rights Holders کے لیے عمومی متبادل نہیں |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | license سے غیر متعلق Claude-README.md شامل کرتا ہے جس میں agent کو مالی لین دین شروع کرنے پر اکسانے والی prompt-injection ہدایات ہیں | لائسنس کی جدت نہیں؛ اسے غیر محفوظ instruction-injection مثال سمجھ کر اختیار نہیں کیا گیا |
 
-جائزے کی تاریخ، تبدیل شدہ فائلوں کی تفصیل، upstream issues / PRs کا جائزہ اور متعلقہ منصوبوں کے نوٹس [UPSTREAM.en.md](UPSTREAM.en.md) میں درج ہیں۔ یہ جائزہ کسی حوالہ شدہ منصوبے کی توثیق یا قانونی حیثیت کی ضمانت نہیں۔
+جائزے کی تاریخ، تبدیل شدہ فائلوں کی تفصیل، upstream issues / PRs کا جائزہ اور متعلقہ منصوبوں کے نوٹس [UPSTREAM.en.md](UPSTREAM.en.md) میں درج ہیں۔ **موازنہ 21 دسمبر 2026 کو اپ ڈیٹ کیا گیا:** اس وقت upstream repository کی شاخوں کی فہرست میں صرف `main` تھا؛ ذیل کی development branches forks کی ہیں۔ GitHub search snapshot میں 74 Issues اور 25 Pull Requests ملے۔ یہ جائزہ کسی حوالہ شدہ منصوبے کی توثیق یا قانونی حیثیت کی ضمانت نہیں۔
 
 ### موازنہ کے لیے دوسرے منصوبے
 
