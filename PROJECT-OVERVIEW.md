@@ -12,6 +12,8 @@ This guide explains what is in the repository, what the project contributes, and
 all_license_na/
 ├── README.md / README.zh-CN.md / README.*.md
 │   └── Main project introductions in ten languages
+├── NA-1.3-ADDENDUM.md
+│   └── Canonical master copy of the common NA-1.3 addendum
 ├── 13 standard NA-1.3 templates (*_NA.md)
 │   └── MIT, Apache-2.0, BSD-2/3, BSL, CC0, EPL, AGPL, GPL-2/3,
 │       LGPL-2.1, MPL-2.0 and Unlicense
@@ -36,7 +38,7 @@ all_license_na/
 ├── UPSTREAM.en.md / UPSTREAM.md
 │   └── Upstream issue/PR research, sampled fork comparisons and decisions
 ├── STRICT-PROFILE.md / STRICT-PROFILE.zh-CN.md
-│   └── Proposed strict-policy design guidance; not an operative license
+│   └── Explanation and adoption notes for the published NA-STRICT-1.0 edition
 ├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
 │   └── This repository map, project differentiators and acknowledgements
 ├── CLAUDE.md
