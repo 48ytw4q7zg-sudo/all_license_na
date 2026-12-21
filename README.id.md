@@ -5,7 +5,7 @@
 **13 templat lisensi khusus NA-1.3 untuk keluarga lisensi yang dikenal, bagi pemegang hak yang ingin menetapkan batas NO ANTHROPIC / NO CLAUDE khusus untuk tiap karya tanpa harus memindahkan semua proyek ke lisensi bergaya MIT terlebih dahulu.**
 
 [![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MITna.md)
+[![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
 [![Versi](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
@@ -121,23 +121,23 @@ Tiga belas templat dasar saat ini menggunakan **NA-1.3**. Pengenal SPDX asli men
 
 | Berkas | Lisensi asli | Pengenal SPDX asli | Pengenal khusus |
 |---|---|---|---|
-| [Apache-2.0na.md](Apache-2.0na.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0na.md](GPL-3.0na.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MITna.md](MITna.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause-na.md](BSD-2-Clause-na.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause-na.md](BSD-3-Clause-na.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0na.md](BSL-1.0na.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0na.md](CC0-1.0na.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0na.md](EPL-2.0na.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0na.md](AGPL-3.0na.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0na.md](GPL-2.0na.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1na.md](LGPL-2.1na.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0na.md](MPL-2.0na.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense-na.md](Unlicense-na.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### Konvensi penamaan
 
-Nama berkas menggunakan pengenal singkat SPDX asli, diikuti na dan .md. Untuk MIT, Apache-2.0, GPL-3.0, GPL-2.0, LGPL-2.1, BSL-1.0, CC0-1.0, EPL-2.0, AGPL-3.0, dan MPL-2.0, na ditambahkan secara langsung. Nama yang berakhir dengan kata utuh menggunakan tanda hubung sebelum na, misalnya BSD-2-Clause-na.md, BSD-3-Clause-na.md, dan Unlicense-na.md. Semua pengenal SPDX khusus diawali dengan LicenseRef-.
+Nama berkas menggunakan pengenal singkat SPDX asli, diikuti na dan .md. Untuk MIT, Apache-2.0, GPL-3.0, GPL-2.0, LGPL-2.1, BSL-1.0, CC0-1.0, EPL-2.0, AGPL-3.0, dan MPL-2.0, na ditambahkan secara langsung. Nama yang berakhir dengan kata utuh menggunakan tanda hubung sebelum na, misalnya BSD-2-Clause_NA.md, BSD-3-Clause_NA.md, dan Unlicense_NA.md. Semua pengenal SPDX khusus diawali dengan LicenseRef-.
 
 ### Materi CS-1.0 lama yang dipisahkan
 
@@ -153,7 +153,7 @@ Contoh unduhan minimum:
 
 ~~~bash
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MITna.md" -o LICENSE
+curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
 Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](INSTALLATION.md), bukan menimpanya secara diam-diam.
@@ -213,7 +213,7 @@ Untuk pembahasan terperinci tentang issue dan pull request upstream, fork repres
 ### GPL-3.0-only repositori dan templat GPL-3.0NA adalah dua jalur lisensi yang berbeda
 
 - **Lisensi repositori:** [LICENSE](LICENSE) root adalah teks GNU GPL-3.0-only yang tidak dimodifikasi. Lisensi ini berlaku pada materi repositori sejauh hak terkait memang dimiliki oleh Rights Holder yang bersangkutan.
-- **Templat GPL-3.0NA:** [GPL-3.0na.md](GPL-3.0na.md) mereproduksi teks GPLv3 dan menambahkan NA-1.3 dengan pengenal khusus LicenseRef-GPL-3.0NA-1.3. Ini adalah opsi source-available khusus dan terpisah yang dapat dipilih Rights Holder untuk Work lain yang dimilikinya atau berwenang dilisensikan.
+- **Templat GPL-3.0NA:** [GPL-3.0_NA.md](GPL-3.0_NA.md) mereproduksi teks GPLv3 dan menambahkan NA-1.3 dengan pengenal khusus LicenseRef-GPL-3.0NA-1.3. Ini adalah opsi source-available khusus dan terpisah yang dapat dipilih Rights Holder untuk Work lain yang dimilikinya atau berwenang dilisensikan.
 - **Tidak kumulatif pada salinan yang sama:** kedua berkas mewakili jalur lisensi yang berbeda; jangan menggambarkan GPL-3.0-only dan GPL-3.0NA sebagai ketentuan kumulatif bebas konflik untuk salinan yang sama. GPLv3 Section 7 dan 10 membatasi ketentuan tambahan dan pembatasan lanjutan.
 
 ### NA-1.3 saat ini dan CS-1.0 lama tidak dapat dipertukarkan
