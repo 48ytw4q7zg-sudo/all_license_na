@@ -103,7 +103,7 @@
 
 ## 6. 版本、来源与致谢
 
-- 项目版本：**1.3.1**（三个以点号分隔的数字；本次文档更新不改变版本）。
+- 项目版本：**1.3.3**（三个以点号分隔的数字；本次为项目文档/维护补丁版本）。
 - 根目录项目许可证：**GPL-3.0-only**。
 - 当前基础模板：**13 个 NA-1.3**；旧版独立源码共享变体：**NA-1.2 + CS-1.0**。
 - 上游思想来源：[the-shop/mitnc](https://github.com/the-shop/mitnc)，包括其 Issues、Pull Requests 和公开 forks。
@@ -576,3 +576,43 @@ GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详
 - 已直接读取保留 Fork [geri4/robotic](https://github.com/geri4/robotic) 的 `main` 分支文件：`data/ips.txt`、`data/anthropic.json`、`anthropic.nft`、`cloudflare/sources.csv` 和 README。纯文本导出包含 19 个 IP/CIDR；JSON 快照区分爬虫前缀、服务前缀和 ASN 公告路由。它不包含完整的爬虫域名清单。原始 [LEXUGE/robotic](https://github.com/LEXUGE/robotic) 的 `main` 当前仅剩被移除提示的 README，因此保留 Fork 只能作为历史数据快照引用，不能当作实时权威 Feed。严格版 Schedule A 已收录 Robotic 的 IP/CIDR 和 ASN/路由指标，同时将另行来自 Anthropic 官方文档的主机名、爬虫标识分开列示；不得把 API 目标地址或共享云网段误称为仅供爬虫使用的来源地址。
 - 本仓库当前 10 个历史分支相对 `main` 的比较结果：`docs/correct-na-filename-convention` 领先 2 / 落后 239；`docs/full-locales-2026-12-20-rebased` 领先 17 / 落后 254；`docs/full-locales-2026-12-20` 领先 17 / 落后 274；`docs/license-filenames-underscore-na` 领先 43 / 落后 240；`docs/strict-profile-fork-review-and-credits` 领先 17 / 落后 238；`docs/upstream-research-2026-12-21` 领先 16 / 落后 242；`docs/upstream-snapshot-locales-2026-12-21` 领先 8 / 落后 241；`fix/full-locales-merge-2026-12-20` 领先 17 / 落后 243；`licenses/add-unified-na-strict-1.0` 领先 78 / 落后 237；`na-1.1` 落后 307 且没有领先提交。这些都是分叉的历史快照，并非等待整体合并的新贡献。为避免回退当前规范文件，保留 `main` 为唯一权威开发线；当前连接器不能删除分支引用，因此 10 个旧分支仍可见，需由仓库所有者在 GitHub 端清理。
 - 未通过不可用的接口伪称完成仓库改名或分支保护写入。目标仓库 slug 仍为 `all_license_na___the-shop_mitnc`；按要求，README 标题仍为 `all_license_na`。实际仓库改名和旧分支删除需要所有者使用 GitHub 仓库管理权限完成。
+
+## 14. 2026-12-22 复核增补：最新上游讨论、PR 分支与采纳边界
+
+复核时间：2026-12-22 07:30（UTC+08:00）。本次核对上游当前可见的 PR、Issue、官方分支列表，以及若干 PR 的源 Fork 分支。未合并提案不代表上游政策。
+
+### 上游分支与贡献者 Fork
+
+- the-shop/mitnc 的官方分支列表仍只有 main；本轮没有发现新增的上游官方长期分支。
+- 新改动主要通过贡献者 Fork 提交：Kevin233B 的 propose-mitnc-1.1（PR #59）、debug-zhang 的 fix/harden-license-installer（PR #62）、minwiki7456 的 feat/mitnc-strict-variant（PR #58），以及 1-dcjiang 的排除登记册/使用声明方向。这些是 Fork 分支，不是上游 main 已合并内容。
+- 本项目自身仍为 main 加 10 个历史分支；本轮未发现新的本项目分支或开放 PR。历史分支不能说成已删除或已合并。
+
+### 新增/继续讨论的 Issue
+
+- Issue #155 — MITNAI 已关闭。其核心建议是另设对所有 AI 训练、微调、蒸馏、embedding 提取和模型流水线一律禁止的版本。关闭状态不等于上游已将方案并入 MITNC。
+- Issue #156 — MIT + NO AI 仍开放，链接回 #155。它代表厂商中立的广泛 AI 训练限制，与本项目 Anthropic 专项 NA-1.3 / NA-STRICT-1.0 不同。本项目不把“禁止所有 AI”悄悄塞入 Anthropic 专项模板；未来如提供，必须另设许可家族、标识和兼容性审查。
+- Issue #153 — KCRL 讨论 Knowledge Commons Reciprocity License，以明确接受条款和实质性训练使用为触发，要求对外提供模型的一方共享模型相关权重、代码、数据说明和测试。这是互惠/开放模型成果方向，不等同于排除某一供应商，不并入现有 NA 条款。
+- Issue #14 的评论指出，Opus、Sonnet、Mythos、Fable 等模型家族名称不应被误写成独立公司或关联法人。本项目 CLAUDE.md 已明确：这些名称仅在指代 Anthropic 模型/产品/系统时纳入，不单独证明法人关联。NA-1.3 的受益权益门槛与实际控制测试是两条独立路径；严格版采用无最低比例门槛的定义，并区分真正被动的多元化基金敞口。
+- Issue #15、#16、#50、#52 继续提供用户主动提交作品、完整逐级传递、真实权利人授权/自我声明、股权门槛和实际控制等边界讨论。NA-STRICT-1.0 已选择对作品处理和项目全生命周期更严格的路径，但许可证不能自动检测隐藏路由或证明模型训练。
+
+### 最新 PR 与可借鉴的改进
+
+| 提案 | 状态/贡献者分支 | 可借鉴内容 | 本项目决定 |
+|---|---|---|---|
+| [PR #59 — MITNC-1.1](https://github.com/the-shop/mitnc/pull/59) | Open；Kevin233B / propose-mitnc-1.1 | 区分法律主体与处理系统、Covered Derivative、逐级传递、项目专项资助/代理、控制权变化、真实权利人授权、TDM/RMI、终止与补救 | 借鉴定义分层和结构；其 Section 5 仍允许极窄的用户指令附带处理，与本项目严格版冲突，不复制该例外或整份许可 |
+| [PR #62 — fail-safe installer](https://github.com/the-shop/mitnc/pull/62) | Open；debug-zhang / fix/harden-license-installer | 固定提交、UTF-8 安全、版权行精确匹配、特殊字符安全、临时文件清理、默认不覆盖、原子创建、离线测试 | 本项目 POSIX/PowerShell 安装指南已采用固定 SHA、精确 LicenseRef/模板标记校验、拒绝覆盖和失败清理 |
+| [PR #58](https://github.com/the-shop/mitnc/pull/58) 与 [PR #89](https://github.com/the-shop/mitnc/pull/89) | Open；minwiki7456 / leonardokidd | 更严格义务应独立命名、版本化并 opt-in；讨论间接利益、成果洗白和路由边界 | 本项目已有 13 份 NA-STRICT-1.0 独立模板；保持版本隔离 |
+| [PR #57 — HF/SPDX/TDMRep](https://github.com/the-shop/mitnc/pull/57) | Open；minwiki7456 | Hugging Face 自定义许可证元数据、SPDX 标识、TDM reservation 信号 | 本项目已有 license: other、准确 LicenseRef 和文件链接示例；技术信号不等于防火墙 |
+| [PR #54 — community CLI](https://github.com/the-shop/mitnc/pull/54) | Open | 安装前检查贡献者/权利归属、元数据和仓库配置 | 不自动集成第三方 CLI，不允许未经审查批量改写许可证 |
+| [PR #73 — usage attestation](https://github.com/the-shop/mitnc/pull/73) | Open | 本地留存工具路由审计线索 | 自报日志可关闭或伪造，不作为合规证明 |
+| [PR #111 — exclusion register](https://github.com/the-shop/mitnc/pull/111) | Open；1-dcjiang | 把排除依据、范围、状态和未解决边界写成可审查登记册 | 借鉴登记册结构，不导入不同的主体排除政策 |
+| [PR #43 — NCSAL-1.0](https://github.com/the-shop/mitnc/pull/43) | Open | 区分知识产权授权、合同接受、衍生作品与模型输出 | 仅作结构研究，不替换本项目架构 |
+
+### 本轮决策
+
+1. 继续维持“官方基础许可证原文逐字不变 + 每个版本一个统一附加条款母本”；26 份模板中的原始文本和 NA 附加条款本轮均不改。
+2. NA-STRICT-1.0 仍是本项目对 Anthropic 最严格的 opt-in 版本：无独立用户处理例外、无 ZDR/企业/不训练设置例外、覆盖项目全生命周期、反中介和反洗白、明确逐级传递、故意违规不自动享有补救期。它仍不是对所有 AI 厂商的禁令。
+3. 不把所有 AI 训练禁令、KCRL 互惠义务或其他厂商限制并入 Anthropic 专项文本；不同政策必须有独立名称和标识。
+4. 继续改进安全采用、准确元数据、逐级传递、权利来源和法律局限；不引入未经审查的自动重许可工具、追踪像素或自报日志作为“证明”。
+
+快照限制：PR 搜索返回 28 条开放结果；开放 Issue 搜索达到 100 条结果上限，因此不把 100 当作精确总数。上游官方分支列表只返回 main。
