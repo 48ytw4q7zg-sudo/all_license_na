@@ -209,6 +209,20 @@ license-files = ["LICENSE"]
 
 根据你选择的模板，替换名称和 URL。
 
+### Hugging Face Hub — 模型卡与数据集卡
+
+Hugging Face 支持在模型卡和数据集卡中声明自定义许可证元数据。自定义许可证应将 `license` 设为 `other`，再提供完整的自定义名称和许可证文件链接：
+
+~~~yaml
+---
+license: other
+license_name: LicenseRef-MITNA-1.3
+license_link: LICENSE
+---
+~~~
+
+请将 `LicenseRef-MITNA-1.3` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license) 和 [Hub 数据集卡参考](https://huggingface.co/docs/huggingface_hub/en/package_reference/cards#dataset-cards)。
+
 ### Go 及其他生态
 
 在源码分发包中保留完整 LICENSE 文件，并在项目文档中写明完整的定制许可证名称和 LicenseRef 标识。其他元数据字段请遵循对应生态当前的规范。
