@@ -14,7 +14,7 @@ For each original license family, the repository offers two separate complete ed
 
 Do not rely on a moving main branch for an auditable adoption. Review the exact source commit, verify the selected complete template and record its full 40-character commit SHA; Section 3 enforces that pin.
 
-The v1.3.0 tag is historical and points to the earlier NA-1.2 generation. Do not use it as a pinned reference for the current NA-1.3 templates. The repository VERSION file currently states 1.3.1; do not treat that version string as proof that a v1.3.1 Git tag exists.
+The v1.3.0 tag is historical and points to the earlier NA-1.2 generation. Do not use it as a pinned reference for the current NA-1.3 templates. The repository VERSION file currently states 1.3.3; do not treat that version string as proof that a v1.3.3 Git tag or GitHub Release exists.
 
 Do not download directly to `LICENSE` with `curl -o LICENSE`: that can truncate or replace an existing file. Use the fail-safe installer in Section 3 instead. In that installer, select exactly one filename from the [standard matrix](README.md#3-license-matrix) or the [strict matrix](README.md#3-license-matrix), and set the matching exact custom `LicenseRef-` shown beside it. The installer refuses existing destinations, pins a reviewed full commit SHA, validates the downloaded file and edition marker, and creates the destination only after validation.
 
