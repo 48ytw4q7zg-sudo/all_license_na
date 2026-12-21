@@ -165,7 +165,7 @@ all_license_na/
 
 ## 10. 2026-12-22 上游复核与贡献者致谢
 
-感谢 Kevin233B（PR #59）、debug-zhang（PR #62）、minwiki7456（PR #58 和 PR #57）和 1-dcjiang（PR #111）公开提出的条款结构、严格版、安装安全、元数据和排除登记册建议。除非 PR 已合并，这些仍是上游提案；本项目致谢的是所审阅的思路，不代表背书或整份复制代码。
+感谢 [Kevin233B](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1)（PR #59）、[debug-zhang](https://github.com/debug-zhang/mitnc/tree/fix/harden-license-installer)（PR #62）、[minwiki7456](https://github.com/minwiki7456/mitnc/tree/feat/mitnc-strict-variant)（PR #58 和 [PR #57](https://github.com/the-shop/mitnc/pull/57)）以及 [1-dcjiang](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register)（PR #111）公开提出的条款结构、严格版、安装安全、元数据和排除登记册建议。除非 PR 已合并，这些仍是上游提案；本项目致谢的是所审阅的思路，不代表背书或整份复制代码。
 
 同时感谢 MIT + NO AI 讨论（Issue #156，承接已关闭的 Issue #155）以及 Issue #153 中讨论的 KCRL 互惠许可草案。它们分别探索厂商中立的 AI 训练限制和模型成果互惠开放，属于实质不同的政策方向，因此不会被静默添加到本项目的 Anthropic 专项许可证系列。
 
