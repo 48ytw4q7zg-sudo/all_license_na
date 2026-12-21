@@ -165,7 +165,7 @@ The project remains a license-template and documentation repository, not a live 
 
 ## 10. 2026-12-22 upstream follow-up and contributor acknowledgements
 
-Thanks to Kevin233B (PR #59), debug-zhang (PR #62), minwiki7456 (PR #58 and PR #57), and 1-dcjiang (PR #111) for public proposals on drafting structure, strict variants, installer safety, metadata and exclusion registers. These remain proposals unless merged; this project credits the ideas reviewed, not an endorsement or wholesale code reuse.
+Thanks to [Kevin233B](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1) (PR #59), [debug-zhang](https://github.com/debug-zhang/mitnc/tree/fix/harden-license-installer) (PR #62), [minwiki7456](https://github.com/minwiki7456/mitnc/tree/feat/mitnc-strict-variant) (PR #58 and [PR #57](https://github.com/the-shop/mitnc/pull/57)), and [1-dcjiang](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register) (PR #111) for public proposals on drafting structure, strict variants, installer safety, metadata and exclusion registers. These remain proposals unless merged; this project credits the ideas reviewed, not an endorsement or wholesale code reuse.
 
 We also acknowledge the MIT + NO AI discussion (Issue #156, following closed Issue #155) and the KCRL reciprocity draft discussed in Issue #153. They explore materially different policies—vendor-neutral training restrictions and reciprocal model openness—so they are not silently added to this Anthropic-specific license family.
 
