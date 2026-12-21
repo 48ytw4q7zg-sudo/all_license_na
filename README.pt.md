@@ -96,7 +96,7 @@ Os exemplos abaixo são representativos. As alterações de cada branch foram co
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Inverte o público-alvo pretendido em um texto satírico MITOC-1.0 | Não é uma alternativa geral para titulares de direitos que queiram excluir a Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Acrescenta um Claude-README.md não relacionado à licença, com instruções de prompt injection que tentam induzir um agente a iniciar uma transação financeira | Não é inovação de licença; é tratado como exemplo inseguro de injeção de instruções e não foi adotado |
 
-A data da revisão, os arquivos alterados, a análise de issues / PRs upstream e as notas sobre projetos relacionados estão registradas em [UPSTREAM.en.md](UPSTREAM.en.md). A revisão não implica endosso nem validação jurídica de qualquer projeto citado.
+A data da revisão, os arquivos alterados, a análise de issues / PRs upstream e as notas sobre projetos relacionados estão registradas em [UPSTREAM.en.md](UPSTREAM.en.md). **A comparação foi atualizada em 21 de dezembro de 2026:** nessa consulta, o repositório upstream listava apenas a branch `main`; as branches de desenvolvimento abaixo pertencem a forks. A busca do GitHub retornou 74 Issues e 25 Pull Requests. A revisão não implica endosso nem validação jurídica de qualquer projeto citado.
 
 ### Outros projetos para comparação
 
