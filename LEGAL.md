@@ -8,7 +8,7 @@ This document summarizes the licensing structure and the actual scope of the NA-
 
 The root [LICENSE](LICENSE) is the standard, unmodified **GNU GPL-3.0-only** text. It applies to repository material licensed under it by the relevant rights holders.
 
-The 13 files listed in the [license matrix](README.md#3-license-matrix) are different: each combines an original license text with a custom NA-1.3 addendum. The combined result is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in that file, and make the complete combined text available to recipients.
+The 13 standard files listed in the [license matrix](README.md#3-license-matrix) combine an original license text with NA-1.3. A separate opt-in set of 13 `*_NA_STRICT.md` files uses the same 13 original license families with a common NA-STRICT-1.0 addendum. The combined result is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in that file, and make the complete combined text available to recipients.
 
 The author of the NA edition does not acquire ownership of third-party original license text merely by reproducing it. Copyright and other rights in original license texts remain with their respective rights holders.
 
@@ -103,11 +103,28 @@ The license text does not technically stop someone from reading a public reposit
 
 See [ADOPTION.md](ADOPTION.md) for optional technical practices and their limitations.
 
-## 10. References
+## 10. NA-STRICT-1.0: separate opt-in, stricter project-lifecycle condition
+
+The repository now provides 13 additional complete `*_NA_STRICT.md` templates, one for each original license family. Each strict template preserves the corresponding original license text without changing its wording and appends the same common [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md). The canonical addendum file is the master copy; an adopter must use one of the complete strict templates, not the addendum by itself.
+
+NA-STRICT-1.0 is an opt-in alternative to NA-1.3, not a cumulative layer. Select exactly one complete template for a given copy of a Work. Do not append NA-STRICT-1.0 to an NA-1.3 template, and do not describe both editions as simultaneously governing the same copy.
+
+The strict edition expands the restriction in two directions:
+- **Work processing:** no knowing access to or processing of the Work or Protected Material through Anthropic systems, whether the request is user-directed, private, commercial, academic, research, safety-related or otherwise.
+- **Licensed Project lifecycle:** no Anthropic product or service may be used in, by, for or in connection with the Licensed Project's development, code review, build, testing, deployment, runtime, hosting, maintenance or support, including as a dependency, API, SDK, plugin, connector, coding assistant or hosted component.
+
+The strict version does not use the NA-1.3 greater-than-1% ownership threshold. It addresses any direct or indirect beneficial ownership or economic/voting interest, regardless of percentage, while excluding genuinely passive exposure through diversified pooled funds where the holder has no specific beneficial interest, direction power or governance rights. The complete definitions and limited carve-out in the selected strict template control.
+
+No ZDR, no-training, short-retention, private workspace, enterprise plan or third-party cloud contract is an automatic exception. A person may still use Anthropic products for genuinely unrelated work that does not access, process, contribute to or form part of the Licensed Project.
+
+**Compatibility warning:** the strict edition is a custom source-available license, not the standard Original License and not an OSI-approved open-source license. The additional project-lifecycle condition can conflict with original license permissions and downstream compatibility requirements. This needs particular attention for GPL-family additional restrictions and for CC0/Unlicense public-domain dedication or waiver mechanisms. The actual effect depends on ownership, assent, jurisdiction and facts. Do not assume that preserving the original text makes the combined instrument compatible or enforceable.
+
+## 11. References
 
 - Repository license: [LICENSE](LICENSE) — standard GPL-3.0-only.
 - GPL-3.0NA template: [GPL-3.0_NA.md](GPL-3.0_NA.md) — custom LicenseRef-GPL-3.0NA-1.3.
-- Current template set: [README license matrix](README.md#3-license-matrix).
+- Current NA-1.3 and NA-STRICT-1.0 template sets: [README license matrix](README.md#3-license-matrix).
+- Canonical strict addendum: [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md).
 - Legacy CS materials: [MITna-cs.md](MITna-cs.md) and [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md).
 - Upstream issue and fork review: [UPSTREAM.en.md](UPSTREAM.en.md).
 
