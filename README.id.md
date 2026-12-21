@@ -6,10 +6,10 @@
 
 [![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Versi](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
+[![Versi](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versi proyek:** 1.3.1 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](CHANGELOG.md)
+**Versi proyek:** 1.3.2 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](CHANGELOG.md)
 
 **Repositori:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -160,7 +160,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](INSTALLATION.md), bukan menimpanya secara diam-diam.
 
-Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.3.1**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.3 saat ini.
+Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.3.2**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.3 saat ini.
 
 ---
 
