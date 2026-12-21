@@ -103,7 +103,7 @@ import sys
 path = Path(sys.argv[1])
 expected = sys.argv[2]
 raw = path.read_bytes()
-if raw.startswith(b"\\xef\\xbb\\xbf") or b"\\r\\n" in raw:
+if raw.startswith(b"\xef\\xbb\\xbf") or b"\r\n" in raw:
     raise SystemExit("Downloaded template has an unexpected BOM or CRLF line endings.")
 try:
     text = raw.decode("utf-8")
@@ -111,7 +111,7 @@ except UnicodeDecodeError as exc:
     raise SystemExit(f"Downloaded template is not valid UTF-8: {exc}")
 
 identifiers = re.findall(
-    r"^SPDX-License-Identifier:\\s*(\\S+)\\s*$", text, flags=re.MULTILINE
+    r"^SPDX-License-Identifier:\s*(\S+)\s*$", text, flags=re.MULTILINE
 )
 if identifiers != [expected]:
     raise SystemExit(
@@ -138,24 +138,37 @@ If hard links are unavailable in your environment, download to a separate tempor
 PowerShell example:
 
 ~~~powershell
-$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
+REVISION="<reviewed-40-character-commit-sha>"
+if ($REVISION -notmatch '^[0-9a-f]{40}$') {
+    throw "REVISION must be a full 40-character lowercase hexadecimal commit SHA."
+}
+$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
 $File = "MITna.md"
+$ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
 $Destination = "LICENSE"
 
-if (Test-Path $Destination) {
+if (Test-Path -LiteralPath $Destination) {
     throw "Refusing to overwrite existing $Destination"
 }
 
-$Temporary = Join-Path $PWD ".license-download.tmp"
+$Temporary = Join-Path $PWD (".license-download-" + [guid]::NewGuid().ToString("N") + ".tmp")
 try {
     Invoke-WebRequest -Uri "$Base/$File" -OutFile $Temporary
-    if (Test-Path $Destination) {
+    $TemplateText = [System.IO.File]::ReadAllText($Temporary, [System.Text.Encoding]::UTF8)
+    $Ids = [regex]::Matches($TemplateText, '(?m)^SPDX-License-Identifier:\s*(\S+)\s*$')
+    if ($Ids.Count -ne 1 -or $Ids[0].Groups[1].Value -ne $ExpectedLicenseRef) {
+        throw "Downloaded file does not contain the expected single SPDX LicenseRef."
+    }
+    if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*NA-1.3 Addendum*") {
+        throw "Downloaded file is missing required NA-1.3 markers."
+    }
+    if (Test-Path -LiteralPath $Destination) {
         throw "Destination appeared during download; refusing to overwrite."
     }
     Move-Item -LiteralPath $Temporary -Destination $Destination -NoClobber
 }
 finally {
-    if (Test-Path $Temporary) {
+    if (Test-Path -LiteralPath $Temporary) {
         Remove-Item -LiteralPath $Temporary
     }
 }
