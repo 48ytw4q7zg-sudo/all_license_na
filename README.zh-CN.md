@@ -21,7 +21,7 @@
 
 ## 1. 项目是什么？
 
-all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为一套多模板集合。当前 13 个基础模板分别逐字复现对应的原始许可证文本，并附加统一的 NA-1.3 条款。原始许可证授权与新增限制彼此区分，便于采用者分别审查基础许可证、定制条款、自定义标识和来源信息。
+all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为两套由采用者自行选择的多模板版本。13 份 NA-1.3 模板和 13 份 NA-STRICT-1.0 模板，均逐字保留对应的原始许可证正文，并分别追加本版本统一维护的共同附加条款。原始许可证授权与新增限制彼此区分，便于采用者分别审查基础许可证、定制条款、自定义标识和来源信息。
 
 当前 13 个标准 NA-1.3 模板覆盖：
 
@@ -100,7 +100,7 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-本次对比于 **2026-12-21** 更新。该快照中，上游仓库自身仅列出 `main` 分支；下文的开发分支均属于 Fork。GitHub 检索返回上游 74 个 Issue 和 25 个 Pull Request。详细发现、ahead/behind 数字、评论区建议及其局限见 [UPSTREAM.md](UPSTREAM.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
+本次对比于 **2026-12-21** 更新。该快照中，上游仓库自身仅列出 `main` 分支；下文的开发分支均属于 Fork。最新的上游讨论、PR 状态和分支样本见 [UPSTREAM.md](UPSTREAM.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
 
 ### 其他值得比较的项目
 
@@ -118,14 +118,14 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 ### 何时选择上游、本项目或技术控制？
 
 - **选择上游 MITNC：** 只需要 MIT 风格授权，并且上游现有政策边界符合你的使用需求。
-- **选择 all_license_na：** 希望保留非 MIT 的基础许可证体系，需要当前 NA-1.3 针对作品的处理限制，或者需要统一的模板、元数据和验证流程。
+- **选择 all_license_na：** 希望从 13 种原始许可证家族中选择，并在标准 NA-1.3 作品处理限制与更严格的 NA-STRICT-1.0 项目全生命周期限制之间自行选择。
 - **同时使用技术访问控制：** 如果目标是阻止本地 Agent、进程或服务读取文件，应另行设置技术控制。许可证无法从技术上阻止公开下载、爬取或模型处理。
 
 ---
 
 ## 3. 许可证矩阵
 
-当前 13 个基础模板均采用 **NA-1.3**。原始 SPDX 标识对应被复现的基础许可证文本；LicenseRef 标识对应完整的定制模板。不要只用原始标准 SPDX 标识来描述完整 NA 模板。
+本矩阵中的 13 份标准模板均采用 **NA-1.3**。其统一改编附加条款由 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) 维护，并在全部 13 份完整模板中逐字一致。原始 SPDX 标识对应被复现的基础许可证文本；自定义 `LicenseRef-` 对应完整组合文本。不要只用原始标准 SPDX 标识来描述完整定制模板。
 
 | 文件 | 原始许可证 | 原始 SPDX 标识 | 自定义标识 |
 |---|---|---|---|
