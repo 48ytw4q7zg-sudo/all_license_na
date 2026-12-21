@@ -209,6 +209,7 @@ Do not remove or rewrite:
 
 - the complete original license text;
 - the complete NA-1.3 addendum;
+- the custom LicenseRef identifier;- the complete addendum for the selected edition (NA-1.3 or NA-STRICT-1.0);
 - the custom LicenseRef identifier;
 - the LLM PROCESSING NOTICE;
 - author and upstream attribution;
