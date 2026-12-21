@@ -67,19 +67,19 @@ The exact definitions, thresholds, carve-outs and obligations are in the selecte
 
 ## 2. Why choose this project instead of upstream MITNC or another fork?
 
-The project does not claim that every fork is inferior, that it has the largest license catalog, or that its terms are legally enforceable everywhere. Its practical proposition is narrower: **13 familiar base-license choices, one shared NA-1.3 addendum, a Work-specific Claude-processing restriction, and a common set of installation, provenance and validation practices.**
+The project does not claim that every fork is inferior, that it has the largest license catalog, or that its terms are legally enforceable everywhere. Its proposition is specific: **13 familiar original license families, each available in two separately selectable custom editions—NA-1.3 and NA-STRICT-1.0—with the official source text kept verbatim and one identical project-authored addendum per edition.**
 
 ### Where the idea comes from
 
 The upstream [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) uses an MIT-style grant while reserving rights against Anthropic, PBC, defined affiliates, people acting on Anthropic's behalf, and systems operated for Anthropic. Its Section 2(c) expressly preserves an independent licensee's ability to use the Work with independently chosen tools or services for the licensee's own non-Anthropic purposes; that use does not grant Anthropic rights in the Work.
 
-all_license_na retains the upstream goal of reserving rights against Anthropic, but adapts the approach into a multi-license template set and uses the current NA-1.3 Work-specific processing rule. It does not present an unmerged upstream proposal or a community fork as official upstream policy.
+all_license_na retains the upstream goal of reserving rights against Anthropic, but offers two selectable multi-license editions: NA-1.3 and the stricter NA-STRICT-1.0. It does not present an unmerged upstream proposal or a community fork as official upstream policy.
 
 ### Main differences
 
 | Dimension | Upstream the-shop/mitnc | Representative community branches / adjacent projects | all_license_na |
 |---|---|---|---|
-| Base-license choice | MITNC-1.0 is centered on an MIT-style grant | Some forks stay close to MITNC; some independent projects publish broader license-profile catalogs | 13 base-license families, each with a current NA-1.3 template |
+| Base-license choice | MITNC-1.0 is centered on an MIT-style grant | Some forks stay close to MITNC; some independent projects publish broader license-profile catalogs | 13 base-license families, each with both a standard NA-1.3 template and an optional NA-STRICT-1.0 template |
 | Anthropic-related entities | Defines Anthropic, specified affiliates, representatives and systems acting for Anthropic | Branches explore different thresholds, control definitions and additional use-based triggers | NA-1.3 defines the Anthropic Group, ownership/economic-interest thresholds, control and specified targeted activities |
 | Claude processing by independent users | MITNC-1.0 preserves a defined independent-user route for use of the Work with the user's own tools for the user's own non-Anthropic purposes | Priestru's branch adds a use-triggered exclusion framed as applying to the use rather than permanently to the person; CipherLaw's branch develops MITNC-1.1 wording | Knowingly causing the covered Work or Protected Material to be processed through an Anthropic Product or Service is restricted for that Work; unrelated Claude use is not a permanent identity ban |
 | Targeted activity and intermediaries | Covers Anthropic-directed activity and defined actors under the upstream wording | Some branches add more explicit commission, result-delivery or intermediary language | NA-1.3 defines targeted funding, commissioning, agency and intermediary activity, while ordinary partner/vendor/customer status alone is not automatically enough |
