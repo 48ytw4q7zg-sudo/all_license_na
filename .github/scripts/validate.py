@@ -136,12 +136,14 @@ def check_readme(path: Path) -> None:
     if path.name == "README.zh-CN.md":
         required_docs = (
             "INSTALLATION.zh-CN.md", "ADOPTION.zh-CN.md", "LEGAL.zh-CN.md",
-            "UPSTREAM.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE",
-            "MITna-cs.md", "NA-CS-1.0-addendum.md",
+            "UPSTREAM.md", "PROJECT-OVERVIEW.zh-CN.md", "STRICT-PROFILE.zh-CN.md",
+            "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
+            "NA-CS-1.0-addendum.md",
         )
     else:
         required_docs = (
             "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
+            "PROJECT-OVERVIEW.md", "STRICT-PROFILE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md",
         )
@@ -167,6 +169,42 @@ def check_readme(path: Path) -> None:
             fail("README.md: missing separate GPL/NA licensing explanation")
         if path.name == "README.zh-CN.md" and "两个独立授权轨道" not in text:
             fail("README.zh-CN.md: missing separate GPL/NA licensing explanation")
+
+
+def check_project_support_docs() -> None:
+    required_files = (
+        "PROJECT-OVERVIEW.md",
+        "PROJECT-OVERVIEW.zh-CN.md",
+        "STRICT-PROFILE.md",
+        "STRICT-PROFILE.zh-CN.md",
+        "CLAUDE.md",
+    )
+    for name in required_files:
+        path = ROOT / name
+        if not path.is_file():
+            fail(f"{name}: required project support document is missing")
+            continue
+        text = read_text(path)
+        if name == "PROJECT-OVERVIEW.md":
+            for marker in ("Repository map", "Acknowledgements", "LeonardoKidd", "TurtlesMaster1", "1-dcjiang"):
+                if marker not in text:
+                    fail(f"{name}: missing project-map/credit marker {marker!r}")
+        elif name == "PROJECT-OVERVIEW.zh-CN.md":
+            for marker in ("仓库目录说明", "致谢与研究借鉴", "LeonardoKidd", "TurtlesMaster1", "1-dcjiang"):
+                if marker not in text:
+                    fail(f"{name}: missing project-map/credit marker {marker!r}")
+        elif name == "STRICT-PROFILE.md":
+            for marker in ("Not an Operative License", "zero-data-retention", "not an automatic copyright derivative"):
+                if marker not in text:
+                    fail(f"{name}: missing strict-profile boundary marker {marker!r}")
+        elif name == "STRICT-PROFILE.zh-CN.md":
+            for marker in ("并非现行许可证", "零数据留存", "不得声称模型产生的每一个输出都自动构成"):
+                if marker not in text:
+                    fail(f"{name}: missing strict-profile boundary marker {marker!r}")
+        elif name == "CLAUDE.md":
+            for marker in ("non-binding author notice", "zero-data-retention", "cannot technically guarantee"):
+                if marker not in text:
+                    fail(f"{name}: missing non-binding access-notice marker {marker!r}")
 
 
 def main() -> int:
@@ -218,6 +256,8 @@ def main() -> int:
         else:
             check_readme(path)
 
+    check_project_support_docs()
+
     license_path = ROOT / "LICENSE"
     if not license_path.is_file():
         fail("LICENSE: missing")
@@ -264,7 +304,10 @@ def main() -> int:
             fail(f"{name}: missing")
         else:
             upstream_text = read_text(path)
-            for marker in ("#50", "#52", "#53", "#59", "#58", "#54", "#43"):
+            for marker in (
+                "#50", "#52", "#53", "#59", "#58", "#54", "#43",
+                "#89", "#90", "#108", "#111", "#85", "#92",
+            ):
                 if marker not in upstream_text:
                     fail(f"{name}: missing upstream review item {marker}")
 
@@ -277,7 +320,8 @@ def main() -> int:
         return 1
     print(
         f"OK: {len(BASE_LICENSES)} NA-1.3 base templates, legacy CS-1.0/NA-1.2, "
-        f"{len(README_FILES)} full localized READMEs, VERSION and GPL-3.0-only LICENSE validated"
+        f"{len(README_FILES)} full localized READMEs, project guides, strict-profile notes, "
+        "upstream research, VERSION and GPL-3.0-only LICENSE validated"
     )
     return 0
 
