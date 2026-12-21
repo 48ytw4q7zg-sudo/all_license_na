@@ -5,7 +5,7 @@
 **13 modelos personalizados NA-1.3 para famílias de licenças conhecidas, destinados a titulares de direitos que desejam definir uma restrição NO ANTHROPIC / NO CLAUDE específica para cada obra sem precisar migrar todos os seus projetos para uma licença no estilo MIT.**
 
 [![Licença do repositório: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![Modelo de exemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MITna.md)
+[![Modelo de exemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
 [![Versão](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
@@ -121,23 +121,23 @@ Os 13 modelos-base atuais usam **NA-1.3**. O identificador SPDX original descrev
 
 | Arquivo | Licença original | Identificador SPDX original | Identificador personalizado |
 |---|---|---|---|
-| [Apache-2.0na.md](Apache-2.0na.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0na.md](GPL-3.0na.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MITna.md](MITna.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause-na.md](BSD-2-Clause-na.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause-na.md](BSD-3-Clause-na.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0na.md](BSL-1.0na.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0na.md](CC0-1.0na.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0na.md](EPL-2.0na.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0na.md](AGPL-3.0na.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0na.md](GPL-2.0na.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1na.md](LGPL-2.1na.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0na.md](MPL-2.0na.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense-na.md](Unlicense-na.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### Convenção de nomenclatura
 
-Os nomes dos arquivos usam o identificador curto SPDX original seguido de na e .md. Para MIT, Apache-2.0, GPL-3.0, GPL-2.0, LGPL-2.1, BSL-1.0, CC0-1.0, EPL-2.0, AGPL-3.0 e MPL-2.0, na é anexado diretamente. Nomes que terminam com uma palavra completa usam hífen antes de na, como BSD-2-Clause-na.md, BSD-3-Clause-na.md e Unlicense-na.md. Todos os identificadores SPDX personalizados começam com LicenseRef-.
+Os nomes dos arquivos usam o identificador curto SPDX original seguido de na e .md. Para MIT, Apache-2.0, GPL-3.0, GPL-2.0, LGPL-2.1, BSL-1.0, CC0-1.0, EPL-2.0, AGPL-3.0 e MPL-2.0, na é anexado diretamente. Nomes que terminam com uma palavra completa usam hífen antes de na, como BSD-2-Clause_NA.md, BSD-3-Clause_NA.md e Unlicense_NA.md. Todos os identificadores SPDX personalizados começam com LicenseRef-.
 
 ### Materiais legados CS-1.0 mantidos separadamente
 
@@ -153,7 +153,7 @@ Exemplo mínimo de download:
 
 ~~~bash
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MITna.md" -o LICENSE
+curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
 Este exemplo usa a branch main, que é mutável, e serve apenas para ilustrar. Não é uma versão fixada. Não execute todos os comandos de download dos modelos em sequência: cada comando grava no mesmo destino, portanto escolha exatamente um modelo aplicável. Verifique se já existe um arquivo LICENSE antes da instalação; use o procedimento seguro de [INSTALLATION.md](INSTALLATION.md) em vez de sobrescrevê-lo silenciosamente.
@@ -213,7 +213,7 @@ Para uma discussão detalhada dos issues e pull requests upstream, forks represe
 ### A GPL-3.0-only do repositório e o modelo GPL-3.0NA são duas trilhas de licenciamento distintas
 
 - **Licença do repositório:** o [LICENSE](LICENSE) raiz é o texto GNU GPL-3.0-only sem modificações. Ele se aplica ao material do repositório na medida em que os titulares de direitos correspondentes possuam esses direitos.
-- **Modelo GPL-3.0NA:** [GPL-3.0na.md](GPL-3.0na.md) reproduz o texto GPLv3 e acrescenta NA-1.3 sob o identificador personalizado LicenseRef-GPL-3.0NA-1.3. É uma opção personalizada e separada de tipo source-available que um Titular dos Direitos pode escolher para outra obra que possua ou esteja autorizado a licenciar.
+- **Modelo GPL-3.0NA:** [GPL-3.0_NA.md](GPL-3.0_NA.md) reproduz o texto GPLv3 e acrescenta NA-1.3 sob o identificador personalizado LicenseRef-GPL-3.0NA-1.3. É uma opção personalizada e separada de tipo source-available que um Titular dos Direitos pode escolher para outra obra que possua ou esteja autorizado a licenciar.
 - **Não são cumulativas sobre a mesma cópia:** os dois arquivos representam trilhas de licença diferentes; não descreva GPL-3.0-only e GPL-3.0NA como condições cumulativas e sem conflito para a mesma cópia. As Seções 7 e 10 da GPLv3 limitam condições adicionais e restrições posteriores.
 
 ### NA-1.3 atual e CS-1.0 legado não são intercambiáveis
