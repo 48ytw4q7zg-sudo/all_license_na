@@ -72,11 +72,21 @@ For POSIX-compatible shells, this example downloads to a temporary file in the d
 ~~~bash
 set -eu
 
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
+REVISION="<reviewed-40-character-commit-sha>"  # Pin the exact commit you reviewed
+case "$REVISION" in
+  *[!0-9a-f]*|'') echo "REVISION must be a full lowercase hexadecimal commit SHA." >&2; exit 1 ;;
+esac
+if [ "${#REVISION}" -ne 40 ]; then
+  echo "REVISION must contain exactly 40 hexadecimal characters." >&2
+  exit 1
+fi
+
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
 FILE="MITna.md"       # Change to exactly one selected template
+EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"  # Match the selected file's exact identifier
 DEST="LICENSE"        # Or LICENSE.md
 
-if [ -e "$DEST" ]; then
+if [ -e "$DEST" ] || [ -L "$DEST" ]; then
   echo "Refusing to overwrite existing $DEST" >&2
   exit 1
 fi
@@ -85,6 +95,32 @@ TMP="$(mktemp "./.license-download.XXXXXX")"
 trap 'rm -f "$TMP"' EXIT
 
 curl -fsSL "$BASE/$FILE" -o "$TMP"
+python3 - "$TMP" "$EXPECTED_LICENSE_REF" <<'PY'
+from pathlib import Path
+import re
+import sys
+
+path = Path(sys.argv[1])
+expected = sys.argv[2]
+raw = path.read_bytes()
+if raw.startswith(b"\\xef\\xbb\\xbf") or b"\\r\\n" in raw:
+    raise SystemExit("Downloaded template has an unexpected BOM or CRLF line endings.")
+try:
+    text = raw.decode("utf-8")
+except UnicodeDecodeError as exc:
+    raise SystemExit(f"Downloaded template is not valid UTF-8: {exc}")
+
+identifiers = re.findall(
+    r"^SPDX-License-Identifier:\\s*(\\S+)\\s*$", text, flags=re.MULTILINE
+)
+if identifiers != [expected]:
+    raise SystemExit(
+        f"Expected exactly one SPDX identifier {expected!r}; found {identifiers!r}."
+    )
+for marker in ("Author of this NA edition: Qxw", "NA-1.3 Addendum"):
+    if marker not in text:
+        raise SystemExit(f"Downloaded file is missing required marker: {marker}")
+PY
 chmod 644 "$TMP"
 
 if ln "$TMP" "$DEST"; then
