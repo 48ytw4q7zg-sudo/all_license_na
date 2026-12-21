@@ -209,6 +209,20 @@ Replace the identifier with the selected template's exact LicenseRef value.
 
 Replace the name and URL for the template you selected.
 
+### Hugging Face Hub — model cards and dataset cards
+
+Hugging Face supports custom license metadata for model cards and dataset cards. Use `other` for a custom license, then provide the complete custom name and a link to the license file:
+
+~~~yaml
+---
+license: other
+license_name: LicenseRef-MITNA-1.3
+license_link: LICENSE
+---
+~~~
+
+Replace `LicenseRef-MITNA-1.3` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license) and [Hub dataset-card reference](https://huggingface.co/docs/huggingface_hub/en/package_reference/cards#dataset-cards).
+
 ### Go and other ecosystems
 
 Keep the complete LICENSE file in the source distribution and state the full custom license name and LicenseRef identifier in the project's documentation. Follow the ecosystem's current metadata conventions.
