@@ -15,7 +15,7 @@
 
 > 本仓库提供许可证文本和采用文档，不是运行时工具、爬虫拦截器或技术访问控制系统。每个 NA 模板都是定制的**源码可见许可证（source-available license）**，既不是未经修改的标准许可证，也不是 OSI 认可的开源许可证。采用前请阅读所选文件全文及 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
 
-**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [NA-STRICT-1.0 严格版说明](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md) · [政策决策与兼容性风险](POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](GOVERNANCE.md)。
+**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [许可证扫描器与 SBOM 兼容性](LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [采用者可选目的自查表](PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md) · [政策决策与兼容性风险](POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](GOVERNANCE.md)。
 
 ---
 
