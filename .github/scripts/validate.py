@@ -20,19 +20,19 @@ README_FILES = [
 ]
 
 BASE_LICENSES = {
-    "Apache-2.0na.md": "Apache-2.0",
-    "AGPL-3.0na.md": "AGPL-3.0-only",
-    "MITna.md": "MIT",
-    "BSD-2-Clause-na.md": "BSD-2-Clause",
-    "BSD-3-Clause-na.md": "BSD-3-Clause",
-    "BSL-1.0na.md": "BSL-1.0",
-    "CC0-1.0na.md": "CC0-1.0",
-    "EPL-2.0na.md": "EPL-2.0",
-    "GPL-3.0na.md": "GPL-3.0-only",
-    "GPL-2.0na.md": "GPL-2.0-only",
-    "LGPL-2.1na.md": "LGPL-2.1-only",
-    "MPL-2.0na.md": "MPL-2.0",
-    "Unlicense-na.md": "Unlicense",
+    "Apache-2.0_NA.md": "Apache-2.0",
+    "AGPL-3.0_NA.md": "AGPL-3.0-only",
+    "MIT_NA.md": "MIT",
+    "BSD-2-Clause_NA.md": "BSD-2-Clause",
+    "BSD-3-Clause_NA.md": "BSD-3-Clause",
+    "BSL-1.0_NA.md": "BSL-1.0",
+    "CC0-1.0_NA.md": "CC0-1.0",
+    "EPL-2.0_NA.md": "EPL-2.0",
+    "GPL-3.0_NA.md": "GPL-3.0-only",
+    "GPL-2.0_NA.md": "GPL-2.0-only",
+    "LGPL-2.1_NA.md": "LGPL-2.1-only",
+    "MPL-2.0_NA.md": "MPL-2.0",
+    "Unlicense_NA.md": "Unlicense",
 }
 
 BASE_MARKERS = [
