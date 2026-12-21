@@ -2,7 +2,7 @@
 
 # all_license_na
 
-**13 templat lisensi khusus NA-1.3 untuk keluarga lisensi yang dikenal, bagi pemegang hak yang ingin menetapkan batas NO ANTHROPIC / NO CLAUDE khusus untuk tiap karya tanpa harus memindahkan semua proyek ke lisensi bergaya MIT terlebih dahulu.**
+**26 templat khusus lengkap untuk 13 keluarga lisensi resmi: 13 edisi NA-1.3 dan 13 edisi opsional yang lebih ketat, NA-STRICT-1.0.**
 
 [![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
@@ -14,6 +14,8 @@
 **Repositori:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > Repositori ini menyediakan teks lisensi dan dokumentasi untuk penerapannya. Ini bukan alat runtime, pemblokir crawler, ataupun sistem kontrol akses teknis. Setiap templat NA adalah teks lisensi khusus bertipe **source-available**; bukan lisensi standar tanpa perubahan dan bukan lisensi open-source yang disetujui OSI. Baca berkas lengkap yang dipilih dan [LEGAL.md](LEGAL.md) sebelum menerapkannya.
+
+**Edisi ketat opsional:** kini tersedia satu templat lengkap NA-STRICT-1.0 untuk masing-masing dari 13 keluarga lisensi asli. Setiap templat mempertahankan teks lisensi resmi tanpa perubahan, dan semua 13 memakai [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) yang sama. Lihat daftar lengkap pada [README bahasa Inggris](README.md#3-license-matrix) atau [README Mandarin Sederhana](README.zh-CN.md#3-许可证矩阵). Untuk satu salinan yang sama, pilih hanya satu templat lengkap: NA-1.3 atau NA-STRICT-1.0.
 
 ---
 
