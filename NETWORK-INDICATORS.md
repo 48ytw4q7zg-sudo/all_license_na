@@ -99,3 +99,12 @@ The legal restriction is defined by the actual Rights Holder, Excluded Party, An
 - [Anthropic IP documentation](https://platform.claude.com/docs/en/api/ip-addresses).
 
 This document is operational guidance, not legal advice or a guarantee of enforcement.
+
+
+## 9. Robotic Gcore export branch review — 2026-12-21
+
+The preserved [geri4/robotic gcore-exports branch](https://github.com/geri4/robotic/tree/gcore-exports) adds Gcore CDN IP ACL, WAAP advanced-rule and custom-rule deployment examples. Its rule exports contain the same 19 IP/CIDR entries and five ASNs already covered by the current Robotic main snapshot and Schedule A. No additional IP prefix was identified in that branch.
+
+Robotic's published data is an IP/ASN and firewall/WAF rule feed, not a complete crawler-domain inventory. It does not publish an authoritative exhaustive list of every crawler hostname, API hostname, proxy or intermediary domain. Do not infer crawler identity from an ordinary product/API hostname or block a shared CDN/cloud domain wholesale. Keep domains, crawler User-Agents, service IPs, hosted-browser IPs and ASNs as separate indicator classes, each with its own source and scope.
+
+The Gcore files are deployment examples only. Review the ACL replacement semantics, rule quotas, existing customer rules, false-positive impact and rollback plan before applying them. No firewall or WAF rule should be applied automatically by this repository.
