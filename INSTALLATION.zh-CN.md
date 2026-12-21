@@ -72,11 +72,21 @@ curl -fsSL "$BASE/Unlicense-na.md" -o LICENSE
 ~~~bash
 set -eu
 
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
+REVISION="<reviewed-40-character-commit-sha>"  # 固定为你已审查的完整提交 SHA
+case "$REVISION" in
+  *[!0-9a-f]*|'') echo "REVISION 必须是完整的小写十六进制提交 SHA。" >&2; exit 1 ;;
+esac
+if [ "${#REVISION}" -ne 40 ]; then
+  echo "REVISION 必须恰好包含 40 个十六进制字符。" >&2
+  exit 1
+fi
+
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
 FILE="MITna.md"       # 改为你实际选择的一个模板
+EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"  # 必须与所选文件中的标识完全一致
 DEST="LICENSE"        # 也可以使用 LICENSE.md
 
-if [ -e "$DEST" ]; then
+if [ -e "$DEST" ] || [ -L "$DEST" ]; then
   echo "拒绝覆盖已有文件：$DEST" >&2
   exit 1
 fi
@@ -85,6 +95,32 @@ TMP="$(mktemp "./.license-download.XXXXXX")"
 trap 'rm -f "$TMP"' EXIT
 
 curl -fsSL "$BASE/$FILE" -o "$TMP"
+python3 - "$TMP" "$EXPECTED_LICENSE_REF" <<'PY'
+from pathlib import Path
+import re
+import sys
+
+path = Path(sys.argv[1])
+expected = sys.argv[2]
+raw = path.read_bytes()
+if raw.startswith(b"\\xef\\xbb\\xbf") or b"\\r\\n" in raw:
+    raise SystemExit("下载的模板包含非预期的 BOM 或 CRLF 换行。")
+try:
+    text = raw.decode("utf-8")
+except UnicodeDecodeError as exc:
+    raise SystemExit(f"下载的模板不是有效 UTF-8：{exc}")
+
+identifiers = re.findall(
+    r"^SPDX-License-Identifier:\\s*(\\S+)\\s*$", text, flags=re.MULTILINE
+)
+if identifiers != [expected]:
+    raise SystemExit(
+        f"预期恰好一个 SPDX 标识 {expected!r}；实际发现 {identifiers!r}。"
+    )
+for marker in ("Author of this NA edition: Qxw", "NA-1.3 Addendum"):
+    if marker not in text:
+        raise SystemExit(f"下载文件缺少必需标记：{marker}")
+PY
 chmod 644 "$TMP"
 
 if ln "$TMP" "$DEST"; then
