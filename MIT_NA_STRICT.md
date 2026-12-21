@@ -1,6 +1,6 @@
 # MIT + NO ANTHROPIC License (MITNA-Strict-1.0)
 
-SPDX-License-Identifier: LicenseRef-MITNA-1.3
+SPDX-License-Identifier: LicenseRef-MITNA-Strict-1.0
 
 Author of this NA edition: Qxw
 
