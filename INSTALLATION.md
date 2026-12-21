@@ -103,7 +103,7 @@ import sys
 path = Path(sys.argv[1])
 expected = sys.argv[2]
 raw = path.read_bytes()
-if raw.startswith(b"\xef\\xbb\\xbf") or b"\r\n" in raw:
+if raw.startswith(b"\xef\xbb\xbf") or b"\r\n" in raw:
     raise SystemExit("Downloaded template has an unexpected BOM or CRLF line endings.")
 try:
     text = raw.decode("utf-8")
