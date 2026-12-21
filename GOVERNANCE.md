@@ -23,7 +23,7 @@ A public repository does not mean every visitor should receive direct write perm
 
 The `.github/CODEOWNERS` file names `@48ytw4q7zg-sudo` as owner for all paths. CODEOWNERS requests review; **it does not, by itself, prevent direct pushes or enforce a protected branch**. GitHub branch-protection / ruleset settings must separately require Pull Requests, owner approval and passing CI, and prohibit force-push/deletion if those controls are to be technically enforced.
 
-At the time of this governance record, the connected GitHub interface did not expose branch deletion, repository rename or branch-protection write operations, and branch-protection status could not be independently verified. Therefore:
+GitHub's current branch-list API marks main as protected=true. The detailed branch-protection endpoint returns 403 to the connected integration, so the exact required-review, status-check, force-push and deletion settings cannot be independently verified. The connected action set does not expose branch deletion or repository rename writes. Therefore:
 - no additional branch was created by this maintenance pass;
 - historical branches created by earlier work or other contributors were not rewritten or deleted;
 - the repository remains publicly forkable and `main` remains the default branch;
@@ -54,3 +54,10 @@ Before a change reaches `main`, review should establish:
 This is a license-template and documentation project. Repository-only validation scripts, offline tests and CI are in scope when they check template integrity and safe adoption examples. End-user installers, runtime enforcement daemons, crawler blockers and platform deployment integrations are not part of the project.
 
 This document describes intended governance. Actual access control is determined by GitHub repository permissions, protected-branch settings and applicable platform behavior.
+
+ 
+## 6. Current branch inventory and cleanup boundary
+
+The current upstream branch list contains main plus ten historical branches: docs/correct-na-filename-convention, docs/full-locales-2026-12-20-rebased, docs/full-locales-2026-12-20, docs/license-filenames-underscore-na, docs/strict-profile-fork-review-and-credits, docs/upstream-research-2026-12-21, docs/upstream-snapshot-locales-2026-12-21, fix/full-locales-merge-2026-12-20, licenses/add-unified-na-strict-1.0 and na-1.1. The tip commits show the repository owner's account as author and committer. They are old, diverged snapshots; the current main contains newer versions of the corresponding templates, localized docs, strict addendum, project map and validation files. Merging whole snapshots would risk reverting current work, so they were not merged as a formality. The connected GitHub actions do not expose branch deletion, so these refs remain pending owner-side cleanup.
+
+No new branch was created during this pass. Contributors should continue using branches in their own Forks; main remains the only authoritative release branch.
