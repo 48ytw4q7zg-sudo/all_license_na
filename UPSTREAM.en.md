@@ -181,3 +181,57 @@ Remaining worthwhile work:
 3. Before publishing adoption counts, establish an independently auditable methodology with coverage, timestamps and error disclosures; do not treat badges or endpoint requests as usage proof.
 
 **Not adopted by default:** third-party tracking pixels, forgeable agent self-attestation logs, a blanket exclusion of all closed AI, or a Rust rules engine claiming to adjudicate license liability automatically. Technical supplements do not replace real access controls or legal analysis.
+
+
+## 8. Follow-up review: Strict proposal, installer tooling and exclusion register (2026-12-21)
+
+This section records a further review of upstream PRs and newly observed Fork branches. Status was checked during this review: [PR #89](https://github.com/the-shop/mitnc/pull/89), [PR #108](https://github.com/the-shop/mitnc/pull/108) and [PR #111](https://github.com/the-shop/mitnc/pull/111) were **open and unmerged**. They are proposals, not current upstream license terms. The upstream repository's own branch list still showed only `main`; the development branches below are in separate Fork repositories.
+
+### PR #89 — separately named MITNC Strict proposal
+
+The [LeonardoKidd branch](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0) proposes a separately named `MITNC-Strict-1.0` with a new `LicenseRef`. Its design considers third-party routing through cloud/IDE/API/MCP services when knowingly configured to reach Anthropic, no ZDR/enterprise/commercial-plan exception, commissioned and specifically resourced projects, multi-tier intermediaries, results-only evaluations, and restrictions on laundering covered material through generated patches or transformed outputs. It also tries to distinguish deliberate prohibited processing from genuinely silent forwarding and unwitting downstream contributions.
+
+**Decision:** reuse the principle of a separate name, identifier and explicit adoption before introducing materially broader duties. The new [STRICT-PROFILE.md](STRICT-PROFILE.md) records a strict policy design checklist, including provider-routing checks and the no-plan-shortcut rule, but is explicitly non-operative and does not change any NA-1.3 template. The proposal's exact text is not copied.
+
+### PR #108 — cross-platform installation and tests
+
+The [TurtlesMaster1 tooling branch](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling) proposes Bash and PowerShell application scripts, robots.txt and TDMRep examples, and shell/CI tests. Its useful direction is to treat installation as a transaction: verify the intended template, avoid overwriting an existing LICENSE by default, clean up after failures, and exercise behavior in tests.
+
+**Decision:** this project already documents pinned-revision installation and no-clobber procedures. This refresh adds clearer provider-route preflight to both adoption guides and strengthens the validator's required-document checks. The upstream scripts were not copied wholesale: any future executable installer should use an immutable full commit SHA, verify the exact custom `LicenseRef-` and NA version before writing, create a unique temporary file in the destination directory, refuse symlink/overwrite surprises, preserve backups for explicit force operations, clean up on every failure path, and have offline cross-platform regression tests. PR #108's presence does not itself establish that its proposal has been merged or independently audited.
+
+### PR #111 — exclusion register
+
+The [1-dcjiang exclusion-register branch](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register) adds an `EXCLUSIONS.md` record with grounds, scope, status/end-date and an objection route. Its strongest contribution is transparency: readers can inspect why an exclusion is listed, exactly which conduct is covered, what is not claimed, and whether the record has an end date.
+
+The proposal also takes a permissive position for people using Claude products in their own capacity, while excluding only use for Anthropic's benefit. That boundary is different from this project's NA-1.3 rule, which restricts knowing processing of the covered Work through Anthropic products even where an independent user initiates it.
+
+**Decision:** borrow the register's documentation structure for future rights-holder-specific records, but do not adopt its permissive user interpretation as NA policy. A public register must not purport to determine ownership, guilt, or legal status by itself. PR #111 was open and unmerged at review time.
+
+### Additional Fork branches observed
+
+| Fork / branch | Observed idea | Decision / limitation |
+|---|---|---|
+| [1-dcjiang/mitnc — add-usage-attestation](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation) | Append-only `ATTEST.log` and a Claude Code Stop hook recording agent/session metadata | Not adopted as evidence: only cooperative agents run hooks; logs can be disabled or forged; crawlers do not run them. Avoid recording prompts, personal data or working-directory details by default |
+| [1-dcjiang/mitnc — add-sunset-clause](https://github.com/1-dcjiang/mitnc/tree/add-sunset-clause) | Sunset/review mechanism tied to a published Anthropic policy | Automatic expiry would weaken a strict and stable rights reservation. A periodic review and transparent status log can be useful, but no automatic sunset is added to NA-1.3 |
+| [1-dcjiang/mitnc — add-for-human-definition](https://github.com/1-dcjiang/mitnc/tree/add-for-human-definition) | Adds explanatory language referring to a separate "author-declared exclusion" proposal | Useful for careful disclosure that targeted exclusions are not ordinary OSI Open Source terms; the separate draft is not a license certification and is not adopted |
+| [Raindow-dev/mitnc — docs/add-claude-md](https://github.com/Raindow-dev/mitnc/tree/docs/add-claude-md) | A non-binding `CLAUDE.md` notice for automated readers | The current repository's [CLAUDE.md](CLAUDE.md) is aligned to NA-1.3 and states the no-route request, but does not claim technical prevention |
+| [Kevin233B/mitnc — propose-mitnc-1.1](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1) | Reworks definitions for Covered Derivatives, excluded systems, project support and flow-down | Useful comparison for separating legal persons from systems and defining derivative scope. It remains an independent branch, not upstream policy; no text was imported |
+| [TurtlesMaster1/mitnc — improve-tooling](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling) | Cross-platform installer and CI-test proposal | Recorded with PR #108 above; implementation needs independent security review |
+
+### Adjacent-project lessons
+
+- [PNAL FAQ](https://github.com/PaulSpaceLab/pnal/blob/main/FAQ.md) provides 27 bilingual scenarios, including private chat, automatic fallback, third-party cloud routing, ZDR, contractors, split/encoded excerpts, generated plug-ins, public hosting and downstream remediation. The scenario-based format is useful; every example here must remain subordinate to the chosen NA template.
+- [MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse) emphasizes inspectable metrics, timestamps, raw snapshots, separate detection and commit time, visible incomplete scans and retention of the last good snapshot. This project does not publish unverified adoption counts.
+- [MITNC Shield](https://github.com/ravidulundu/mitnc-shield) describes a read-only, least-privilege Cloudflare WAF audit. This can only inspect a site controlled through that Cloudflare zone; it cannot protect GitHub-hosted repository contents, and User-Agent strings are forgeable.
+- [CIC-NA](https://github.com/ProgrammedSoul/CIC-NA) explores non-code creative assets. It is an adjacent licensing model, not an add-on to these 13 templates.
+
+### Policy conclusions for this project
+
+1. Apply the strict Work-specific Anthropic processing restriction to the actual covered Work, including knowingly configured third-party routes; do not create a permanent identity ban for unrelated work.
+2. A retention setting, enterprise contract or "training off" promise is not itself a license from the actual Rights Holder.
+3. Keep intentional submission/pass-through/circumvention distinct from genuinely hidden routing and innocent downstream receipt; immediate stopping and containment are strict, while remedial rights depend on the actual selected license.
+4. Do not claim that every output is automatically a copyright derivative, that a webhook proves training, or that a license/notice blocks access.
+5. Do not broaden the project to every closed-weight AI provider by default. [Issue #90](https://github.com/the-shop/mitnc/issues/90) remains a contested policy question; a vendor-neutral policy would need its own name and adoption decision.
+6. Preserve the current 13 NA-1.3 templates unchanged until a separately identified version has complete legal and compatibility review.
+
+**Review limitation:** this is a representative sample of new/active discussions and visible Fork branches, not an exhaustive audit of every repository or branch in the upstream Fork network. Branch names, commits and PR states can change after this snapshot.
