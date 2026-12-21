@@ -103,7 +103,7 @@ import sys
 path = Path(sys.argv[1])
 expected = sys.argv[2]
 raw = path.read_bytes()
-if raw.startswith(b"\xef\\xbb\\xbf") or b"\r\n" in raw:
+if raw.startswith(b"\xef\xbb\xbf") or b"\r\n" in raw:
     raise SystemExit("下载的模板包含非预期的 BOM 或 CRLF 换行。")
 try:
     text = raw.decode("utf-8")
