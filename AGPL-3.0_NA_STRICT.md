@@ -1,6 +1,6 @@
 # GNU Affero General Public License v3.0 + NO ANTHROPIC License (AGPL-3.0NA-Strict-1.0)
 
-SPDX-License-Identifier: LicenseRef-AGPL-3.0NA-1.3
+SPDX-License-Identifier: LicenseRef-AGPL-3.0NA-Strict-1.0
 
 Author of this NA edition: Qxw
 
