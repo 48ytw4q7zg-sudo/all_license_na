@@ -1,6 +1,6 @@
 # BSD 2-Clause + NO ANTHROPIC License (BSD-2-Clause-NA-Strict-1.0)
 
-SPDX-License-Identifier: LicenseRef-BSD-2-Clause-NA-1.3
+SPDX-License-Identifier: LicenseRef-BSD-2-Clause-NA-Strict-1.0
 
 Author of this NA edition: Qxw
 
