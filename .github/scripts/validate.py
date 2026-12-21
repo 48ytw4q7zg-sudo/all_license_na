@@ -565,11 +565,36 @@ def main() -> int:
             for marker in (
                 "#50", "#52", "#53", "#59", "#58", "#54", "#43",
                 "#89", "#90", "#108", "#111", "#85", "#92",
-                "#62", "#73", "#57", "#74", "#95", "#122",
+                "#62", "#73", "#57", "#74", "#95", "#122", "#156", "#154", "#155",
                 "#143", "#145", "#144", "#140", "#134", "#15", "#16",
+                "gcore-exports", "PURPOSE-TEMPLATE", "LICENSE-SCANNER-COMPATIBILITY",
             ):
                 if marker not in upstream_text:
                     fail(f"{name}: missing upstream review item {marker}")
+
+    for name, markers in {
+        "LICENSE-SCANNER-COMPATIBILITY.md": (
+            "exact", "LicenseRef", "Issue #154", "scanner", "SBOM",
+        ),
+        "LICENSE-SCANNER-COMPATIBILITY.zh-CN.md": (
+            "LicenseRef", "Issue #154", "扫描器", "SBOM",
+        ),
+        "PURPOSE-TEMPLATE.md": (
+            "Who is expected to benefit", "What evidence would count as failure",
+            "not a certification", "optional blank worksheet",
+        ),
+        "PURPOSE-TEMPLATE.zh-CN.md": (
+            "预期谁会受益", "什么证据可以说明项目失败", "不是许可证条款",
+        ),
+    }.items():
+        path = ROOT / name
+        if not path.is_file():
+            fail(f"{name}: missing")
+            continue
+        guide_text = read_text(path)
+        for marker in markers:
+            if marker not in guide_text:
+                fail(f"{name}: missing adopter-guide marker {marker!r}")
 
     for warning in warnings:
         print(f"WARN: {warning}")
