@@ -178,3 +178,57 @@ all_license_na 的项目定位不是“比所有 Fork 更好”，而是提供�
 3. 如需公布采用量，先建立有公开方法、采样时间和误差说明的独立统计，不要把徽章或端点请求当作使用证明。
 
 **不纳入默认实现：** 第三方追踪像素、可伪造的 Agent 自报日志、对所有闭源 AI 的一刀切排除、以及声称能自动判定许可责任的 Rust 规则引擎。所有技术补充都不能替代真实访问控制或法律分析。
+
+
+## 8. 后续复核：Strict 提案、安装工具和排除登记表（2026-12-21）
+
+本节记录对上游 PR 和新发现 Fork 分支的进一步审查。本次查询时，[PR #89](https://github.com/the-shop/mitnc/pull/89)、[PR #108](https://github.com/the-shop/mitnc/pull/108) 和 [PR #111](https://github.com/the-shop/mitnc/pull/111) 均为**开放且尚未合并**状态。它们是提案，不是当前上游许可证条款。上游仓库自己的分支列表仍只显示 `main`；下列开发分支位于独立 Fork 仓库中。
+
+### PR #89——独立命名的 MITNC Strict 提案
+
+[LeonardoKidd 分支](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0)提出独立命名的 `MITNC-Strict-1.0` 和新的 `LicenseRef`。设计内容包括：明知配置为访问 Anthropic 的云/IDE/API/MCP 第三方路由；不因 ZDR/企业/商业计划而例外；面向 Anthropic 的委托和专项资源；多层中介；只交付评测结果的安排；以及通过生成补丁或转换输出洗白受覆盖材料的限制。它也尝试区分故意禁止处理与真正静默转发、无意接收下游贡献的情况。
+
+**本项目决定：** 借鉴“重大义务必须单独命名、独立标识并明确采用”的版本治理原则。本轮新增的 [STRICT-PROFILE.zh-CN.md](STRICT-PROFILE.zh-CN.md) 整理更严格政策设计清单，包括路由检查和不得以套餐设置为捷径，但明确标注为非现行条款，不修改任何 NA-1.3 模板。不会照搬该提案许可证原文。
+
+### PR #108——跨平台安装和测试
+
+[TurtlesMaster1 工具分支](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling)提出 Bash、PowerShell 应用脚本、robots.txt/TDMRep 示例以及 Shell/CI 测试。其可借鉴方向是把安装视为事务：先验证模板身份，默认不覆盖已有 LICENSE，失败时清理临时文件，并通过测试覆盖实际行为。
+
+**本项目决定：** 本项目已有固定版本引用和拒绝覆盖的安装说明。本轮为中英文采用指南增加了 Anthropic 路由预检，并加强了验证器对新增项目文档的检查。没有整套照搬上游脚本：未来若加入可执行安装器，应使用不可变的完整 commit SHA，写入前校验确切的自定义 `LicenseRef-` 和 NA 版本，在目标目录创建唯一临时文件，防止符号链接/意外覆盖，只有显式强制操作才允许备份后替换，所有失败路径均清理临时文件，并提供离线跨平台回归测试。PR #108 仍是提案，不能因此声称已合并或经过独立安全审计。
+
+### PR #111——排除对象登记表
+
+[1-dcjiang 排除登记分支](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register)新增 `EXCLUSIONS.md`，记录排除依据、范围、状态/结束日期和异议渠道。它最有价值的贡献是透明度：读者可以检查为何列出某项排除、具体涵盖哪些行为、不主张什么，以及登记是否设有结束日期。
+
+但该提案对“个人以自己身份使用 Claude 产品”采取较宽松的立场，仅排除为 Anthropic 利益而进行的使用。这与本项目 NA-1.3 的政策边界不同：NA-1.3 限制明知地通过 Anthropic 产品处理受许可作品，即使提交动作由独立用户发起，也不能因此产生独立用户例外。
+
+**本项目决定：** 借鉴登记表记录依据/范围/状态的透明结构，可用于未来权利人自行建立的具体记录；但不采用其对终端用户的宽松解释作为 NA 政策。公开登记表本身不得冒充对权属、过错或法律状态的司法认定。审查时 PR #111 尚未合并。
+
+### 另外观察到的 Fork 分支
+
+| Fork / 分支 | 观察到的思路 | 本项目决定 / 局限 |
+|---|---|---|
+| [1-dcjiang/mitnc — add-usage-attestation](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation) | 追加式 `ATTEST.log` 和 Claude Code Stop hook，记录 Agent/会话元数据 | 不作为证据采用：只有配合的 Agent 才会运行 hook；日志可被禁用或伪造；爬虫不会运行 hook。默认不记录提示词、个人数据或工作目录 |
+| [1-dcjiang/mitnc — add-sunset-clause](https://github.com/1-dcjiang/mitnc/tree/add-sunset-clause) | 根据 Anthropic 公开政策设置自动终止/复核 | 自动失效会削弱严格且稳定的权利保留。定期复核和透明状态记录有价值，但不为 NA-1.3 加入自动日落 |
+| [1-dcjiang/mitnc — add-for-human-definition](https://github.com/1-dcjiang/mitnc/tree/add-for-human-definition) | 引用另一份“author-declared exclusion”概念提案 | 有助于谨慎说明针对特定主体的排除不属于普通 OSI 开源条款；其独立草案不是许可证认证，本项目不采用 |
+| [Raindow-dev/mitnc — docs/add-claude-md](https://github.com/Raindow-dev/mitnc/tree/docs/add-claude-md) | 为自动化读取者增加非约束性 `CLAUDE.md` 提示 | 本仓库的 [CLAUDE.md](CLAUDE.md) 已按 NA-1.3 更新，说明不应将作品路由给 Anthropic，但不声称能技术阻断访问 |
+| [Kevin233B/mitnc — propose-mitnc-1.1](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1) | 重写 Covered Derivative、排除系统、项目支持和逐级传递定义 | 可比较如何区分法律主体与系统，并界定衍生材料。它仍是独立分支，不是上游正式政策；未导入其许可证文本 |
+| [TurtlesMaster1/mitnc — improve-tooling](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling) | 跨平台安装器与 CI 测试提案 | 已在上方 PR #108 单独记录；实际实现仍需独立安全审查 |
+
+### 相邻项目提供的经验
+
+- [PNAL FAQ](https://github.com/PaulSpaceLab/pnal/blob/main/FAQ.md) 提供 27 个双语场景，涵盖私人聊天、自动回退、第三方云路由、ZDR、承包商、拆分/编码片段、生成插件、公开托管和下游补救。场景式说明方式值得学习；本项目的具体结论仍必须服从所选 NA 模板。
+- [MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse) 强调统计数据可检查、展示时间戳和原始快照、区分发现时间与提交时间、显示不完整扫描并保留最后一次有效快照。本项目不发布未经核实的采用量。
+- [MITNC Shield](https://github.com/ravidulundu/mitnc-shield) 描述只读、最小权限的 Cloudflare WAF 审计。它仅能检查经相应 Cloudflare Zone 管理的网站，无法保护 GitHub 托管的仓库内容；User-Agent 字符串也可以伪造。
+- [CIC-NA](https://github.com/ProgrammedSoul/CIC-NA) 探索非代码创作资产，是相邻的许可模型，不是这 13 个模板的附加条款。
+
+### 对本项目的政策结论
+
+1. 将严格的 Anthropic 处理限制落实到实际受覆盖作品，包括明知配置的第三方路由；不要把它变成针对无关作品的永久身份禁令。
+2. 数据留存设置、企业合同或“关闭训练”的承诺，本身不等同于实际权利人的许可。
+3. 区分故意提交/转交/规避与真正隐藏路由、无意接收下游材料；严格要求立即停止和隔离，但补救权利仍取决于实际采用的完整许可证。
+4. 不得声称每个输出都自动构成版权衍生作品，不得把 webhook 访问记录当成训练证据，也不得把许可证/提示文件描述为访问防火墙。
+5. 默认不扩大到所有闭源权重 AI 服务。[Issue #90](https://github.com/the-shop/mitnc/issues/90) 表明这仍是有争议的政策问题；厂商中立的禁令需要单独命名并单独采用。
+6. 在独立版本完成法律和兼容性审查之前，保持现有 13 个 NA-1.3 模板不变。
+
+**审查局限：** 本文是对新增/活跃讨论和可见 Fork 分支的代表性抽样，不是对上游 Fork 网络全部仓库与全部分支的穷尽审计。分支名称、提交状态和 PR 状态可能在本次快照后发生变化。
