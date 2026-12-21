@@ -8,7 +8,7 @@ This document summarizes the licensing structure and the actual scope of the NA-
 
 The root [LICENSE](LICENSE) is the standard, unmodified **GNU GPL-3.0-only** text. It applies to repository material licensed under it by the relevant rights holders.
 
-The 13 standard files listed in the [license matrix](README.md#3-license-matrix) combine an original license text with NA-1.3. A separate opt-in set of 13 `*_NA_STRICT.md` files uses the same 13 original license families with a common NA-STRICT-1.0 addendum. The combined result is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in that file, and make the complete combined text available to recipients.
+The 13 standard `*_NA.md` files listed in the [license matrix](README.md#3-license-matrix) combine an original license text with the common NA-1.3 addendum, whose canonical master is [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md). A separate opt-in set of 13 `*_NA_STRICT.md` files uses the same 13 original license families with the common NA-STRICT-1.0 addendum, whose canonical master is [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md). Each resulting combination is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in the selected complete template, and make the full combined text available to recipients.
 
 The author of the NA edition does not acquire ownership of third-party original license text merely by reproducing it. Copyright and other rights in original license texts remain with their respective rights holders.
 
@@ -123,6 +123,8 @@ No ZDR, no-training, short-retention, private workspace, enterprise plan or thir
 
 - Repository license: [LICENSE](LICENSE) — standard GPL-3.0-only.
 - GPL-3.0NA template: [GPL-3.0_NA.md](GPL-3.0_NA.md) — custom LicenseRef-GPL-3.0NA-1.3.
+- GPL-3.0NA strict template: [GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) — custom LicenseRef-GPL-3.0NA-Strict-1.0.
+- Canonical addenda: [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) and [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md).
 - Current NA-1.3 and NA-STRICT-1.0 template sets: [README license matrix](README.md#3-license-matrix).
 - Canonical strict addendum: [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md).
 - Legacy CS materials: [MITna-cs.md](MITna-cs.md) and [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md).
