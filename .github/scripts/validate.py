@@ -194,7 +194,7 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing project-map/credit marker {marker!r}")
         elif name == "STRICT-PROFILE.md":
-            for marker in ("Not an Operative License", "zero-data-retention", "not an automatic copyright derivative"):
+            for marker in ("Not an Operative License", "zero-data-retention", "automatically a copyright derivative"):
                 if marker not in text:
                     fail(f"{name}: missing strict-profile boundary marker {marker!r}")
         elif name == "STRICT-PROFILE.zh-CN.md":
