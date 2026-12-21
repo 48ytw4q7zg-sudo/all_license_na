@@ -1,6 +1,6 @@
 # 上游审查、分支比较与致谢
 
-审查日期：2026-12-20。原始上游：[the-shop/mitnc](https://github.com/the-shop/mitnc)。本项目：[all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na)。
+审查日期：2026-12-21。原始上游：[the-shop/mitnc](https://github.com/the-shop/mitnc)。本项目：[all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na)。
 
 本文件记录截至审查日期可见的上游 Issues、Pull Requests、代表性 forks 与相关项目。它是公开项目和技术层面的研究记录，不构成法律意见，也不表示上游或任何被引用项目认可本项目。**本次采用抽样审查，不声称逐一审核上游 fork 列表中的全部项目。**
 
@@ -120,3 +120,61 @@
 
 ---
 **免责声明：** 本文件是截至标注日期的公开项目与技术审查记录，不构成法律意见，也不能替代完整许可证条文。
+
+
+## 7. 2026-12-21 复核增补：新讨论、安装工具与分支快照
+
+**本轮快照：** 2026-12-21。GitHub 检索返回上游仓库 74 个 Issue、25 个 Pull Request。直接查询 `the-shop/mitnc` 的官方分支列表，仅发现 `main`；以下带有独立开发分支的项目均是 Fork，不应误称为上游官方分支。分支随时可能变化，以下 ahead/behind 数字仅对应本轮查询。
+
+### 新增 Issue / 评论建议及处理决定
+
+- [Issue #14](https://github.com/the-shop/mitnc/issues/14) 的评论指出，Opus、Sonnet、Mythos、Fable 等名称是模型/产品名称，不应被直接当成 Anthropic 企业关联实体。当前 [MITna.md](MITna.md) 已分别定义 **Anthropic Group** 与 **Anthropic Product or Service**，并明确这些名称只有在指代 Anthropic 模型或产品时才属于产品范围；名称本身不会创建新的公司关联关系。**已覆盖，不重复修改。**
+- [Issue #15](https://github.com/the-shop/mitnc/issues/15) 及 [PR #4](https://github.com/the-shop/mitnc/pull/4) 的讨论仍然存在政策分歧：一方希望独立用户对作品使用 Claude 也受限，另一方认为基础 MITNC 应保留独立工具选择权、严格限制应另设变体。NA-1.3 选择按作品限制：明知地通过 Anthropic 产品/服务处理该作品或 Protected Material，就该作品受到限制；与该作品无关的 Claude 使用不会导致永久身份排除。**这属于本项目的政策选择，不代表上游已经达成共识。**
+- [Issue #16](https://github.com/the-shop/mitnc/issues/16) 关于 A→B→C 逐级传递完整条款的问题，当前 NA-1.3 的通知、来源及 flow-down 结构已覆盖其主要目标。仍应按具体复制、分发、衍生作品和适用法律分析，不应把遗漏通知描述为自动消灭所有下游权利。
+- [Issue #32](https://github.com/the-shop/mitnc/issues/32) 提议统一加入 “This project involves LLM research.”。这句话对并非 LLM 研究的项目可能不真实。当前 13 个 NA-1.3 模板使用准确描述处理限制的 **LLM PROCESSING NOTICE**；旧 NA-1.2 + CS-1.0 文件保留历史研究通知，采用者必须核实其真实性。**已处理。**
+- [Issue #35](https://github.com/the-shop/mitnc/issues/35) 与 [PR #34](https://github.com/the-shop/mitnc/pull/34) 的 Claude 触发源码共享建议，已被本项目保留为单独命名的历史 CS-1.0 选择加入轨道；它只适用于 NA-1.2 基础文本，不得直接拼接到 NA-1.3。**已处理。**
+- [Issue #50](https://github.com/the-shop/mitnc/issues/50) 的权利人自我授权问题，已由 NA-1.3 的 no-self-attestation 规则处理：仓库所有者、维护者或上传者不能仅凭身份自称 Rights Holder 并授权 Anthropic；需要实际权利人或有书面授权代表的明确书面许可。**已处理。**
+- [Issue #52](https://github.com/the-shop/mitnc/issues/52) 讨论 Anthropic 股东范围。NA-1.3 已采用超过 1% 的直接/间接受益所有权门槛、独立的实际控制判断及特定被动保管角色例外；但间接持有的核实、隐私和比例性仍是实际风险。不要把它宣传为“任何持有少量股票的人都会自动被排除”，也不要把门槛说成无需证据即可判断。
+- [Issue #53](https://github.com/the-shop/mitnc/issues/53) 询问许可证能否阻止对方下载或训练。答案仍是不能：许可证设定权利和义务，不是访问防火墙。项目的 [ADOPTION.md](ADOPTION.md) 与 [LEGAL.md](LEGAL.md) 已说明私有仓库、权限隔离、网络策略、日志和证据保存等技术层面的补充措施。**已处理。**
+- [Issue #67](https://github.com/the-shop/mitnc/issues/67) 分享了 [license-switch](https://github.com/DieJiJi/license-switch)，重点是多贡献者/分叉仓库检查、备份、dry-run、回滚和避免自动推送。这是值得参考的独立采用工具，但它面向 MITNC，未经适配不能直接用来安装本项目 13 种 NA 模板；可以作为可选第三方工具，而非项目的内置依赖。
+- [Issue #69](https://github.com/the-shop/mitnc/issues/69) 希望提供可与 MIT、Apache、BSD 任意拼接的通用 NO CLAUDE 附录。本项目已提供 13 种按基础许可证分别完整组合的模板。**不建议把一个通用附录宣传成可与任意许可证无冲突叠加**：各基础许可证的授权、兼容和再许可限制不同，采用者必须核查具体文本及其权利来源。
+- [Issue #85](https://github.com/the-shop/mitnc/issues/85) 分享了 [MITNC Shield](https://github.com/ravidulundu/mitnc-shield)，其目标是只读审计 Cloudflare WAF 爬虫限制。提案当时说明真实 Cloudflare 集成测试仍待完成；可作为外部可选工具观察，不应描述为已验证或本项目自带功能。
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) 提议扩大到所有闭源 AI。讨论并未形成共识。本项目保持 Anthropic/Claude 定向范围，不把“闭源”本身作为排除标准；扩大目标会改变政策、兼容性和用户影响，必须另行命名并经过明确选择。
+- [Issue #92](https://github.com/the-shop/mitnc/issues/92) 分享 [CIC-NA](https://github.com/ProgrammedSoul/CIC-NA)，面向图纸、3D 打印、机械加工文件和其他非代码创作的 CC 风格许可。这是相邻领域的补充方案，不是本项目 13 种软件/内容基础许可证模板的直接替代品。
+- [Issue #80](https://github.com/the-shop/mitnc/issues/80) 与 [PR #95](https://github.com/the-shop/mitnc/pull/95) 尝试将 MITNC 写成 Rust 程序并对调用者提供的事实进行状态判断。程序可以格式化/输出文本或检查显式输入，但无法自行确定实际权利人、代理关系、知情程度、作品保护范围等法律事实。**本项目继续以可审查的完整许可证文本为规范来源，不把许可规则改写成声称可自动裁定法律责任的程序。**
+
+### 新增 PR 讨论：值得吸收与不宜照搬的内容
+
+- [PR #62](https://github.com/the-shop/mitnc/pull/62) 提供了安全安装改进：固定不可变提交、校验 SPDX 与版权占位符、拒绝覆盖已有 LICENSE、失败时清理临时文件，并用离线测试覆盖异常场景。本项目此前已有 POSIX 临时文件 + 硬链接拒绝覆盖、PowerShell `-NoClobber`、UTF-8 编辑和固定 SHA 说明；本轮进一步在 [INSTALLATION.md](INSTALLATION.md) / [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 加入 Hugging Face 自定义许可证元数据。**下一步真正值得继续做的是给下载样例加上明确的 SPDX/NA-1.3 标记核验和自动化回归测试，而不是重复现有的防覆盖说明。**
+- [PR #57](https://github.com/the-shop/mitnc/pull/57) 的 Hugging Face Model/Dataset Card 元数据值得采用。已在安装指南增加 `license: other`、完整 `license_name` 与 `license_link: LICENSE` 示例；具体采用者必须填写所选模板的 LicenseRef，不能把整个定制模板标成普通 MIT/GPL/Apache。
+- [PR #74](https://github.com/the-shop/mitnc/pull/74) 的审查评论指出，不应混淆 Open Source Definition §5 与 §6。准确说法是：按指定主体作排除的条款与 OSD §5 的主体歧视要求相关；§6 是独立的领域限制测试，不能拿 §6 来解释 §5。项目文档应准确说明本系列属于 source-available/custom license，而不是 OSI 认可的 Open Source License；不能夸大为已获法律审查。
+- [PR #73](https://github.com/the-shop/mitnc/pull/73) 的 ATTEST.log / Stop hook 只能记录会遵循项目配置的 Agent 自报信息，能够禁用或伪造；爬虫和预训练抓取不会运行 hook。它不能证明没有访问，也不能证明训练。项目不默认引入此类日志，以避免隐私和证据能力夸大。
+- [PR #89](https://github.com/the-shop/mitnc/pull/89) 与 [PR #76](https://github.com/the-shop/mitnc/pull/76) 继续探索更严格的可选变体、间接收益、第三方托管模型和输出/衍生材料。可借鉴其“新增重大义务应另设名称、标识和明确 opt-in”的版本治理原则；具体衍生材料范围、内部使用及结果交付应由权利人审查，不能仅因为其他分支写了更宽定义就照搬。
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) 的批量 CLI / GitHub Action 值得参考其多贡献者、GPL 和授权主体预检；但它的安装目标是上游 MITNC，不应未经适配直接写入本项目 NA 模板。
+- [PR #26](https://github.com/the-shop/mitnc/pull/26) 的采用统计可改善可发现性，但计数必须公开采样范围、更新时间、误报和缓存局限。项目目前不在首页放置未经独立核验的动态采用数字。
+- [PR #23](https://github.com/the-shop/mitnc/pull/23) 与 [PR #73](https://github.com/the-shop/mitnc/pull/73) 都涉及访问/使用记录。项目优先采用自托管、可选、最小化数据的说明；不默认嵌入第三方追踪像素，也不把请求记录或 Agent 自报等同于复制/训练证据。
+
+### Fork 分支对比快照（2026-12-21）
+
+本轮逐一比较以下 Fork 的开发分支与其自己的 `main`；所有列出的开发分支当时均未落后于各自 main：
+
+| Fork / 分支 | 相对 main | 可借鉴之处 | 本项目的处理 |
+|---|---:|---|---|
+| [CipherLaw/mitnc — expand-anthropic-exclusion](https://github.com/CipherLaw/mitnc/tree/expand-anthropic-exclusion) | ahead 2 | 将委托、项目定向资助、合资/共同商业化、云服务商/转售合同等事实类型写得更清晰；也细化了中介和结果传递 | NA-1.3 已覆盖定向委托、资助、代理与中介；普通合作、投资、客户或供应商身份本身不自动触发排除。可继续增加事实案例，不重复扩大实体范围 |
+| [try-works/mitnc — add-optional-tracking](https://github.com/try-works/mitnc/tree/add-optional-tracking) | ahead 3 | 可选验证 URL 与访问记录，试图提供请求时间和来源分类 | 不采用第三方追踪默认值；访问某端点并不能证明复制或训练，原始 IP/请求日志还带来隐私与保留期限问题 |
+| [delip/mitnc — add_declauded_badge](https://github.com/delip/mitnc/tree/add_declauded_badge) | ahead 1 | 增加社区状态徽章 | 本项目 README 已有 declauded 徽章；徽章仅为导航/展示，不证明合规 |
+| [nagisanzenin/mitnc — docs/adoption-metrics](https://github.com/nagisanzenin/mitnc/tree/docs/adoption-metrics) | ahead 2 | MITNC Pulse 提供仓库清单、采用/迁移统计、时间戳与方法说明 | 可引用独立统计作为参考，但覆盖不完整、存在缓存和识别误差；不直接把未核实计数变成本项目数据 |
+| [Priestru/mitnc — extend-exclusion-to-anthropic-model-users](https://github.com/Priestru/mitnc/tree/extend-exclusion-to-anthropic-model-users) | ahead 1 | 将限制写成针对使用 Anthropic 模型处理作品的行为，而非终身身份标签 | 当前 NA-1.3 已采用 Work-specific 处理规则 |
+| [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | ahead 1 | 反向讽刺性许可 | 不适合作为排除 Anthropic 的一般替代许可证 |
+| [leonardokidd/mitnc — add-mitnc-strict-1.0](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0) | ahead 1 | 单独 strict 变体、覆盖衍生材料及第三方 Claude 路由、固定 SHA 安装和模板复用许可 | 借鉴另设名称/标识和 opt-in 的版本原则；不直接复制其许可证文本或扩张当前 NA-1.3 的权利范围 |
+
+### 本轮归纳：已具备的优势与仍可继续提升的部分
+
+all_license_na 的项目定位不是“比所有 Fork 更好”，而是提供一套维护一致的多基础许可证实现：**13 种基础许可证家族、逐字保留对应原文、统一 NA-1.3 附加条款、针对作品的 Claude 处理规则、独立的历史 CS-1.0 选择加入材料、10 种语言的项目介绍、安装/包元数据说明、验证器与 CI、来源及法律边界文档，以及可审查的上游比较记录。** 本轮补充 Hugging Face 自定义许可证元数据，记录安全安装和采用工具方面的新比较。
+
+仍值得跟进的事项：
+1. 为 POSIX/PowerShell 安装流程补上下载后 LicenseRef、NA-1.3 标记及固定提交一致性检查，并增加离线回归测试。
+2. 研究可选的多贡献者/分叉仓库授权预检工具，确保不会误将没有完整再许可权的作品整体换许可证。
+3. 如需公布采用量，先建立有公开方法、采样时间和误差说明的独立统计，不要把徽章或端点请求当作使用证明。
+
+**不纳入默认实现：** 第三方追踪像素、可伪造的 Agent 自报日志、对所有闭源 AI 的一刀切排除、以及声称能自动判定许可责任的 Rust 规则引擎。所有技术补充都不能替代真实访问控制或法律分析。
