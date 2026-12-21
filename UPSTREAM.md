@@ -531,3 +531,36 @@ PR #89 是提案而非上游现行政策；PR #108、#111 在本轮快照时也�
 本仓库有当前 `main`，另有此前工作遗留的历史分支。PR #2–#9 均已关闭（PR #3–#9 已合并，PR #2 未合并）。过时 PR #1 已与当前 main 对照，确认多语言/法律文档内容已被后续版本取代，留下说明并关闭，未强行合并。历史功能分支逐项比较后，属于已合并、已被取代的快照或明显落后的分支；`na-1.1` 落后 204 个提交且没有领先提交。本轮没有创建新分支，也没有强制改写其他贡献者的历史分支。当前连接器不提供删除分支操作，因此这些历史引用仍可见，不能声称它们已删除。
 
 仓库保持公开且允许 Fork。[GOVERNANCE.md](GOVERNANCE.md) 说明预期模式：任何人都可 Fork、提交 Issue 和 PR；只有维护者合并到正式 main。CODEOWNERS 只请求所有者审查，本身不会执行分支保护。当前连接的 GitHub 接口不提供分支保护写入或仓库改名操作，因此实际保护规则和目标仓库 slug 仍需所有者在 GitHub 设置中完成。
+
+## 14. 2026-12-21 夜间增量审查：新增讨论、Fork 分支与 Robotic
+
+**复核时间：** 2026-12-21 23:08（UTC+8）。本节仅记录本次重新检查到的增量，不将开放 PR、社区 Fork 或未验证报告描述为上游正式政策。
+
+### 新增上游讨论
+
+- [PR #156 / Issue #155：MIT + NO AI](https://github.com/the-shop/mitnc/pull/156) 提出对所有 AI/ML 训练、微调、蒸馏、嵌入提取及训练数据摄取一概限制，而不只针对 Anthropic。它与 NA 当前“Anthropic 特定排除”的目标不同，也会显著扩大对所有模型提供商和独立用户的影响。本项目**不把该草案混入 NA-1.3 或 NA-STRICT-1.0**；它应作为独立许可证方向另行讨论、命名和版本化。不能为了“更严格”而让两个不同政策目标共用一个 LicenseRef。
+- [PR #59：MITNC-1.1](https://github.com/the-shop/mitnc/pull/59) 新增或整理了 Excluded Party / Excluded System 区分、逐级传递、受保护衍生材料、专利/TDM/RMI、安装脚本和元数据等内容。值得继续借鉴的是“主体与系统分开定义”“每次分发均传递完整条款”“安装失败安全退出”“明确模板复用和既有许可边界”。但该提案仍允许独立用户在自己的用途下使用其自选 Claude 工具，并把 Anthropic 的处理限制在服务用户所必需的附带处理；这与本项目 NA-1.3 的“明知将本作品交给 Claude 处理即针对该作品受限”及 NA-STRICT-1.0 的全生命周期 Anthropic 产品使用限制不一致，故不复制其核心许可条款。
+- [PR #95：Rust 重写](https://github.com/the-shop/mitnc/pull/95) 属于上游特定实现路线。本仓库当前定位是许可证模板、文档、离线验证与 CI，不引入新的运行时工具链或不必要的依赖。
+- [Issue #154：许可证扫描器/SBOM 误识别审计](https://github.com/the-shop/mitnc/issues/154) 报告部分工具未识别 MITNC-1.0，或把包含附加限制的文本误判为 MIT/Apache。该数据是贡献者报告，不是本项目独立复现实验，也不能外推到所有扫描器版本或 26 份模板。本项目新增双语 LICENSE-SCANNER-COMPATIBILITY 指南：要求保留准确的 LicenseRef、记录扫描器版本与原始匹配证据、对冲突结果人工复核，不得把自定义许可证静默降级成基础许可证。
+- 本仓库 [Issue #12：PURPOSE 讨论](https://github.com/48ytw4q7zg-sudo/all_license_na/issues/12) 提出六问式目的/比例性说明。借鉴其“受益者、成本、失败证据、较窄替代方案、停止条件”结构，但不替权利人编造项目目的，也不将其变成许可证条款或认证。本项目新增可选空白 PURPOSE-TEMPLATE.md 及简体中文版本；采用者可自行填写或完全不使用。它不改变 26 份模板，也不能证明排除条款合法或有益。
+- [Issue #15 的新增评论](https://github.com/the-shop/mitnc/issues/15) 继续讨论独立用户主动提交代码给 Claude、Anthropic 是否能访问数据、零保留与不训练设置是否足够。评论仍显示不同政策取舍。本项目保持自己的更严格 Work-specific 选择，并在标准版与严格版之间明确分层，不将争议描述为共识。
+
+### 新增 Fork 分支快照
+
+本次额外检查到以下 Fork 分支：
+
+- [1-dcjiang/mitnc](https://github.com/1-dcjiang/mitnc)：add-purpose、add-exclusion-register、add-usage-attestation、add-for-human-definition。本项目采用登记册和可选目的自查表的文档结构；不采用 ATTEST.log 作为合规证明，因为本地日志/Hook 可被关闭、伪造或绕过，也不收集提示词或个人数据。
+- [OleLukCie/mitnc](https://github.com/OleLukCie/mitnc)：mitnai，对应所有 AI 训练用途一律限制的不同许可证方向；作为 PR #156 / Issue #155 讨论记录，不并入 Anthropic 专项 NA。
+- 此前已抽样审查的 [TurtlesMaster1](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling)、[debug-zhang](https://github.com/debug-zhang/mitnc/tree/fix/harden-license-installer)、[minwiki7456](https://github.com/minwiki7456/mitnc/tree/docs/tdm-and-hf-metadata) 和 [leonardokidd](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0) 分支仍分别提供安装安全、元数据/TDM 和独立严格版设计参考。这里只记录抽样到的分支，不声称审查了所有 Fork。
+
+### Robotic 的新分支与地址范围核对
+
+[geri4/robotic 的 gcore-exports 分支](https://github.com/geri4/robotic/tree/gcore-exports) 新增 Gcore CDN IP ACL、WAAP Advanced Rule 和 Custom Rules 导出示例。其规则使用同一组 19 个 IP/CIDR 和 5 个 ASN；本次未发现比 main 的 data/ips.txt 增加新的 IP 前缀。该分支是部署格式示例，不是新的独立地址来源。
+
+需要特别澄清：当前 Robotic 仓库公开的文件提供 IP/CIDR、ASN、Cloudflare 与 Gcore 规则导出，并没有提供可视为“所有 Anthropic/Claude 爬虫完整域名清单”的权威数据。不能把 API 主机名、普通产品域名、共享 CDN 域名或第三方代理域名不加区分地写成爬虫地址并一概封禁。网络指标仍须标明来源、日期、用途、共享基础设施风险和失效状态。Schedule A 的 19 个 Robotic IP/CIDR 与其 ASN/路由快照已收录；本次未发现需要追加的新前缀。
+
+### 本仓库历史分支处理与 main 保护状态
+
+当前 GitHub 分支列表仍显示 main 加 10 个历史分支：docs/correct-na-filename-convention、docs/full-locales-2026-12-20-rebased、docs/full-locales-2026-12-20、docs/license-filenames-underscore-na、docs/strict-profile-fork-review-and-credits、docs/upstream-research-2026-12-21、docs/upstream-snapshot-locales-2026-12-21、fix/full-locales-merge-2026-12-20、licenses/add-unified-na-strict-1.0、na-1.1。这些分支的末端提交作者/提交者均显示为仓库所有者账号，但它们都是明显落后且与 main 分叉的历史快照；把整支合并会有覆盖当前文件或回退内容的风险。当前 main 已包含这些分支涉及的模板、语言文件、严格版、目录和验证文档的更新版本，因此本次不制造形式上的合并提交，也不把旧快照合并回 main。
+
+GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详情 API 对当前连接返回 403，因此无法核实具体是否已强制 PR、所有者审批、CI、禁止强推和禁止删除。当前连接没有删除分支或重命名仓库的写操作；所以历史分支仍然存在，仓库 slug 仍需所有者在 GitHub 设置中修改为 all_license_na___the-shop_mitnc。本次未创建任何分支，也未修改其他贡献者的 Fork。
