@@ -581,10 +581,10 @@ def main() -> int:
         ),
         "PURPOSE-TEMPLATE.md": (
             "Who is expected to benefit", "What evidence would count as failure",
-            "not a certification", "optional blank worksheet",
+            "does not change the operative terms", "optional blank worksheet",
         ),
         "PURPOSE-TEMPLATE.zh-CN.md": (
-            "预期谁会受益", "什么证据可以说明项目失败", "不是许可证条款",
+            "预期谁会受益", "什么证据可以说明项目失败", "不是任何许可证模板的一部分",
         ),
     }.items():
         path = ROOT / name
