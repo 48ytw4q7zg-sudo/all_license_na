@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — documentation and research refresh (project version remains 1.3.1)
+
+- Added English and Simplified Chinese repository maps, project-strength summaries and contributor acknowledgements.
+- Added a separately named strict-policy design guide. It is explicitly non-operative and does not amend the 13 NA-1.3 templates.
+- Expanded bilingual upstream research with PRs #89, #108 and #111, relevant Issue discussions and newly observed Fork branches; proposal status and review limitations are stated.
+- Added Anthropic-route preflight guidance for IDEs, agents, APIs, MCP tools, cloud gateways, CI and background indexing; clarified that retention settings alone are not permission.
+- Updated the non-binding CLAUDE.md author notice and expanded validation for new guides and research references.
+- No license template, LicenseRef identifier, root LICENSE, legacy CS-1.0 text or project version was changed.
+
 ## 1.3.1 — 2026-12-20
 
 - Replaced only the root project license from AGPL-3.0 to the unmodified GPL-3.0-only text.
