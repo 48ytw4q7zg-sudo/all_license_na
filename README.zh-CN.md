@@ -2,14 +2,14 @@
 
 # all_license_na
 
-**提供 13 种常见许可证体系对应的 NA-1.3 定制模板，供希望针对特定作品明确限制 Anthropic / Claude 处理权限的权利人采用，无须先将所有项目统一改成 MIT 风格许可证。**
+**提供 13 种官方许可证家族的 26 份完整可选改编模板：13 份 NA-1.3，以及 13 份更严格的 NA-STRICT-1.0。每份模板均保留对应官方许可证原文，并追加本项目统一维护的限制条款。**
 
 [![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
 [![版本](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**项目版本：** 1.3.1 · **当前基础模板：** NA-1.3 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](CHANGELOG.md)
+**项目版本：** 1.3.1 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](CHANGELOG.md)
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -146,6 +146,32 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 ### 文件命名规则
 
 文件名统一采用“原始许可证 SPDX 短标识 + `_NA.md`”的形式，让 NA 定制版与原始许可证名称在视觉上明确分开。例如：`MIT_NA.md`、`Apache-2.0_NA.md`、`GPL-3.0_NA.md`、`BSD-2-Clause_NA.md` 和 `Unlicense_NA.md`。自定义 SPDX 标识保持不变，仍以 `LicenseRef-` 开头。
+
+### 可自行选择的更严格版本：NA-STRICT-1.0
+
+本项目现在为相同的 13 种原始许可证家族提供第二套、由采用者自行选择的严格版本。请根据希望采用的政策**选择一份完整模板**：现有的 `*_NA.md`（NA-1.3），或对应的更严格版本 `*_NA_STRICT.md`（NA-STRICT-1.0）。不得在同一份作品副本上叠加这两个版本。
+
+13 份严格模板均逐字保留对应官方基础许可证正文，然后追加完全相同、由本项目统一维护的 [NA-STRICT-1.0 附加条款](NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是唯一规范母本；真正供用户采用的是下列 13 份完整的 `*_NA_STRICT.md` 文件之一。
+
+| 原始许可证家族 | 完整严格版模板 | 自定义标识 |
+|---|---|---|
+| MIT | [MIT_NA_STRICT.md](MIT_NA_STRICT.md) | `LicenseRef-MITNA-Strict-1.0` |
+| Apache-2.0 | [Apache-2.0_NA_STRICT.md](Apache-2.0_NA_STRICT.md) | `LicenseRef-Apache-2.0NA-Strict-1.0` |
+| BSD-2-Clause | [BSD-2-Clause_NA_STRICT.md](BSD-2-Clause_NA_STRICT.md) | `LicenseRef-BSD-2-Clause-NA-Strict-1.0` |
+| BSD-3-Clause | [BSD-3-Clause_NA_STRICT.md](BSD-3-Clause_NA_STRICT.md) | `LicenseRef-BSD-3-Clause-NA-Strict-1.0` |
+| BSL-1.0 | [BSL-1.0_NA_STRICT.md](BSL-1.0_NA_STRICT.md) | `LicenseRef-BSL-1.0NA-Strict-1.0` |
+| CC0-1.0 | [CC0-1.0_NA_STRICT.md](CC0-1.0_NA_STRICT.md) | `LicenseRef-CC0-1.0NA-Strict-1.0` |
+| EPL-2.0 | [EPL-2.0_NA_STRICT.md](EPL-2.0_NA_STRICT.md) | `LicenseRef-EPL-2.0NA-Strict-1.0` |
+| AGPL-3.0 | [AGPL-3.0_NA_STRICT.md](AGPL-3.0_NA_STRICT.md) | `LicenseRef-AGPL-3.0NA-Strict-1.0` |
+| GPL-2.0 | [GPL-2.0_NA_STRICT.md](GPL-2.0_NA_STRICT.md) | `LicenseRef-GPL-2.0NA-Strict-1.0` |
+| GPL-3.0 | [GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) | `LicenseRef-GPL-3.0NA-Strict-1.0` |
+| LGPL-2.1 | [LGPL-2.1_NA_STRICT.md](LGPL-2.1_NA_STRICT.md) | `LicenseRef-LGPL-2.1NA-Strict-1.0` |
+| MPL-2.0 | [MPL-2.0_NA_STRICT.md](MPL-2.0_NA_STRICT.md) | `LicenseRef-MPL-2.0NA-Strict-1.0` |
+| Unlicense | [Unlicense_NA_STRICT.md](Unlicense_NA_STRICT.md) | `LicenseRef-Unlicense-NA-Strict-1.0` |
+
+NA-STRICT-1.0 增加了独立的项目全生命周期限制：不得在被许可项目的规划、设计、开发、代码审查、构建、测试、部署、运行、托管、维护或支持过程中使用 Anthropic 产品或服务；同时覆盖明知配置的第三方路由，不因 ZDR、关闭训练或企业套餐而例外，也不再设置 1% 的受益所有权最低门槛。某人在与该作品无关的材料上使用 Claude，不属于本许可对特定作品的限制范围。
+
+该版本属于定制的源码可见许可，不是未经修改的 MIT/Apache/GPL/BSD/CC0/Unlicense 标准许可，也不是 OSI 认可的开源许可。新增限制可能与原始许可发生冲突，尤其要注意 GPL 对附加条件的限制，以及 CC0/Unlicense 的公有领域奉献/权利放弃性质。采用前请阅读 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)，并取得合格法律专业人士审查。
 
 ### 独立的历史 CS-1.0（Claude 触发的源码共享）材料
 
