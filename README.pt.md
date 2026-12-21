@@ -6,10 +6,10 @@
 
 [![Licença do repositório: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Modelo de exemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Versão](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
+[![Versão](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versão do projeto:** 1.3.1 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](CHANGELOG.md)
+**Versão do projeto:** 1.3.2 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](CHANGELOG.md)
 
 **Repositório:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -160,7 +160,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 Este exemplo usa a branch main, que é mutável, e serve apenas para ilustrar. Não é uma versão fixada. Não execute todos os comandos de download dos modelos em sequência: cada comando grava no mesmo destino, portanto escolha exatamente um modelo aplicável. Verifique se já existe um arquivo LICENSE antes da instalação; use o procedimento seguro de [INSTALLATION.md](INSTALLATION.md) em vez de sobrescrevê-lo silenciosamente.
 
-Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.3.1**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
+Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.3.2**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
 
 ---
 
