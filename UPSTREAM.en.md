@@ -105,7 +105,7 @@ Additional safety review: [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](http
 
 ## 6. Version, source and acknowledgements
 
-- Project version: **1.3.1** (three dot-separated numeric components; unchanged by this documentation update).
+- Project version: **1.3.3** (three dot-separated numeric components; this is a documentation/maintenance patch).
 - Root project license: **GPL-3.0-only**.
 - Current base templates: **13 NA-1.3**; separate legacy source-sharing variant: **NA-1.2 + CS-1.0**.
 - Upstream source: [the-shop/mitnc](https://github.com/the-shop/mitnc), including its Issues, Pull Requests and public forks.
@@ -577,3 +577,43 @@ This is a new snapshot, not a rewrite of earlier dated findings.
 - The preserved [geri4/robotic](https://github.com/geri4/robotic) `main` data files were fetched directly: `data/ips.txt`, `data/anthropic.json`, `anthropic.nft`, `cloudflare/sources.csv` and the README. The plaintext export contains 19 IP/CIDR entries; the JSON snapshot separates crawler prefixes, service prefixes and ASN-derived routes. It does not contain a complete crawler-domain list. The original [LEXUGE/robotic](https://github.com/LEXUGE/robotic) `main` tree currently contains only a removed README, so the preserved fork is cited as a historical data snapshot, not a live authoritative feed. The strict Schedule A already includes the Robotic IP/CIDR and ASN/routing indicators alongside separately sourced Anthropic official hostnames and crawler identifiers; do not treat API destinations or shared cloud ranges as crawler-only sources.
 - Current local branch comparison against `main`: `docs/correct-na-filename-convention` +2/-239; `docs/full-locales-2026-12-20-rebased` +17/-254; `docs/full-locales-2026-12-20` +17/-274; `docs/license-filenames-underscore-na` +43/-240; `docs/strict-profile-fork-review-and-credits` +17/-238; `docs/upstream-research-2026-12-21` +16/-242; `docs/upstream-snapshot-locales-2026-12-21` +8/-241; `fix/full-locales-merge-2026-12-20` +17/-243; `licenses/add-unified-na-strict-1.0` +78/-237; `na-1.1` is 307 commits behind with no commits ahead. These are diverged historical snapshots, not new contributor work awaiting a safe wholesale merge. Current `main` is retained as the sole authoritative development line; this connector cannot delete refs, so the ten old branch refs remain visible pending owner-side cleanup.
 - No repository rename or branch-protection write was attempted through an unavailable action. The intended repository slug remains `all_license_na___the-shop_mitnc`; README headings remain `all_license_na`, as requested. The actual rename and deletion of obsolete refs require owner-side GitHub controls.
+
+## 14. 2026-12-22 follow-up: upstream discussion, PR branches and adoption boundaries
+
+Review time: 2026-12-22 07:30 (UTC+08:00). This pass checked current upstream PRs, issues, the official branch list and selected PR source-fork branches. Unmerged proposals are not upstream policy.
+
+### Official upstream and contributor branches
+
+- The official the-shop/mitnc branch list still contains only main.
+- Recent work arrives through contributor forks: Kevin233B's propose-mitnc-1.1 (PR #59), debug-zhang's fix/harden-license-installer (PR #62), minwiki7456's feat/mitnc-strict-variant (PR #58), and 1-dcjiang's exclusion-register/attestation work. These are fork branches, not changes merged into upstream main.
+- This repository still has main plus ten historical branches; no new local branch or open PR was found. The old refs are not deleted or merged.
+
+### New and continuing issues
+
+- Issue #155 — MITNAI is closed. It proposed a separate license prohibiting all AI training, fine-tuning, distillation, embedding extraction and model-pipeline use. Closure does not mean upstream incorporated it into MITNC.
+- Issue #156 — MIT + NO AI remains open and links back to #155. It represents a vendor-neutral AI-training restriction, different from this project's Anthropic-specific NA scope. This project does not silently insert an all-AI ban into an Anthropic-specific template; any future all-AI edition needs a separate family, identifier and compatibility review.
+- Issue #153 — KCRL discusses a Knowledge Commons Reciprocity License: explicit acceptance plus material training use would trigger sharing model-related weights, code, data information and tests. This is a reciprocity/open-model-output direction, not a vendor exclusion.
+- Issue #14 comments distinguish model-family names (Opus, Sonnet, Mythos, Fable) from separate legal affiliates. This project's CLAUDE.md says these names are covered only when identifying an Anthropic model/product/system; they do not independently establish a corporate affiliate. NA-1.3's beneficial-interest threshold and actual-control test are separate routes; the strict edition has no minimum percentage threshold while distinguishing genuinely passive diversified-fund exposure.
+- Issues #15, #16, #50 and #52 remain relevant to user-directed submission, flow-down, actual Rights Holder authorization versus self-attestation, and ownership/control thresholds. NA-STRICT-1.0 chooses the stricter Work-processing and full-project-lifecycle route, but cannot automatically detect hidden routing or prove model training.
+
+### Current PRs and useful ideas
+
+| Proposal | Status / contributor branch | Useful idea | Project decision |
+|---|---|---|---|
+| [PR #59 — MITNC-1.1](https://github.com/the-shop/mitnc/pull/59) | Open; Kevin233B / propose-mitnc-1.1 | Separate legal persons from processing systems; define Covered Derivative; clarify flow-down, project-specific funding/agency, change of control, actual Rights Holder authorization, TDM/RMI, termination and cure | Borrow definition layering and structure. Its Section 5 allows a narrow incidental user-directed processing path that conflicts with this project's strict edition; do not copy that carve-out or the full license |
+| [PR #62 — fail-safe installer](https://github.com/the-shop/mitnc/pull/62) | Open; debug-zhang / fix/harden-license-installer | Immutable commit pinning, UTF-8-safe input, exact copyright sentinel, safe special-character handling, temp cleanup, no-overwrite, atomic creation and offline tests | Existing POSIX/PowerShell guidance already uses pinned SHA, exact LicenseRef/edition checks, no-overwrite and cleanup |
+| [PR #58](https://github.com/the-shop/mitnc/pull/58) and [PR #89](https://github.com/the-shop/mitnc/pull/89) | Open; minwiki7456 / leonardokidd | Stronger obligations should be separately named, versioned and opt-in | This project already has 13 separately named NA-STRICT-1.0 templates |
+| [PR #57 — HF/SPDX/TDMRep](https://github.com/the-shop/mitnc/pull/57) | Open; minwiki7456 | Custom Hugging Face metadata, SPDX identifiers and TDM reservation signals | Existing guidance includes license: other, exact LicenseRef and file link; technical signals are not firewalls |
+| [PR #54 — community CLI](https://github.com/the-shop/mitnc/pull/54) | Open | Check contributor/rights provenance, metadata and repository configuration | Do not auto-integrate third-party CLI or bulk-relicense without review |
+| [PR #73 — usage attestation](https://github.com/the-shop/mitnc/pull/73) | Open | Keep local audit clues about tool routing | Self-reported logs can be disabled or forged; not proof |
+| [PR #111 — exclusion register](https://github.com/the-shop/mitnc/pull/111) | Open; 1-dcjiang | Make grounds, scope, status and unresolved boundaries reviewable | Borrow register structure, not the proposal's different entity-only policy |
+| [PR #43 — NCSAL-1.0](https://github.com/the-shop/mitnc/pull/43) | Open | Distinguish IP permission, contractual assent, derivative works and model outputs | Research reference only; it does not replace the project's architecture |
+
+### Decisions from this pass
+
+1. Keep the architecture: verbatim official base-license text plus one unified project-authored addendum per edition. No original text or NA addendum in the 26 templates was changed.
+2. NA-STRICT-1.0 remains the strongest Anthropic-specific opt-in edition: no independent-user processing exception, no ZDR/enterprise/no-training-setting exception, full project-lifecycle coverage, anti-intermediary/anti-laundering rules, explicit flow-down and no automatic cure for deliberate breaches. It is not a ban on every AI provider.
+3. Do not merge an all-AI training ban, KCRL reciprocity duties or restrictions on other vendors into the Anthropic-specific text. Different policies require separate names and identifiers.
+4. Continue improving safe adoption, accurate metadata, flow-down, rights provenance and candid legal limitations; do not use unreviewed auto-relicensing tools, tracking pixels or self-reported logs as proof.
+
+Snapshot limits: the PR search returned 28 open results. The open-issue search reached its 100-result cap, so 100 is not an exact total. The upstream official branch list returned only main.
