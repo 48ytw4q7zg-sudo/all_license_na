@@ -220,7 +220,7 @@ path.write_text(text, encoding="utf-8")
 
 ## 6. 包管理器元数据
 
-这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。
+这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.3 标识。采用 NA-STRICT-1.0 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.0`，不得沿用 NA-1.3 标识。
 
 ### npm / Node.js / TypeScript — package.json
 
