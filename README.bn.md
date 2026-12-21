@@ -6,10 +6,10 @@
 
 [![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![উদাহরণ টেমপ্লেট: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![সংস্করণ](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
+[![সংস্করণ](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**প্রকল্পের সংস্করণ:** 1.3.1 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](CHANGELOG.md)
+**প্রকল্পের সংস্করণ:** 1.3.2 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](CHANGELOG.md)
 
 **রিপোজিটরি:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **আপস্ট্রিম:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -160,7 +160,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
 
-পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.3.1** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
+পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.3.2** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
 
 ---
 
