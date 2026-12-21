@@ -8,7 +8,7 @@
 
 This document explains the stricter optional edition now published in 13 complete templates. Each strict template reproduces the corresponding official/original license section without changing its wording and appends the exact same NA-STRICT-1.0 Addendum. The canonical addendum file is the project's master copy; it is not a standalone license. Adopters must select one complete `*_NA_STRICT.md` file and must not append the addendum twice or stack it with an NA-1.3 template.
 
-The actual legal terms are the complete selected template, not this explanatory summary. NA-STRICT-1.0 is a custom source-available instrument, not an unmodified standard license and not an OSI-approved open-source license. No legal-review or universal-enforceability claim is made.
+This guide itself is **Not an Operative License**. The operative text is one of the 13 complete `*_NA_STRICT.md` templates. The actual legal terms are the complete selected template, not this explanatory summary. NA-STRICT-1.0 is a custom source-available instrument, not an unmodified standard license and not an OSI-approved open-source license. No legal-review or universal-enforceability claim is made.
 
 ## 1. Policy objective
 
