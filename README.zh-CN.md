@@ -15,7 +15,7 @@
 
 > 本仓库提供许可证文本和采用文档，不是运行时工具、爬虫拦截器或技术访问控制系统。每个 NA 模板都是定制的**源码可见许可证（source-available license）**，既不是未经修改的标准许可证，也不是 OSI 认可的开源许可证。采用前请阅读所选文件全文及 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
 
-**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [严格政策设计蓝图（不是现行许可证）](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md)。
+**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [NA-STRICT-1.0 严格版说明](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md)。
 
 ---
 
@@ -23,7 +23,7 @@
 
 all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为一套多模板集合。当前 13 个基础模板分别逐字复现对应的原始许可证文本，并附加统一的 NA-1.3 条款。原始许可证授权与新增限制彼此区分，便于采用者分别审查基础许可证、定制条款、自定义标识和来源信息。
 
-当前 13 个模板覆盖：
+当前 13 个标准 NA-1.3 模板覆盖：
 
 - **宽松许可证：** MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause 和 BSL-1.0。
 - **公有领域奉献 / 权利放弃类文本：** CC0-1.0 和 Unlicense。
@@ -240,7 +240,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 - **LLM PROCESSING NOTICE：** 当前 13 个 NA-1.3 基础模板在附加条款第 10 节使用如下通知："This license restricts the use of Anthropic/Claude systems to access or process the covered material." 该通知描述许可证限制，不要求采用者声称其项目从事 LLM 研究。
 - **历史 CS-1.0 通知：** 独立的历史 NA-1.2 + CS-1.0 材料保留旧版 LLM RESEARCH NOTICE（"This project involves LLM research."）。只有当这一事实陈述确实适用于采用者的项目时，才能使用旧版文本。
 
-有关上游 Issue、Pull Request、代表性 Fork、采纳或拒绝的设计以及相邻项目的详细讨论，请阅读 [UPSTREAM.md](UPSTREAM.md)。 逐文件目录说明、项目差异化优势和贡献者致谢见 [PROJECT-OVERVIEW.zh-CN.md](PROJECT-OVERVIEW.zh-CN.md)。关于更严格的未来版本设计（不会自动追加到现行 NA-1.3），见 [STRICT-PROFILE.zh-CN.md](STRICT-PROFILE.zh-CN.md)。
+有关上游 Issue、Pull Request、代表性 Fork、采纳或拒绝的设计以及相邻项目的详细讨论，请阅读 [UPSTREAM.md](UPSTREAM.md)。 逐文件目录说明、项目差异化优势和贡献者致谢见 [PROJECT-OVERVIEW.zh-CN.md](PROJECT-OVERVIEW.zh-CN.md)。关于已发布的可选 NA-STRICT-1.0 版本及其适用边界，见 [STRICT-PROFILE.zh-CN.md](STRICT-PROFILE.zh-CN.md)。
 
 ---
 
