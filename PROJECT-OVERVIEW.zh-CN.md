@@ -12,6 +12,8 @@
 all_license_na/
 ├── README.md / README.zh-CN.md / README.*.md
 │   └── 十种语言的项目介绍入口
+├── NA-1.3-ADDENDUM.md
+│   └── 统一 NA-1.3 附加条款的规范母本
 ├── 13 个标准 NA-1.3 模板（*_NA.md）
 │   └── MIT、Apache-2.0、BSD-2/3、BSL、CC0、EPL、AGPL、GPL-2/3、
 │       LGPL-2.1、MPL-2.0 和 Unlicense
@@ -36,7 +38,7 @@ all_license_na/
 ├── UPSTREAM.en.md / UPSTREAM.md
 │   └── 上游 Issue/PR 研究、抽样 Fork 对比及采纳/拒绝理由
 ├── STRICT-PROFILE.md / STRICT-PROFILE.zh-CN.md
-│   └── 更严格政策的设计蓝图；不是当前生效的许可证文本
+│   └── 已发布 NA-STRICT-1.0 版本的说明及采用边界文本
 ├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
 │   └── 本目录说明、项目优势、研究致谢
 ├── CLAUDE.md
