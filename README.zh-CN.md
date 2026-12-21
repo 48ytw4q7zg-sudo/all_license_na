@@ -80,7 +80,7 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 | 独立用户使用 Claude 处理作品 | MITNC-1.0 保留明确的独立用户路径：被许可人可为自己的非 Anthropic 目的，使用自己选择的工具处理作品 | Priestru 分支增加使用行为触发的排除，并将其界定为针对该次使用，而非永久针对个人；CipherLaw 分支提出 MITNC-1.1 文案 | 明知地促使本作品或受保护材料通过 Anthropic 产品或服务处理，就本作品受到限制；与本作品无关的 Claude 使用不会导致永久身份排除 |
 | 定向活动与中介 | 按上游原文覆盖 Anthropic 定向活动及定义中的相关主体 | 部分分支进一步明确委托、结果交付和中介活动 | NA-1.3 定义定向资助、委托、代理及中介活动，同时明确普通合作伙伴、供应商或客户身份本身不会自动触发排除 |
 | 源码共享扩展 | CS-1.0 源码共享不是 MITNC-1.0 的核心条件 | 部分提案探索更严格的选择加入义务 | 保留独立命名的历史 NA-1.2 + CS-1.0 材料，不将其悄悄加入当前 13 个 NA-1.3 模板 |
-| 安装与包元数据 | 上游 README 已提供采用说明、示例和徽章 | 各 Fork 分别增加可选访问记录、徽章或采用量统计 | 为整套模板提供统一安装指南、生态元数据示例、来源指引和验证流程 |
+| 安装与包元数据 | 上游 README 提供采用说明；PR #57 提出 Hub 元数据，PR #62 改进安全安装 | Fork 增加可选追踪端点、采用量统计，以及 license-switch 等工具 | 为整套模板提供 POSIX/PowerShell 防覆盖安装说明、可复现 SHA 指引、UTF-8 占位符处理、生态元数据和 Hugging Face 自定义许可证字段，并配套验证流程 |
 | 维护机制 | 由上游仓库维护 | 各 Fork 和独立项目差异较大 | 版本化模板、验证脚本、GitHub Actions、贡献指南和独立的上游研究记录 |
 
 ### 已检查的代表性上游分支
@@ -94,10 +94,11 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 | [delip/mitnc — add_declauded_badge](https://github.com/delip/mitnc/tree/add_declauded_badge) | 在 README 增加 declauded 徽章 | 属于展示或社区标识，不改变许可证授权 |
 | [nagisanzenin/mitnc — docs/adoption-metrics](https://github.com/nagisanzenin/mitnc/tree/docs/adoption-metrics) | 在 README 增加采用量统计材料 | 采用量需要披露扫描覆盖、时间戳和误报局限，不能作为执法证据 |
 | [Priestru/mitnc — extend-exclusion-to-anthropic-model-users](https://github.com/Priestru/mitnc/tree/extend-exclusion-to-anthropic-model-users) | 只修改 LICENSE；增加通过 Claude / Anthropic 产品处理作品时触发的使用型排除，并将其界定为针对该次使用，而非永久针对个人 | 与针对作品本身的处理限制具有直接比较价值；该分支没有同步修改 README |
+| [leonardokidd/mitnc — add-mitnc-strict-1.0](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0) | 增加独立命名的 strict 模板，并扩展受覆盖材料/第三方路由的比较 | 可参考其选择加入变体治理方式；不直接复制其条款到 NA-1.3 |
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-审查日期、修改文件、上游 Issue / PR 研究和相邻项目说明见 [UPSTREAM.en.md](UPSTREAM.en.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
+本次对比于 **2026-12-21** 更新。该快照中，上游仓库自身仅列出 `main` 分支；下文的开发分支均属于 Fork。GitHub 检索返回上游 74 个 Issue 和 25 个 Pull Request。详细发现、ahead/behind 数字、评论区建议及其局限见 [UPSTREAM.md](UPSTREAM.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
 
 ### 其他值得比较的项目
 
@@ -105,6 +106,10 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 - [d2e2f2/vnac-license](https://github.com/d2e2f2/vnac-license) 提供采用 FAQ、Cargo/npm/Python 元数据示例、robots.txt / TDMRep 示例和自动化流程，优势在于面向采用者的说明和可执行示例。
 - [MoyaMryia/refuse-claude-code](https://github.com/MoyaMryia/refuse-claude-code) 侧重本地配置和工具层拒绝机制。这类控制可以补充许可证，但不能替代许可证。
 - [SevenKing9015/no-claude-watermark](https://github.com/SevenKing9015/no-claude-watermark) 探索源码标记和结构指纹，可辅助来源审查，但不能保证阻止访问，也不能证明模型训练。
+
+- [DieJiJi/license-switch](https://github.com/DieJiJi/license-switch) 是独立迁移 CLI，提供贡献者/Fork 预检、dry-run、备份和回滚；本项目不内置该工具，且使用于 NA 模板前需要适配。
+- [ravidulundu/mitnc-shield](https://github.com/ravidulundu/mitnc-shield) 提出只读 Cloudflare WAF 爬虫审计；采用前应核实其实时集成状态。
+- [ProgrammedSoul/CIC-NA](https://github.com/ProgrammedSoul/CIC-NA) 探索面向非代码创作的 CC 风格限制，属于相邻领域的补充方案，而非本项目模板的替代品。
 
 以上均为独立项目。此处列出用于比较和致谢，不表示存在隶属或认可关系。
 
