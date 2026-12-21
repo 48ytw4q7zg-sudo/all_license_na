@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.3 — 2026-12-22
+
+- Refreshed upstream research at 2026-12-22 07:30 (UTC+08:00): checked the official branch list, 28 open PR search results, the capped issue search and contributor fork branches for PRs #59, #62, #58, #57 and #111.
+- Recorded Issue #155 as closed, Issue #156 as open (all-AI training proposal), and Issue #153 as a separate KCRL reciprocity direction; none was merged into the Anthropic-specific NA family.
+- Reviewed MITNC-1.1 and strict-variant proposals. Borrowed drafting and adoption-safety lessons only; did not import the incidental-processing carve-out that conflicts with NA-STRICT-1.0.
+- Updated bilingual project directory/acknowledgements and installation version references. No official base-license text, NA-1.3 addendum, NA-STRICT-1.0 addendum, LicenseRef identifier, legacy CS-1.0 text or root GPL-3.0-only license was changed.
+- Updated VERSION, validator and ten full-language READMEs to 1.3.3. This is a project maintenance version; no Git tag or GitHub Release is implied.
+
+
 ## 1.3.2 — 2026-12-21
 
 - Refreshed the upstream MITNC review against the latest available public Issues, Pull Requests and official branch list; distinguished the all-AI-training proposal and the independent KCRL direction from this Anthropic-specific license family.
