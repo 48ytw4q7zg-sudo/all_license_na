@@ -1,0 +1,117 @@
+# Strict Policy Profile — Design Guidance, Not an Operative License
+
+**Status:** proposal and adoption guidance only  
+**Current templates:** NA-1.3 remains unchanged  
+**Project version:** see [VERSION](VERSION)
+
+This document translates the strictest practical policy direction considered in recent upstream discussions into a reviewable design checklist. **It does not amend, replace, or supplement any existing license.** It is not a license grant or a legal opinion. A future binding variant would require a separately named version, a distinct SPDX `LicenseRef-`, complete templates for each intended base-license family, compatibility review, and explicit adoption by the actual Rights Holder.
+
+## 1. Policy objective
+
+For a Work deliberately offered under a strict profile, the intended rule is: **no Anthropic Group party, Claude system, or third-party service knowingly configured to route the Work to an Anthropic system may access or process that Work, regardless of who initiates the request or which commercial plan is used.**
+
+The restriction is Work-specific. A person's unrelated use of Claude on unrelated material is not, by itself, a permanent identity-based exclusion from unrelated works.
+
+## 2. Prohibited processing — not just model training
+
+A future strict variant should state clearly that the restriction is not limited to training or retention. It should cover knowing access to or processing of Covered Material for any purpose, including:
+
+- reading, opening, retrieving, crawling, scraping, indexing, caching or loading material into a model context;
+- code completion, review, debugging, refactoring, translation, summarization, question answering or generation based on Covered Material;
+- embeddings, retrieval indexes, vector stores, agent memory, evaluation harnesses, benchmarks, synthetic-data generation, fine-tuning, distillation or other model improvement;
+- processing in private chats, local/desktop/cloud coding agents, APIs, CI jobs, IDE extensions, MCP servers, repository bots, connectors, background indexers or automated fallback routes;
+- knowingly arranging such work through a contractor, reseller, cloud marketplace, API router, aggregator, editor, proxy or subcontractor.
+
+A commercial, enterprise, health-sector, zero-data-retention (ZDR), no-training, short-retention or private-workspace setting should **not be treated as permission by itself**. A provider's retention setting is not the same question as whether the provider processes the submitted material. Any exception would need to be stated in a separate written license from the actual Rights Holder, expressly identifying the Work, authorized party, permitted operations and duration.
+
+## 3. Tool and routing scope
+
+A strict profile should name the relevant Anthropic products and systems by function, not rely solely on a static list of brand names. It should include successor, renamed, internal and API-delivered systems where they are operated by or for an Excluded Party.
+
+It should also cover third-party services **to the extent they knowingly transmit or process Covered Material using an Anthropic system**. Examples include cloud AI services, IDEs, code assistants, API routers, model gateways, MCP tools, repository bots, hosted agents and CI services. The brand or hosting provider is not automatically excluded for every unrelated service it offers; the specific Anthropic route and the party's knowledge or direction matter.
+
+Required adopter-side checks should include:
+
+1. inspect model/provider selection and fallback configuration before opening a repository in an AI-enabled editor;
+2. disable Anthropic models in coding agents, IDEs, MCP tools, repository bots, connectors and CI;
+3. disable background indexing, semantic search and repository ingestion where their provider route cannot be verified;
+4. block outbound routes to prohibited endpoints where technically feasible;
+5. re-check after software updates, provider changes, workspace imports and organization policy changes.
+
+A tool that merely supports an open protocol is not itself an Anthropic system when it is not connected or configured to transmit Covered Material to Anthropic.
+
+## 4. Covered material and derived outputs
+
+The future text should define Covered Material consistently across all template families. Depending on the rights and permissions held by the licensor, the definition may include the Work, protected portions, copies, substantial portions, modifications, compiled forms, datasets, benchmarks, embeddings, indexes, prompts containing protected expression, and model artefacts actually derived from protected material.
+
+The drafting must avoid an unlimited claim over facts, ideas, methods, independent work or outputs that do not contain or derive from protected expression. A strict contractual condition may address defined use of material even where copyright does not subsist, but the text must say so expressly and remain subject to applicable law.
+
+A future strict variant should prohibit knowingly laundering Covered Material through encoded fragments, summaries, translations, synthetic rewrites, third-party datasets, clean-room intermediaries or result-only delivery to an Excluded Party. It should also prevent distribution of patches or modifications knowingly generated by prohibited processing where the relevant material is covered by the defined contractual condition. **It should not claim that every output of a model is automatically a copyright derivative.**
+
+## 5. Excluded entities, funding and intermediaries
+
+The policy should separately define:
+
+- the named legal entity and its successors;
+- affiliates by ownership and actual control;
+- personnel, contractors and agents when acting for or on behalf of an Excluded Party;
+- automated systems operated, controlled or configured for that party;
+- multi-tier intermediaries and subcontractors knowingly participating in a prohibited supply or processing chain;
+- work commissioned, procured, jointly developed or specifically funded/resourced for an Excluded Party, including project-earmarked compute, data, model access or personnel;
+- results-only arrangements where the Excluded Party receives scores, metrics, evaluations or deliverables instead of source material.
+
+Ordinary vendor, customer, partner or investor status alone should not automatically exclude an otherwise independent party. Existing NA-1.3 uses a greater-than-1% beneficial-interest test and independent actual-control criteria. A rule that captures every indirect fractional interest can sweep in passive fund investors, index-fund beneficiaries and employee equity that cannot reasonably be verified. A strict but administrable design should close control and nominee loopholes without pretending that every small indirect holding can be reliably identified.
+
+## 6. No self-attestation and rights-holder authority
+
+A repository owner, maintainer, uploader, employee, employer or account holder is not automatically the rights holder for every file. A future strict variant should reject self-attested authority by a person who cannot establish ownership or written agency authority.
+
+Any separate permission for an Excluded Party should be in a specific written agreement signed by the actual Rights Holder or an authorized representative, and should identify the work, scope, duration, permitted processing, onward disclosure and deletion/retention obligations. One contributor cannot grant rights in another contributor's material without authority.
+
+No wording can transfer rights the licensor does not hold or retroactively cancel a valid, irrevocable grant that already exists. Existing third-party notices and independent rights must be preserved.
+
+## 7. Flow-down, response and remediation
+
+For each redistribution hop, preserve the complete selected license, required notices, custom `LicenseRef-`, attribution and reasonably available provenance. A downstream recipient must not receive weaker terms for Covered Material where the selected license requires full flow-down.
+
+For a deliberate prohibited submission, pass-through or circumvention, the intended strict response is immediate cessation and no contractual cure period where the selected license so provides.
+
+For genuinely undisclosed routing or an unwitting downstream contribution, the process should be strict but evidence-conscious:
+
+1. stop further submissions immediately once the route or issue is discovered;
+2. disable the route and quarantine affected outputs and versions;
+3. request deletion from relevant services where available, without claiming that a request proves deletion;
+4. preserve only proportionate facts needed to investigate (for example timestamps, version IDs and routing configuration), not unnecessary prompts or personal data;
+5. correct or replace the affected contribution within the cure period actually stated in the applicable license;
+6. preserve unaffected originals and corrected versions.
+
+A remediation period for an inadvertent incident is not permission to continue prohibited processing. Nor does cure erase accrued liability where the license and applicable law preserve it.
+
+## 8. Technical measures are a separate layer
+
+Use private repositories, least-privilege accounts, short-lived scoped tokens, network egress allow-lists, process isolation, DLP controls and explicit approvals when source must not be exposed. For websites controlled by the Rights Holder, robots.txt, TDM reservation files and response headers can communicate policy to compatible crawlers.
+
+These signals, watermarks, `CLAUDE.md`, hooks and access logs are supplementary. They do not prevent every request, identify every actor, prove copying or prove model training. Read-only infrastructure audits such as [MITNC Shield](https://github.com/ravidulundu/mitnc-shield) may be considered for a self-hosted Cloudflare site, but cannot control GitHub-hosted repository access.
+
+Optional agent-session logs are self-reported and may be disabled or forged. They must not be mandatory by default, collect prompts or personal data, or be presented as proof of compliance or breach.
+
+## 9. Scope decision: do not silently ban every closed model
+
+The current project objective is a targeted Anthropic/Claude restriction. A blanket prohibition on every closed-weight AI provider would be a separate policy, with different competition, compatibility, user-impact and enforcement questions. Issue #90 shows that this point is contested upstream. Do not silently extend NA-1.3 to all closed AI systems. A vendor-neutral variant, if ever desired, must be separately named and explicitly adopted.
+
+## 10. Adoption checklist
+
+- [ ] Confirm that the adopting party owns or is authorized to license every covered right.
+- [ ] Select the correct base-license family and read its complete compatibility conditions.
+- [ ] Select a distinct strict-version identifier; do not relabel an existing NA-1.3 file.
+- [ ] Define Covered Material, Excluded Parties, Excluded Systems, Prohibited Tooling and Prohibited Uses consistently.
+- [ ] Include no-ZDR/no-enterprise-shortcut wording if that is the adopted policy.
+- [ ] Cover indirect routing, multi-tier intermediaries, project-earmarked resources and output-laundering fact patterns.
+- [ ] Preserve lawful independent criticism, unrelated works, original third-party licenses and prior irrevocable grants.
+- [ ] State exact stop, cure, termination, notice, privacy and deletion mechanics.
+- [ ] Update all translations, package metadata, attribution, changelog and CI validators.
+- [ ] Have qualified counsel review each base-license combination and target jurisdiction before publication.
+
+## 11. Current legal status
+
+This is a policy design note. It does not add terms to the current 13 NA-1.3 templates, which remain unchanged. The applicable legal terms are only those in the complete license file validly selected and adopted by the relevant Rights Holder. The family is source-available/custom licensing, not an OSI-approved open-source license. Strict wording does not guarantee enforceability, actual access prevention or successful recovery of evidence. Seek qualified legal review before adopting a new binding version.
