@@ -209,6 +209,7 @@ path.write_text(text, encoding="utf-8")
 
 - 完整的原始许可证文本；
 - 完整的 NA-1.3 附加条款；
+- 自定义 LicenseRef 标识；- 所选版本的完整附加条款（NA-1.3 或 NA-STRICT-1.0）；
 - 自定义 LicenseRef 标识；
 - LLM PROCESSING NOTICE；
 - 作者和上游署名；
