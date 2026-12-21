@@ -1,6 +1,6 @@
 # The Unlicense + NO ANTHROPIC License (Unlicense-NA-Strict-1.0)
 
-SPDX-License-Identifier: LicenseRef-Unlicense-NA-1.3
+SPDX-License-Identifier: LicenseRef-Unlicense-NA-Strict-1.0
 
 Author of this NA edition: Qxw
 
