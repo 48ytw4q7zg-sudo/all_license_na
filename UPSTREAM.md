@@ -564,3 +564,15 @@ PR #89 是提案而非上游现行政策；PR #108、#111 在本轮快照时也�
 当前 GitHub 分支列表仍显示 main 加 10 个历史分支：docs/correct-na-filename-convention、docs/full-locales-2026-12-20-rebased、docs/full-locales-2026-12-20、docs/license-filenames-underscore-na、docs/strict-profile-fork-review-and-credits、docs/upstream-research-2026-12-21、docs/upstream-snapshot-locales-2026-12-21、fix/full-locales-merge-2026-12-20、licenses/add-unified-na-strict-1.0、na-1.1。这些分支的末端提交作者/提交者均显示为仓库所有者账号，但它们都是明显落后且与 main 分叉的历史快照；把整支合并会有覆盖当前文件或回退内容的风险。当前 main 已包含这些分支涉及的模板、语言文件、严格版、目录和验证文档的更新版本，因此本次不制造形式上的合并提交，也不把旧快照合并回 main。
 
 GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详情 API 对当前连接返回 403，因此无法核实具体是否已强制 PR、所有者审批、CI、禁止强推和禁止删除。当前连接没有删除分支或重命名仓库的写操作；所以历史分支仍然存在，仓库 slug 仍需所有者在 GitHub 设置中修改为 all_license_na___the-shop_mitnc。本次未创建任何分支，也未修改其他贡献者的 Fork。
+
+
+## 15. 2026-12-21 23:56（UTC+8）夜间复核
+
+本节是新的快照，不覆盖此前带日期的审查记录。
+
+- 上游 `the-shop/mitnc` 的官方分支列表仍仅显示 `main`。最新公开检索快照显示 18 个开放 Pull Request、22 个开放 Issue。最新且方向明显不同的许可提案是 PR #156 / Issue #155（`MIT + NO AI`），主张限制所有 AI/ML 训练；这与本项目 Anthropic 专项 NA 目标不同，不并入现有模板。Issue #153 提出独立的 Knowledge Commons Reciprocity License（KCRL）方向，同样属于不同许可架构，不导入现有模板。
+- PR #59（MITNC-1.1）、#62（安全安装器）、#57（Hugging Face/TDM 元数据）、#58/#89（可选严格版）、#73（可选使用证明）、#108（安装脚本/TDM/robots 测试）和 #111（排除登记册）在本次观察到的公开快照中仍属于未合并提案。只在本项目已独立实现且兼容时借鉴其思路；开放 PR 不代表上游共识。
+- 最新相关扫描器讨论仍是 Issue #154。其扫描结果属于贡献者提交的报告，并非本项目对所有 NA 模板和所有扫描器版本独立复现的基准测试。
+- 已直接读取保留 Fork [geri4/robotic](https://github.com/geri4/robotic) 的 `main` 分支文件：`data/ips.txt`、`data/anthropic.json`、`anthropic.nft`、`cloudflare/sources.csv` 和 README。纯文本导出包含 19 个 IP/CIDR；JSON 快照区分爬虫前缀、服务前缀和 ASN 公告路由。它不包含完整的爬虫域名清单。原始 [LEXUGE/robotic](https://github.com/LEXUGE/robotic) 的 `main` 当前仅剩被移除提示的 README，因此保留 Fork 只能作为历史数据快照引用，不能当作实时权威 Feed。严格版 Schedule A 已收录 Robotic 的 IP/CIDR 和 ASN/路由指标，同时将另行来自 Anthropic 官方文档的主机名、爬虫标识分开列示；不得把 API 目标地址或共享云网段误称为仅供爬虫使用的来源地址。
+- 本仓库当前 10 个历史分支相对 `main` 的比较结果：`docs/correct-na-filename-convention` 领先 2 / 落后 239；`docs/full-locales-2026-12-20-rebased` 领先 17 / 落后 254；`docs/full-locales-2026-12-20` 领先 17 / 落后 274；`docs/license-filenames-underscore-na` 领先 43 / 落后 240；`docs/strict-profile-fork-review-and-credits` 领先 17 / 落后 238；`docs/upstream-research-2026-12-21` 领先 16 / 落后 242；`docs/upstream-snapshot-locales-2026-12-21` 领先 8 / 落后 241；`fix/full-locales-merge-2026-12-20` 领先 17 / 落后 243；`licenses/add-unified-na-strict-1.0` 领先 78 / 落后 237；`na-1.1` 落后 307 且没有领先提交。这些都是分叉的历史快照，并非等待整体合并的新贡献。为避免回退当前规范文件，保留 `main` 为唯一权威开发线；当前连接器不能删除分支引用，因此 10 个旧分支仍可见，需由仓库所有者在 GitHub 端清理。
+- 未通过不可用的接口伪称完成仓库改名或分支保护写入。目标仓库 slug 仍为 `all_license_na___the-shop_mitnc`；按要求，README 标题仍为 `all_license_na`。实际仓库改名和旧分支删除需要所有者使用 GitHub 仓库管理权限完成。
