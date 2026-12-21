@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
-PROJECT_VERSION = "1.3.1"
+PROJECT_VERSION = "1.3.2"
 
 README_FILES = [
     "README.md", "README.zh-CN.md", "README.hi.md", "README.es.md",
