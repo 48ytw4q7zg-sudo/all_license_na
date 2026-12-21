@@ -1,10 +1,14 @@
-# Strict Policy Profile — Design Guidance, Not an Operative License
+# Strict Policy Profile — NA-STRICT-1.0
 
-**Status:** proposal and adoption guidance only  
-**Current templates:** NA-1.3 remains unchanged  
+**Status:** published, opt-in custom license edition  
+**Complete templates:** 13 files named `*_NA_STRICT.md`  
+**Canonical shared addendum:** [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)  
+**Standard edition:** NA-1.3 remains available and unchanged  
 **Project version:** see [VERSION](VERSION)
 
-This document translates the strictest practical policy direction considered in recent upstream discussions into a reviewable design checklist. **It does not amend, replace, or supplement any existing license.** It is not a license grant or a legal opinion. A future binding variant would require a separately named version, a distinct SPDX `LicenseRef-`, complete templates for each intended base-license family, compatibility review, and explicit adoption by the actual Rights Holder.
+This document explains the stricter optional edition now published in 13 complete templates. Each strict template reproduces the corresponding official/original license section without changing its wording and appends the exact same NA-STRICT-1.0 Addendum. The canonical addendum file is the project's master copy; it is not a standalone license. Adopters must select one complete `*_NA_STRICT.md` file and must not append the addendum twice or stack it with an NA-1.3 template.
+
+The actual legal terms are the complete selected template, not this explanatory summary. NA-STRICT-1.0 is a custom source-available instrument, not an unmodified standard license and not an OSI-approved open-source license. No legal-review or universal-enforceability claim is made.
 
 ## 1. Policy objective
 
@@ -114,4 +118,4 @@ The current project objective is a targeted Anthropic/Claude restriction. A blan
 
 ## 11. Current legal status
 
-This is a policy design note. It does not add terms to the current 13 NA-1.3 templates, which remain unchanged. The applicable legal terms are only those in the complete license file validly selected and adopted by the relevant Rights Holder. The family is source-available/custom licensing, not an OSI-approved open-source license. Strict wording does not guarantee enforceability, actual access prevention or successful recovery of evidence. Seek qualified legal review before adopting a new binding version.
+NA-STRICT-1.0 is available as 13 complete opt-in templates, one for each original license family. The 13 original license sections are preserved verbatim and the project-authored addendum is identical across all 13 strict templates. NA-1.3 remains a separate, less expansive option. The applicable terms are only those in the complete file validly selected and adopted by the actual Rights Holder. The result is custom source-available licensing, not an OSI-approved open-source license. Strict wording does not guarantee enforceability, actual access prevention or successful recovery of evidence. Review the complete selected template and obtain qualified legal advice before use.
