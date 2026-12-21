@@ -2,7 +2,7 @@
 
 # all_license_na
 
-**পরিচিত লাইসেন্স পরিবারের জন্য ১৩টি কাস্টম NA-1.3 টেমপ্লেট। যেসব অধিকারধারী তাদের সব প্রকল্পকে MIT-ধাঁচের লাইসেন্সে স্থানান্তর না করেই NO ANTHROPIC / কাজ-নির্দিষ্ট NO CLAUDE সীমা নির্ধারণ করতে চান, তাদের জন্য।**
+**১৩টি সরকারি লাইসেন্স পরিবারের জন্য ২৬টি সম্পূর্ণ কাস্টম টেমপ্লেট: ১৩টি NA-1.3 এবং ১৩টি ঐচ্ছিক আরও কঠোর NA-STRICT-1.0 সংস্করণ।**
 
 [![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![উদাহরণ টেমপ্লেট: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
@@ -14,6 +14,8 @@
 **রিপোজিটরি:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **আপস্ট্রিম:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > এই রিপোজিটরিতে লাইসেন্সের পাঠ ও তা গ্রহণের নথি রয়েছে। এটি কোনো রানটাইম টুল, crawler blocker বা প্রযুক্তিগত access-control ব্যবস্থা নয়। প্রতিটি NA টেমপ্লেট কাস্টম **source-available** লাইসেন্স-পাঠ; এটি অপরিবর্তিত মানক লাইসেন্সও নয়, OSI-অনুমোদিত open-source লাইসেন্সও নয়। গ্রহণের আগে নির্বাচিত সম্পূর্ণ ফাইল এবং [LEGAL.md](LEGAL.md) পড়ুন।
+
+**ঐচ্ছিক কঠোর সংস্করণ:** এখন ১৩টি মূল লাইসেন্স পরিবারের প্রতিটির জন্য একটি করে সম্পূর্ণ NA-STRICT-1.0 টেমপ্লেট রয়েছে। প্রতিটি টেমপ্লেটে মূল সরকারি লাইসেন্সের লেখা অপরিবর্তিত থাকে এবং ১৩টি টেমপ্লেটেই একই [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) ব্যবহৃত হয়। সম্পূর্ণ তালিকার জন্য [ইংরেজি README](README.md#3-license-matrix) অথবা [সরলীকৃত চীনা README](README.zh-CN.md#3-许可证矩阵) দেখুন। একই কপির জন্য NA-1.3 বা NA-STRICT-1.0 থেকে কেবল একটি সম্পূর্ণ টেমপ্লেট বেছে নিন।
 
 ---
 
