@@ -6,10 +6,10 @@
 
 [![Licence du dépôt : GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Modèle d’exemple : MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Version](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Version du projet :** 1.3.1 · **Modèles de base actuels :** NA-1.3 · **Variante héritée facultative :** NA-1.2 + CS-1.0 · **Auteur de cette édition NA :** Qxw · [Journal des modifications](CHANGELOG.md)
+**Version du projet :** 1.3.2 · **Modèles de base actuels :** NA-1.3 · **Variante héritée facultative :** NA-1.2 + CS-1.0 · **Auteur de cette édition NA :** Qxw · [Journal des modifications](CHANGELOG.md)
 
 **Dépôt :** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Projet amont :** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -160,7 +160,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 Cet exemple utilise la branche main, qui est modifiable, et ne sert qu’à illustrer la procédure. Il ne s’agit pas d’une version figée. N’exécutez pas tous les téléchargements de modèles à la suite : chaque commande écrit dans la même destination et vous devez choisir exactement un modèle applicable. Vérifiez si un fichier LICENSE existe déjà avant l’installation ; utilisez la procédure sécurisée de [INSTALLATION.md](INSTALLATION.md) au lieu de l’écraser silencieusement.
 
-Pour une adoption reproductible, examinez la révision source exacte et épinglez le SHA complet du commit. Le fichier VERSION du dépôt indique **1.3.1**, mais une chaîne de version ne prouve pas qu’un tag Git correspondant existe. Le tag v1.3.0 est historique et désigne la génération NA-1.2 précédente ; ne l’utilisez pas comme référence épinglée des modèles NA-1.3 actuels.
+Pour une adoption reproductible, examinez la révision source exacte et épinglez le SHA complet du commit. Le fichier VERSION du dépôt indique **1.3.2**, mais une chaîne de version ne prouve pas qu’un tag Git correspondant existe. Le tag v1.3.0 est historique et désigne la génération NA-1.2 précédente ; ne l’utilisez pas comme référence épinglée des modèles NA-1.3 actuels.
 
 ---
 
