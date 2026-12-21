@@ -4,7 +4,7 @@ This guide explains how to adopt one all_license_na template. It does not replac
 
 ## 1. Choose one template
 
-Choose the base license that matches the rights and distribution model of your project. The 13 current base templates are listed in [README.md](README.md).
+Choose the original license family that matches the rights and distribution model of your project. The 13 standard NA-1.3 templates and 13 optional NA-STRICT-1.0 alternatives are listed in [README.md](README.md).
 
 Do not combine multiple template files into one LICENSE. Choose one applicable license for the work or clearly document separately licensed components.
 
