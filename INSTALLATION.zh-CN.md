@@ -103,7 +103,7 @@ import sys
 path = Path(sys.argv[1])
 expected = sys.argv[2]
 raw = path.read_bytes()
-if raw.startswith(b"\\xef\\xbb\\xbf") or b"\\r\\n" in raw:
+if raw.startswith(b"\xef\\xbb\\xbf") or b"\r\n" in raw:
     raise SystemExit("下载的模板包含非预期的 BOM 或 CRLF 换行。")
 try:
     text = raw.decode("utf-8")
@@ -111,7 +111,7 @@ except UnicodeDecodeError as exc:
     raise SystemExit(f"下载的模板不是有效 UTF-8：{exc}")
 
 identifiers = re.findall(
-    r"^SPDX-License-Identifier:\\s*(\\S+)\\s*$", text, flags=re.MULTILINE
+    r"^SPDX-License-Identifier:\s*(\S+)\s*$", text, flags=re.MULTILINE
 )
 if identifiers != [expected]:
     raise SystemExit(
@@ -138,24 +138,37 @@ fi
 PowerShell 示例：
 
 ~~~powershell
-$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
+REVISION="<reviewed-40-character-commit-sha>"
+if ($REVISION -notmatch '^[0-9a-f]{40}$') {
+    throw "REVISION 必须是 40 个字符的小写十六进制提交 SHA。"
+}
+$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
 $File = "MITna.md"
+$ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
 $Destination = "LICENSE"
 
-if (Test-Path $Destination) {
+if (Test-Path -LiteralPath $Destination) {
     throw "拒绝覆盖已有文件：$Destination"
 }
 
-$Temporary = Join-Path $PWD ".license-download.tmp"
+$Temporary = Join-Path $PWD (".license-download-" + [guid]::NewGuid().ToString("N") + ".tmp")
 try {
     Invoke-WebRequest -Uri "$Base/$File" -OutFile $Temporary
-    if (Test-Path $Destination) {
+    $TemplateText = [System.IO.File]::ReadAllText($Temporary, [System.Text.Encoding]::UTF8)
+    $Ids = [regex]::Matches($TemplateText, '(?m)^SPDX-License-Identifier:\s*(\S+)\s*$')
+    if ($Ids.Count -ne 1 -or $Ids[0].Groups[1].Value -ne $ExpectedLicenseRef) {
+        throw "下载文件没有包含预期的唯一 SPDX LicenseRef。"
+    }
+    if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*NA-1.3 Addendum*") {
+        throw "下载文件缺少必需的 NA-1.3 标记。"
+    }
+    if (Test-Path -LiteralPath $Destination) {
         throw "下载期间目标文件已出现；拒绝覆盖。"
     }
     Move-Item -LiteralPath $Temporary -Destination $Destination -NoClobber
 }
 finally {
-    if (Test-Path $Temporary) {
+    if (Test-Path -LiteralPath $Temporary) {
         Remove-Item -LiteralPath $Temporary
     }
 }
