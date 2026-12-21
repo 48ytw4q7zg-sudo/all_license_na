@@ -95,7 +95,7 @@
 
 - 根目录 [LICENSE](LICENSE) 是标准 **GPL-3.0-only**，用于本仓库中由相关权利人授权的项目材料。
 - 13 个 NA-1.3 模板是自定义 source-available 文本：它们保留对应的原始许可证文本，并增加 NA-1.3 条件；不得仅用原始 MIT/GPL/Apache SPDX ID 标识整个组合文本。
-- [GPL-3.0na.md](GPL-3.0na.md) 的自定义标识为 **LicenseRef-GPL-3.0NA-1.3**，不是标准 GPL-3.0。GPLv3 第 7、10 条对额外条款和进一步限制有约束；不能把根 GPL-3.0-only 与 GPL-3.0NA 描述为同一份代码上无冲突叠加的累计双许可。
+- [GPL-3.0_NA.md](GPL-3.0_NA.md) 的自定义标识为 **LicenseRef-GPL-3.0NA-1.3**，不是标准 GPL-3.0。GPLv3 第 7、10 条对额外条款和进一步限制有约束；不能把根 GPL-3.0-only 与 GPL-3.0NA 描述为同一份代码上无冲突叠加的累计双许可。
 - 这两个授权轨道可以在同一项目生态中分别提供，但须对应不同作品、不同权利人的独立授权，或明确的替代授权选择；若接收者已经可依标准 GPL-3.0 行使权利，README 不能声称 NA 条款自动缩窄该标准授权。
 - 当前 13 个基础模板为 NA-1.3。MITna-cs.md 和 NA-CS-1.0-addendum.md 是旧版 NA-1.2 + CS-1.0 材料，不是当前基础模板的追加条款。
 - 仅对自己拥有或获授权的权利使用模板；第三方依赖、原作者权利、已作出的不可撤销授权或公有领域材料不能被 README 或新模板凭空重新授权。
@@ -128,7 +128,7 @@
 
 ### 新增 Issue / 评论建议及处理决定
 
-- [Issue #14](https://github.com/the-shop/mitnc/issues/14) 的评论指出，Opus、Sonnet、Mythos、Fable 等名称是模型/产品名称，不应被直接当成 Anthropic 企业关联实体。当前 [MITna.md](MITna.md) 已分别定义 **Anthropic Group** 与 **Anthropic Product or Service**，并明确这些名称只有在指代 Anthropic 模型或产品时才属于产品范围；名称本身不会创建新的公司关联关系。**已覆盖，不重复修改。**
+- [Issue #14](https://github.com/the-shop/mitnc/issues/14) 的评论指出，Opus、Sonnet、Mythos、Fable 等名称是模型/产品名称，不应被直接当成 Anthropic 企业关联实体。当前 [MIT_NA.md](MIT_NA.md) 已分别定义 **Anthropic Group** 与 **Anthropic Product or Service**，并明确这些名称只有在指代 Anthropic 模型或产品时才属于产品范围；名称本身不会创建新的公司关联关系。**已覆盖，不重复修改。**
 - [Issue #15](https://github.com/the-shop/mitnc/issues/15) 及 [PR #4](https://github.com/the-shop/mitnc/pull/4) 的讨论仍然存在政策分歧：一方希望独立用户对作品使用 Claude 也受限，另一方认为基础 MITNC 应保留独立工具选择权、严格限制应另设变体。NA-1.3 选择按作品限制：明知地通过 Anthropic 产品/服务处理该作品或 Protected Material，就该作品受到限制；与该作品无关的 Claude 使用不会导致永久身份排除。**这属于本项目的政策选择，不代表上游已经达成共识。**
 - [Issue #16](https://github.com/the-shop/mitnc/issues/16) 关于 A→B→C 逐级传递完整条款的问题，当前 NA-1.3 的通知、来源及 flow-down 结构已覆盖其主要目标。仍应按具体复制、分发、衍生作品和适用法律分析，不应把遗漏通知描述为自动消灭所有下游权利。
 - [Issue #32](https://github.com/the-shop/mitnc/issues/32) 提议统一加入 “This project involves LLM research.”。这句话对并非 LLM 研究的项目可能不真实。当前 13 个 NA-1.3 模板使用准确描述处理限制的 **LLM PROCESSING NOTICE**；旧 NA-1.2 + CS-1.0 文件保留历史研究通知，采用者必须核实其真实性。**已处理。**
