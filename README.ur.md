@@ -2,7 +2,7 @@
 
 # all_license_na
 
-**معروف لائسنس خاندانوں کے لیے 13 حسبِ ضرورت NA-1.3 ٹیمپلیٹس۔ ان حقوق کے مالکان کے لیے جو اپنے تمام منصوبوں کو MIT طرز کے لائسنس پر منتقل کیے بغیر ہر کام کے لیے مخصوص NO ANTHROPIC / NO CLAUDE پابندی مقرر کرنا چاہتے ہیں۔**
+**13 سرکاری لائسنس خاندانوں کے لیے 26 مکمل حسبِ ضرورت ٹیمپلیٹس: 13 NA-1.3 ایڈیشن اور 13 اختیاری زیادہ سخت NA-STRICT-1.0 ایڈیشن۔**
 
 [![ریپوزٹری لائسنس: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![مثالی ٹیمپلیٹ: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
@@ -14,6 +14,8 @@
 **ریپوزٹری:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **اپ اسٹریم:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > یہ ریپوزٹری لائسنس کے متون اور انہیں اپنانے کی دستاویزات فراہم کرتی ہے۔ یہ کوئی runtime tool، crawler blocker یا تکنیکی access-control نظام نہیں۔ ہر NA ٹیمپلیٹ ایک حسبِ ضرورت **source-available** لائسنس متن ہے؛ یہ نہ تو غیر ترمیم شدہ معیاری لائسنس ہے اور نہ OSI سے منظور شدہ open-source لائسنس۔ اسے اپنانے سے پہلے منتخب کردہ مکمل فائل اور [LEGAL.md](LEGAL.md) پڑھیں۔
+
+**اختیاری سخت ایڈیشن:** اب تمام 13 اصل لائسنس خاندانوں کے لیے ایک ایک مکمل NA-STRICT-1.0 ٹیمپلیٹ دستیاب ہے۔ ہر ٹیمپلیٹ اصل سرکاری لائسنس کے متن کو بغیر تبدیلی برقرار رکھتا ہے اور تمام 13 ایک ہی [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) استعمال کرتے ہیں۔ مکمل فہرست کے لیے [انگریزی README](README.md#3-license-matrix) یا [آسان چینی README](README.zh-CN.md#3-许可证矩阵) دیکھیں۔ ایک ہی کاپی کے لیے صرف ایک مکمل ٹیمپلیٹ منتخب کریں: NA-1.3 یا NA-STRICT-1.0۔
 
 ---
 
