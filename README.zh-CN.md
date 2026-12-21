@@ -255,7 +255,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 ### 当前 NA-1.3 与历史 CS-1.0 不能混为一谈
 
-- 当前 13 个基础模板均为 NA-1.3。
+- 本矩阵列出的 13 份基础模板均为标准 NA-1.3；更严格的可选版本见下方 NA-STRICT-1.0 矩阵。
 - MITna-cs.md 和 NA-CS-1.0-addendum.md 是独立的历史 NA-1.2 + CS-1.0 材料。
 - 不得将旧版附录追加到当前 NA-1.3 模板。
 - 当前模板使用 LLM PROCESSING NOTICE；历史 CS-1.0 材料保留 LLM RESEARCH NOTICE。
