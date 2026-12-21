@@ -6,10 +6,10 @@
 
 [![Repository license: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Example template: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Version](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Project version:** 1.3.2 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](CHANGELOG.md)
+**Project version:** 1.3.3 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](CHANGELOG.md)
 
 **Repository:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
