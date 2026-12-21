@@ -5,7 +5,7 @@
 **提供 13 种常见许可证体系对应的 NA-1.3 定制模板，供希望针对特定作品明确限制 Anthropic / Claude 处理权限的权利人采用，无须先将所有项目统一改成 MIT 风格许可证。**
 
 [![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MITna.md)
+[![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
 [![版本](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
@@ -127,23 +127,23 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，但
 
 | 文件 | 原始许可证 | 原始 SPDX 标识 | 自定义标识 |
 |---|---|---|---|
-| [Apache-2.0na.md](Apache-2.0na.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0na.md](GPL-3.0na.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MITna.md](MITna.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause-na.md](BSD-2-Clause-na.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause-na.md](BSD-3-Clause-na.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0na.md](BSL-1.0na.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0na.md](CC0-1.0na.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0na.md](EPL-2.0na.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0na.md](AGPL-3.0na.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0na.md](GPL-2.0na.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1na.md](LGPL-2.1na.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0na.md](MPL-2.0na.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense-na.md](Unlicense-na.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### 文件命名规则
 
-文件名由原始许可证 SPDX 短标识加 na 和 .md 构成。MIT、Apache-2.0、GPL-3.0、GPL-2.0、LGPL-2.1、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0 和 MPL-2.0 直接与 na 拼接。以完整单词结尾的名称则在 na 前加连字符，例如 BSD-2-Clause-na.md、BSD-3-Clause-na.md 和 Unlicense-na.md。所有自定义 SPDX 标识均以 LicenseRef- 开头。
+文件名由原始许可证 SPDX 短标识加 na 和 .md 构成。MIT、Apache-2.0、GPL-3.0、GPL-2.0、LGPL-2.1、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0 和 MPL-2.0 直接与 na 拼接。以完整单词结尾的名称则在 na 前加连字符，例如 BSD-2-Clause_NA.md、BSD-3-Clause_NA.md 和 Unlicense_NA.md。所有自定义 SPDX 标识均以 LicenseRef- 开头。
 
 ### 独立的历史 CS-1.0（Claude 触发的源码共享）材料
 
@@ -161,7 +161,7 @@ CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知�
 
 ~~~bash
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MITna.md" -o LICENSE
+curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
 此示例使用可变的 main 分支，仅用于说明下载方式，并不是固定版本。不要连续执行所有模板下载命令：它们会写入同一个目标文件，你应当只选择一种适用模板。安装前请检查项目是否已有 LICENSE；不要静默覆盖，应使用 [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 中的安全安装方法。
@@ -221,7 +221,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 ### 仓库 GPL-3.0-only 与 GPL-3.0NA 模板属于两个独立授权轨道
 
 - **仓库自身的许可证：** 根目录 [LICENSE](LICENSE) 是未经修改的 GNU GPL-3.0-only 文本。在相关权利由仓库权利人持有的范围内，它适用于本仓库相应材料。
-- **GPL-3.0NA 模板：** [GPL-3.0na.md](GPL-3.0na.md) 复现 GPLv3 并附加 NA-1.3 条款，使用自定义标识 LicenseRef-GPL-3.0NA-1.3。它是供权利人对其拥有或获授权许可的其他作品单独选择的定制源码可见许可证。
+- **GPL-3.0NA 模板：** [GPL-3.0_NA.md](GPL-3.0_NA.md) 复现 GPLv3 并附加 NA-1.3 条款，使用自定义标识 LicenseRef-GPL-3.0NA-1.3。它是供权利人对其拥有或获授权许可的其他作品单独选择的定制源码可见许可证。
 - **不得对同一副本累计叠加：** 两份文件代表不同授权轨道。不得将 GPL-3.0-only 和 GPL-3.0NA 描述为适用于同一副本、且不存在冲突的累计条件。GPLv3 第 7 节和第 10 节对附加条件和进一步限制设有约束。
 
 ### 当前 NA-1.3 与历史 CS-1.0 不能混为一谈
