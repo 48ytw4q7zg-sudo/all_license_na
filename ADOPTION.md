@@ -108,6 +108,21 @@ Keep any mapping between distribution identifiers and recipients securely, with 
 
 The independent project [SevenKing9015/no-claude-watermark](https://github.com/SevenKing9015/no-claude-watermark) is a reference implementation, not part of this repository and not endorsed by it.
 
+## 7. Preflight checks for Anthropic routing
+
+The current NA-1.3 policy is directed at knowing processing of the covered Work through Anthropic/Claude products or services, including a route selected through another provider. A private chat, IDE extension, repository bot, MCP tool, cloud gateway, API router, CI task or background indexer can still send material to an Anthropic system.
+
+Do not treat a paid or enterprise plan, disabled training, zero-data-retention (ZDR), short retention or private workspace as permission by itself. Retention and processing are different questions. Check the actual provider route, fallback behavior, workspace integrations and background indexing before opening or submitting covered material. If the route is not clear, pause submission and confirm it first.
+
+A practical check should include:
+- disable Anthropic models and automatic fallback in IDEs, coding agents, repository bots, connectors, MCP tools and CI;
+- review cloud/API gateway configuration and any reseller/model marketplace routing;
+- disable repository indexing or embeddings where the provider cannot be verified;
+- use least-privilege repository credentials and network egress controls where technical prevention is required;
+- on discovery of an unintended route, stop further submissions, disable the route, isolate affected outputs and request deletion where the service offers that option.
+
+These measures are adopter-side precautions, not new terms added by this guide. A request to delete data does not prove the provider completed deletion. Avoid retaining prompts or personal data unnecessarily. See [STRICT-PROFILE.md](STRICT-PROFILE.md) for a proposed stricter design note; it is not an operative license.
+
 ## 7. Practical adoption checklist
 
 - Publish the complete selected license and accurate package metadata.
