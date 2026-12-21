@@ -146,3 +146,11 @@ Use only rights you own or are authorized to license. Review the complete chosen
 ## 7. Additional governance and decision records
 
 The project maintains [POLICY-DECISIONS.md](POLICY-DECISIONS.md) and [EXCLUSION-REGISTER.md](EXCLUSION-REGISTER.md) to document policy trade-offs, evidence labels, exclusion scope, review/end status and verification limits. The CC0 and Unlicense combinations are flagged as high-risk and are not recommended when enforceable exclusion is the objective, because their official public-domain dedication / waiver text remains unchanged. [GOVERNANCE.md](GOVERNANCE.md) describes the public Fork/PR model, maintainer-controlled main and the technical controls that still require owner-side GitHub settings.
+
+
+## 8. Additional adopter resources and project strengths
+
+- [LICENSE-SCANNER-COMPATIBILITY.md](LICENSE-SCANNER-COMPATIBILITY.md) explains custom LicenseRef metadata, SBOM handling, scanner false-positive risks and manual review.
+- [PURPOSE-TEMPLATE.md](PURPOSE-TEMPLATE.md) is an optional blank worksheet for adopters to state beneficiaries, costs, failure evidence, narrower alternatives and review/retirement triggers. It is not a license clause or certification.
+- The project's core advantages are breadth (13 original license families, each with standard and stricter options), consistency (one canonical addendum per edition), provenance (official source text checked independently), safety (pinned installation examples and offline regression tests), transparency (policy decisions, exclusion register and network indicator limitations), and reuse (complete templates that rights holders can adapt for their own projects).
+- The strict profile is intentionally more restrictive than the standard NA edition but remains Anthropic-specific. The separate all-AI-training proposal in upstream PR #156 is not silently merged into it; that would be a different license scope and requires its own name, version and compatibility review.
