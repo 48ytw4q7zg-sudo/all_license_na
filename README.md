@@ -15,6 +15,8 @@
 
 > This repository provides license texts and adoption documentation. It is not a runtime tool, crawler blocker or technical access-control system. Each NA template is a custom **source-available** license text, not an unmodified standard license or an OSI-approved open-source license. Read the complete selected file and [LEGAL.md](LEGAL.md) before adopting it.
 
+**Project map and credits:** [Repository structure, project strengths and acknowledgements](PROJECT-OVERVIEW.md) · [Strict-policy design guidance (not an operative license)](STRICT-PROFILE.md) · [Upstream/Fork research](UPSTREAM.en.md).
+
 ---
 
 ## 1. What this project is
@@ -212,7 +214,7 @@ Optional technical practices can complement a license, but they do not amend the
 - **LLM processing notice:** the 13 current NA-1.3 base templates use the notice in Addendum Section 10: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." It describes the restriction; it does not require an adopter to claim that its project conducts LLM research.
 - **Legacy CS-1.0 notice:** the separate legacy NA-1.2 + CS-1.0 materials retain the older LLM RESEARCH NOTICE ("This project involves LLM research."). Do not use that factual statement unless it is true of the adopting project.
 
-For the detailed discussion of upstream issues, pull requests, representative forks, decisions adopted or rejected, and adjacent projects, see [UPSTREAM.en.md](UPSTREAM.en.md).
+For the detailed discussion of upstream issues, pull requests, representative forks, decisions adopted or rejected, and adjacent projects, see [UPSTREAM.en.md](UPSTREAM.en.md). For a file-by-file map, project differentiators and contributor acknowledgements, see [PROJECT-OVERVIEW.md](PROJECT-OVERVIEW.md). For the stricter future-profile design—explicitly not an addition to NA-1.3—see [STRICT-PROFILE.md](STRICT-PROFILE.md).
 
 ---
 
