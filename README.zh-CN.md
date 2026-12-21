@@ -6,10 +6,10 @@
 
 [![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![版本](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
+[![版本](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**项目版本：** 1.3.2 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](CHANGELOG.md)
+**项目版本：** 1.3.3 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](CHANGELOG.md)
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
