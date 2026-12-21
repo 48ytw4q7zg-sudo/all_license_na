@@ -12,14 +12,13 @@
 all_license_na/
 ├── README.md / README.zh-CN.md / README.*.md
 │   └── 十种语言的项目介绍入口
-├── 当前 13 个 NA-1.3 模板
-│   ├── MIT_NA.md                 Apache-2.0_NA.md
-│   ├── BSD-2-Clause_NA.md        BSD-3-Clause_NA.md
-│   ├── BSL-1.0_NA.md             CC0-1.0_NA.md
-│   ├── EPL-2.0_NA.md             AGPL-3.0_NA.md
-│   ├── GPL-2.0_NA.md             GPL-3.0_NA.md
-│   ├── LGPL-2.1_NA.md            MPL-2.0_NA.md
-│   └── Unlicense_NA.md
+├── 13 个标准 NA-1.3 模板（*_NA.md）
+│   └── MIT、Apache-2.0、BSD-2/3、BSL、CC0、EPL、AGPL、GPL-2/3、
+│       LGPL-2.1、MPL-2.0 和 Unlicense
+├── 13 个可选 NA-STRICT-1.0 模板（*_NA_STRICT.md）
+│   └── 相同的 13 种原始许可证家族，追加完全相同的严格条款
+├── NA-STRICT-1.0-ADDENDUM.md
+│   └── 统一严格改编条款的规范母本
 ├── LICENSE
 │   └── 仓库本身的 GPL-3.0-only；不等同于 GPL-3.0_NA.md 模板
 ├── MITna-cs.md
@@ -57,9 +56,9 @@ all_license_na/
 
 ## 2. 本项目希望提供的核心价值
 
-- **覆盖 13 种基础许可证家族。** 模板涵盖宽松、强 Copyleft、弱 Copyleft，以及公有领域奉献/权利放弃类文本。采用者不必被迫从 MIT 风格授权开始。
-- **统一的 NA-1.3 政策层。** 当前 13 个模板使用相同的 NA-1.3 附加条款，同时分别保留相应的原始许可证全文和独立的自定义 `LicenseRef-` 标识。
-- **针对具体作品的限制。** 当前政策针对明知地使用 Anthropic/Claude 产品或服务处理受许可作品的行为。它不是“某个人只要曾在无关场景使用过 Claude，就永久失去许可资格”的身份禁令。
+- **覆盖 13 种基础许可证家族和两个明确区分的限制等级。** 当前提供 13 份 NA-1.3 模板和 13 份可选 NA-STRICT-1.0 模板。两套均覆盖宽松、强 Copyleft、弱 Copyleft，以及公有领域奉献/权利放弃类文本；采用者不必被迫从 MIT 风格授权开始。
+- **官方原文不动，项目改编条款统一。** 每份模板均逐字保留对应原始/官方许可证正文。13 份 NA-1.3 文件共用完全相同的附加条款；13 份 NA-STRICT-1.0 文件共用第二份完全相同的附加条款，其规范母本为 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。每份完整模板都有独立的自定义 `LicenseRef-` 标识。
+- **由采用者自行选择严格程度。** NA-1.3 限制明知地通过 Anthropic 产品处理受许可作品。NA-STRICT-1.0 进一步禁止在被许可项目的开发、构建、测试、部署、运行、维护和支持全周期使用 Anthropic 产品或服务。两者都针对特定作品/项目，不是对个人无关行为的终身身份禁令。
 - **更明确的主体与路由边界。** NA-1.3 涉及定义中的 Anthropic 相关主体、所有权/控制关系、定向活动、中介、隐藏路由、权利人自我授权限制、禁止转交和反规避。最终应以所选模板中的完整定义和阈值为准。
 - **授权轨道分离。** 历史 NA-1.2 + CS-1.0 材料继续单独命名，不会被静默拼进当前 13 个 NA-1.3 模板。
 - **来源和采用配套。** 仓库提供安装说明、包元数据示例、归属/逐级传递要求、法律边界文档、验证脚本和 GitHub Actions。
@@ -69,6 +68,10 @@ all_license_na/
 这些是项目设计和维护方面的优势，不代表每项限制都能在每个司法辖区获得执行。本项目不宣称自己拥有最多模板、处处兼容、可技术自执行，或在所有仓库中“绝对最严”。
 
 ## 3. 必须区分的许可证轨道
+
+- **NA-1.3：** 从 13 份 `*_NA.md` 完整模板中选择一份，适用于标准的、针对作品本身的 Anthropic 处理限制。
+- **NA-STRICT-1.0：** 从 13 份 `*_NA_STRICT.md` 完整模板中选择一份，适用于更严格的项目全生命周期禁用规则。统一附加条款的母本是 `NA-STRICT-1.0-ADDENDUM.md`，13 份严格版完全一致。
+- **不得叠加：** 只选择一份完整组合模板。不要再单独追加一次规范母本，也不要在同一副本上叠加 NA-1.3 与 NA-STRICT-1.0。
 
 1. **仓库本身的许可证：** 根目录 `LICENSE` 是标准 `GPL-3.0-only`。
 2. **自定义模板：** `GPL-3.0_NA.md` 是单独的自定义源码可见文本，标识为 `LicenseRef-GPL-3.0NA-1.3`，不等同于根目录 LICENSE。
@@ -93,6 +96,11 @@ all_license_na/
 | **Ravidulundu** — [MITNC Shield](https://github.com/ravidulundu/mitnc-shield) | 只读 Cloudflare WAF 审计提案 | 基础设施运营者的审查流程、最小权限 API Token、只读审计而非静默部署规则 | 仅作为外部可选参考；Cloudflare 无法保护 GitHub 托管内容，User-Agent 也不能证明访问者身份 |
 | **ProgrammedSoul** — [CIC-NA](https://github.com/ProgrammedSoul/CIC-NA) | 面向非代码创作的 CC 风格许可证 | 图纸、模型、原理图和制造文件等相邻场景的需求 | 属于独立项目和独立许可架构，不直接复制到本软件模板系列 |
 | **社区讨论参与者** | 上游 [Issue #15](https://github.com/the-shop/mitnc/issues/15)、[Issue #52](https://github.com/the-shop/mitnc/issues/52)、[Issue #90](https://github.com/the-shop/mitnc/issues/90) 及相关 PR 评论 | 暴露用户主动提交作品处理的边界问题、股权阈值问题，以及一刀切禁止所有闭源 AI 的风险 | 不同意见及其取舍记录于 [UPSTREAM.md](UPSTREAM.md)；不把争论包装成共识 |
+| **DeepSpaceGo** — [mitnc-na](https://github.com/DeepSpaceGo/mitnc-na) | MITNC-NA-1.0，增加对被许可项目全周期使用 Anthropic 产品的条件 | 将限制从模型训练扩展到依赖、运行、开发、构建和测试 | 借鉴项目全生命周期条件用于可选 NA-STRICT-1.0，不复制其许可证文本 |
+| **JunKoProject** — [mitnc-relay](https://github.com/JunKoProject/mitnc-relay) | 保留原始提交、逐项目许可证和来源记录的快照接力库 | 保留原始声明、精确来源和许可边界；不重新许可纯 MIT 内容 | 将其原则吸收到模板完整性及致谢治理中；不加入镜像或工具 |
+| **HunLuanZhiZhu** — [mitncr](https://github.com/HunLuanZhiZhu/mitncr) | AGPLv3 与附条件宽松授权双轨方案 | 明确表达不同许可路径及其资格条件 | 不直接采用，因为它改变基础授权架构，不再是“官方原文 + 统一附加条款”的适配模式 |
+| **shadowy-pycoder** — [mitnai](https://github.com/shadowy-pycoder/mitnai) | 面向所有闭源模型 AI 的 MITNAI 提案 | 展示厂商中立的另一种限制思路 | 不采纳：本项目仍专门针对 Anthropic；扩大至所有闭源 AI 必须单独命名并重新进行法律审查 |
+| **Manuel Paulo** — [awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) | 区分已确认许可证文件证据与 README 自我声明的采用项目目录 | 透明的统计方法，区分确认采用与自我声明 | 仅作研究参考；本许可证文本仓库不发布未经核实的采用数量 |
 | **SPDX 与原始许可证维护者** | [SPDX License List](https://spdx.org/licenses/) 及各基础许可证原文 | 基础许可证家族的正式标识和原始文本来源 | 原始版权及许可证声明仍归各自权利人；列出不代表其认可本项目 |
 
 本轮审阅时，上游 PR #89、#108 和 #111 仍为未合并状态。本文将作者提出的内容标注为提案，不称为上游现行政策。当前分支快照和审查日期见 [UPSTREAM.md](UPSTREAM.md)。
