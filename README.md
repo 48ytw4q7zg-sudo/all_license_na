@@ -21,7 +21,7 @@
 
 ## 1. What this project is
 
-all_license_na adapts the NO CLAUDE / NO ANTHROPIC licensing idea introduced by [the-shop/mitnc](https://github.com/the-shop/mitnc) into a multi-template collection. Each of the 13 current base templates reproduces, verbatim, its corresponding original license text and adds the common NA-1.3 addendum. The original grant and the added restrictions remain distinguishable so that adopters can review the source license, custom terms, identifier and provenance separately.
+all_license_na adapts the NO CLAUDE / NO ANTHROPIC licensing idea introduced by [the-shop/mitnc](https://github.com/the-shop/mitnc) into two separately selectable multi-template editions. The 13 NA-1.3 templates and 13 NA-STRICT-1.0 templates each preserve the corresponding original license text verbatim and append the shared addendum for that edition. The original grant and project-authored restrictions remain distinguishable so adopters can review the source license, custom terms, identifier and provenance separately.
 
 The 13 standard NA-1.3 templates cover:
 
@@ -120,14 +120,14 @@ These are independent projects. Their appearance here is for comparison and ackn
 ### When to choose upstream, this project, or a technical control
 
 - **Choose upstream MITNC** when one MIT-style grant is sufficient and its policy boundaries match your intended use.
-- **Choose all_license_na** when you want to retain a non-MIT base-license family, need the current NA-1.3 Work-specific processing restriction, or want a shared template / metadata / validation workflow.
+- **Choose all_license_na** when you want one of 13 original license families with a choice between the standard NA-1.3 Work-specific processing restriction and the stricter NA-STRICT-1.0 project-lifecycle restriction.
 - **Use technical access controls as well** when your goal is to prevent a local agent, process or service from reading files. A license cannot technically block public downloads, scraping or model processing.
 
 ---
 
 ## 3. License matrix
 
-The 13 current base templates use **NA-1.3**. The original SPDX identifier describes the reproduced base text; the LicenseRef identifier describes the complete custom template. Do not identify the complete NA template solely by the original standard SPDX identifier.
+The 13 standard templates in this first matrix use **NA-1.3**. Their common project-authored addendum is maintained in [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) and reproduced identically in all 13 complete templates. The original SPDX identifier describes the reproduced base text; the custom `LicenseRef-` identifies the complete combination. Do not identify the complete custom template solely by the original standard SPDX identifier.
 
 | File | Original license | Original SPDX identifier | Custom identifier |
 |---|---|---|---|
