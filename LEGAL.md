@@ -77,7 +77,7 @@ NA-1.3 applies only to the Work and rights for which the relevant Rights Holder 
 There are two distinct licensing tracks:
 
 - **Repository:** the root LICENSE is standard GPL-3.0-only for repository material licensed under it.
-- **Optional custom template:** [GPL-3.0na.md](GPL-3.0na.md) combines GPL-3.0 text with NA-1.3 and uses **LicenseRef-GPL-3.0NA-1.3**. It is a custom source-available license option for a work whose Rights Holder separately chooses and is authorized to use it.
+- **Optional custom template:** [GPL-3.0_NA.md](GPL-3.0_NA.md) combines GPL-3.0 text with NA-1.3 and uses **LicenseRef-GPL-3.0NA-1.3**. It is a custom source-available license option for a work whose Rights Holder separately chooses and is authorized to use it.
 
 Do not state that the root GPL-3.0-only and GPL-3.0NA are cumulative terms that can be stacked without conflict on the same copy. GPLv3 contains conditions governing additional terms and further restrictions, including in Sections 7 and 10. The custom LicenseRef must not be presented as the standard GPL-3.0 identifier.
 
@@ -106,7 +106,7 @@ See [ADOPTION.md](ADOPTION.md) for optional technical practices and their limita
 ## 10. References
 
 - Repository license: [LICENSE](LICENSE) — standard GPL-3.0-only.
-- GPL-3.0NA template: [GPL-3.0na.md](GPL-3.0na.md) — custom LicenseRef-GPL-3.0NA-1.3.
+- GPL-3.0NA template: [GPL-3.0_NA.md](GPL-3.0_NA.md) — custom LicenseRef-GPL-3.0NA-1.3.
 - Current template set: [README license matrix](README.md#3-license-matrix).
 - Legacy CS materials: [MITna-cs.md](MITna-cs.md) and [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md).
 - Upstream issue and fork review: [UPSTREAM.en.md](UPSTREAM.en.md).
