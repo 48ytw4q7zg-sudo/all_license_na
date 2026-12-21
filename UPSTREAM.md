@@ -232,3 +232,67 @@ all_license_na 的项目定位不是“比所有 Fork 更好”，而是提供�
 6. 在独立版本完成法律和兼容性审查之前，保持现有 13 个 NA-1.3 模板不变。
 
 **审查局限：** 本文是对新增/活跃讨论和可见 Fork 分支的代表性抽样，不是对上游 Fork 网络全部仓库与全部分支的穷尽审计。分支名称、提交状态和 PR 状态可能在本次快照后发生变化。
+
+
+## 9. 最新复核：上游新增讨论和更多 Fork（2026-12-21）
+
+**审查范围与状态：** 本节是对上游仓库和可见社区 Fork 的新一轮抽样复核。官方 [the-shop/mitnc 分支列表](https://github.com/the-shop/mitnc/branches) 此次仍只显示 `main`；下面列出的功能开发分支均属于独立 Fork，不是上游官方分支。PR 和分支状态是在本轮检查时核对的，之后仍可能变化。
+
+### 上游新增或更新的 Pull Request
+
+| 上游项目 | 本轮检查状态 | 讨论/贡献 | all_license_na 的决定 |
+|---|---|---|---|
+| [PR #89 — MITNC-Strict-1.0 companion](https://github.com/the-shop/mitnc/pull/89) | 开放、未合并 | 独立命名的 Strict 版本、更广的路由/处理边界、不因 ZDR/企业套餐例外、输出洗白和补救机制 | 采纳独立版本/标识的治理原则。本项目现有自己的 NA-STRICT-1.0 统一附加条款和 13 份完整模板，不复制 PR 中的许可证文本 |
+| [PR #108 — 安装脚本与测试](https://github.com/the-shop/mitnc/pull/108) | 开放、未合并 | Bash/PowerShell 安装器、robots/TDMRep 示例和测试 | 不采纳：脚本、安装器、自动化和平台变更不属于本仓库的 Markdown-only 范围 |
+| [PR #111 — 排除对象登记表](https://github.com/the-shop/mitnc/pull/111) | 开放、未合并 | 记录排除依据、范围、状态/结束日期和异议途径 | 借鉴公开记录决策依据的透明原则；其对独立 Claude 用户的宽松解释不是本项目 NA-1.3 或 NA-STRICT-1.0 的政策 |
+| [PR #107 — 自动终止/复核条款](https://github.com/the-shop/mitnc/pull/107) | 作者关闭，未合并 | 作者解释其提议的固定复核日期 2027-06-30 并无事实基础，是为满足测试而编造 | 不加入编造的自动终止日期。未来复核必须基于可核验事实和明确的新版本，而不是猜测日期 |
+| [PR #121 — 繁体中文 README](https://github.com/the-shop/mitnc/pull/121) | 已关闭、未合并 | 繁体中文项目介绍 | 多语言说明有价值，但不改变许可证条款 |
+| [PR #122 — 繁体中文 README](https://github.com/the-shop/mitnc/pull/122) | 开放、未合并 | 另一份繁体中文 README 提案 | 同属文档贡献，不属于许可证条款创新 |
+| [PR #37 — No Thanks](https://github.com/the-shop/mitnc/pull/37) | 开放 | 提议删除上游许可证和 README；讨论主要围绕抗议立场，而非精确许可改进 | 不采纳任何条款。可借鉴的教训是许可证讨论应聚焦明确权利、范围和后果，避免人身攻击 |
+| [PR #95 — Rust 重写](https://github.com/the-shop/mitnc/pull/95) | 开放、未合并 | 尝试把 MITNC 规则改写为程序 | 不采纳：本项目是 Markdown 许可证模板集合，不编写软件规则引擎 |
+
+PR #89 是提案而非上游现行政策；PR #108、#111 在本轮快照时也尚未合并。PR #107 虽已关闭，但没有合并；作者关闭原因如上所述，不把其拟定日期当成已确认事实。
+
+### 上游新增或更新的 Issue
+
+- [Issue #106 — “The license does nothing”](https://github.com/the-shop/mitnc/issues/106) 质疑许可证是否能阻止模型训练。讨论再次说明：许可证定义权利和义务，但不能从技术上阻止公开访问、复制、爬取或使用模型。关于训练、侵权和救济的主张取决于适用法律和证据；本项目不声称文本文件是防火墙或训练检测器。
+- [Issue #112 — 建议将 MITNC 改名为 MITNA](https://github.com/the-shop/mitnc/issues/112) 认为限制目标是公司而非模型名称。本项目已经使用 NA / NO ANTHROPIC 命名，以突出权利保留对象；同时继续注明上游名称和来源。
+- [Issue #124 — NoAnts 准确性核对](https://github.com/the-shop/mitnc/issues/124) 正确指出 MITNC-1.0 保留独立用户选择工具的路径。这是重要区别：NA-1.3 对明知通过 Anthropic 产品处理本作品施加更严格的作品范围限制；NA-STRICT-1.0 还增加项目全生命周期限制。不得把本项目两个版本描述成与上游 MITNC-1.0 完全相同。
+- [Issue #126 — 建议覆盖所有闭源模型 AI](https://github.com/the-shop/mitnc/issues/126) 链接到独立 MITNAI 提案，其范围远超本项目针对 Anthropic 的目标。本项目不采纳；厂商中立的限制需要独立版本、定义、兼容性分析和用户明确选择。
+- [Issue #129 — 关于抵制 Anthropic/Claude 的中文讨论](https://github.com/the-shop/mitnc/issues/129) 主要表达态度，没有提供具体条款或可核验的许可证设计改进，因此没有从中摘取条文。
+- [Issue #15](https://github.com/the-shop/mitnc/issues/15) 仍体现两种分歧：保留独立用户工具选择，或限制用户主动提交受覆盖作品给 Claude。本项目通过分开可选版本解决：NA-1.3 提供针对作品的处理限制；NA-STRICT-1.0 再增加项目全生命周期限制。这是本项目的选择，不代表上游共识。
+- [Issue #52](https://github.com/the-shop/mitnc/issues/52) 有参与者提醒，排除任何股东可能过宽并降低采用意愿。NA-1.3 保留其超过 1% 的定义门槛及独立控制测试；NA-STRICT-1.0 为更严格选项取消受益权益的最低百分比，但不把真正无受益权、无控制权的被动集合基金敞口认定为受益所有权或控制。
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) 的讨论反对自动把限制扩大至所有闭源模型服务。本项目继续专门针对 Anthropic，不静默将两个现行版本扩展为所有闭源 AI 禁令。
+
+### 新发现的 Fork 和相邻项目
+
+| 仓库 / 分支 | 观察到的贡献 | 决定与致谢 |
+|---|---|---|
+| [DeepSpaceGo/mitnc-na](https://github.com/DeepSpaceGo/mitnc-na)（`main`） | MITNC-NA-1.0 增加被许可产品全生命周期不得使用 Anthropic 产品的条件，包括依赖、运行、开发、构建和测试 | 其项目全生命周期限制思路影响了本项目可选 NA-STRICT-1.0 附加条款第 3 节；条文和标识由本项目独立起草，没有复制其许可证正文 |
+| [JunKoProject/mitnc-relay](https://github.com/JunKoProject/mitnc-relay)（`main`） | 保留快照、原始许可证、来源 commit；明确拒绝重新许可纯 MIT 内容并保留混合许可层 | 借鉴为项目治理原则：保留每份原始许可证和来源信息，不得在无权利的情况下重新许可材料 |
+| [HunLuanZhiZhu/mitncr](https://github.com/HunLuanZhiZhu/mitncr)（`main`） | AGPLv3 与附条件宽松授权双轨模型，并区分 1.1 后续草案 | 不采纳，因为它改变基础授权架构；本项目保持每种官方基础许可证，并追加统一、按版本区分的附加条款 |
+| [currentai-org/mitnc-guard](https://github.com/currentai-org/mitnc-guard)（`main`） | 运行时拦截/防护软件 | 不采纳，因可执行防护工具不属于 Markdown-only 许可证模板仓库 |
+| [shadowy-pycoder/mitnai](https://github.com/shadowy-pycoder/mitnai)（`main`） | 面向所有闭源模型 AI 的提案 | 不采纳，目标主体和政策目的与本项目不同 |
+| [manuelpaulo/awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc)（`main`） | 区分 LICENSE 文件已确认采用和 README 自我声明采用的项目目录方法 | 作为研究参考致谢；其独立统计数字不会被本项目直接复制为采用量 |
+
+### 再次检查的既有 Fork 功能分支
+
+以下功能分支也在本轮重新核对。它们仍是 Fork 的分支，而不是上游分支：
+
+- [TurtlesMaster1/mitnc — `improve-tooling`](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling)：Bash/PowerShell 应用脚本与测试。本项目不采纳，因为代码和安装器不在范围内。
+- [1-dcjiang/mitnc — `add-exclusion-register`](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register)：排除登记表；考虑其透明记录结构，但不采用其对用户使用行为的解释。
+- [1-dcjiang/mitnc — `add-for-human-definition`](https://github.com/1-dcjiang/mitnc/tree/add-for-human-definition)：独立概念定义；不是许可证认证，也未作为生效条文采用。
+- [1-dcjiang/mitnc — `add-usage-attestation`](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation)：可选自报 Agent 日志；不作为证明，也不加入模板。
+- [1-dcjiang/mitnc — `add-sunset-clause`](https://github.com/1-dcjiang/mitnc/tree/add-sunset-clause)：关联到已关闭的 PR #107，不采用其固定日期。
+- [LeonardoKidd/mitnc — `add-mitnc-strict-1.0`](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0)：独立 Strict 版本；采纳版本治理原则，条款则由本项目独立起草。
+- [Kevin233B/mitnc — `propose-mitnc-1.1`](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1)：扩展 Covered Derivative、系统及逐级传递定义；仅作比较，不复制。
+- [Priestru/mitnc — `extend-exclusion-to-anthropic-model-users`](https://github.com/Priestru/mitnc/tree/extend-exclusion-to-anthropic-model-users)：基于使用行为的排除；与本项目针对作品的标准版和可选严格版进行比较。
+- [CipherLaw/mitnc — `expand-anthropic-exclusion`](https://github.com/CipherLaw/mitnc/tree/expand-anthropic-exclusion)：更清楚的委托、资助与中介事实类型；与共同附加条款进行比较。
+
+### 本项目当前的结构与范围
+
+本仓库现在提供 **26 份完整 Markdown 模板：13 份 NA-1.3 和 13 份 NA-STRICT-1.0**，覆盖相同的 13 种原始许可证家族。每份完整模板均逐字保留对应的原始许可证正文，并追加所选版本统一维护的项目改编条款。两份规范母本文件使共同条款可被独立检查，并为未来仅修改 Markdown 的维护提供唯一来源。
+
+本轮有意仅更新许可证 Markdown 和解释性 Markdown 文档。没有新增脚本、程序、GitHub Actions、自动化、CI 配置、安装器、平台集成或运行时拦截代码。
+
+**审查局限：** 仓库搜索和分支检查是代表性抽样，并非对社区全部 Fork、仓库或提交的穷尽审计。上游官方分支列表只显示 `main`；本文所列功能分支均属于独立 Fork。PR 和分支状态可能在本次快照后变化。
