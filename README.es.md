@@ -6,10 +6,10 @@
 
 [![Licencia del repositorio: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Plantilla de ejemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Versión](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
+[![Versión](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versión del proyecto:** 1.3.2 · **Plantillas base actuales:** NA-1.3 · **Variante heredada opt-in:** NA-1.2 + CS-1.0 · **Autor de esta edición NA:** Qxw · [Registro de cambios](CHANGELOG.md)
+**Versión del proyecto:** 1.3.3 · **Plantillas base actuales:** NA-1.3 · **Variante heredada opt-in:** NA-1.2 + CS-1.0 · **Autor de esta edición NA:** Qxw · [Registro de cambios](CHANGELOG.md)
 
 **Repositorio:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -160,7 +160,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 Este ejemplo utiliza la rama mutable main y es solo ilustrativo. No es una versión fijada. No ejecute en secuencia todos los comandos de descarga de plantillas: cada comando escribe en el mismo destino, por lo que debe elegir exactamente una plantilla aplicable. Compruebe si ya existe un archivo LICENSE antes de instalar; utilice el procedimiento seguro de [INSTALLATION.md](INSTALLATION.md) en lugar de sobrescribirlo silenciosamente.
 
-Para una adopción reproducible, revise la revisión exacta del código fuente y fije el SHA completo del commit. El archivo VERSION del repositorio indica **1.3.2**, pero una cadena de versión no demuestra que exista una etiqueta Git correspondiente. La etiqueta v1.3.0 es histórica y apunta a la generación NA-1.2 anterior; no la utilice como referencia fijada para las plantillas NA-1.3 actuales.
+Para una adopción reproducible, revise la revisión exacta del código fuente y fije el SHA completo del commit. El archivo VERSION del repositorio indica **1.3.3**, pero una cadena de versión no demuestra que exista una etiqueta Git correspondiente. La etiqueta v1.3.0 es histórica y apunta a la generación NA-1.2 anterior; no la utilice como referencia fijada para las plantillas NA-1.3 actuales.
 
 ---
 
