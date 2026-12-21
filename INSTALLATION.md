@@ -220,7 +220,7 @@ Use the template only for work whose rights you own or are authorized to license
 
 ## 6. Package metadata
 
-These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license.
+These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.3 identifier. For NA-STRICT-1.0, use the exact `LicenseRef-...Strict-1.0` printed at the top of the selected strict template; do not reuse the NA-1.3 identifier.
 
 ### npm / Node.js / TypeScript — package.json
 
