@@ -24,43 +24,43 @@ Choose exactly one file:
 
 ~~~bash
 # Apache License 2.0
-curl -fsSL "$BASE/Apache-2.0na.md" -o LICENSE
+curl -fsSL "$BASE/Apache-2.0_NA.md" -o LICENSE
 
 # GNU General Public License v3.0
-curl -fsSL "$BASE/GPL-3.0na.md" -o LICENSE
+curl -fsSL "$BASE/GPL-3.0_NA.md" -o LICENSE
 
 # MIT License
-curl -fsSL "$BASE/MITna.md" -o LICENSE
+curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 # BSD 2-Clause
-curl -fsSL "$BASE/BSD-2-Clause-na.md" -o LICENSE
+curl -fsSL "$BASE/BSD-2-Clause_NA.md" -o LICENSE
 
 # BSD 3-Clause
-curl -fsSL "$BASE/BSD-3-Clause-na.md" -o LICENSE
+curl -fsSL "$BASE/BSD-3-Clause_NA.md" -o LICENSE
 
 # Boost Software License 1.0
-curl -fsSL "$BASE/BSL-1.0na.md" -o LICENSE
+curl -fsSL "$BASE/BSL-1.0_NA.md" -o LICENSE
 
 # Creative Commons Zero 1.0
-curl -fsSL "$BASE/CC0-1.0na.md" -o LICENSE
+curl -fsSL "$BASE/CC0-1.0_NA.md" -o LICENSE
 
 # Eclipse Public License 2.0
-curl -fsSL "$BASE/EPL-2.0na.md" -o LICENSE
+curl -fsSL "$BASE/EPL-2.0_NA.md" -o LICENSE
 
 # GNU Affero General Public License v3.0
-curl -fsSL "$BASE/AGPL-3.0na.md" -o LICENSE
+curl -fsSL "$BASE/AGPL-3.0_NA.md" -o LICENSE
 
 # GNU General Public License v2.0
-curl -fsSL "$BASE/GPL-2.0na.md" -o LICENSE
+curl -fsSL "$BASE/GPL-2.0_NA.md" -o LICENSE
 
 # GNU Lesser General Public License v2.1
-curl -fsSL "$BASE/LGPL-2.1na.md" -o LICENSE
+curl -fsSL "$BASE/LGPL-2.1_NA.md" -o LICENSE
 
 # Mozilla Public License 2.0
-curl -fsSL "$BASE/MPL-2.0na.md" -o LICENSE
+curl -fsSL "$BASE/MPL-2.0_NA.md" -o LICENSE
 
 # The Unlicense
-curl -fsSL "$BASE/Unlicense-na.md" -o LICENSE
+curl -fsSL "$BASE/Unlicense_NA.md" -o LICENSE
 ~~~
 
 The commands above are alternatives. Running them all in sequence would overwrite LICENSE repeatedly.
@@ -82,7 +82,7 @@ if [ "${#REVISION}" -ne 40 ]; then
 fi
 
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
-FILE="MITna.md"       # Change to exactly one selected template
+FILE="MIT_NA.md"       # Change to exactly one selected template
 EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"  # Match the selected file's exact identifier
 DEST="LICENSE"        # Or LICENSE.md
 
@@ -143,7 +143,7 @@ if ($REVISION -notmatch '^[0-9a-f]{40}$') {
     throw "REVISION must be a full 40-character lowercase hexadecimal commit SHA."
 }
 $Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
-$File = "MITna.md"
+$File = "MIT_NA.md"
 $ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
 $Destination = "LICENSE"
 
@@ -251,7 +251,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MITna.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -281,7 +281,7 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 Example for MITNA-1.3:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MITna.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
