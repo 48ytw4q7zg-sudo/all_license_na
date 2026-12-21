@@ -1,13 +1,14 @@
 # Changelog
 
-## Unreleased — documentation and research refresh (project version remains 1.3.1)
+## Unreleased — Markdown license edition and research refresh (project version remains 1.3.1)
 
-- Added English and Simplified Chinese repository maps, project-strength summaries and contributor acknowledgements.
-- Added a separately named strict-policy design guide. It is explicitly non-operative and does not amend the 13 NA-1.3 templates.
-- Expanded bilingual upstream research with PRs #89, #108 and #111, relevant Issue discussions and newly observed Fork branches; proposal status and review limitations are stated.
-- Added Anthropic-route preflight guidance for IDEs, agents, APIs, MCP tools, cloud gateways, CI and background indexing; clarified that retention settings alone are not permission.
-- Updated the non-binding CLAUDE.md author notice and expanded validation for new guides and research references.
-- No license template, LicenseRef identifier, root LICENSE, legacy CS-1.0 text or project version was changed.
+- Added 13 complete opt-in NA-STRICT-1.0 templates, one for each of the 13 original license families.
+- Added the canonical NA-STRICT-1.0-ADDENDUM.md master and NA-1.3-ADDENDUM.md master. The 13 strict templates share one byte-identical strict addendum; the 13 standard templates were verified against the byte-identical NA-1.3 master.
+- Verified each new strict template preserves its corresponding Original License Text section exactly as in the existing template, with a unique custom LicenseRef-...Strict-1.0.
+- Added English and Simplified Chinese README matrix entries, project maps, advantages, legal-boundary notes and contributor acknowledgements for both selectable editions.
+- Rewrote CONTRIBUTING.md to define Markdown-only license/documentation contributions, verbatim official-text preservation and identical shared addendum requirements.
+- Refreshed bilingual upstream research with current PR/Issue discussion, newly observed forks and branch snapshots; clearly distinguished official upstream main from community fork branches.
+- No scripts, programs, GitHub Actions, workflows, CI configuration, installers, platform integrations, root LICENSE, historical CS-1.0 terms or project version were changed.
 
 ## 1.3.1 — 2026-12-20
 
