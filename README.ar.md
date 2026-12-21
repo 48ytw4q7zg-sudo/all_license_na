@@ -5,7 +5,7 @@
 **13 قالبًا مخصصًا من NA-1.3 ضمن عائلات تراخيص مألوفة، لأصحاب الحقوق الذين يريدون تحديد قيد NO ANTHROPIC / NO CLAUDE خاص بعمل معين من دون نقل جميع مشروعاتهم أولًا إلى ترخيص على نمط MIT.**
 
 [![ترخيص المستودع: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![قالب نموذجي: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MITna.md)
+[![قالب نموذجي: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
 [![الإصدار](https://img.shields.io/badge/version-1.3.1-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
@@ -121,23 +121,23 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 
 | الملف | الترخيص الأصلي | معرّف SPDX الأصلي | المعرّف المخصص |
 |---|---|---|---|
-| [Apache-2.0na.md](Apache-2.0na.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0na.md](GPL-3.0na.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MITna.md](MITna.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause-na.md](BSD-2-Clause-na.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause-na.md](BSD-3-Clause-na.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0na.md](BSL-1.0na.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0na.md](CC0-1.0na.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0na.md](EPL-2.0na.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0na.md](AGPL-3.0na.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0na.md](GPL-2.0na.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1na.md](LGPL-2.1na.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0na.md](MPL-2.0na.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense-na.md](Unlicense-na.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### اصطلاحات التسمية
 
-تستخدم أسماء الملفات معرّف SPDX المختصر الأصلي متبوعًا بـ na و.md. وتُلحق na مباشرةً بأسماء MIT وApache-2.0 وGPL-3.0 وGPL-2.0 وLGPL-2.1 وBSL-1.0 وCC0-1.0 وEPL-2.0 وAGPL-3.0 وMPL-2.0. أما الأسماء التي تنتهي بكلمة كاملة فيُستخدم قبل na شرطة وصل، مثل BSD-2-Clause-na.md وBSD-3-Clause-na.md وUnlicense-na.md. وتبدأ جميع معرّفات SPDX المخصصة بـ LicenseRef-.
+تستخدم أسماء الملفات معرّف SPDX المختصر الأصلي متبوعًا بـ na و.md. وتُلحق na مباشرةً بأسماء MIT وApache-2.0 وGPL-3.0 وGPL-2.0 وLGPL-2.1 وBSL-1.0 وCC0-1.0 وEPL-2.0 وAGPL-3.0 وMPL-2.0. أما الأسماء التي تنتهي بكلمة كاملة فيُستخدم قبل na شرطة وصل، مثل BSD-2-Clause_NA.md وBSD-3-Clause_NA.md وUnlicense_NA.md. وتبدأ جميع معرّفات SPDX المخصصة بـ LicenseRef-.
 
 ### مواد CS-1.0 القديمة المنفصلة
 
@@ -153,7 +153,7 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 
 ~~~bash
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MITna.md" -o LICENSE
+curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
 يستخدم هذا المثال فرع main القابل للتغيير وهو للتوضيح فقط، وليس إصدارًا مثبتًا. لا تشغّل جميع أوامر تنزيل القوالب بالتتابع؛ فكل أمر يكتب إلى الوجهة نفسها، ويجب اختيار قالب واحد مناسب فقط. تحقق مما إذا كان ملف LICENSE موجودًا قبل التثبيت، واتبع الإجراء الآمن في [INSTALLATION.md](INSTALLATION.md) بدلًا من استبداله بصمت.
@@ -213,7 +213,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 ### ترخيص المستودع GPL-3.0-only وقالب GPL-3.0NA مساران منفصلان للترخيص
 
 - **ترخيص المستودع:** ملف الجذر [LICENSE](LICENSE) هو نص GNU GPL-3.0-only غير المعدل. ويحكم مواد هذا المستودع بالقدر الذي يملك فيه أصحاب الحقوق المعنيون تلك الحقوق.
-- **قالب GPL-3.0NA:** يعيد [GPL-3.0na.md](GPL-3.0na.md) إنتاج GPLv3 ويضيف NA-1.3 تحت المعرّف المخصص LicenseRef-GPL-3.0NA-1.3. وهو خيار منفصل مخصص من نوع source-available لصاحب الحقوق ليختاره لعمل آخر يملكه أو يملك صلاحية ترخيصه.
+- **قالب GPL-3.0NA:** يعيد [GPL-3.0_NA.md](GPL-3.0_NA.md) إنتاج GPLv3 ويضيف NA-1.3 تحت المعرّف المخصص LicenseRef-GPL-3.0NA-1.3. وهو خيار منفصل مخصص من نوع source-available لصاحب الحقوق ليختاره لعمل آخر يملكه أو يملك صلاحية ترخيصه.
 - **ليسا تراكميين على نسخة واحدة:** يمثل الملفان مسارين ترخيصيين مختلفين؛ فلا تصف GPL-3.0-only وGPL-3.0NA بأنهما شرطان تراكميان خاليان من التعارض للنسخة نفسها. وتضع المادتان 7 و10 من GPLv3 قيودًا على الشروط الإضافية والقيود اللاحقة.
 
 ### لا يجوز التبادل بين NA-1.3 الحالي وCS-1.0 القديم
