@@ -145,7 +145,7 @@ The 13 current base templates use **NA-1.3**. The original SPDX identifier descr
 
 ### Naming convention
 
-File names use the original SPDX short identifier plus na and .md. MIT, Apache-2.0, GPL-3.0, GPL-2.0, LGPL-2.1, BSL-1.0, CC0-1.0, EPL-2.0, AGPL-3.0 and MPL-2.0 are concatenated directly with na. Names ending in a complete word use a hyphen before na, as in BSD-2-Clause_NA.md, BSD-3-Clause_NA.md and Unlicense_NA.md. All custom SPDX identifiers begin with LicenseRef-.
+File names now use the original SPDX short identifier followed by `_NA.md`, making the custom edition visually distinct from the unmodified base license. Examples include `MIT_NA.md`, `Apache-2.0_NA.md`, `GPL-3.0_NA.md`, `BSD-2-Clause_NA.md` and `Unlicense_NA.md`. The custom SPDX identifiers remain unchanged and begin with `LicenseRef-`.
 
 ### Separate legacy CS-1.0 materials
 
