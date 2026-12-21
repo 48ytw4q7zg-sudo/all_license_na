@@ -6,10 +6,10 @@
 
 [![ریپوزٹری لائسنس: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![مثالی ٹیمپلیٹ: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![ورژن](https://img.shields.io/badge/version-1.3.2-informational.svg)](VERSION)
+[![ورژن](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**پروجیکٹ ورژن:** 1.3.2 · **موجودہ بنیادی ٹیمپلیٹس:** NA-1.3 · **پرانا اختیاری متبادل:** NA-1.2 + CS-1.0 · **اس NA ایڈیشن کے مصنف:** Qxw · [تبدیلیوں کی فہرست](CHANGELOG.md)
+**پروجیکٹ ورژن:** 1.3.3 · **موجودہ بنیادی ٹیمپلیٹس:** NA-1.3 · **پرانا اختیاری متبادل:** NA-1.2 + CS-1.0 · **اس NA ایڈیشن کے مصنف:** Qxw · [تبدیلیوں کی فہرست](CHANGELOG.md)
 
 **ریپوزٹری:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **اپ اسٹریم:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -160,7 +160,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 یہ مثال mutable main branch سے فائل ڈاؤن لوڈ کرتی ہے اور صرف وضاحت کے لیے ہے۔ یہ pinned release نہیں۔ تمام template download commands ایک کے بعد ایک نہ چلائیں: ہر command ایک ہی destination میں لکھتی ہے، اس لیے صرف ایک قابلِ اطلاق template منتخب کریں۔ انسٹال کرنے سے پہلے دیکھیں کہ LICENSE فائل پہلے سے موجود ہے یا نہیں؛ خاموشی سے overwrite کرنے کے بجائے [INSTALLATION.md](INSTALLATION.md) کا محفوظ طریقہ اپنائیں۔
 
-قابلِ تکرار adoption کے لیے مخصوص source revision کا جائزہ لیں اور مکمل commit SHA pin کریں۔ repository کی VERSION فائل **1.3.2** بتاتی ہے، لیکن version string یہ ثابت نہیں کرتی کہ اسی نام کا Git tag موجود ہے۔ v1.3.0 tag تاریخی ہے اور سابقہ NA-1.2 generation کی طرف اشارہ کرتا ہے؛ اسے موجودہ NA-1.3 templates کے pinned reference کے طور پر استعمال نہ کریں۔
+قابلِ تکرار adoption کے لیے مخصوص source revision کا جائزہ لیں اور مکمل commit SHA pin کریں۔ repository کی VERSION فائل **1.3.3** بتاتی ہے، لیکن version string یہ ثابت نہیں کرتی کہ اسی نام کا Git tag موجود ہے۔ v1.3.0 tag تاریخی ہے اور سابقہ NA-1.2 generation کی طرف اشارہ کرتا ہے؛ اسے موجودہ NA-1.3 templates کے pinned reference کے طور پر استعمال نہ کریں۔
 
 ---
 
