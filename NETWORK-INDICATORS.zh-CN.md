@@ -99,3 +99,12 @@ GitHub 托管仓库的所有者不能在 GitHub 的基础设施上安装 nftable
 - [Anthropic IP 文档](https://platform.claude.com/docs/en/api/ip-addresses)。
 
 本文为技术操作说明，不构成法律意见，也不保证任何措施能够实际执行。
+
+
+## 9. Robotic Gcore 导出分支复核 — 2026-12-21
+
+保留的 [geri4/robotic gcore-exports 分支](https://github.com/geri4/robotic/tree/gcore-exports) 新增了 Gcore CDN IP ACL、WAAP 高级规则和自定义规则部署示例。其规则导出使用的仍是当前 Robotic main 快照和 Schedule A 已覆盖的同一组 19 个 IP/CIDR 与 5 个 ASN。本次未发现额外 IP 前缀。
+
+Robotic 当前公开的数据属于 IP/ASN 与防火墙/WAF 规则数据，并不是完整的爬虫域名清单。它没有提供每一个爬虫主机名、API 主机名、代理或中介域名的权威穷尽列表。不得仅凭普通产品/API 主机名推断爬虫身份，也不得一概封禁共享 CDN/云服务域名。域名、爬虫 User-Agent、服务 IP、托管浏览器 IP 和 ASN 应作为不同指标类别分别记录来源与范围。
+
+Gcore 文件只是部署示例。实际使用前必须检查 ACL 替换语义、规则数量配额、已有客户规则、误拦截影响和回滚方案。本仓库不会自动应用任何防火墙或 WAF 规则。
