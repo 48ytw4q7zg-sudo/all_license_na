@@ -2,7 +2,7 @@
 
 # all_license_na
 
-**13 plantillas personalizadas NA-1.3 para familias de licencias conocidas, dirigidas a titulares de derechos que desean definir una restricción NO ANTHROPIC / NO CLAUDE específica para cada obra sin tener que migrar todos sus proyectos a una licencia de estilo MIT.**
+**26 plantillas personalizadas completas para 13 familias de licencias oficiales: 13 ediciones NA-1.3 y 13 ediciones opcionales más estrictas NA-STRICT-1.0.**
 
 [![Licencia del repositorio: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Plantilla de ejemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
@@ -14,6 +14,8 @@
 **Repositorio:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > Este repositorio ofrece textos de licencias y documentación para adoptarlos. No es una herramienta de ejecución, un bloqueador de rastreadores ni un sistema técnico de control de acceso. Cada plantilla NA es un texto de licencia personalizado **source-available**: no es una licencia estándar sin modificar ni una licencia open source aprobada por la OSI. Lea el archivo completo que vaya a elegir y [LEGAL.md](LEGAL.md) antes de adoptarlo.
+
+**Edición estricta opcional:** ahora existe una plantilla completa NA-STRICT-1.0 para cada una de las 13 familias originales. Cada plantilla conserva sin cambios el texto oficial de la licencia y las 13 comparten el mismo [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md). Consulte la matriz completa en el [README en inglés](README.md#3-license-matrix) o el [README en chino simplificado](README.zh-CN.md#3-许可证矩阵). Para una misma copia, elija solo una plantilla completa: NA-1.3 o NA-STRICT-1.0.
 
 ---
 
