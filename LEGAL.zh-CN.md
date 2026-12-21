@@ -4,7 +4,7 @@
 
 ## 1. NA 模板是定制的 source-available 条款
 
-当前每个 NA-1.3 模板都会复现一份原始许可证文本，并附加定制的 NA-1.3 附加条款。二者组合后形成的是定制的源码可见（source-available）许可证文本，而不是未经修改的原始许可证，也不是 OSI 认可的开源许可证。
+当前 13 份 NA-1.3 模板分别复现对应的原始许可证文本，并追加统一的 NA-1.3 附加条款；其规范母本为 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md)。另有 13 份 NA-STRICT-1.0 模板，分别复现相同的 13 种原始许可证文本，并追加统一的严格版附加条款；其规范母本为 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。每份组合文本均属于定制的源码可见（source-available）许可证，而不是未经修改的原始许可证，也不是 OSI 认可的开源许可证。
 
 不要只使用原始许可证标识来描述完整的 NA 模板。应使用所选文件中印出的自定义 LicenseRef 标识，并随项目提供完整许可证文本。
 
@@ -97,7 +97,9 @@ ZDR、关闭训练、短期数据留存、私有工作区、企业套餐或第�
 ## 10. 项目参考
 
 - 仓库许可证：[LICENSE](LICENSE) —— 标准 GPL-3.0-only。
-- GPL-3.0NA 模板：[GPL-3.0na.md](GPL-3.0na.md) —— 自定义 LicenseRef-GPL-3.0NA-1.3。
+- GPL-3.0NA 标准模板：[GPL-3.0_NA.md](GPL-3.0_NA.md) —— 自定义 LicenseRef-GPL-3.0NA-1.3。
+- GPL-3.0NA 严格模板：[GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) —— 自定义 LicenseRef-GPL-3.0NA-Strict-1.0。
+- 两个版本的附加条款母本：[NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) 和 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。
 - 当前 NA-1.3 与 NA-STRICT-1.0 模板集合：见 [许可证矩阵](README.zh-CN.md#3-许可证矩阵)。
 - 严格版附加条款规范母本：[NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。
 - 历史 CS 材料：[MITna-cs.md](MITna-cs.md) 和 [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md)。
