@@ -5,7 +5,7 @@
 **最重要的两条规则：**
 
 1. 每份模板中的 **Original License Text 必须与对应官方/权威来源逐字一致**。不得改写、删节、重新格式化后造成文本变化，也不得擅自替换官方版权、专利、免责声明或条件。
-2. **项目改编条款按版本统一维护。** 13 份 NA-1.3 模板必须逐字使用 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) 的完整内容；13 份 NA-STRICT-1.0 模板必须逐字使用 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md) 的完整内容。不得按基础许可证家族私自增加、删除或改写共同条款。
+2. **项目改编条款按版本统一维护。** 13 份 NA-1.3 模板必须逐字使用 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 的完整内容；13 份 NA-STRICT-1.0 模板必须逐字使用 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) 的完整内容。不得按基础许可证家族私自增加、删除或改写共同条款。
 
 本项目由采用者自行选择完整许可证。NA-1.3 与 NA-STRICT-1.0 是两个不同的选择，不是同一副本上的累计条款。
 
@@ -45,7 +45,7 @@ Upstream concept: MIT + NO CLAUDE / NO ANTHROPIC licensing approach, The Shop �
 2. 从 SPDX License List 或原始许可证维护方的权威发布来源，确定确切的基础许可证和文本版本。
 3. 选择对应版本：NA-1.3 或 NA-STRICT-1.0。两者只能选择其一。
 4. 复制对应完整模板的结构，**不得修改官方原文区段**。
-5. NA-1.3 模板必须完整追加 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md)；NA-STRICT-1.0 模板必须完整追加 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。不得家族化改写，也不得只挑选其中部分条款。
+5. NA-1.3 模板必须完整追加 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md)；NA-STRICT-1.0 模板必须完整追加 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。不得家族化改写，也不得只挑选其中部分条款。
 6. 使用唯一且准确的自定义 `LicenseRef-`。完整组合文本不得仅用原始 SPDX 标识代替。
 7. 同步更新英文和简体中文许可证矩阵、项目目录说明、法律边界说明及致谢（仅在确有新增来源时）。
 8. 提交 Markdown 文件变更并发起 Pull Request，明确列出：官方原文来源、文本版本/来源日期、使用的规范附加条款、原文未改动的核验结果，以及新增的自定义标识。
@@ -54,11 +54,11 @@ Upstream concept: MIT + NO CLAUDE / NO ANTHROPIC licensing approach, The Shop �
 
 ### NA-1.3
 
-[NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) 是 13 份 NA-1.3 模板的规范母本。任何对 NA-1.3 改编条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 13 份 NA-1.3 模板。
+[NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 是 13 份 NA-1.3 模板的规范母本。任何对 NA-1.3 改编条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 13 份 NA-1.3 模板。
 
 ### NA-STRICT-1.0
 
-[NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md) 是 13 份 NA-STRICT-1.0 模板的规范母本。任何对严格版共同条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 13 份严格模板。
+[NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) 是 13 份 NA-STRICT-1.0 模板的规范母本。任何对严格版共同条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 13 份严格模板。
 
 不得只修改 MIT、GPL、Apache、BSD、CC0 或其他某一种基础家族的共同条款副本。若确实需要不同政策，应另行命名新版本、新的 `LicenseRef-` 和独立完整模板集，而不是在某一份模板中偷偷加入额外限制。
 
@@ -87,7 +87,7 @@ Pull Request 可以包含许可证/配套 Markdown 文档，以及为本仓库�
 **Two mandatory rules:**
 
 1. The **Original License Text in every template must remain verbatim-identical to its official/authoritative source**. Do not rewrite, abridge, or alter the source wording, copyright notices, patent terms, disclaimers or conditions.
-2. **Project-authored restrictions must be identical across all templates of the same edition.** All 13 NA-1.3 templates must reproduce the complete [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) text. All 13 NA-STRICT-1.0 templates must reproduce the complete [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md) text. Do not customize the common addendum per base-license family.
+2. **Project-authored restrictions must be identical across all templates of the same edition.** All 13 NA-1.3 templates must reproduce the complete [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) text. All 13 NA-STRICT-1.0 templates must reproduce the complete [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) text. Do not customize the common addendum per base-license family.
 
 Adopters choose one complete license. NA-1.3 and NA-STRICT-1.0 are separate alternatives, not cumulative layers on the same copy.
 
@@ -120,16 +120,16 @@ Also preserve the complete original license text and its notices; the selected e
 2. Identify the exact base-license and text version from the SPDX License List or the original license steward's authoritative publication.
 3. Select one edition only: NA-1.3 or NA-STRICT-1.0.
 4. Copy the corresponding complete template structure, leaving the Original License Text section unchanged.
-5. Append the complete canonical [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) or [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md), as applicable. Do not rewrite family-specific fragments or select only some clauses.
+5. Append the complete canonical [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) or [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md), as applicable. Do not rewrite family-specific fragments or select only some clauses.
 6. Use a unique, accurate custom `LicenseRef-`. Do not identify the complete custom combination solely by the original SPDX identifier.
 7. Update the English and Simplified Chinese license matrices, project directory guide, legal-boundary guide and acknowledgements where relevant.
 8. Open a PR documenting the official source, text version/source date, selected canonical addendum, verification that the original text is unchanged, and the custom identifier.
 
 ### 4. Rules for changing a shared addendum
 
-**NA-1.3:** [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 13 NA-1.3 templates.
+**NA-1.3:** [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 13 NA-1.3 templates.
 
-**NA-STRICT-1.0:** [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 13 strict templates.
+**NA-STRICT-1.0:** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 13 strict templates.
 
 Never modify only one family's copy of a shared addendum. A genuinely different policy requires a separately named edition, a new `LicenseRef-`, and a complete independent template set—not a hidden extra restriction in one file.
 
