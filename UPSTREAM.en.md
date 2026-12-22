@@ -617,3 +617,50 @@ Review time: 2026-12-22 07:30 (UTC+08:00). This pass checked current upstream PR
 4. Continue improving safe adoption, accurate metadata, flow-down, rights provenance and candid legal limitations; do not use unreviewed auto-relicensing tools, tracking pixels or self-reported logs as proof.
 
 Snapshot limits: the PR search returned 28 open results. The open-issue search reached its 100-result cap, so 100 is not an exact total. The upstream official branch list returned only main.
+
+
+## 16. 2026-12-22 10:56 follow-up: new issues, fork branches and policy boundaries
+
+**Review time:** 2026-12-22 10:56 (UTC+08:00). This is a new point-in-time snapshot. Open issues, pull requests and fork proposals are not upstream-adopted policy.
+
+### New or updated upstream discussions
+
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) continues the question of extending restrictions to all closed AI. Recent comments propose materially different directions: stay focused on Anthropic; restrict development of proprietary models offered to others; apply a vendor-neutral restriction to all closed-weight AI; or require reciprocity by publishing model weights or training data for each stage. Some comments also caution against banning general research. The thread does not establish consensus.
+- [Issue #144](https://github.com/the-shop/mitnc/issues/144) includes a comment requesting “Apache 2.0 NC” and “BSDNC”. Those labels do not identify an exact license, authoritative source text, SPDX identifier or precise meaning of Non-Commercial. This repository already includes Apache-2.0, BSD-2-Clause and BSD-3-Clause; it will not add speculative templates before the source and policy scope are clear.
+- [Issue #171](https://github.com/the-shop/mitnc/issues/171) points to Andy7yan's experimental [AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license). Its v0.1 draft proposes stage-based reciprocity: publish usable model weights or the corresponding training data for each covered stage. This is a different architecture from excluding Anthropic based on party identity or processing conduct.
+- [Issue #146](https://github.com/the-shop/mitnc/issues/146) contains strongly worded criticism and support. It reinforces the need to disclose source-available status, scope and costs accurately, but comment volume or sentiment is not a legal finding or consensus.
+- Earlier [Issue #155](https://github.com/the-shop/mitnc/issues/155) (MITNAI) is closed; [Issue #156](https://github.com/the-shop/mitnc/issues/156) (MIT + NO AI) remains open; [Issue #153](https://github.com/the-shop/mitnc/issues/153) discusses KCRL reciprocity. These are not folded into the Anthropic-specific NA family.
+
+### Recently reviewed PRs and contributor fork branches
+
+The branches below belong to contributor forks. They are not official branches of the-shop/mitnc and their changes have not been merged into upstream main. The PRs were open at the time of review:
+
+| PR / contributor | Fork branch | Useful idea | Decision for this project |
+|---|---|---|---|
+| [#59 Kevin233B](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1) | `propose-mitnc-1.1` | Separate Excluded Parties from processing systems; define derived material; clarify flow-down, targeted funding/commissioning, actual rights-holder authority, TDM/RMI and safer adoption tooling | Borrow structural ideas; do not copy the exception permitting independent Claude processing for a user's own purpose, which conflicts with this project's Work-specific strict path |
+| [#62 debug-zhang](https://github.com/debug-zhang/mitnc/tree/fix/harden-license-installer) | `fix/harden-license-installer` | Pin source SHA, UTF-8 safety, exact placeholder checks, no-overwrite default, failure cleanup, atomic creation and offline tests | This project already applies the same safety principles in its own POSIX/PowerShell procedure and regression suite; do not copy an MITNC-only script wholesale |
+| [#58 minwiki7456](https://github.com/minwiki7456/mitnc/tree/feat/mitnc-strict-variant) | `feat/mitnc-strict-variant` | Address proxy routing, synthetic data, embeddings, tokenizers, RL traces, results-only evaluations and indirect benefit; keep Strict opt-in | This project already has a separate NA-STRICT-1.0 edition; preserve version separation |
+| [#89 LeonardoKidd](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0) | `add-mitnc-strict-1.0` | Separate strict identifier, no ZDR/enterprise bypass, third-party routing, silent routing and remediation boundaries | Borrow the separate-variant and boundary-documentation principles; do not copy unmerged text |
+| [#111 1-dcjiang](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register) | `add-exclusion-register` | Register exclusion basis, scope, evidence state and end/review status | This project already adopted the register structure but retains its Work-specific policy rather than the proposal's entity-only policy |
+| [#73 1-dcjiang](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation) | `add-usage-attestation` | Optional local agent activity record with limitations | Not added as compliance proof: self-reported logs can be disabled, forged or incomplete; absence does not prove non-use |
+| [#54 aya71404](https://github.com/aya71404/mitnc/tree/patch-1) | `patch-1` | Contributor/GPL preflight, metadata updates and no-overwrite defaults for adoption tooling | Borrow the preflight principle only; do not integrate an unadapted third-party bulk relicensing tool |
+| [#43 0xsylum / NCSAL](https://github.com/0xsylum/NCSAL) | Fork `main` | Separate IP permission from contractual assent; clarify provenance, outputs, derivatives and contributor patent agreements | Research as an independent license architecture; do not merge its contractual layer or patent terms into existing templates |
+
+### Newly reviewed adjacent projects
+
+- [CodingLikeCoking/MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) publishes MIT-NPAI-1.0, preserving an Anthropic-specific exclusion while adding restrictions on developing proprietary AI models offered to others, yet allowing ordinary independent assistant use. It illustrates a different policy boundary.
+- [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) publishes an AICL v0.1 draft proposing a stage-based “weights or data” reciprocity choice and acknowledging uncertainty about copyright in model weights and downstream reach.
+- These are acknowledged and compared as independent proposals, not upstream policy or automatically compatible addenda.
+
+### Documentation changes made in this repository
+
+- In response to repository Issue #12's questions about project purpose, beneficiaries, costs, failure criteria and retirement conditions, added bilingual `PROJECT-PURPOSE.md` and `PROJECT-PURPOSE.zh-CN.md`. These are maintainer governance notes; the existing `PURPOSE-TEMPLATE` remains a blank worksheet for adopters.
+- Clarified the derivative, summary, embedding, index and excerpt boundary in both exclusion registers. The actual Protected Material definitions and protectable rights control; no numeric “short excerpt” safe harbor is created, and unprotected facts/ideas or independent creation are not automatically covered. These explanations do not amend license text.
+- Recorded the policy decisions on #90, #144, #171 and #146 in both policy-decision records: no silent all-closed-AI/all-AI expansion, no speculative NC license names, and no merging of weights/data reciprocity into the Anthropic-specific text.
+- Corrected the stale 1.3.1 statement in the Simplified Chinese README and linked the project-purpose note from the English/Chinese README and overviews.
+
+### Branch and commit status
+
+At this review snapshot, the official the-shop/mitnc branch listing returned only `main`; all development branches above are in forks. This repository continues to use `main` as its authoritative development line and has no open PR at this snapshot. Historical branches are not bulk-merged because they lag behind and could overwrite current canonical files; they are not claimed to have been deleted. This pass committed documentation changes directly to this repository's `main` and did not create a new branch.
+
+**Unchanged:** the official base-license source text in all 26 templates, the canonical NA-1.3 and NA-STRICT-1.0 addenda, every LicenseRef identifier, legacy CS-1.0 text and the root GPL-3.0-only LICENSE. All new boundary notes are outside the license texts.
