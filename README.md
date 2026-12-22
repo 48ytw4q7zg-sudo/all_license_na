@@ -15,7 +15,7 @@
 
 > This repository provides license texts and adoption documentation. It is not a runtime tool, crawler blocker or technical access-control system. Each NA template is a custom **source-available** license text, not an unmodified standard license or an OSI-approved open-source license. Read the complete selected file and [LEGAL.md](LEGAL.md) before adopting it.
 
-**Project map and credits:** [Repository structure, project strengths and acknowledgements](PROJECT-OVERVIEW.md) · [License scanner and SBOM compatibility](LICENSE-SCANNER-COMPATIBILITY.md) · [Optional adopter purpose worksheet](PURPOSE-TEMPLATE.md) · [NA-STRICT-1.0 edition guide](STRICT-PROFILE.md) · [Upstream/Fork research](UPSTREAM.en.md) · [Policy decisions and compatibility risks](POLICY-DECISIONS.md) · [Exclusion register and scope record](EXCLUSION-REGISTER.md) · [Contribution governance](GOVERNANCE.md) · [Robotic-derived network indicators and deployment limits](NETWORK-INDICATORS.md).
+**Project map and credits:** [Repository structure, project strengths and acknowledgements](PROJECT-OVERVIEW.md) · [License scanner and SBOM compatibility](LICENSE-SCANNER-COMPATIBILITY.md) · [Project purpose and review criteria](PROJECT-PURPOSE.md) · [Optional adopter purpose worksheet](PURPOSE-TEMPLATE.md) · [NA-STRICT-1.0 edition guide](STRICT-PROFILE.md) · [Upstream/Fork research](UPSTREAM.en.md) · [Policy decisions and compatibility risks](POLICY-DECISIONS.md) · [Exclusion register and scope record](EXCLUSION-REGISTER.md) · [Contribution governance](GOVERNANCE.md) · [Robotic-derived network indicators and deployment limits](NETWORK-INDICATORS.md).
 
 ---
 
