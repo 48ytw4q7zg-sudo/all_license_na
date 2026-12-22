@@ -47,6 +47,8 @@ all_license_na/
 │   └── 公开 Fork/PR 贡献模式与维护者控制的 main 分支规则
 ├── POLICY-DECISIONS.md / POLICY-DECISIONS.zh-CN.md
 │   └── 政策取舍和高风险兼容性决策记录
+├── PROJECT-PURPOSE.md / PROJECT-PURPOSE.zh-CN.md
+│   └── Maintainer purpose, scope, costs, failure tests and review/retirement criteria
 ├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
 │   └── 本目录说明、项目优势、研究致谢
 ├── CLAUDE.md
@@ -170,3 +172,18 @@ all_license_na/
 同时感谢 MIT + NO AI 讨论（Issue #156，承接已关闭的 Issue #155）以及 Issue #153 中讨论的 KCRL 互惠许可草案。它们分别探索厂商中立的 AI 训练限制和模型成果互惠开放，属于实质不同的政策方向，因此不会被静默添加到本项目的 Anthropic 专项许可证系列。
 
 本项目当前最严格的选择仍是 NA-STRICT-1.0：禁止明知地通过 Anthropic 产品处理作品，并另行禁止在被许可项目全生命周期使用 Anthropic 产品。它不等于禁止所有 AI 厂商。上游 MITNC-1.1 提案仍保留较窄的附带处理路径，与本项目严格版选择不一致，因此没有复制。最新审查和 Fork 分支来源见 UPSTREAM.md 与英文版 UPSTREAM.en.md。
+
+
+## 11. 2026-12-22 新增政策讨论与社区致谢
+
+本节记录此前快照后重新审阅的公开讨论，不代表任何尚未合并的上游提案已经成为上游政策，也不代表本项目对其他方案作出背书。
+
+- **1-dcjiang**——感谢其在[本项目 Issue #12](https://github.com/48ytw4q7zg-sudo/all_license_na/issues/12) 中提出的项目目的、受影响群体、比例性、可证伪失败标准以及复审/退场条件等具体问题，并提交了[已关闭但未合并的 PR #13](https://github.com/48ytw4q7zg-sudo/all_license_na/pull/13)。本项目现已在 [PROJECT-PURPOSE.zh-CN.md](PROJECT-PURPOSE.zh-CN.md) 中记录维护者自己的项目目的和复审标准。独立的 [PURPOSE-TEMPLATE.zh-CN.md](PURPOSE-TEMPLATE.zh-CN.md) 仍是供各采用者自行填写的空白自查表；两者均不是许可证条款或认证。
+- **CodingLikeCoking**——[MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI)：独立的 MITNC 衍生方案，重点限制专有 AI 模型开发，同时保留独立用户的一般助手使用。它展示了与本项目当前 NA 规则不同、范围相对更窄的模型开发限制方向。
+- **Andy7yan**——[AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license)：实验性的互惠方案，针对每个相关训练阶段，在公开可用模型权重与训练数据之间提供选择。它属于相邻许可架构，不是单纯的主体排除条款。
+- **上游 Issue #90** 讨论是否将限制扩大到所有闭源 AI 提供方；评论体现相互竞争的观点，尚未形成共识。Issue #144 提出的 “APL”“Apache 2.0 NC” 和 “BSDNC” 也不足以确定权威原文和限制范围；本项目已经包含 Apache-2.0、BSD-2-Clause 和 BSD-3-Clause。
+- **上游 Issue #146** 包含措辞激烈的限制性许可批评。本项目将批评视为进一步披露限制范围、受影响方成本、源码可见许可身份和法律不确定性的理由，而不是认定许可无效、有效或存在社区共识的证据。详见 [UPSTREAM.md](UPSTREAM.md) 和 [POLICY-DECISIONS.zh-CN.md](POLICY-DECISIONS.zh-CN.md)。
+
+当前严格版仍然是 Anthropic 专项限制。厂商中立的“禁止所有 AI”、闭源模型开发限制，或模型权重/训练数据互惠义务，都会实质改变政策目标，因此不会被静默塞进 NA-1.3 或 NA-STRICT-1.0。未来若提供，必须拥有独立名称、标识、明确选择加入机制和兼容性审查。
+
+本次复核时，上游仓库官方分支列表仅列出 `main`；相关开发主要发生在贡献者 Fork 和开放 PR 中，并非已合并的上游政策。本项目当前没有开放 PR；历史分支不视为已合并，也不会自动并入 `main`。具体分支/Issue 状态和采纳决定见 [UPSTREAM.md](UPSTREAM.md) 与 [UPSTREAM.en.md](UPSTREAM.en.md)。
