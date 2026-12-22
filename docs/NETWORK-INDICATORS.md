@@ -1,7 +1,7 @@
 # Anthropic Network Indicators and Deployment Notes
 
 **Snapshot date:** 2026-12-21  
-**Canonical legal text:** [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md), Schedule A  
+**Canonical legal text:** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md), Schedule A  
 **Purpose:** supplementary operational reference for adopters who administer their own websites, APIs, repositories, WAFs or network perimeter.
 
 ## 1. What Robotic actually contains
@@ -86,7 +86,7 @@ The legal restriction is defined by the actual Rights Holder, Excluded Party, An
 ## 7. License and maintenance relationship
 
 - The 13 NA-1.3 templates remain unchanged by this network appendix.
-- The 13 NA-STRICT-1.0 templates contain the same dated Schedule A, copied byte-for-byte from [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md).
+- The 13 NA-STRICT-1.0 templates contain the same dated Schedule A, copied byte-for-byte from [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md).
 - Updating a separate technical feed does not retroactively alter a published license grant. A future legal change requires a separately versioned addendum and explicit adoption for future rights.
 - The official base-license sections are not modified by this companion document.
 
