@@ -2,7 +2,7 @@
 
 **状态：** 已发布、由采用者自行选择的定制许可证版本  
 **完整模板：** 13 份 `*_NA_STRICT.md` 文件  
-**统一附加条款规范母本：** [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)  
+**统一附加条款规范母本：** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)  
 **标准版本：** NA-1.3 继续保留且不变  
 **项目版本：** 见 [VERSION](VERSION)
 
