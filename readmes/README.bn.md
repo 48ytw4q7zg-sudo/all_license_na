@@ -1,21 +1,21 @@
-**🌐 ভাষা:** [English](README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **বাংলা** · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
+**🌐 ভাষা:** [English](../README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **বাংলা** · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
 
 # all_license_na
 
 **১৩টি সরকারি লাইসেন্স পরিবারের জন্য ২৬টি সম্পূর্ণ কাস্টম টেমপ্লেট: ১৩টি NA-1.3 এবং ১৩টি ঐচ্ছিক আরও কঠোর NA-STRICT-1.0 সংস্করণ।**
 
-[![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![উদাহরণ টেমপ্লেট: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![সংস্করণ](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
+[![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
+[![উদাহরণ টেমপ্লেট: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![সংস্করণ](https://img.shields.io/badge/version-1.3.3-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**প্রকল্পের সংস্করণ:** 1.3.3 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](CHANGELOG.md)
+**প্রকল্পের সংস্করণ:** 1.3.3 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
 
 **রিপোজিটরি:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **আপস্ট্রিম:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-> এই রিপোজিটরিতে লাইসেন্সের পাঠ ও তা গ্রহণের নথি রয়েছে। এটি কোনো রানটাইম টুল, crawler blocker বা প্রযুক্তিগত access-control ব্যবস্থা নয়। প্রতিটি NA টেমপ্লেট কাস্টম **source-available** লাইসেন্স-পাঠ; এটি অপরিবর্তিত মানক লাইসেন্সও নয়, OSI-অনুমোদিত open-source লাইসেন্সও নয়। গ্রহণের আগে নির্বাচিত সম্পূর্ণ ফাইল এবং [LEGAL.md](LEGAL.md) পড়ুন।
+> এই রিপোজিটরিতে লাইসেন্সের পাঠ ও তা গ্রহণের নথি রয়েছে। এটি কোনো রানটাইম টুল, crawler blocker বা প্রযুক্তিগত access-control ব্যবস্থা নয়। প্রতিটি NA টেমপ্লেট কাস্টম **source-available** লাইসেন্স-পাঠ; এটি অপরিবর্তিত মানক লাইসেন্সও নয়, OSI-অনুমোদিত open-source লাইসেন্সও নয়। গ্রহণের আগে নির্বাচিত সম্পূর্ণ ফাইল এবং [LEGAL.md](../docs/LEGAL.md) পড়ুন।
 
-**ঐচ্ছিক কঠোর সংস্করণ:** এখন ১৩টি মূল লাইসেন্স পরিবারের প্রতিটির জন্য একটি করে সম্পূর্ণ NA-STRICT-1.0 টেমপ্লেট রয়েছে। প্রতিটি টেমপ্লেটে মূল সরকারি লাইসেন্সের লেখা অপরিবর্তিত থাকে এবং ১৩টি টেমপ্লেটেই একই [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) ব্যবহৃত হয়। সম্পূর্ণ তালিকার জন্য [ইংরেজি README](README.md#3-license-matrix) অথবা [সরলীকৃত চীনা README](README.zh-CN.md#3-许可证矩阵) দেখুন। একই কপির জন্য NA-1.3 বা NA-STRICT-1.0 থেকে কেবল একটি সম্পূর্ণ টেমপ্লেট বেছে নিন।
+**ঐচ্ছিক কঠোর সংস্করণ:** এখন ১৩টি মূল লাইসেন্স পরিবারের প্রতিটির জন্য একটি করে সম্পূর্ণ NA-STRICT-1.0 টেমপ্লেট রয়েছে। প্রতিটি টেমপ্লেটে মূল সরকারি লাইসেন্সের লেখা অপরিবর্তিত থাকে এবং ১৩টি টেমপ্লেটেই একই [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md) ব্যবহৃত হয়। সম্পূর্ণ তালিকার জন্য [ইংরেজি README](../README.md#3-license-matrix) অথবা [সরলীকৃত চীনা README](README.zh-CN.md#3-许可证矩阵) দেখুন। একই কপির জন্য NA-1.3 বা NA-STRICT-1.0 থেকে কেবল একটি সম্পূর্ণ টেমপ্লেট বেছে নিন।
 
 ---
 
@@ -56,9 +56,9 @@ NA-1.3 আরও যেসব বিষয় নিয়ন্ত্রণ ক
 
 1. Section 2 পড়ে নিন এবং নীতিটি ও এর trade-off আপনার প্রকল্পের সঙ্গে মানানসই কি না সিদ্ধান্ত নিন।
 2. [লাইসেন্স ম্যাট্রিক্স](#3-লাইসেন্স-ম্যাট্রিক্স) থেকে একটি ভিত্তি লাইসেন্স বেছে নিন।
-3. ফাইলটি ইনস্টল করতে [INSTALLATION.md](INSTALLATION.md) অনুসরণ করুন, কেবল প্রযোজ্য copyright placeholder বদলান এবং সম্পূর্ণ লাইসেন্স-পাঠ অক্ষত রাখুন।
+3. ফাইলটি ইনস্টল করতে [INSTALLATION.md](../docs/INSTALLATION.md) অনুসরণ করুন, কেবল প্রযোজ্য copyright placeholder বদলান এবং সম্পূর্ণ লাইসেন্স-পাঠ অক্ষত রাখুন।
 4. README, NOTICE এবং package metadata-তে সম্পূর্ণ custom license ও তার LicenseRef identifier উল্লেখ করুন।
-5. বিশেষত বাণিজ্যিক বিতরণ বা একাধিক jurisdiction-এ ব্যবহারের আগে [LEGAL.md](LEGAL.md) পড়ুন।
+5. বিশেষত বাণিজ্যিক বিতরণ বা একাধিক jurisdiction-এ ব্যবহারের আগে [LEGAL.md](../docs/LEGAL.md) পড়ুন।
 
 ---
 
@@ -98,7 +98,7 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | ব্যঙ্গাত্মক MITOC-1.0 পাঠে অভিপ্রেত লক্ষ্যগোষ্ঠী উল্টে দেয় | Anthropic বাদ দিতে চাওয়া Rights Holder-এর জন্য সাধারণ বিকল্প নয় |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | লাইসেন্সের সঙ্গে সম্পর্কহীন Claude-README.md ফাইল যোগ করে, যাতে agent-কে আর্থিক লেনদেন শুরু করতে প্ররোচিত করার prompt-injection নির্দেশনা আছে | লাইসেন্স উদ্ভাবন নয়; অনিরাপদ instruction-injection উদাহরণ হিসেবে চিহ্নিত, গ্রহণ করা হয়নি |
 
-পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](UPSTREAM.en.md)-এ আছে। **তুলনাটি ২১ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ৭৪টি Issue এবং ২৫টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
+পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২১ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ৭৪টি Issue এবং ২৫টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
 
 ### তুলনার জন্য আরও কিছু প্রকল্প
 
@@ -123,19 +123,19 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 
 | ফাইল | মূল লাইসেন্স | মূল SPDX identifier | কাস্টম identifier |
 |---|---|---|---|
-| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### নামকরণের নিয়ম
 
@@ -143,13 +143,13 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 
 ### আলাদা রাখা পুরোনো CS-1.0 উপকরণ
 
-[MITna-cs.md](MITna-cs.md) এবং [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) হলো **NA-1.2 + CS-1.0**-ভিত্তিক পৃথক পুরোনো উপকরণ। এগুলো বর্তমান ১৩টি NA-1.3 ভিত্তি টেমপ্লেটের অংশ নয়। addendum-টি NA-1.2 ভিত্তি-পাঠের জন্য লেখা; বর্তমান NA-1.3 টেমপ্লেটে এটি যোগ করা যাবে না। পুরোনো ফাইলগুলোতে LLM RESEARCH NOTICE আছে; পুরোনো পাঠ গ্রহণের আগে adopter-কে সত্যতা যাচাই করতে হবে।
+[MITna-cs.md](../licenses/MITna-cs.md) এবং [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) হলো **NA-1.2 + CS-1.0**-ভিত্তিক পৃথক পুরোনো উপকরণ। এগুলো বর্তমান ১৩টি NA-1.3 ভিত্তি টেমপ্লেটের অংশ নয়। addendum-টি NA-1.2 ভিত্তি-পাঠের জন্য লেখা; বর্তমান NA-1.3 টেমপ্লেটে এটি যোগ করা যাবে না। পুরোনো ফাইলগুলোতে LLM RESEARCH NOTICE আছে; পুরোনো পাঠ গ্রহণের আগে adopter-কে সত্যতা যাচাই করতে হবে।
 
 ---
 
 ## 4. ইনস্টলেশন ও গ্রহণ
 
-নিরাপদ ইনস্টলেশন, placeholder বদল, UTF-8 handling, package metadata, badge এবং পুনরুৎপাদনযোগ্য reference-সহ সম্পূর্ণ নির্দেশনার জন্য [INSTALLATION.md](INSTALLATION.md) দেখুন।
+নিরাপদ ইনস্টলেশন, placeholder বদল, UTF-8 handling, package metadata, badge এবং পুনরুৎপাদনযোগ্য reference-সহ সম্পূর্ণ নির্দেশনার জন্য [INSTALLATION.md](../docs/INSTALLATION.md) দেখুন।
 
 ন্যূনতম download উদাহরণ:
 
@@ -158,7 +158,7 @@ BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
 curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
-এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
+এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](../docs/INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
 
 পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.3.3** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
 
@@ -172,9 +172,9 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 1. repository fork করে নিজের fork-এ branch তৈরি করুন।
 2. মূল license text পুরোপুরি এবং আবশ্যক provenance অক্ষত রেখে পরিবর্তন করুন।
-3. নতুন template যোগ করলে [README.md](README.md) এবং [README.zh-CN.md](README.zh-CN.md)—দুটিতেই নথিবদ্ধ করুন, প্রয়োজন হলে validator mapping-ও আপডেট করুন।
+3. নতুন template যোগ করলে [README.md](../README.md) এবং [README.zh-CN.md](README.zh-CN.md)—দুটিতেই নথিবদ্ধ করুন, প্রয়োজন হলে validator mapping-ও আপডেট করুন।
 4. python3 .github/scripts/validate.py চালান।
-5. Pull Request খুলে repository-র [PR checklist](.github/pull_request_template.md) পূরণ করুন।
+5. Pull Request খুলে repository-র [PR checklist](../.github/pull_request_template.md) পূরণ করুন।
 
 maintained main branch প্রকল্পের baseline। সহযোগী নন এমন ব্যক্তিদের নিজস্ব fork-এ push করে Pull Request-এর মাধ্যমে পরিবর্তন প্রস্তাব করা উচিত; প্রকল্পের main branch-এ সরাসরি পরিবর্তন repository owner-এর নিয়ন্ত্রণাধীন।
 
@@ -188,11 +188,11 @@ Author: Qxw
 Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc
 ~~~
 
-মূল license notice, এই NA edition-এর author line, প্রযোজ্য addendum, custom identifier বা provenance মুছবেন না, আড়াল করবেন না, ভুলভাবে উপস্থাপন করবেন না। বিস্তারিত শর্তের জন্য [CONTRIBUTING.md](CONTRIBUTING.md) এবং নির্বাচিত লাইসেন্সের flow-down section দেখুন।
+মূল license notice, এই NA edition-এর author line, প্রযোজ্য addendum, custom identifier বা provenance মুছবেন না, আড়াল করবেন না, ভুলভাবে উপস্থাপন করবেন না। বিস্তারিত শর্তের জন্য [CONTRIBUTING.md](../docs/CONTRIBUTING.md) এবং নির্বাচিত লাইসেন্সের flow-down section দেখুন।
 
 ### নতুন ভিত্তি-লাইসেন্স টেমপ্লেট যোগ করা
 
-[SPDX License List](https://spdx.org/licenses/) বা তার source data থেকে মূল লাইসেন্সের সরকারি পাঠ সংগ্রহ করুন। source text হুবহু পুনরুৎপাদন করুন, একটি অনন্য LicenseRef-...NA-1.3 identifier দিন, সম্পূর্ণ বর্তমান NA-1.3 addendum যোগ করুন, আবশ্যক attribution ও provenance বজায় রাখুন এবং ফাইলটি English ও Chinese matrix এবং validator-এ অন্তর্ভুক্ত করুন। সম্পূর্ণ পদ্ধতির জন্য [CONTRIBUTING.md](CONTRIBUTING.md) দেখুন।
+[SPDX License List](https://spdx.org/licenses/) বা তার source data থেকে মূল লাইসেন্সের সরকারি পাঠ সংগ্রহ করুন। source text হুবহু পুনরুৎপাদন করুন, একটি অনন্য LicenseRef-...NA-1.3 identifier দিন, সম্পূর্ণ বর্তমান NA-1.3 addendum যোগ করুন, আবশ্যক attribution ও provenance বজায় রাখুন এবং ফাইলটি English ও Chinese matrix এবং validator-এ অন্তর্ভুক্ত করুন। সম্পূর্ণ পদ্ধতির জন্য [CONTRIBUTING.md](../docs/CONTRIBUTING.md) দেখুন।
 
 ---
 
@@ -200,13 +200,13 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 ঐচ্ছিক প্রযুক্তিগত অনুশীলন লাইসেন্সের পরিপূরক হতে পারে, কিন্তু লাইসেন্স পরিবর্তন করে না এবং এই README-তে উল্লেখ আছে বলেই লাইসেন্স-শর্তে পরিণত হয় না।
 
-- **TDM opt-out ও crawler preference:** আপনার নিয়ন্ত্রণে থাকা website-এর জন্য [ADOPTION.md](ADOPTION.md)-তে robots.txt, TDM Reservation Protocol এবং response-header উদাহরণ আছে। robots.txt GitHub-hosted repository content নিয়ন্ত্রণ করে না।
+- **TDM opt-out ও crawler preference:** আপনার নিয়ন্ত্রণে থাকা website-এর জন্য [ADOPTION.md](../docs/ADOPTION.md)-তে robots.txt, TDM Reservation Protocol এবং response-header উদাহরণ আছে। robots.txt GitHub-hosted repository content নিয়ন্ত্রণ করে না।
 - **Self-hosted verification record:** প্রকল্প default হিসেবে third-party verification URL, tracking pixel বা telemetry callback embed করে না। Rights Holder স্পষ্টভাবে চিহ্নিত, self-hosted ও non-binding record বেছে নিতে পারেন। কোনো endpoint-এ request পৌঁছানো ব্যক্তি-পরিচয়, copying বা training-এর প্রমাণ নয়।
 - **Source watermarking ও integrity check:** comment, structural fingerprint এবং distribution identifier provenance review-এ সাহায্য করতে পারে, কিন্তু এগুলো মুছে বা কপি করা যায় এবং reading, scraping বা model processing আটকায় না। এগুলো training হয়েছে তাও প্রমাণ করে না।
 - **LLM processing notice:** বর্তমান ১৩টি NA-1.3 ভিত্তি টেমপ্লেট Addendum Section 10-এ এই notice ব্যবহার করে: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." এটি সীমাবদ্ধতার বর্ণনা; adopter-কে তার প্রকল্প LLM research করে এমন দাবি করতে বাধ্য করে না।
 - **পুরোনো CS-1.0 notice:** পৃথক পুরোনো NA-1.2 + CS-1.0 নথিতে পুরোনো LLM RESEARCH NOTICE ("This project involves LLM research.") রয়েছে। adopter প্রকল্প সম্পর্কে কথাটি সত্য না হলে এই factual statement ব্যবহার করবেন না।
 
-আপস্ট্রিম issue ও pull request, প্রতিনিধিত্বমূলক fork, গৃহীত বা প্রত্যাখ্যাত সিদ্ধান্ত এবং সংশ্লিষ্ট প্রকল্পের বিস্তারিত আলোচনা [UPSTREAM.en.md](UPSTREAM.en.md)-এ দেখুন।
+আপস্ট্রিম issue ও pull request, প্রতিনিধিত্বমূলক fork, গৃহীত বা প্রত্যাখ্যাত সিদ্ধান্ত এবং সংশ্লিষ্ট প্রকল্পের বিস্তারিত আলোচনা [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ দেখুন।
 
 ---
 
@@ -214,8 +214,8 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 ### repository GPL-3.0-only এবং GPL-3.0NA template হলো দুটি পৃথক licensing track
 
-- **Repository license:** root [LICENSE](LICENSE) হলো অপরিবর্তিত GNU GPL-3.0-only text। সংশ্লিষ্ট Rights Holder যতটুকু অধিকার রাখেন, repository-র উপকরণে ততটুকুর জন্য এটি প্রযোজ্য।
-- **GPL-3.0NA template:** [GPL-3.0_NA.md](GPL-3.0_NA.md) GPLv3 text পুনরুৎপাদন করে এবং custom identifier LicenseRef-GPL-3.0NA-1.3-এর অধীনে NA-1.3 যোগ করে। এটি অন্য কোনো Work-এর জন্য Rights Holder-এর আলাদাভাবে বেছে নেওয়া custom source-available option, যদি সেই Work তাদের মালিকানাধীন হয় বা লাইসেন্স দেওয়ার অনুমতি থাকে।
+- **Repository license:** root [LICENSE](../LICENSE) হলো অপরিবর্তিত GNU GPL-3.0-only text। সংশ্লিষ্ট Rights Holder যতটুকু অধিকার রাখেন, repository-র উপকরণে ততটুকুর জন্য এটি প্রযোজ্য।
+- **GPL-3.0NA template:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) GPLv3 text পুনরুৎপাদন করে এবং custom identifier LicenseRef-GPL-3.0NA-1.3-এর অধীনে NA-1.3 যোগ করে। এটি অন্য কোনো Work-এর জন্য Rights Holder-এর আলাদাভাবে বেছে নেওয়া custom source-available option, যদি সেই Work তাদের মালিকানাধীন হয় বা লাইসেন্স দেওয়ার অনুমতি থাকে।
 - **একই copy-তে cumulative নয়:** দুটি ফাইল পৃথক licensing track বোঝায়; GPL-3.0-only এবং GPL-3.0NA-কে একই copy-র ওপর দ্বন্দ্বহীন cumulative condition হিসেবে বর্ণনা করবেন না। GPLv3-এর Section 7 ও 10 অতিরিক্ত শর্ত এবং further restriction সীমিত করে।
 
 ### বর্তমান NA-1.3 এবং পুরোনো CS-1.0 পরস্পর-বিনিমেয় নয়
@@ -242,6 +242,6 @@ NA addendum মূল license text-এ অতিরিক্ত restriction য�
 - **আপস্ট্রিম:** [the-shop/mitnc](https://github.com/the-shop/mitnc), MITNC-1.0 ধারণা, প্রকাশ্য আলোচনা এবং প্রাথমিক NO CLAUDE licensing approach প্রকাশ করার জন্য। এই প্রকল্প স্বাধীনভাবে রক্ষণাবেক্ষণ করা হয় এবং upstream-এর endorsement নেই।
 - **মূল license source:** [SPDX License List](https://spdx.org/licenses/) এবং [spdx/license-list-data](https://github.com/spdx/license-list-data)। মূল license text-এর attribution সংশ্লিষ্ট অধিকারধারীদেরই থাকে।
 - **লাইসেন্স stewardship:** প্রযোজ্য মূল পাঠ অনুযায়ী Apache Software Foundation, Free Software Foundation, Mozilla Foundation, Eclipse Foundation, Boost, Creative Commons, Unlicense-এর লেখক এবং বৃহত্তর SPDX / OSI community-কে ধন্যবাদ।
-- **কমিউনিটি:** upstream issue ও pull request-এ অংশ নেওয়া ব্যক্তিদের এবং [UPSTREAM.en.md](UPSTREAM.en.md)-এ তালিকাভুক্ত স্বাধীন প্রকল্পগুলোকে ধন্যবাদ। উল্লেখগুলো কৃতজ্ঞতা ও তুলনার জন্য; affiliation বা endorsement-এর দাবি নয়।
+- **কমিউনিটি:** upstream issue ও pull request-এ অংশ নেওয়া ব্যক্তিদের এবং [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ তালিকাভুক্ত স্বাধীন প্রকল্পগুলোকে ধন্যবাদ। উল্লেখগুলো কৃতজ্ঞতা ও তুলনার জন্য; affiliation বা endorsement-এর দাবি নয়।
 
 **এই NA edition-এর লেখক:** Qxw। মূল license text-এর copyright নিজ নিজ অধিকারধারীদের কাছেই থাকে।
