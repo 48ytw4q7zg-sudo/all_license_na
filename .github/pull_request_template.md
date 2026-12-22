@@ -23,4 +23,4 @@
 - [ ] `README.md` is the canonical English homepage; `README.zh-CN.md` is the Simplified Chinese homepage; `README.zh-TW.md` is a Traditional Chinese landing summary; `README.en.md` is retained as a compatibility link. 
 - [ ] Root LICENSE is standard GPL-3.0-only; NA templates use separate custom LicenseRef identifiers.
 - [ ] No claim that GPL-3.0NA is standard GPL-3.0 or a cumulative dual license.
-- [ ] Read [GOVERNANCE.md](../GOVERNANCE.md): community work should come from Forks; only the maintainer merges `main`.
+- [ ] Read [GOVERNANCE.md](../docs/GOVERNANCE.md): community work should come from Forks; only the maintainer merges `main`.
