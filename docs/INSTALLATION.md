@@ -35,7 +35,7 @@ if [ "${#REVISION}" -ne 40 ]; then
   exit 1
 fi
 
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 # Choose exactly one pair. Standard edition:
 FILE="MIT_NA.md"
 EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"
@@ -120,7 +120,7 @@ $REVISION = "<reviewed-40-character-commit-sha>"
 if ($REVISION -notmatch '^[0-9a-f]{40}$') {
     throw "REVISION must be a full 40-character lowercase hexadecimal commit SHA."
 }
-$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
+$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 $File = "MIT_NA.md"
 $ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
 # For the strict edition, change BOTH values:
@@ -247,7 +247,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -277,7 +277,7 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 Example for MITNA-1.3:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -387,7 +387,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -417,7 +417,7 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 Example for MITNA-1.3:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -540,7 +540,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -570,7 +570,7 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 Example for MITNA-1.3:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -680,7 +680,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -710,7 +710,7 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 Example for MITNA-1.3:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
