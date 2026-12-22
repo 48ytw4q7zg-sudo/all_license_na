@@ -664,3 +664,33 @@ The branches below belong to contributor forks. They are not official branches o
 At this review snapshot, the official the-shop/mitnc branch listing returned only `main`; all development branches above are in forks. This repository continues to use `main` as its authoritative development line and has no open PR at this snapshot. Historical branches are not bulk-merged because they lag behind and could overwrite current canonical files; they are not claimed to have been deleted. This pass committed documentation changes directly to this repository's `main` and did not create a new branch.
 
 **Unchanged:** the official base-license source text in all 26 templates, the canonical NA-1.3 and NA-STRICT-1.0 addenda, every LicenseRef identifier, legacy CS-1.0 text and the root GPL-3.0-only LICENSE. All new boundary notes are outside the license texts.
+
+
+## 17. 2026-12-22 follow-up: Traditional Chinese proposal and community-policy discussion
+
+**Review status:** a sampled review of newly updated upstream discussions and the latest relevant open PRs. An open fork PR is not merged upstream policy.
+
+### PR #122 — Traditional Chinese README proposal
+
+[PR #122](https://github.com/the-shop/mitnc/pull/122), submitted by [Wu-u-u](https://github.com/Wu-u-u) from the fork branch [`docs/readme-zh-hant`](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant), remains open at this review. It proposes a Traditional Chinese translation of the upstream MITNC single-license README, while leaving upstream `LICENSE` unchanged. Its useful contribution is the native-language navigation, consistent headings and code examples.
+
+This repository already has `readmes/README.zh-TW.md`, explicitly described as a **landing summary**, not a full translation. It links to the full Simplified Chinese guide, which covers this repository's 13 base-license families and 26 templates. We acknowledge Wu-u-u's proposal and the language-accessibility goal, but do not copy upstream's MITNC-specific content as though it described this larger catalog. A complete Traditional Chinese translation of this repository would need to cover the actual two-edition matrix, install paths, legal boundaries and policy choices.
+
+### Issues #161, #171, #90 and #146
+
+- [Issue #161](https://github.com/the-shop/mitnc/issues/161), “Contributors from open-source communities around the world, unite!”, is a community manifesto expressing values such as reciprocity, open inquiry, access to research resources, no compelled donation and cross-border cooperation. It is a participant's position statement, not a license, legal finding, official upstream policy or evidence of community consensus. We acknowledge the contribution without importing its political rhetoric into operative license clauses.
+- [Issue #171](https://github.com/the-shop/mitnc/issues/171) and its comments discuss the fact that other model providers have released some open models, and whether that distinction should influence the policy. This reinforces why provider identities and model availability must not be conflated: the current NA family remains Anthropic-specific, and a model's open-weight status does not by itself create an exclusion or permission under these templates.
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) remains an open discussion of restrictions on all closed AI. Comments include warnings against banning general research, arguments that an indiscriminate all-closed-model ban could incentivize further closure, a separate MIT-NPAI approach to proprietary-model development, and an experimental weights-or-data reciprocity proposal. These are competing views, not consensus.
+- [Issue #146](https://github.com/the-shop/mitnc/issues/146) contains extensive criticism of restrictive licensing. It is recorded as dissent and a reason to disclose affected parties, scope, costs, source-available status and legal uncertainty; the number or tone of comments is not proof of invalidity, validity or consensus.
+
+The review did not rely on unsourced adoption counts or claims contained in unrelated comments. Community enthusiasm, criticism, manifestos and anecdotal metrics are not substitutes for source text, rights-holder authority or legal review.
+
+### Project decisions and maintenance impact
+
+1. Keep NA-1.3 and NA-STRICT-1.0 Anthropic-specific. Do not automatically extend either identifier to OpenAI, Google, other providers, or all closed-weight models.
+2. Keep model/provider classification distinct from legal-person and control definitions. A model being open-weight, closed-weight or offered through a third-party router is not by itself sufficient to rewrite the named Excluded Party definitions.
+3. Keep the existing `readmes/README.zh-TW.md` labelled as a landing summary. Do not describe it as a complete translation; a complete edition must cover this repository's own template catalog and legal/adoption guidance.
+4. The user's directory reorganization is now reflected in link paths and the project overview: `licenses/` contains the templates and canonical addenda; `readmes/` contains language entry pages; `docs/` contains supporting guides, policy records and research. The safe installer now fetches templates from the `licenses/` directory.
+5. The validator now checks the reorganized paths, the root GPL-3.0-only text against the SPDX source with only explicit typographic/link normalization, and relative Markdown links so future moves are less likely to leave silent broken links.
+
+The official upstream branch list still shows only `main`; PR #122 is a contributor-fork branch, not an official upstream branch. This project continues to maintain its own `main` line; no contributor fork was modified.
