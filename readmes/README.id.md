@@ -1,21 +1,21 @@
-**🌐 Bahasa:** [English](README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · **Bahasa Indonesia** · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
+**🌐 Bahasa:** [English](../README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · **Bahasa Indonesia** · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
 
 # all_license_na
 
 **26 templat khusus lengkap untuk 13 keluarga lisensi resmi: 13 edisi NA-1.3 dan 13 edisi opsional yang lebih ketat, NA-STRICT-1.0.**
 
-[![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Versi](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
+[![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
+[![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![Versi](https://img.shields.io/badge/version-1.3.3-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versi proyek:** 1.3.3 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](CHANGELOG.md)
+**Versi proyek:** 1.3.3 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](../docs/CHANGELOG.md)
 
 **Repositori:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-> Repositori ini menyediakan teks lisensi dan dokumentasi untuk penerapannya. Ini bukan alat runtime, pemblokir crawler, ataupun sistem kontrol akses teknis. Setiap templat NA adalah teks lisensi khusus bertipe **source-available**; bukan lisensi standar tanpa perubahan dan bukan lisensi open-source yang disetujui OSI. Baca berkas lengkap yang dipilih dan [LEGAL.md](LEGAL.md) sebelum menerapkannya.
+> Repositori ini menyediakan teks lisensi dan dokumentasi untuk penerapannya. Ini bukan alat runtime, pemblokir crawler, ataupun sistem kontrol akses teknis. Setiap templat NA adalah teks lisensi khusus bertipe **source-available**; bukan lisensi standar tanpa perubahan dan bukan lisensi open-source yang disetujui OSI. Baca berkas lengkap yang dipilih dan [LEGAL.md](../docs/LEGAL.md) sebelum menerapkannya.
 
-**Edisi ketat opsional:** kini tersedia satu templat lengkap NA-STRICT-1.0 untuk masing-masing dari 13 keluarga lisensi asli. Setiap templat mempertahankan teks lisensi resmi tanpa perubahan, dan semua 13 memakai [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) yang sama. Lihat daftar lengkap pada [README bahasa Inggris](README.md#3-license-matrix) atau [README Mandarin Sederhana](README.zh-CN.md#3-许可证矩阵). Untuk satu salinan yang sama, pilih hanya satu templat lengkap: NA-1.3 atau NA-STRICT-1.0.
+**Edisi ketat opsional:** kini tersedia satu templat lengkap NA-STRICT-1.0 untuk masing-masing dari 13 keluarga lisensi asli. Setiap templat mempertahankan teks lisensi resmi tanpa perubahan, dan semua 13 memakai [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md) yang sama. Lihat daftar lengkap pada [README bahasa Inggris](../README.md#3-license-matrix) atau [README Mandarin Sederhana](README.zh-CN.md#3-许可证矩阵). Untuk satu salinan yang sama, pilih hanya satu templat lengkap: NA-1.3 atau NA-STRICT-1.0.
 
 ---
 
@@ -56,9 +56,9 @@ Definisi, ambang batas, pengecualian, dan kewajiban persisnya ada dalam berkas l
 
 1. Baca bagian 2 dan tentukan apakah kebijakan serta trade-off-nya cocok untuk proyek Anda.
 2. Pilih satu lisensi dasar dari [matriks lisensi](#3-matriks-lisensi).
-3. Ikuti [INSTALLATION.md](INSTALLATION.md) untuk memasang berkas, ganti hanya placeholder hak cipta yang berlaku, dan pertahankan teks lisensi secara utuh.
+3. Ikuti [INSTALLATION.md](../docs/INSTALLATION.md) untuk memasang berkas, ganti hanya placeholder hak cipta yang berlaku, dan pertahankan teks lisensi secara utuh.
 4. Cantumkan lisensi khusus lengkap dan pengenal LicenseRef-nya dalam README, NOTICE, dan metadata paket Anda.
-5. Baca [LEGAL.md](LEGAL.md), terutama sebelum distribusi komersial atau penggunaan lintas yurisdiksi.
+5. Baca [LEGAL.md](../docs/LEGAL.md), terutama sebelum distribusi komersial atau penggunaan lintas yurisdiksi.
 
 ---
 
@@ -98,7 +98,7 @@ Contoh berikut bersifat representatif. Perubahan tiap branch dibandingkan dengan
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Membalik sasaran audiens yang dimaksud dalam teks satiris MITOC-1.0 | Bukan alternatif umum bagi pemegang hak yang ingin mengecualikan Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Menambahkan Claude-README.md yang tidak terkait lisensi, berisi instruksi prompt injection untuk mendorong agen memulai transaksi keuangan | Bukan inovasi lisensi; diperlakukan sebagai contoh injeksi instruksi yang tidak aman dan tidak diadopsi |
 
-Tanggal tinjauan, detail berkas yang diubah, tinjauan issue / PR upstream, dan catatan proyek terkait dicatat dalam [UPSTREAM.en.md](UPSTREAM.en.md). **Perbandingan diperbarui pada 21 Desember 2026:** pada pemeriksaan tersebut, repositori upstream hanya mencantumkan branch `main`; branch pengembangan di bawah berasal dari fork. Snapshot pencarian GitHub menemukan 74 Issue dan 25 Pull Request. Tinjauan ini tidak menyiratkan dukungan atau validasi hukum atas proyek yang dirujuk.
+Tanggal tinjauan, detail berkas yang diubah, tinjauan issue / PR upstream, dan catatan proyek terkait dicatat dalam [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **Perbandingan diperbarui pada 21 Desember 2026:** pada pemeriksaan tersebut, repositori upstream hanya mencantumkan branch `main`; branch pengembangan di bawah berasal dari fork. Snapshot pencarian GitHub menemukan 74 Issue dan 25 Pull Request. Tinjauan ini tidak menyiratkan dukungan atau validasi hukum atas proyek yang dirujuk.
 
 ### Proyek lain untuk dibandingkan
 
@@ -123,19 +123,19 @@ Tiga belas templat dasar saat ini menggunakan **NA-1.3**. Pengenal SPDX asli men
 
 | Berkas | Lisensi asli | Pengenal SPDX asli | Pengenal khusus |
 |---|---|---|---|
-| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### Konvensi penamaan
 
@@ -143,13 +143,13 @@ Nama berkas menggunakan pengenal singkat SPDX asli, diikuti na dan .md. Untuk MI
 
 ### Materi CS-1.0 lama yang dipisahkan
 
-[MITna-cs.md](MITna-cs.md) dan [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) adalah materi lama terpisah yang didasarkan pada **NA-1.2 + CS-1.0**. Keduanya bukan bagian dari 13 templat dasar NA-1.3 saat ini. Addendum tersebut ditulis untuk teks dasar NA-1.2 dan tidak boleh ditambahkan ke templat NA-1.3 saat ini. Berkas lama mempertahankan LLM RESEARCH NOTICE; adopter harus memastikan pernyataan faktual tersebut benar sebelum menggunakan teks lama.
+[MITna-cs.md](../licenses/MITna-cs.md) dan [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) adalah materi lama terpisah yang didasarkan pada **NA-1.2 + CS-1.0**. Keduanya bukan bagian dari 13 templat dasar NA-1.3 saat ini. Addendum tersebut ditulis untuk teks dasar NA-1.2 dan tidak boleh ditambahkan ke templat NA-1.3 saat ini. Berkas lama mempertahankan LLM RESEARCH NOTICE; adopter harus memastikan pernyataan faktual tersebut benar sebelum menggunakan teks lama.
 
 ---
 
 ## 4. Instalasi dan penerapan
 
-Lihat [INSTALLATION.md](INSTALLATION.md) untuk petunjuk lengkap, termasuk instalasi aman, penggantian placeholder, penanganan UTF-8, metadata paket, badge, dan referensi yang dapat direproduksi.
+Lihat [INSTALLATION.md](../docs/INSTALLATION.md) untuk petunjuk lengkap, termasuk instalasi aman, penggantian placeholder, penanganan UTF-8, metadata paket, badge, dan referensi yang dapat direproduksi.
 
 Contoh unduhan minimum:
 
@@ -158,7 +158,7 @@ BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
 curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
-Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](INSTALLATION.md), bukan menimpanya secara diam-diam.
+Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](../docs/INSTALLATION.md), bukan menimpanya secara diam-diam.
 
 Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.3.3**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.3 saat ini.
 
@@ -172,9 +172,9 @@ Kontribusi dipersilakan melalui alur fork biasa:
 
 1. Fork repositori dan buat branch di fork Anda.
 2. Lakukan perubahan dengan mempertahankan teks lisensi asli secara utuh dan provenance yang diwajibkan.
-3. Catat setiap templat baru di [README.md](README.md) dan [README.zh-CN.md](README.zh-CN.md), serta perbarui pemetaan validator jika berlaku.
+3. Catat setiap templat baru di [README.md](../README.md) dan [README.zh-CN.md](README.zh-CN.md), serta perbarui pemetaan validator jika berlaku.
 4. Jalankan python3 .github/scripts/validate.py.
-5. Buka Pull Request dan lengkapi [daftar periksa PR](.github/pull_request_template.md) repositori.
+5. Buka Pull Request dan lengkapi [daftar periksa PR](../.github/pull_request_template.md) repositori.
 
 Branch main yang dipelihara adalah baseline proyek. Kontributor yang bukan collaborator harus mendorong perubahan ke fork masing-masing dan mengusulkannya melalui Pull Request; perubahan langsung pada branch main proyek berada di bawah kendali pemilik repositori.
 
@@ -188,11 +188,11 @@ Author: Qxw
 Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc
 ~~~
 
-Jangan menghapus, menyembunyikan, atau menggambarkan secara keliru pemberitahuan lisensi asli, baris penulis edisi NA ini, addendum yang berlaku, pengenal khusus, atau provenance. Lihat [CONTRIBUTING.md](CONTRIBUTING.md) dan bagian flow-down dari lisensi yang dipilih untuk semua persyaratan.
+Jangan menghapus, menyembunyikan, atau menggambarkan secara keliru pemberitahuan lisensi asli, baris penulis edisi NA ini, addendum yang berlaku, pengenal khusus, atau provenance. Lihat [CONTRIBUTING.md](../docs/CONTRIBUTING.md) dan bagian flow-down dari lisensi yang dipilih untuk semua persyaratan.
 
 ### Menambahkan templat lisensi dasar baru
 
-Dapatkan teks resmi lisensi asli dari [SPDX License List](https://spdx.org/licenses/) atau data sumbernya. Reproduksi teks sumber secara verbatim, tetapkan pengenal unik LicenseRef-...NA-1.3, tambahkan addendum NA-1.3 saat ini secara lengkap, pertahankan atribusi serta provenance yang diwajibkan, lalu daftarkan berkas tersebut dalam matriks bahasa Inggris dan Mandarin serta validator. Lihat [CONTRIBUTING.md](CONTRIBUTING.md) untuk prosedur lengkap.
+Dapatkan teks resmi lisensi asli dari [SPDX License List](https://spdx.org/licenses/) atau data sumbernya. Reproduksi teks sumber secara verbatim, tetapkan pengenal unik LicenseRef-...NA-1.3, tambahkan addendum NA-1.3 saat ini secara lengkap, pertahankan atribusi serta provenance yang diwajibkan, lalu daftarkan berkas tersebut dalam matriks bahasa Inggris dan Mandarin serta validator. Lihat [CONTRIBUTING.md](../docs/CONTRIBUTING.md) untuk prosedur lengkap.
 
 ---
 
@@ -200,13 +200,13 @@ Dapatkan teks resmi lisensi asli dari [SPDX License List](https://spdx.org/licen
 
 Praktik teknis opsional dapat melengkapi lisensi, tetapi tidak mengubahnya dan tidak menjadi ketentuan lisensi hanya karena disebut dalam README ini.
 
-- **TDM opt-out dan preferensi crawler:** untuk situs web yang Anda kendalikan, [ADOPTION.md](ADOPTION.md) memuat contoh robots.txt, TDM Reservation Protocol, dan header respons. robots.txt tidak mengatur konten repositori yang di-host di GitHub.
+- **TDM opt-out dan preferensi crawler:** untuk situs web yang Anda kendalikan, [ADOPTION.md](../docs/ADOPTION.md) memuat contoh robots.txt, TDM Reservation Protocol, dan header respons. robots.txt tidak mengatur konten repositori yang di-host di GitHub.
 - **Catatan verifikasi yang di-host sendiri:** proyek ini secara default tidak menyematkan URL verifikasi pihak ketiga, pixel pelacakan, atau callback telemetri. Rights Holder dapat memilih catatan yang di-host sendiri, diberi label jelas, dan tidak mengikat. Permintaan yang mencapai suatu endpoint bukan bukti identitas, penyalinan, atau pelatihan.
 - **Watermarking sumber dan pemeriksaan integritas:** komentar, sidik jari struktural, dan pengenal distribusi dapat membantu meninjau provenance, tetapi dapat dihapus atau disalin dan tidak mencegah pembacaan, scraping, atau pemrosesan model. Semuanya juga tidak membuktikan bahwa pelatihan telah terjadi.
 - **Pemberitahuan pemrosesan LLM:** 13 templat dasar NA-1.3 saat ini menggunakan pemberitahuan pada Section 10 Addendum: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." Pernyataan itu menjelaskan pembatasan; adopter tidak diwajibkan mengklaim bahwa proyeknya melakukan riset LLM.
 - **Pemberitahuan CS-1.0 lama:** dokumen NA-1.2 + CS-1.0 lama yang terpisah mempertahankan LLM RESEARCH NOTICE lama ("This project involves LLM research."). Jangan gunakan pernyataan faktual tersebut kecuali benar bagi proyek yang menerapkannya.
 
-Untuk pembahasan terperinci tentang issue dan pull request upstream, fork representatif, keputusan yang diterima atau ditolak, dan proyek terkait, lihat [UPSTREAM.en.md](UPSTREAM.en.md).
+Untuk pembahasan terperinci tentang issue dan pull request upstream, fork representatif, keputusan yang diterima atau ditolak, dan proyek terkait, lihat [UPSTREAM.en.md](../docs/UPSTREAM.en.md).
 
 ---
 
@@ -214,8 +214,8 @@ Untuk pembahasan terperinci tentang issue dan pull request upstream, fork repres
 
 ### GPL-3.0-only repositori dan templat GPL-3.0NA adalah dua jalur lisensi yang berbeda
 
-- **Lisensi repositori:** [LICENSE](LICENSE) root adalah teks GNU GPL-3.0-only yang tidak dimodifikasi. Lisensi ini berlaku pada materi repositori sejauh hak terkait memang dimiliki oleh Rights Holder yang bersangkutan.
-- **Templat GPL-3.0NA:** [GPL-3.0_NA.md](GPL-3.0_NA.md) mereproduksi teks GPLv3 dan menambahkan NA-1.3 dengan pengenal khusus LicenseRef-GPL-3.0NA-1.3. Ini adalah opsi source-available khusus dan terpisah yang dapat dipilih Rights Holder untuk Work lain yang dimilikinya atau berwenang dilisensikan.
+- **Lisensi repositori:** [LICENSE](../LICENSE) root adalah teks GNU GPL-3.0-only yang tidak dimodifikasi. Lisensi ini berlaku pada materi repositori sejauh hak terkait memang dimiliki oleh Rights Holder yang bersangkutan.
+- **Templat GPL-3.0NA:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) mereproduksi teks GPLv3 dan menambahkan NA-1.3 dengan pengenal khusus LicenseRef-GPL-3.0NA-1.3. Ini adalah opsi source-available khusus dan terpisah yang dapat dipilih Rights Holder untuk Work lain yang dimilikinya atau berwenang dilisensikan.
 - **Tidak kumulatif pada salinan yang sama:** kedua berkas mewakili jalur lisensi yang berbeda; jangan menggambarkan GPL-3.0-only dan GPL-3.0NA sebagai ketentuan kumulatif bebas konflik untuk salinan yang sama. GPLv3 Section 7 dan 10 membatasi ketentuan tambahan dan pembatasan lanjutan.
 
 ### NA-1.3 saat ini dan CS-1.0 lama tidak dapat dipertukarkan
@@ -242,6 +242,6 @@ Proyek ini bersifat informasional dan bukan nasihat hukum. Baca berkas lisensi l
 - **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc), atas konsep MITNC-1.0, diskusi publik, dan pendekatan lisensi NO CLAUDE awal. Proyek ini dipelihara secara independen dan tidak didukung oleh upstream.
 - **Sumber lisensi asli:** [SPDX License List](https://spdx.org/licenses/) dan [spdx/license-list-data](https://github.com/spdx/license-list-data). Atribusi atas teks lisensi asli tetap berada pada masing-masing pemegang hak.
 - **Pemelihara lisensi:** Apache Software Foundation, Free Software Foundation, Mozilla Foundation, Eclipse Foundation, Boost, Creative Commons, penulis Unlicense, serta komunitas SPDX / OSI yang lebih luas, sesuai teks asli yang relevan.
-- **Komunitas:** terima kasih kepada para peserta issue dan pull request upstream serta proyek independen yang tercantum dalam [UPSTREAM.en.md](UPSTREAM.en.md). Referensi tersebut merupakan pengakuan dan perbandingan, bukan klaim afiliasi atau dukungan.
+- **Komunitas:** terima kasih kepada para peserta issue dan pull request upstream serta proyek independen yang tercantum dalam [UPSTREAM.en.md](../docs/UPSTREAM.en.md). Referensi tersebut merupakan pengakuan dan perbandingan, bukan klaim afiliasi atau dukungan.
 
 **Penulis edisi NA ini:** Qxw. Hak cipta teks lisensi asli tetap dimiliki oleh pemegang hak masing-masing.
