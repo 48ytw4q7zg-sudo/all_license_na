@@ -1,27 +1,27 @@
-**语言 / Language：** [English](README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
+**语言 / Language：** [English](../README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
 
 # all_license_na
 
 **提供 13 种官方许可证家族的 26 份完整可选改编模板：13 份 NA-1.3，以及 13 份更严格的 NA-STRICT-1.0。每份模板均保留对应官方许可证原文，并追加本项目统一维护的限制条款。**
 
-[![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![版本](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
+[![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
+[![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![版本](https://img.shields.io/badge/version-1.3.3-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**项目版本：** 1.3.3 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](CHANGELOG.md)
+**项目版本：** 1.3.3 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-> 本仓库提供许可证文本和采用文档，不是运行时工具、爬虫拦截器或技术访问控制系统。每个 NA 模板都是定制的**源码可见许可证（source-available license）**，既不是未经修改的标准许可证，也不是 OSI 认可的开源许可证。采用前请阅读所选文件全文及 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
+> 本仓库提供许可证文本和采用文档，不是运行时工具、爬虫拦截器或技术访问控制系统。每个 NA 模板都是定制的**源码可见许可证（source-available license）**，既不是未经修改的标准许可证，也不是 OSI 认可的开源许可证。采用前请阅读所选文件全文及 [LEGAL.zh-CN.md](../docs/LEGAL.zh-CN.md)。
 
-**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [许可证扫描器与 SBOM 兼容性](LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [项目目的与复审标准](PROJECT-PURPOSE.zh-CN.md) · [采用者可选目的自查表](PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md) · [政策决策与兼容性风险](POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](GOVERNANCE.md)。
+**项目目录与致谢：** [仓库结构、项目优势和社区致谢](../docs/PROJECT-OVERVIEW.zh-CN.md) · [许可证扫描器与 SBOM 兼容性](../docs/LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [项目目的与复审标准](../docs/PROJECT-PURPOSE.zh-CN.md) · [采用者可选目的自查表](../docs/PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](../docs/STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](../docs/UPSTREAM.md) · [政策决策与兼容性风险](../docs/POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](../docs/EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](../docs/GOVERNANCE.md)。
 
 ---
 
 ## 1. 项目是什么？
 
-all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为两套由采用者自行选择的多模板版本。13 份 NA-1.3 模板和 13 份 NA-STRICT-1.0 模板，均逐字保留对应的原始许可证正文，并分别追加本版本统一维护的共同附加条款。NA-1.3 规范母本为 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md)，严格版规范母本为 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。
+all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为两套由采用者自行选择的多模板版本。13 份 NA-1.3 模板和 13 份 NA-STRICT-1.0 模板，均逐字保留对应的原始许可证正文，并分别追加本版本统一维护的共同附加条款。NA-1.3 规范母本为 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md)，严格版规范母本为 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
 
 当前 13 个标准 NA-1.3 模板覆盖：
 
@@ -57,9 +57,9 @@ NA-1.3 还涉及：
 
 1. 阅读第 2 节，判断相关政策和取舍是否适合你的项目。
 2. 在[许可证矩阵](#3-许可证矩阵)中选择一种基础许可证。
-3. 按照 [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 安装文件，只替换该许可证实际包含的版权占位符，并保留完整许可证文本。
+3. 按照 [INSTALLATION.zh-CN.md](../docs/INSTALLATION.zh-CN.md) 安装文件，只替换该许可证实际包含的版权占位符，并保留完整许可证文本。
 4. 在项目 README、NOTICE 和包管理器元数据中，标明完整的定制许可证名称及其 LicenseRef 标识。
-5. 阅读 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)，尤其是在商业分发或跨司法辖区使用前。
+5. 阅读 [LEGAL.zh-CN.md](../docs/LEGAL.zh-CN.md)，尤其是在商业分发或跨司法辖区使用前。
 
 ---
 
@@ -101,7 +101,7 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，并
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-本次对比于 **2026-12-21** 更新。该快照中，上游仓库自身仅列出 `main` 分支；下文的开发分支均属于 Fork。最新的上游讨论、PR 状态和分支样本见 [UPSTREAM.md](UPSTREAM.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
+本次对比于 **2026-12-21** 更新。该快照中，上游仓库自身仅列出 `main` 分支；下文的开发分支均属于 Fork。最新的上游讨论、PR 状态和分支样本见 [UPSTREAM.md](../docs/UPSTREAM.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
 
 ### 其他值得比较的项目
 
@@ -126,23 +126,23 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，并
 
 ## 3. 许可证矩阵
 
-本矩阵中的 13 份标准模板均采用 **NA-1.3**。其统一改编附加条款由 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) 维护，并在全部 13 份完整模板中逐字一致。原始 SPDX 标识对应被复现的基础许可证文本；自定义 `LicenseRef-` 对应完整组合文本。不要只用原始标准 SPDX 标识来描述完整定制模板。
+本矩阵中的 13 份标准模板均采用 **NA-1.3**。其统一改编附加条款由 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 维护，并在全部 13 份完整模板中逐字一致。原始 SPDX 标识对应被复现的基础许可证文本；自定义 `LicenseRef-` 对应完整组合文本。不要只用原始标准 SPDX 标识来描述完整定制模板。
 
 | 文件 | 原始许可证 | 原始 SPDX 标识 | 自定义标识 |
 |---|---|---|---|
-| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### 文件命名规则
 
@@ -152,41 +152,41 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，并
 
 本项目为相同的 13 种原始许可证家族提供第二套、由采用者自行选择的严格版本。CC0-1.0 和 Unlicense 严格版具有上述公有领域兼容性风险，不建议用于限制执行场景。请根据希望采用的政策**选择一份完整模板**：现有的 `*_NA.md`（NA-1.3），或对应的更严格版本 `*_NA_STRICT.md`（NA-STRICT-1.0）。不得在同一份作品副本上叠加这两个版本。
 
-13 份严格模板均逐字保留对应官方基础许可证正文，然后追加完全相同、由本项目统一维护的 [NA-STRICT-1.0 附加条款](NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是唯一规范母本；真正供用户采用的是下列 13 份完整的 `*_NA_STRICT.md` 文件之一。CC0 和 Unlicense 严格版仅为保留原文和展示风险的参考组合，不建议作为可靠排除方案。
+13 份严格模板均逐字保留对应官方基础许可证正文，然后追加完全相同、由本项目统一维护的 [NA-STRICT-1.0 附加条款](../licenses/NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是唯一规范母本；真正供用户采用的是下列 13 份完整的 `*_NA_STRICT.md` 文件之一。CC0 和 Unlicense 严格版仅为保留原文和展示风险的参考组合，不建议作为可靠排除方案。
 
 | 原始许可证家族 | 完整严格版模板 | 自定义标识 |
 |---|---|---|
-| MIT | [MIT_NA_STRICT.md](MIT_NA_STRICT.md) | `LicenseRef-MITNA-Strict-1.0` |
-| Apache-2.0 | [Apache-2.0_NA_STRICT.md](Apache-2.0_NA_STRICT.md) | `LicenseRef-Apache-2.0NA-Strict-1.0` |
-| BSD-2-Clause | [BSD-2-Clause_NA_STRICT.md](BSD-2-Clause_NA_STRICT.md) | `LicenseRef-BSD-2-Clause-NA-Strict-1.0` |
-| BSD-3-Clause | [BSD-3-Clause_NA_STRICT.md](BSD-3-Clause_NA_STRICT.md) | `LicenseRef-BSD-3-Clause-NA-Strict-1.0` |
-| BSL-1.0 | [BSL-1.0_NA_STRICT.md](BSL-1.0_NA_STRICT.md) | `LicenseRef-BSL-1.0NA-Strict-1.0` |
-| CC0-1.0 | [CC0-1.0_NA_STRICT.md](CC0-1.0_NA_STRICT.md) | `LicenseRef-CC0-1.0NA-Strict-1.0` |
-| EPL-2.0 | [EPL-2.0_NA_STRICT.md](EPL-2.0_NA_STRICT.md) | `LicenseRef-EPL-2.0NA-Strict-1.0` |
-| AGPL-3.0 | [AGPL-3.0_NA_STRICT.md](AGPL-3.0_NA_STRICT.md) | `LicenseRef-AGPL-3.0NA-Strict-1.0` |
-| GPL-2.0 | [GPL-2.0_NA_STRICT.md](GPL-2.0_NA_STRICT.md) | `LicenseRef-GPL-2.0NA-Strict-1.0` |
-| GPL-3.0 | [GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) | `LicenseRef-GPL-3.0NA-Strict-1.0` |
-| LGPL-2.1 | [LGPL-2.1_NA_STRICT.md](LGPL-2.1_NA_STRICT.md) | `LicenseRef-LGPL-2.1NA-Strict-1.0` |
-| MPL-2.0 | [MPL-2.0_NA_STRICT.md](MPL-2.0_NA_STRICT.md) | `LicenseRef-MPL-2.0NA-Strict-1.0` |
-| Unlicense | [Unlicense_NA_STRICT.md](Unlicense_NA_STRICT.md) | `LicenseRef-Unlicense-NA-Strict-1.0` |
+| MIT | [MIT_NA_STRICT.md](../licenses/MIT_NA_STRICT.md) | `LicenseRef-MITNA-Strict-1.0` |
+| Apache-2.0 | [Apache-2.0_NA_STRICT.md](../licenses/Apache-2.0_NA_STRICT.md) | `LicenseRef-Apache-2.0NA-Strict-1.0` |
+| BSD-2-Clause | [BSD-2-Clause_NA_STRICT.md](../licenses/BSD-2-Clause_NA_STRICT.md) | `LicenseRef-BSD-2-Clause-NA-Strict-1.0` |
+| BSD-3-Clause | [BSD-3-Clause_NA_STRICT.md](../licenses/BSD-3-Clause_NA_STRICT.md) | `LicenseRef-BSD-3-Clause-NA-Strict-1.0` |
+| BSL-1.0 | [BSL-1.0_NA_STRICT.md](../licenses/BSL-1.0_NA_STRICT.md) | `LicenseRef-BSL-1.0NA-Strict-1.0` |
+| CC0-1.0 | [CC0-1.0_NA_STRICT.md](../licenses/CC0-1.0_NA_STRICT.md) | `LicenseRef-CC0-1.0NA-Strict-1.0` |
+| EPL-2.0 | [EPL-2.0_NA_STRICT.md](../licenses/EPL-2.0_NA_STRICT.md) | `LicenseRef-EPL-2.0NA-Strict-1.0` |
+| AGPL-3.0 | [AGPL-3.0_NA_STRICT.md](../licenses/AGPL-3.0_NA_STRICT.md) | `LicenseRef-AGPL-3.0NA-Strict-1.0` |
+| GPL-2.0 | [GPL-2.0_NA_STRICT.md](../licenses/GPL-2.0_NA_STRICT.md) | `LicenseRef-GPL-2.0NA-Strict-1.0` |
+| GPL-3.0 | [GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) | `LicenseRef-GPL-3.0NA-Strict-1.0` |
+| LGPL-2.1 | [LGPL-2.1_NA_STRICT.md](../licenses/LGPL-2.1_NA_STRICT.md) | `LicenseRef-LGPL-2.1NA-Strict-1.0` |
+| MPL-2.0 | [MPL-2.0_NA_STRICT.md](../licenses/MPL-2.0_NA_STRICT.md) | `LicenseRef-MPL-2.0NA-Strict-1.0` |
+| Unlicense | [Unlicense_NA_STRICT.md](../licenses/Unlicense_NA_STRICT.md) | `LicenseRef-Unlicense-NA-Strict-1.0` |
 
 NA-STRICT-1.0 增加了独立的项目全生命周期限制：不得在被许可项目的规划、设计、开发、代码审查、构建、测试、部署、运行、托管、维护或支持过程中使用 Anthropic 产品或服务；同时覆盖明知配置的第三方路由，不因 ZDR、关闭训练或企业套餐而例外，也不再设置 1% 的受益所有权最低门槛。某人在与该作品无关的材料上使用 Claude，不属于本许可对特定作品的限制范围。
 
-该版本属于定制的源码可见许可，不是未经修改的 MIT/Apache/GPL/BSD/CC0/Unlicense 标准许可，也不是 OSI 认可的开源许可。新增限制可能与原始许可发生冲突，尤其要注意 GPL 对附加条件的限制，以及 CC0/Unlicense 的公有领域奉献/权利放弃性质。采用前请阅读 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)，并取得合格法律专业人士审查。
+该版本属于定制的源码可见许可，不是未经修改的 MIT/Apache/GPL/BSD/CC0/Unlicense 标准许可，也不是 OSI 认可的开源许可。新增限制可能与原始许可发生冲突，尤其要注意 GPL 对附加条件的限制，以及 CC0/Unlicense 的公有领域奉献/权利放弃性质。采用前请阅读 [LEGAL.zh-CN.md](../docs/LEGAL.zh-CN.md)，并取得合格法律专业人士审查。
 
 ### 独立的历史 CS-1.0（Claude 触发的源码共享）材料
 
-[MITna-cs.md](MITna-cs.md) 与 [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) 是基于 **NA-1.2 + CS-1.0** 的独立历史材料，不属于当前 13 个 NA-1.3 基础模板。该附录仅为 NA-1.2 基础文本编写，不得追加到当前 NA-1.3 模板。旧版文件保留 LLM RESEARCH NOTICE；采用者使用旧版文本前必须核实其中的事实陈述是否真实。
+[MITna-cs.md](../licenses/MITna-cs.md) 与 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 是基于 **NA-1.2 + CS-1.0** 的独立历史材料，不属于当前 13 个 NA-1.3 基础模板。该附录仅为 NA-1.2 基础文本编写，不得追加到当前 NA-1.3 模板。旧版文件保留 LLM RESEARCH NOTICE；采用者使用旧版文本前必须核实其中的事实陈述是否真实。
 
-CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知地使用 Claude 或其他 Anthropic 产品/服务，生成了包含或改编本作品受保护部分的结果时，才会触发该义务。在将相关结果投入生产使用、内部部署或分发之前，被许可人必须按照同一个单独命名的 CS-1.0 变体，免费公开由此产生的 Covered Change（受覆盖修改）及其 Preferred Form for Modification（首选修改形式），并附带必要通知和署名，且公开形式必须允许后续修改。准备公开期间，临时草稿可以保持私有；但公司内部使用不构成例外。如果被许可人无法合法公开所要求的材料，就不得使用 Claude 处理该材料。该义务不适用于一般建议、独立撰写的材料、大型仓库中无关的部分，或不包含/改编作品受保护部分的结果。公开结果不会授权 Anthropic，也不会推翻底层 NA-1.2 的排除规则。请以 [MITna-cs.md](MITna-cs.md) 和 [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) 全文为准。
+CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知地使用 Claude 或其他 Anthropic 产品/服务，生成了包含或改编本作品受保护部分的结果时，才会触发该义务。在将相关结果投入生产使用、内部部署或分发之前，被许可人必须按照同一个单独命名的 CS-1.0 变体，免费公开由此产生的 Covered Change（受覆盖修改）及其 Preferred Form for Modification（首选修改形式），并附带必要通知和署名，且公开形式必须允许后续修改。准备公开期间，临时草稿可以保持私有；但公司内部使用不构成例外。如果被许可人无法合法公开所要求的材料，就不得使用 Claude 处理该材料。该义务不适用于一般建议、独立撰写的材料、大型仓库中无关的部分，或不包含/改编作品受保护部分的结果。公开结果不会授权 Anthropic，也不会推翻底层 NA-1.2 的排除规则。请以 [MITna-cs.md](../licenses/MITna-cs.md) 和 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 全文为准。
 
 ---
 
 ## 4. 安装与采用
 
-完整说明请阅读 [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md)，其中包括安全安装、占位符替换、UTF-8 处理、包管理器元数据、徽章和可复现引用。
+完整说明请阅读 [INSTALLATION.zh-CN.md](../docs/INSTALLATION.zh-CN.md)，其中包括安全安装、占位符替换、UTF-8 处理、包管理器元数据、徽章和可复现引用。
 
-不要使用一行式 `curl -o LICENSE` 命令：它可能截断或替换已有文件，也不会核验所选自定义标识。请遵循 [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 中固定 commit、临时文件和拒绝覆盖的安全流程。每个作品只选择一份完整模板。
+不要使用一行式 `curl -o LICENSE` 命令：它可能截断或替换已有文件，也不会核验所选自定义标识。请遵循 [INSTALLATION.zh-CN.md](../docs/INSTALLATION.zh-CN.md) 中固定 commit、临时文件和拒绝覆盖的安全流程。每个作品只选择一份完整模板。
 
 如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.3.3**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
 
@@ -200,9 +200,9 @@ CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知�
 
 1. Fork 本仓库，并在自己的 Fork 中创建分支。
 2. 修改文件时保留完整原始许可证文本和必要来源信息。
-3. 新增模板时，同时登记到 [README.md](README.md) 和 [README.zh-CN.md](README.zh-CN.md) 的许可证矩阵，并在适用时更新验证器映射。
+3. 新增模板时，同时登记到 [README.md](../README.md) 和 [README.zh-CN.md](README.zh-CN.md) 的许可证矩阵，并在适用时更新验证器映射。
 4. 运行 python3 .github/scripts/validate.py。
-5. 提交 Pull Request，并完成仓库的 [PR 检查清单](.github/pull_request_template.md)。
+5. 提交 Pull Request，并完成仓库的 [PR 检查清单](../.github/pull_request_template.md)。
 
 维护中的 main 分支是项目基准。非协作者应在自己的 Fork 中推送改动，再通过 Pull Request 提交；本仓库 main 分支的直接修改由仓库所有者控制。
 
@@ -216,11 +216,11 @@ Author: Qxw
 Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc
 ~~~
 
-不得删除、遮蔽或伪造原始许可证声明、NA 改编作者行、适用附加条款、自定义标识或来源信息。完整要求请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和所选许可证的逐级传递条款。
+不得删除、遮蔽或伪造原始许可证声明、NA 改编作者行、适用附加条款、自定义标识或来源信息。完整要求请阅读 [CONTRIBUTING.md](../docs/CONTRIBUTING.md) 和所选许可证的逐级传递条款。
 
 ### 新增基础许可证模板
 
-从 [SPDX License List](https://spdx.org/licenses/) 或其源数据中获取正式原始许可证文本，并逐字复现；分配唯一的 LicenseRef-...NA-1.3 标识；追加完整的当前 NA-1.3 附加条款；保留必要署名与来源信息；最后在中英文许可证矩阵及验证器中登记。完整流程见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+从 [SPDX License List](https://spdx.org/licenses/) 或其源数据中获取正式原始许可证文本，并逐字复现；分配唯一的 LicenseRef-...NA-1.3 标识；追加完整的当前 NA-1.3 附加条款；保留必要署名与来源信息；最后在中英文许可证矩阵及验证器中登记。完整流程见 [CONTRIBUTING.md](../docs/CONTRIBUTING.md)。
 
 ---
 
@@ -228,24 +228,24 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 可选技术实践可以补充许可证，但不会仅仅因为被写入 README 就自动成为许可证条件，也不会修改许可证正文。
 
-- **TDM opt-out 和爬虫偏好：** 对你自己控制的网站，[ADOPTION.zh-CN.md](ADOPTION.zh-CN.md) 提供 robots.txt、TDM Reservation Protocol 和 HTTP 响应头示例。robots.txt 不管理 GitHub 托管的仓库内容。
+- **TDM opt-out 和爬虫偏好：** 对你自己控制的网站，[ADOPTION.zh-CN.md](../docs/ADOPTION.zh-CN.md) 提供 robots.txt、TDM Reservation Protocol 和 HTTP 响应头示例。robots.txt 不管理 GitHub 托管的仓库内容。
 - **自托管验证记录：** 项目默认不嵌入第三方验证 URL、追踪像素或遥测回调。权利人可以选择设置明确标注的自托管、非约束性记录。请求到达端点不能证明访问者身份、复制行为或训练行为。
 - **源码水印与完整性检查：** 注释、结构指纹和分发标识可辅助来源审查，但可能被删除或复制，不能阻止读取、爬取或模型处理，也不能证明训练已经发生。
 - **LLM PROCESSING NOTICE：** 当前 13 个 NA-1.3 基础模板在附加条款第 10 节使用如下通知："This license restricts the use of Anthropic/Claude systems to access or process the covered material." 该通知描述许可证限制，不要求采用者声称其项目从事 LLM 研究。
 - **历史 CS-1.0 通知：** 独立的历史 NA-1.2 + CS-1.0 材料保留旧版 LLM RESEARCH NOTICE（"This project involves LLM research."）。只有当这一事实陈述确实适用于采用者的项目时，才能使用旧版文本。
 
-有关上游 Issue、Pull Request、代表性 Fork、采纳或拒绝的设计以及相邻项目的详细讨论，请阅读 [UPSTREAM.md](UPSTREAM.md)。 逐文件目录说明、项目差异化优势和贡献者致谢见 [PROJECT-OVERVIEW.zh-CN.md](PROJECT-OVERVIEW.zh-CN.md)。关于已发布的可选 NA-STRICT-1.0 版本及其适用边界，见 [STRICT-PROFILE.zh-CN.md](STRICT-PROFILE.zh-CN.md)。
+有关上游 Issue、Pull Request、代表性 Fork、采纳或拒绝的设计以及相邻项目的详细讨论，请阅读 [UPSTREAM.md](../docs/UPSTREAM.md)。 逐文件目录说明、项目差异化优势和贡献者致谢见 [PROJECT-OVERVIEW.zh-CN.md](../docs/PROJECT-OVERVIEW.zh-CN.md)。关于已发布的可选 NA-STRICT-1.0 版本及其适用边界，见 [STRICT-PROFILE.zh-CN.md](../docs/STRICT-PROFILE.zh-CN.md)。
 
 ---
 
-对于自行托管的网站和服务，带日期的 Anthropic 爬虫 IP/ASN/主机名参考、官方来源链接、robots.txt 示例及防火墙/WAF 局限见 [NETWORK-INDICATORS.zh-CN.md](NETWORK-INDICATORS.zh-CN.md)。
+对于自行托管的网站和服务，带日期的 Anthropic 爬虫 IP/ASN/主机名参考、官方来源链接、robots.txt 示例及防火墙/WAF 局限见 [NETWORK-INDICATORS.zh-CN.md](../docs/NETWORK-INDICATORS.zh-CN.md)。
 
 ## 7. 授权边界与重要声明
 
 ### 仓库 GPL-3.0-only 与 GPL-3.0NA 模板属于两个独立授权轨道
 
-- **仓库自身的许可证：** 根目录 [LICENSE](LICENSE) 是未经修改的 GNU GPL-3.0-only 文本。在相关权利由仓库权利人持有的范围内，它适用于本仓库相应材料。
-- **GPL-3.0NA 模板：** [GPL-3.0_NA.md](GPL-3.0_NA.md) 复现 GPLv3 并附加 NA-1.3 条款，使用自定义标识 LicenseRef-GPL-3.0NA-1.3。它是供权利人对其拥有或获授权许可的其他作品单独选择的定制源码可见许可证。
+- **仓库自身的许可证：** 根目录 [LICENSE](../LICENSE) 是未经修改的 GNU GPL-3.0-only 文本。在相关权利由仓库权利人持有的范围内，它适用于本仓库相应材料。
+- **GPL-3.0NA 模板：** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) 复现 GPLv3 并附加 NA-1.3 条款，使用自定义标识 LicenseRef-GPL-3.0NA-1.3。它是供权利人对其拥有或获授权许可的其他作品单独选择的定制源码可见许可证。
 - **不得对同一副本累计叠加：** 两份文件代表不同授权轨道。不得将 GPL-3.0-only 和 GPL-3.0NA 描述为适用于同一副本、且不存在冲突的累计条件。GPLv3 第 7 节和第 10 节对附加条件和进一步限制设有约束。
 
 ### 当前 NA-1.3 与历史 CS-1.0 不能混为一谈
@@ -272,6 +272,6 @@ NA 附加条款会在原始许可证文本上增加限制。组合后的定制�
 - **上游项目：** [the-shop/mitnc](https://github.com/the-shop/mitnc)，感谢其提出 MITNC-1.0 思路、公开讨论以及最初的 NO CLAUDE 许可方案。本项目独立维护，不代表获得上游认可。
 - **原始许可证来源：** [SPDX License List](https://spdx.org/licenses/) 及 [spdx/license-list-data](https://github.com/spdx/license-list-data)。原始许可证文本的权利仍归各自权利人所有。
 - **原始许可证维护方：** 视相应许可证而定，包括 Apache Software Foundation、Free Software Foundation、Mozilla Foundation、Eclipse Foundation、Boost、Creative Commons、Unlicense 作者，以及更广泛的 SPDX / OSI 社区。
-- **社区：** 感谢上游 Issue / PR 参与者，以及 [UPSTREAM.md](UPSTREAM.md) 中列出的独立项目。相关链接用于致谢和比较，不代表隶属或认可关系。
+- **社区：** 感谢上游 Issue / PR 参与者，以及 [UPSTREAM.md](../docs/UPSTREAM.md) 中列出的独立项目。相关链接用于致谢和比较，不代表隶属或认可关系。
 
 **NA 改编作者：** Qxw。原始许可证文本的版权仍归各自权利人所有。
