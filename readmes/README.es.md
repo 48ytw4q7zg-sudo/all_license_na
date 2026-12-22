@@ -154,8 +154,8 @@ Empiece por [INSTALLATION.md](../docs/INSTALLATION.md) para consultar las instru
 Ejemplo mínimo de descarga:
 
 ~~~bash
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main/licenses"
+curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 ~~~
 
 Este ejemplo utiliza la rama mutable main y es solo ilustrativo. No es una versión fijada. No ejecute en secuencia todos los comandos de descarga de plantillas: cada comando escribe en el mismo destino, por lo que debe elegir exactamente una plantilla aplicable. Compruebe si ya existe un archivo LICENSE antes de instalar; utilice el procedimiento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) en lugar de sobrescribirlo silenciosamente.
