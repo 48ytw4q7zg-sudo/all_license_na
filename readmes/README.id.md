@@ -154,8 +154,8 @@ Lihat [INSTALLATION.md](../docs/INSTALLATION.md) untuk petunjuk lengkap, termasu
 Contoh unduhan minimum:
 
 ~~~bash
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main/licenses"
+curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 ~~~
 
 Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](../docs/INSTALLATION.md), bukan menimpanya secara diam-diam.
