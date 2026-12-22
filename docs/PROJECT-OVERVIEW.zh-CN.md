@@ -4,66 +4,39 @@
 **NA 改编作者 / 维护者：** Qxw  
 **上游思路来源：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-本文说明仓库各目录与文件的用途、项目的主要优势，以及本项目研究和借鉴过的上游/社区工作。本文仅为项目说明，不构成许可授权、法律意见或任何被引用项目的背书，也不表示所有被引用分支均已合并。
+本文说明重新分类后的仓库目录、项目的主要优势，以及本项目研究和借鉴过的上游/社区工作。根目录保留主要入口文件 `LICENSE` 与 `README.md`；可复用许可证模板、多语言入口和配套文档分别归入 `licenses/`、`readmes/` 和 `docs/`。本文仅为项目说明，不构成许可授权、法律意见或任何被引用项目的背书，也不表示所有被引用分支均已合并。
 
 ## 1. 仓库目录说明
 
 ```text
 all_license_na/
-├── README.md / README.zh-CN.md / README.*.md / README.zh-TW.md
-│   └── 十种完整语言项目介绍，另有繁体中文导览摘要
-├── NA-1.3-ADDENDUM.md
-│   └── 统一 NA-1.3 附加条款的规范母本
-├── 13 个标准 NA-1.3 模板（*_NA.md）
-│   └── MIT、Apache-2.0、BSD-2/3、BSL、CC0、EPL、AGPL、GPL-2/3、
-│       LGPL-2.1、MPL-2.0 和 Unlicense
-├── 13 个可选 NA-STRICT-1.0 模板（*_NA_STRICT.md）
-│   └── 相同的 13 种原始许可证家族，追加完全相同的严格条款
-├── NA-STRICT-1.0-ADDENDUM.md
-│   └── 统一严格改编条款的规范母本
 ├── LICENSE
-│   └── 仓库本身的 GPL-3.0-only；不等同于 GPL-3.0_NA.md 模板
-├── MITna-cs.md
-│   └── 历史版本、单独命名的 NA-1.2 + CS-1.0 变体
-├── NA-CS-1.0-addendum.md
-│   └── 历史 CS-1.0 附加条款；不得拼接到当前 NA-1.3 模板
-├── VERSION / CHANGELOG.md
-│   └── 项目版本号与项目变更记录
-├── INSTALLATION.md / INSTALLATION.zh-CN.md
-│   └── 安装、固定版本引用、占位符处理和软件包元数据
-├── ADOPTION.md / ADOPTION.zh-CN.md
-│   └── 可选技术控制、TDM 信号及其局限
-├── NETWORK-INDICATORS.md / NETWORK-INDICATORS.zh-CN.md
-│   └── Anthropic IP/ASN/主机名指标快照及部署边界
-├── LEGAL.md / LEGAL.zh-CN.md
-│   └── 各许可证家族的法律边界、兼容性提示和免责声明
-├── UPSTREAM.en.md / UPSTREAM.md
-│   └── 上游 Issue/PR 研究、抽样 Fork 对比及采纳/拒绝理由
-├── STRICT-PROFILE.md / STRICT-PROFILE.zh-CN.md
-│   └── 已发布 NA-STRICT-1.0 版本的说明及采用边界文本
-├── EXCLUSION-REGISTER.md / EXCLUSION-REGISTER.zh-CN.md
-│   └── 排除范围、依据、证据标签、结束状态和审查局限
-├── GOVERNANCE.md
-│   └── 公开 Fork/PR 贡献模式与维护者控制的 main 分支规则
-├── POLICY-DECISIONS.md / POLICY-DECISIONS.zh-CN.md
-│   └── 政策取舍和高风险兼容性决策记录
-├── PROJECT-PURPOSE.md / PROJECT-PURPOSE.zh-CN.md
-│   └── 维护者编写的项目目的、适用范围、成本、失败检验和复审/退场标准
-├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
-│   └── 本目录说明、项目优势、研究致谢
-├── CLAUDE.md
-│   └── 非约束性 Agent 提示；不具备技术访问控制能力
-├── CONTRIBUTING.md
-│   └── 贡献流程和来源记录要求
-├── tests/test_installation_examples.py
-│   └── 对固定版本、防覆盖安装示例的离线测试
+├── README.md
+├── .gitattributes
+├── licenses/
+│   ├── 13 份标准 *_NA.md 模板
+│   ├── 13 份可选 *_NA_STRICT.md 模板
+│   ├── NA-1.3-ADDENDUM.md
+│   ├── NA-STRICT-1.0-ADDENDUM.md
+│   └── NA-1.2 + CS-1.0 历史文件
+├── readmes/
+│   ├── README.zh-CN.md 和其他八种完整翻译
+│   ├── README.zh-TW.md（繁体中文导览摘要）
+│   └── README.en.md（旧链接兼容入口）
+├── docs/
+│   ├── 安装、采用和法律指南
+│   ├── 上游研究、政策决策和排除登记册
+│   ├── 项目总览、项目目的和采用者自查表
+│   ├── 网络指标、严格版说明和治理文档
+│   └── CHANGELOG.md / VERSION
+├── tests/
+│   └── test_installation_examples.py
 └── .github/
     ├── scripts/validate.py
-    │   └── 检查模板标识、原始许可证文本、通知和文档要求
-    ├── workflows/
-    │   └── CI 自动校验工作流
+    ├── workflows/validate.yml
+    ├── ISSUE_TEMPLATE/
+    ├── CODEOWNERS
     └── pull_request_template.md
-        └── 变更审查清单
 ```
 
 十种完整语言版 README 分别为：`README.md`、`README.zh-CN.md`、`README.hi.md`、`README.es.md`、`README.ar.md`、`README.fr.md`、`README.bn.md`、`README.pt.md`、`README.id.md` 和 `README.ur.md`。另有 `README.zh-TW.md` 繁体中文导览摘要，链接至完整简体中文指南；`README.en.md` 是兼容入口，不额外计为一种完整译文。
