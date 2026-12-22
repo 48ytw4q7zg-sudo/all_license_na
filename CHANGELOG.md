@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — 2026-12-22
+
+- Added bilingual maintainer-authored project purpose, scope, cost, falsifiable failure criteria and review/retirement notes; kept the separate adopter worksheet blank and adopter-authored.
+- Refreshed upstream Issues #90, #144, #146 and #171, and contributor-fork PR branches #59, #62, #58, #89, #111, #73, #54 and #43; distinguished open proposals from merged upstream policy.
+- Documented why all-AI / proprietary-model restrictions and weights-or-data reciprocity remain separate policy families; did not silently broaden the Anthropic-specific NA templates.
+- Clarified derivative, summary, embedding, index and excerpt boundaries in the bilingual exclusion registers without changing operative addenda or creating a numeric short-excerpt safe harbor.
+- Corrected the stale 1.3.1 statement in the Simplified Chinese README and added automated checks for the project-purpose notes and current version claim.
+- Documentation-only follow-up: no official base-license text, NA-1.3 or NA-STRICT-1.0 addendum, LicenseRef identifier, legacy CS-1.0 text or root GPL-3.0-only LICENSE was modified.
+
 ## 1.3.3 — 2026-12-22
 
 - Refreshed upstream research at 2026-12-22 07:30 (UTC+08:00): checked the official branch list, 28 open PR search results, the capped issue search and contributor fork branches for PRs #59, #62, #58, #57 and #111.
