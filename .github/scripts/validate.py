@@ -16,6 +16,7 @@ READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
 PROJECT_VERSION = "1.3.3"
+SPDX_LIST_VERSION = "v3.29.0"
 
 README_FILES = [
     "README.md",
@@ -77,7 +78,7 @@ def read_text(path: Path) -> str:
 
 def fetch_spdx(spdx_id: str) -> str | None:
     url = (
-        "https://raw.githubusercontent.com/spdx/license-list-data/main/text/"
+        f"https://raw.githubusercontent.com/spdx/license-list-data/{SPDX_LIST_VERSION}/text/"
         f"{spdx_id}.txt"
     )
     request = urllib.request.Request(
