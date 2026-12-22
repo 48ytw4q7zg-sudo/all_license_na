@@ -1,21 +1,21 @@
-**🌐 اللغة:** [English](README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · **العربية** · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
+**🌐 اللغة:** [English](../README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · **العربية** · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
 
 # all_license_na
 
 **26 قالبًا مخصصًا كاملًا ضمن 13 عائلة ترخيص رسمية: 13 إصدارًا من NA-1.3 و13 إصدارًا اختياريًا أشد صرامة من NA-STRICT-1.0.**
 
-[![ترخيص المستودع: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![قالب نموذجي: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![الإصدار](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
+[![ترخيص المستودع: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
+[![قالب نموذجي: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![الإصدار](https://img.shields.io/badge/version-1.3.3-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**إصدار المشروع:** 1.3.3 · **القوالب الأساسية الحالية:** NA-1.3 · **الصيغة الاختيارية القديمة:** NA-1.2 + CS-1.0 · **مؤلف إصدار NA هذا:** Qxw · [سجل التغييرات](CHANGELOG.md)
+**إصدار المشروع:** 1.3.3 · **القوالب الأساسية الحالية:** NA-1.3 · **الصيغة الاختيارية القديمة:** NA-1.2 + CS-1.0 · **مؤلف إصدار NA هذا:** Qxw · [سجل التغييرات](../docs/CHANGELOG.md)
 
 **المستودع:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **المشروع الأصلي (Upstream):** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-> يوفر هذا المستودع نصوص التراخيص ووثائق اعتمادها. وهو ليس أداة تشغيل أو حاجبًا لبرامج الزحف أو نظامًا تقنيًا للتحكم في الوصول. كل قالب NA هو نص ترخيص مخصص من نوع **source-available**؛ وليس ترخيصًا قياسيًا غير معدل أو ترخيصًا مفتوح المصدر معتمدًا من OSI. اقرأ الملف الكامل الذي تختاره و[LEGAL.md](LEGAL.md) قبل اعتماده.
+> يوفر هذا المستودع نصوص التراخيص ووثائق اعتمادها. وهو ليس أداة تشغيل أو حاجبًا لبرامج الزحف أو نظامًا تقنيًا للتحكم في الوصول. كل قالب NA هو نص ترخيص مخصص من نوع **source-available**؛ وليس ترخيصًا قياسيًا غير معدل أو ترخيصًا مفتوح المصدر معتمدًا من OSI. اقرأ الملف الكامل الذي تختاره و[LEGAL.md](../docs/LEGAL.md) قبل اعتماده.
 
-**الإصدار الصارم الاختياري:** يتوفر الآن قالب كامل من NA-STRICT-1.0 لكل عائلة من عائلات التراخيص الأصلية الـ13. يحافظ كل قالب على النص الرسمي للترخيص دون تغيير، وتستخدم القوالب الـ13 الملحق الموحد نفسه [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md). راجع القائمة الكاملة في [README بالإنجليزية](README.md#3-license-matrix) أو [README بالصينية المبسطة](README.zh-CN.md#3-许可证矩阵). اختر قالبًا كاملًا واحدًا فقط لكل نسخة: NA-1.3 أو NA-STRICT-1.0.
+**الإصدار الصارم الاختياري:** يتوفر الآن قالب كامل من NA-STRICT-1.0 لكل عائلة من عائلات التراخيص الأصلية الـ13. يحافظ كل قالب على النص الرسمي للترخيص دون تغيير، وتستخدم القوالب الـ13 الملحق الموحد نفسه [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). راجع القائمة الكاملة في [README بالإنجليزية](../README.md#3-license-matrix) أو [README بالصينية المبسطة](README.zh-CN.md#3-许可证矩阵). اختر قالبًا كاملًا واحدًا فقط لكل نسخة: NA-1.3 أو NA-STRICT-1.0.
 
 ---
 
@@ -56,9 +56,9 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 
 1. اقرأ القسم 2 وحدد ما إذا كانت السياسة ومقايضاتها مناسبة لمشروعك.
 2. اختر ترخيصًا أساسيًا من [مصفوفة التراخيص](#3-مصفوفة-التراخيص).
-3. اتبع [INSTALLATION.md](INSTALLATION.md) لتثبيت الملف، واستبدل عناصر حقوق النشر النائبة المنطبقة فقط، واحتفظ بنص الترخيص كاملًا.
+3. اتبع [INSTALLATION.md](../docs/INSTALLATION.md) لتثبيت الملف، واستبدل عناصر حقوق النشر النائبة المنطبقة فقط، واحتفظ بنص الترخيص كاملًا.
 4. اذكر الترخيص المخصص كاملًا ومعرّف LicenseRef الخاص به في README وNOTICE وبيانات الحزمة الوصفية.
-5. راجع [LEGAL.md](LEGAL.md)، ولا سيما قبل التوزيع التجاري أو الاستخدام عبر ولايات قضائية متعددة.
+5. راجع [LEGAL.md](../docs/LEGAL.md)، ولا سيما قبل التوزيع التجاري أو الاستخدام عبر ولايات قضائية متعددة.
 
 ---
 
@@ -98,7 +98,7 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | يقلب الجمهور المقصود في نص ساخر MITOC-1.0 | ليس بديلًا عامًا لأصحاب الحقوق الذين يريدون استبعاد Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | يضيف ملف Claude-README.md غير متعلق بالترخيص، يتضمن تعليمات prompt injection تحاول دفع وكيل إلى بدء معاملة مالية | ليس ابتكارًا في الترخيص؛ ويُعامل مثالًا غير آمن لحقن التعليمات ولا يُعتمد |
 
-تُسجل في [UPSTREAM.en.md](UPSTREAM.en.md) تواريخ المراجعة وتفاصيل الملفات المتغيرة ومراجعة مسائل/طلبات السحب الأصلية وملاحظات المشروعات ذات الصلة. **حُدّثت المقارنة في 21 ديسمبر 2026:** لم يُظهر مستودع المنبع في ذلك الفحص سوى فرع `main`؛ أما فروع التطوير المذكورة أدناه فهي تابعة لمستودعات fork. وأظهر بحث GitHub عدد 74 Issue و25 Pull Request. ولا تعني هذه المراجعة تأييدًا أو تحققًا قانونيًا من أي مشروع مشار إليه.
+تُسجل في [UPSTREAM.en.md](../docs/UPSTREAM.en.md) تواريخ المراجعة وتفاصيل الملفات المتغيرة ومراجعة مسائل/طلبات السحب الأصلية وملاحظات المشروعات ذات الصلة. **حُدّثت المقارنة في 21 ديسمبر 2026:** لم يُظهر مستودع المنبع في ذلك الفحص سوى فرع `main`؛ أما فروع التطوير المذكورة أدناه فهي تابعة لمستودعات fork. وأظهر بحث GitHub عدد 74 Issue و25 Pull Request. ولا تعني هذه المراجعة تأييدًا أو تحققًا قانونيًا من أي مشروع مشار إليه.
 
 ### مشروعات أخرى تستحق المقارنة
 
@@ -123,19 +123,19 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 
 | الملف | الترخيص الأصلي | معرّف SPDX الأصلي | المعرّف المخصص |
 |---|---|---|---|
-| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### اصطلاحات التسمية
 
@@ -143,13 +143,13 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 
 ### مواد CS-1.0 القديمة المنفصلة
 
-يُعد [MITna-cs.md](MITna-cs.md) و[NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) مواد قديمة منفصلة تستند إلى **NA-1.2 + CS-1.0**. وهما ليسا جزءًا من القوالب الأساسية الثلاثة عشر الحالية NA-1.3. كُتب الملحق للنص الأساسي NA-1.2، ولا يجوز إلحاقه بقالب NA-1.3 حالي. وتحتفظ الملفات القديمة بإشعار LLM RESEARCH NOTICE؛ وعلى المستخدم التحقق من صحة هذا البيان الواقعي قبل اعتماد النص القديم.
+يُعد [MITna-cs.md](../licenses/MITna-cs.md) و[NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) مواد قديمة منفصلة تستند إلى **NA-1.2 + CS-1.0**. وهما ليسا جزءًا من القوالب الأساسية الثلاثة عشر الحالية NA-1.3. كُتب الملحق للنص الأساسي NA-1.2، ولا يجوز إلحاقه بقالب NA-1.3 حالي. وتحتفظ الملفات القديمة بإشعار LLM RESEARCH NOTICE؛ وعلى المستخدم التحقق من صحة هذا البيان الواقعي قبل اعتماد النص القديم.
 
 ---
 
 ## 4. التثبيت والاعتماد
 
-ابدأ من [INSTALLATION.md](INSTALLATION.md) للاطلاع على التعليمات الكاملة، بما في ذلك التثبيت الآمن واستبدال العناصر النائبة والتعامل مع UTF-8 وبيانات الحزم الوصفية والشارات والمراجع القابلة لإعادة الإنتاج.
+ابدأ من [INSTALLATION.md](../docs/INSTALLATION.md) للاطلاع على التعليمات الكاملة، بما في ذلك التثبيت الآمن واستبدال العناصر النائبة والتعامل مع UTF-8 وبيانات الحزم الوصفية والشارات والمراجع القابلة لإعادة الإنتاج.
 
 مثال تنزيل مبسط:
 
@@ -158,7 +158,7 @@ BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
 curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
-يستخدم هذا المثال فرع main القابل للتغيير وهو للتوضيح فقط، وليس إصدارًا مثبتًا. لا تشغّل جميع أوامر تنزيل القوالب بالتتابع؛ فكل أمر يكتب إلى الوجهة نفسها، ويجب اختيار قالب واحد مناسب فقط. تحقق مما إذا كان ملف LICENSE موجودًا قبل التثبيت، واتبع الإجراء الآمن في [INSTALLATION.md](INSTALLATION.md) بدلًا من استبداله بصمت.
+يستخدم هذا المثال فرع main القابل للتغيير وهو للتوضيح فقط، وليس إصدارًا مثبتًا. لا تشغّل جميع أوامر تنزيل القوالب بالتتابع؛ فكل أمر يكتب إلى الوجهة نفسها، ويجب اختيار قالب واحد مناسب فقط. تحقق مما إذا كان ملف LICENSE موجودًا قبل التثبيت، واتبع الإجراء الآمن في [INSTALLATION.md](../docs/INSTALLATION.md) بدلًا من استبداله بصمت.
 
 للاعتماد القابل لإعادة الإنتاج، راجع مراجعة المصدر المحددة وثبّت SHA الكامل للالتزام. يذكر ملف VERSION في المستودع الإصدار **1.3.3**، لكن سلسلة الإصدار لا تثبت وجود وسم Git مطابق. وسم v1.3.0 تاريخي ويشير إلى جيل NA-1.2 السابق؛ فلا تستخدمه مرجعًا مثبتًا للقوالب الحالية NA-1.3.
 
@@ -172,9 +172,9 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 1. أنشئ fork للمستودع وأنشئ فرعًا في fork الخاص بك.
 2. نفّذ التغيير مع الحفاظ على نص الترخيص الأصلي كاملًا ومعلومات المنشأ المطلوبة.
-3. سجّل أي قالب جديد في كل من [README.md](README.md) و[README.zh-CN.md](README.zh-CN.md)، وحدّث خريطة المدقق عند الاقتضاء.
+3. سجّل أي قالب جديد في كل من [README.md](../README.md) و[README.zh-CN.md](README.zh-CN.md)، وحدّث خريطة المدقق عند الاقتضاء.
 4. شغّل python3 .github/scripts/validate.py.
-5. افتح Pull Request وأكمل [قائمة مراجعة PR](.github/pull_request_template.md) الخاصة بالمستودع.
+5. افتح Pull Request وأكمل [قائمة مراجعة PR](../.github/pull_request_template.md) الخاصة بالمستودع.
 
 فرع main الذي تتم صيانته هو خط الأساس للمشروع. وينبغي لغير المتعاونين الدفع إلى forks الخاصة بهم واقتراح التغييرات من خلال Pull Requests؛ أما التغييرات المباشرة في فرع main للمشروع فيتحكم فيها مالك المستودع.
 
@@ -188,11 +188,11 @@ Author: Qxw
 Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc
 ~~~
 
-لا تحذف أو تخفِ أو تزور إشعارات الترخيص الأصلي أو سطر مؤلف إصدار NA هذا أو الملحق المعمول به أو المعرّف المخصص أو معلومات المنشأ. راجع [CONTRIBUTING.md](CONTRIBUTING.md) وقسم تمرير الشروط في الترخيص المختار لمعرفة المتطلبات كاملة.
+لا تحذف أو تخفِ أو تزور إشعارات الترخيص الأصلي أو سطر مؤلف إصدار NA هذا أو الملحق المعمول به أو المعرّف المخصص أو معلومات المنشأ. راجع [CONTRIBUTING.md](../docs/CONTRIBUTING.md) وقسم تمرير الشروط في الترخيص المختار لمعرفة المتطلبات كاملة.
 
 ### إضافة قالب ترخيص أساسي جديد
 
-احصل على نص الترخيص الأصلي الرسمي من [SPDX License List](https://spdx.org/licenses/) أو من بيانات المصدر الخاصة بها. أعد إنتاج النص المصدر حرفيًا، وعيّن معرّفًا فريدًا LicenseRef-...NA-1.3، وألحق ملحق NA-1.3 الحالي كاملًا، واحتفظ بالإسناد ومعلومات المنشأ المطلوبة، وسجّل الملف في مصفوفتَي التراخيص الإنجليزية والصينية وفي المدقق. اتبع [CONTRIBUTING.md](CONTRIBUTING.md) للإجراء الكامل.
+احصل على نص الترخيص الأصلي الرسمي من [SPDX License List](https://spdx.org/licenses/) أو من بيانات المصدر الخاصة بها. أعد إنتاج النص المصدر حرفيًا، وعيّن معرّفًا فريدًا LicenseRef-...NA-1.3، وألحق ملحق NA-1.3 الحالي كاملًا، واحتفظ بالإسناد ومعلومات المنشأ المطلوبة، وسجّل الملف في مصفوفتَي التراخيص الإنجليزية والصينية وفي المدقق. اتبع [CONTRIBUTING.md](../docs/CONTRIBUTING.md) للإجراء الكامل.
 
 ---
 
@@ -200,13 +200,13 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 يمكن للممارسات التقنية الاختيارية أن تكمل الترخيص، لكنها لا تعدله ولا تصبح شروطًا ترخيصية لمجرد ورودها في README هذا.
 
-- **إلغاء موافقة TDM وتفضيلات برامج الزحف:** بالنسبة إلى المواقع التي تتحكم فيها، يتضمن [ADOPTION.md](ADOPTION.md) أمثلة robots.txt وبروتوكول TDM Reservation Protocol وترويسات الاستجابة. ولا يحكم robots.txt محتويات المستودعات المستضافة على GitHub.
+- **إلغاء موافقة TDM وتفضيلات برامج الزحف:** بالنسبة إلى المواقع التي تتحكم فيها، يتضمن [ADOPTION.md](../docs/ADOPTION.md) أمثلة robots.txt وبروتوكول TDM Reservation Protocol وترويسات الاستجابة. ولا يحكم robots.txt محتويات المستودعات المستضافة على GitHub.
 - **سجلات التحقق المستضافة ذاتيًا:** لا يضمّن المشروع افتراضيًا عنوان URL للتحقق تابعًا لطرف ثالث أو بكسل تتبع أو اتصالًا رجعيًا للقياس عن بُعد. ويجوز لصاحب الحقوق اختيار سجل مستضاف ذاتيًا وواضح التسمية وغير ملزم. ولا يثبت وصول طلب إلى نقطة نهاية هوية الشخص أو النسخ أو التدريب.
 - **العلامات المائية للمصدر وفحوص السلامة:** قد تساعد التعليقات والبصمات البنيوية ومعرّفات التوزيع في مراجعة المنشأ، لكن يمكن إزالتها أو نسخها ولا تمنع القراءة أو الكشط أو معالجة النماذج. كما أنها لا تثبت حدوث التدريب.
 - **إشعار معالجة LLM:** تستخدم القوالب الأساسية الثلاثة عشر الحالية NA-1.3 الإشعار الوارد في القسم 10 من الملحق: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." وهو يصف القيد؛ ولا يُلزم المستخدم بادعاء أن مشروعه يجري أبحاثًا في LLM.
 - **إشعار CS-1.0 القديم:** تحتفظ مواد NA-1.2 + CS-1.0 القديمة المنفصلة بإشعار LLM RESEARCH NOTICE السابق ("This project involves LLM research."). لا تستخدم هذا البيان الواقعي إلا إذا كان صحيحًا بالنسبة إلى المشروع الذي يعتمد النص.
 
-للمناقشة التفصيلية لقضايا المشروع الأصلي وطلبات السحب والفروع الممثلة والقرارات المعتمدة أو المرفوضة والمشروعات ذات الصلة، راجع [UPSTREAM.en.md](UPSTREAM.en.md).
+للمناقشة التفصيلية لقضايا المشروع الأصلي وطلبات السحب والفروع الممثلة والقرارات المعتمدة أو المرفوضة والمشروعات ذات الصلة، راجع [UPSTREAM.en.md](../docs/UPSTREAM.en.md).
 
 ---
 
@@ -214,8 +214,8 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 ### ترخيص المستودع GPL-3.0-only وقالب GPL-3.0NA مساران منفصلان للترخيص
 
-- **ترخيص المستودع:** ملف الجذر [LICENSE](LICENSE) هو نص GNU GPL-3.0-only غير المعدل. ويحكم مواد هذا المستودع بالقدر الذي يملك فيه أصحاب الحقوق المعنيون تلك الحقوق.
-- **قالب GPL-3.0NA:** يعيد [GPL-3.0_NA.md](GPL-3.0_NA.md) إنتاج GPLv3 ويضيف NA-1.3 تحت المعرّف المخصص LicenseRef-GPL-3.0NA-1.3. وهو خيار منفصل مخصص من نوع source-available لصاحب الحقوق ليختاره لعمل آخر يملكه أو يملك صلاحية ترخيصه.
+- **ترخيص المستودع:** ملف الجذر [LICENSE](../LICENSE) هو نص GNU GPL-3.0-only غير المعدل. ويحكم مواد هذا المستودع بالقدر الذي يملك فيه أصحاب الحقوق المعنيون تلك الحقوق.
+- **قالب GPL-3.0NA:** يعيد [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) إنتاج GPLv3 ويضيف NA-1.3 تحت المعرّف المخصص LicenseRef-GPL-3.0NA-1.3. وهو خيار منفصل مخصص من نوع source-available لصاحب الحقوق ليختاره لعمل آخر يملكه أو يملك صلاحية ترخيصه.
 - **ليسا تراكميين على نسخة واحدة:** يمثل الملفان مسارين ترخيصيين مختلفين؛ فلا تصف GPL-3.0-only وGPL-3.0NA بأنهما شرطان تراكميان خاليان من التعارض للنسخة نفسها. وتضع المادتان 7 و10 من GPLv3 قيودًا على الشروط الإضافية والقيود اللاحقة.
 
 ### لا يجوز التبادل بين NA-1.3 الحالي وCS-1.0 القديم
@@ -242,6 +242,6 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 - **المشروع الأصلي:** [the-shop/mitnc](https://github.com/the-shop/mitnc)، على مفهوم MITNC-1.0 والمناقشات العامة ونهج الترخيص الأولي NO CLAUDE. تتم صيانة هذا المشروع بصورة مستقلة ولا يحظى بتأييد المشروع الأصلي.
 - **مصادر التراخيص الأصلية:** [SPDX License List](https://spdx.org/licenses/) و[spdx/license-list-data](https://github.com/spdx/license-list-data). ويظل نص كل ترخيص أصلي منسوبًا إلى أصحاب الحقوق المعنيين.
 - **الجهات القائمة على التراخيص:** Apache Software Foundation وFree Software Foundation وMozilla Foundation وEclipse Foundation وBoost وCreative Commons ومؤلفو Unlicense ومجتمعات SPDX / OSI الأوسع، وفقًا لما ينطبق على كل نص أصلي.
-- **المجتمع:** الشكر للمشاركين في مسائل وطلبات سحب المشروع الأصلي والمشروعات المستقلة المذكورة في [UPSTREAM.en.md](UPSTREAM.en.md). وهذه الإشارات للاعتراف والمقارنة، ولا تعني الانتماء أو التأييد.
+- **المجتمع:** الشكر للمشاركين في مسائل وطلبات سحب المشروع الأصلي والمشروعات المستقلة المذكورة في [UPSTREAM.en.md](../docs/UPSTREAM.en.md). وهذه الإشارات للاعتراف والمقارنة، ولا تعني الانتماء أو التأييد.
 
 **مؤلف إصدار NA هذا:** Qxw. وتظل حقوق نصوص التراخيص الأصلية لأصحاب الحقوق المعنيين.
