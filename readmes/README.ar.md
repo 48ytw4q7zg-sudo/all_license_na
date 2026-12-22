@@ -154,8 +154,8 @@ NA-1.3 ليس قاعدة شاملة تستبعد نهائيًا كل شخص اس
 مثال تنزيل مبسط:
 
 ~~~bash
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main/licenses"
+curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 ~~~
 
 يستخدم هذا المثال فرع main القابل للتغيير وهو للتوضيح فقط، وليس إصدارًا مثبتًا. لا تشغّل جميع أوامر تنزيل القوالب بالتتابع؛ فكل أمر يكتب إلى الوجهة نفسها، ويجب اختيار قالب واحد مناسب فقط. تحقق مما إذا كان ملف LICENSE موجودًا قبل التثبيت، واتبع الإجراء الآمن في [INSTALLATION.md](../docs/INSTALLATION.md) بدلًا من استبداله بصمت.
