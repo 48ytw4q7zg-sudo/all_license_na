@@ -182,6 +182,11 @@ def check_readme(path: Path) -> None:
 
     if PROJECT_VERSION not in text:
         fail(f"{path.name}: missing project version {PROJECT_VERSION}")
+    if path.name == "README.zh-CN.md":
+        if "VERSION 文件当前记录 **1.3.1**" in text:
+            fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
+        if "VERSION 文件当前记录 **1.3.3**" not in text:
+            fail("README.zh-CN.md: current VERSION 1.3.3 claim is missing")
     if "GPL-3.0-only" not in text:
         fail(f"{path.name}: missing project GPL-3.0-only statement")
     if "LicenseRef-GPL-3.0NA-1.3" not in text:
@@ -211,7 +216,7 @@ def check_readme(path: Path) -> None:
     if path.name == "README.zh-CN.md":
         required_docs = (
             "INSTALLATION.zh-CN.md", "ADOPTION.zh-CN.md", "LEGAL.zh-CN.md",
-            "UPSTREAM.md", "PROJECT-OVERVIEW.zh-CN.md", "STRICT-PROFILE.zh-CN.md",
+            "UPSTREAM.md", "PROJECT-OVERVIEW.zh-CN.md", "PROJECT-PURPOSE.zh-CN.md", "STRICT-PROFILE.zh-CN.md",
             "POLICY-DECISIONS.zh-CN.md", "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md",
@@ -219,7 +224,7 @@ def check_readme(path: Path) -> None:
     elif path.name == "README.md":
         required_docs = (
             "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
-            "PROJECT-OVERVIEW.md", "STRICT-PROFILE.md",
+            "PROJECT-OVERVIEW.md", "PROJECT-PURPOSE.md", "STRICT-PROFILE.md",
             "POLICY-DECISIONS.md", "EXCLUSION-REGISTER.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md",
@@ -258,6 +263,8 @@ def check_project_support_docs() -> None:
     required_files = (
         "PROJECT-OVERVIEW.md",
         "PROJECT-OVERVIEW.zh-CN.md",
+        "PROJECT-PURPOSE.md",
+        "PROJECT-PURPOSE.zh-CN.md",
         "EXCLUSION-REGISTER.md",
         "EXCLUSION-REGISTER.zh-CN.md",
         "POLICY-DECISIONS.md",
@@ -289,6 +296,14 @@ def check_project_support_docs() -> None:
             for marker in ("no-claude/guard", "currentai-org", "CipherLaw", "CTanNH", "debug-zhang", "jiwangyihao/no-anthropic-licenses"):
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
+        elif name == "PROJECT-PURPOSE.md":
+            for marker in ("## 1. Purpose", "Who may benefit", "Next review date: TBD", "not a license", "does not amend any template"):
+                if marker not in text:
+                    fail(f"{name}: missing project-purpose marker {marker!r}")
+        elif name == "PROJECT-PURPOSE.zh-CN.md":
+            for marker in ("## 1. 项目目的", "预期受益对象", "下次复审日期：TBD", "不是许可证", "不修改任何模板"):
+                if marker not in text:
+                    fail(f"{name}: missing project-purpose marker {marker!r}")
         elif name == "STRICT-PROFILE.md":
             for marker in ("Not an Operative License", "zero-data-retention", "automatically a copyright derivative"):
                 if marker not in text:
@@ -542,8 +557,8 @@ def main() -> int:
 
     # Main project governance is discoverable from the primary entry pages.
     for name, markers in {
-        "README.md": ("GOVERNANCE.md", "EXCLUSION-REGISTER.md", "POLICY-DECISIONS.md"),
-        "README.zh-CN.md": ("GOVERNANCE.md", "EXCLUSION-REGISTER.zh-CN.md", "POLICY-DECISIONS.zh-CN.md"),
+        "README.md": ("GOVERNANCE.md", "EXCLUSION-REGISTER.md", "POLICY-DECISIONS.md", "PROJECT-PURPOSE.md"),
+        "README.zh-CN.md": ("GOVERNANCE.md", "EXCLUSION-REGISTER.zh-CN.md", "POLICY-DECISIONS.zh-CN.md", "PROJECT-PURPOSE.zh-CN.md"),
         ".github/pull_request_template.md": ("GOVERNANCE.md", "python3 -m unittest discover -s tests -v"),
         ".github/CODEOWNERS": ("@48ytw4q7zg-sudo",),
     }.items():
@@ -568,6 +583,7 @@ def main() -> int:
                 "#62", "#73", "#57", "#74", "#95", "#122", "#156", "#154", "#155",
                 "#143", "#145", "#144", "#140", "#134", "#15", "#16",
                 "gcore-exports", "PURPOSE-TEMPLATE", "LICENSE-SCANNER-COMPATIBILITY",
+                "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
             ):
                 if marker not in upstream_text:
                     fail(f"{name}: missing upstream review item {marker}")
@@ -585,6 +601,14 @@ def main() -> int:
         ),
         "PURPOSE-TEMPLATE.zh-CN.md": (
             "预期谁会受益", "什么证据可以说明项目失败", "不是任何许可证模板的一部分",
+        ),
+        "PROJECT-PURPOSE.md": (
+            "## 1. Purpose", "Who may benefit", "Next review date: TBD",
+            "does not amend any template",
+        ),
+        "PROJECT-PURPOSE.zh-CN.md": (
+            "## 1. 项目目的", "预期受益对象", "下次复审日期：TBD",
+            "不修改任何模板",
         ),
     }.items():
         path = ROOT / name
