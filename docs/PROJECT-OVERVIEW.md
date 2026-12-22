@@ -4,66 +4,39 @@
 **Maintainer / author of this NA edition:** Qxw  
 **Upstream inspiration:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-This guide explains what is in the repository, what the project contributes, and which upstream/community work has informed the research. It is descriptive documentation, not a license grant, legal opinion, endorsement, or claim that every referenced branch has been merged.
+This guide explains the reorganized repository layout, the project's differentiators, and the upstream/community work that has informed the research. The root intentionally keeps the two principal entry files (`LICENSE` and `README.md`); reusable templates, language pages and supporting documentation are grouped under `licenses/`, `readmes/` and `docs/` respectively. It is descriptive documentation, not a license grant, legal opinion, endorsement, or claim that every referenced branch has been merged.
 
 ## 1. Repository map
 
 ```text
 all_license_na/
-├── README.md / README.zh-CN.md / README.*.md / README.zh-TW.md
-│   └── Ten full language introductions plus a Traditional Chinese landing summary
-├── NA-1.3-ADDENDUM.md
-│   └── Canonical master copy of the common NA-1.3 addendum
-├── 13 standard NA-1.3 templates (*_NA.md)
-│   └── MIT, Apache-2.0, BSD-2/3, BSL, CC0, EPL, AGPL, GPL-2/3,
-│       LGPL-2.1, MPL-2.0 and Unlicense
-├── 13 optional NA-STRICT-1.0 templates (*_NA_STRICT.md)
-│   └── Same 13 original license families with the identical strict addendum
-├── NA-STRICT-1.0-ADDENDUM.md
-│   └── Canonical master copy of the common strict restriction text
 ├── LICENSE
-│   └── Repository-level GPL-3.0-only license; not the GPL-3.0_NA.md template
-├── MITna-cs.md
-│   └── Historical, separately named NA-1.2 + CS-1.0 variant
-├── NA-CS-1.0-addendum.md
-│   └── Historical CS-1.0 addendum; do not append to current NA-1.3 templates
-├── VERSION / CHANGELOG.md
-│   └── Project version and project-level change history
-├── INSTALLATION.md / INSTALLATION.zh-CN.md
-│   └── Installation, pinned revisions, placeholders and package metadata
-├── ADOPTION.md / ADOPTION.zh-CN.md
-│   └── Optional technical controls, TDM signals and their limitations
-├── NETWORK-INDICATORS.md / NETWORK-INDICATORS.zh-CN.md
-│   └── Dated Anthropic IP/ASN/hostname indicators and deployment limits
-├── LEGAL.md / LEGAL.zh-CN.md
-│   └── License-family boundaries, compatibility cautions and disclaimers
-├── UPSTREAM.en.md / UPSTREAM.md
-│   └── Upstream issue/PR research, sampled fork comparisons and decisions
-├── STRICT-PROFILE.md / STRICT-PROFILE.zh-CN.md
-│   └── Explanation and adoption notes for the published NA-STRICT-1.0 edition
-├── EXCLUSION-REGISTER.md / EXCLUSION-REGISTER.zh-CN.md
-│   └── Scope, basis, evidence labels, end status and review limitations
-├── GOVERNANCE.md
-│   └── Public Fork/PR contribution model and maintainer-controlled main policy
-├── POLICY-DECISIONS.md / POLICY-DECISIONS.zh-CN.md
-│   └── Documented policy choices and high-risk compatibility decisions
-├── PROJECT-PURPOSE.md / PROJECT-PURPOSE.zh-CN.md
-│   └── Maintainer purpose, scope, costs, failure tests and review/retirement criteria
-├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
-│   └── This repository map, project differentiators and acknowledgements
-├── CLAUDE.md
-│   └── Non-binding agent notice; not a technical access-control system
-├── CONTRIBUTING.md
-│   └── Contribution and provenance requirements
-├── tests/test_installation_examples.py
-│   └── Offline tests of pinned, no-overwrite installation examples
+├── README.md
+├── .gitattributes
+├── licenses/
+│   ├── 13 standard *_NA.md templates
+│   ├── 13 optional *_NA_STRICT.md templates
+│   ├── NA-1.3-ADDENDUM.md
+│   ├── NA-STRICT-1.0-ADDENDUM.md
+│   └── legacy NA-1.2 + CS-1.0 files
+├── readmes/
+│   ├── README.zh-CN.md and eight other full translations
+│   ├── README.zh-TW.md (Traditional Chinese landing summary)
+│   └── README.en.md (legacy compatibility entry point)
+├── docs/
+│   ├── installation, adoption and legal guides
+│   ├── upstream research, policy decisions and exclusion register
+│   ├── project overview, purpose and adopter worksheet
+│   ├── network indicators, strict profile and governance
+│   └── CHANGELOG.md / VERSION
+├── tests/
+│   └── test_installation_examples.py
 └── .github/
     ├── scripts/validate.py
-    │   └── Checks template identity, original license text, notices and docs
-    ├── workflows/
-    │   └── CI validation
+    ├── workflows/validate.yml
+    ├── ISSUE_TEMPLATE/
+    ├── CODEOWNERS
     └── pull_request_template.md
-        └── Change-review checklist
 ```
 
 The ten full-language README files are `README.md`, `README.zh-CN.md`, `README.hi.md`, `README.es.md`, `README.ar.md`, `README.fr.md`, `README.bn.md`, `README.pt.md`, `README.id.md` and `README.ur.md`. `README.zh-TW.md` is an additional Traditional Chinese landing summary that links to the full Simplified Chinese guide; `README.en.md` is a compatibility entry point, not an additional full translation.
