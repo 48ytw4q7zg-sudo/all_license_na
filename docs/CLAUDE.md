@@ -4,7 +4,7 @@ This file is an author request for compatible automated agents. It is informatio
 
 ## Repository and licensing tracks
 
-The repository itself is licensed under standard GPL-3.0-only; see [LICENSE](LICENSE). The GPL-3.0_NA template is a separate custom LicenseRef option. The 13 current `*_NA.md` templates use NA-1.3. The historical `MITna-cs.md` and `NA-CS-1.0-addendum.md` files are separate NA-1.2 + CS-1.0 materials and must not be appended to current NA-1.3 templates.
+The repository itself is licensed under standard GPL-3.0-only; see [LICENSE](../LICENSE). The GPL-3.0_NA template is a separate custom LicenseRef option. The 13 current `*_NA.md` templates use NA-1.3. The historical `MITna-cs.md` and `NA-CS-1.0-addendum.md` files are separate NA-1.2 + CS-1.0 materials and must not be appended to current NA-1.3 templates.
 
 ## Author request concerning Anthropic / Claude processing
 
