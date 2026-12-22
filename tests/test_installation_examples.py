@@ -4,7 +4,7 @@ import os, re, subprocess, tempfile, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GUIDE = ROOT / "INSTALLATION.md"
+GUIDE = ROOT / "docs" / "INSTALLATION.md"
 REVISION = "a" * 40
 STANDARD_ID = "LicenseRef-MITNA-1.3"
 STRICT_ID = "LicenseRef-MITNA-Strict-1.0"
