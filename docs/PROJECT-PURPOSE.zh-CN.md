@@ -64,8 +64,8 @@ all_license_na 的目的，是为希望对自己拥有或获授权许可的作�
 
 ## 8. 相关文件
 
-- [NA-1.3 规范附加条款](NA-1.3-ADDENDUM.md)
-- [NA-STRICT-1.0 规范附加条款](NA-STRICT-1.0-ADDENDUM.md)
+- [NA-1.3 规范附加条款](../licenses/NA-1.3-ADDENDUM.md)
+- [NA-STRICT-1.0 规范附加条款](../licenses/NA-STRICT-1.0-ADDENDUM.md)
 - [采用者可选目的自查表](PURPOSE-TEMPLATE.zh-CN.md)
 - [政策决策与兼容性风险](POLICY-DECISIONS.zh-CN.md)
 - [排除登记册](EXCLUSION-REGISTER.zh-CN.md)
