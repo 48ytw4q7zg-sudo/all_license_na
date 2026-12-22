@@ -2,6 +2,12 @@
 
 ## Unreleased — 2026-12-22
 
+- Refreshed the upstream snapshot to 2026-12-22: 141 Issues, 34 Pull Requests and only the official `main` branch; distinguished new contributor-Fork PRs from upstream branches.
+- Reviewed PR #175 criticism, PR #26 independent metrics, PR #29 / #122 Chinese translation proposals and Issue #162's unsafe direct-to-LICENSE installer shortcut; recorded what is useful and why unsafe or unverified material was not adopted.
+- Updated the bilingual upstream research, project maps, policy decisions, root README and full-language README snapshot statements; added a concise project-purpose/review section to the English and Simplified Chinese primary READMEs.
+- Kept live adoption badges and counts out of the project front page; independent metrics are partial and are not compliance or model-training evidence.
+- No official base-license text, NA-1.3 or NA-STRICT-1.0 canonical addendum, any of the 26 template bodies, legacy CS-1.0 text, root GPL-3.0-only LICENSE or project version was changed.
+
 - Repaired the root README, all localized README entry pages, installation guides, legal/contribution guides, project overviews and template notices after the move into `licenses/`, `readmes/` and `docs/`; updated safe installer URLs to fetch from `licenses/`.
 - Pinned official SPDX text validation to the reviewed SPDX License List release `v3.29.0` rather than a moving `main` branch, so the source snapshot is reproducible until deliberately updated.
 - Rebased the validator's file map on the new directory layout, made language-page checks path-aware, and added a repository-wide relative Markdown link check to catch future broken paths.

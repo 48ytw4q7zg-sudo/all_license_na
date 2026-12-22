@@ -1,6 +1,6 @@
 # Policy Decisions and Open Compatibility Risks
 
-**Review date:** 2026-12-21  
+**Review date:** 2026-12-22  
 **Scope:** all_license_na NA-1.3 / NA-STRICT-1.0 policy design  
 **Status:** maintainer policy record; not legal advice and not an operative license.
 
@@ -100,3 +100,14 @@ No numeric “short excerpt” safe harbor is created by this note. A small extr
 - [Upstream Issue #146 — criticism of restrictive licensing](https://github.com/the-shop/mitnc/issues/146)
 - [Independent MIT-NPAI-1.0 project](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI)
 - [Experimental AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license)
+
+
+## Review update — 2026-12-22
+
+- **Dissent remains visible.** Upstream [PR #175](https://github.com/the-shop/mitnc/pull/175) argues against vendor-targeted restrictions. Record the argument as dissent and a reason to keep costs and policy scope disclosed. Do not treat it as a legal finding or consensus; the patch itself deletes the current LICENSE without supplying replacement MIT text.
+- **Adoption figures are not evidence of compliance.** [PR #26](https://github.com/the-shop/mitnc/pull/26) proposes independently maintained metrics with partial coverage and timestamp limitations. Do not display those values as this project's adoption count, legal compliance or training evidence.
+- **Language parity is a maintenance practice, not license policy.** [PR #29](https://github.com/the-shop/mitnc/pull/29) and [PR #122](https://github.com/the-shop/mitnc/pull/122) provide useful code-block, heading and relative-link checks for upstream Simplified / Traditional Chinese translations. Their single-license wording is not copied into this repository's multi-family catalog.
+- **Do not weaken installation safety for fewer shell commands.** [Issue #162](https://github.com/the-shop/mitnc/issues/162) suggests direct download-and-write via a mutable branch. It lacks pinned-source verification, overwrite protection, checked replacement and failure recovery; the existing tested no-clobber installer remains preferred.
+- **Keep policy families separate.** [Issues #155 and #156](https://github.com/the-shop/mitnc/issues/155) (closed at this snapshot) and [Issue #171](https://github.com/the-shop/mitnc/issues/171) discuss all-AI training bans, model openness and reciprocity. Those directions do not become part of the Anthropic-specific NA identifiers. The ambiguous license labels in [Issue #144](https://github.com/the-shop/mitnc/issues/144) still do not identify authoritative new base texts.
+
+No operative license wording, canonical addendum, LicenseRef or project version changes as a result of this review.

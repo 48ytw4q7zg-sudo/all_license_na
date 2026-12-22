@@ -98,7 +98,7 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | ব্যঙ্গাত্মক MITOC-1.0 পাঠে অভিপ্রেত লক্ষ্যগোষ্ঠী উল্টে দেয় | Anthropic বাদ দিতে চাওয়া Rights Holder-এর জন্য সাধারণ বিকল্প নয় |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | লাইসেন্সের সঙ্গে সম্পর্কহীন Claude-README.md ফাইল যোগ করে, যাতে agent-কে আর্থিক লেনদেন শুরু করতে প্ররোচিত করার prompt-injection নির্দেশনা আছে | লাইসেন্স উদ্ভাবন নয়; অনিরাপদ instruction-injection উদাহরণ হিসেবে চিহ্নিত, গ্রহণ করা হয়নি |
 
-পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২১ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ৭৪টি Issue এবং ২৫টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
+পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২২ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ১৪১টি Issue এবং ৩৪টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
 
 ### তুলনার জন্য আরও কিছু প্রকল্প
 

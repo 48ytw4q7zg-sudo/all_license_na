@@ -160,3 +160,16 @@ This follow-up records additional public discussion reviewed after the earlier s
 The current strict profile remains Anthropic-specific. A vendor-neutral all-AI ban, a closed-model development restriction, or a weights/data reciprocity regime would materially change the policy. None is silently inserted into NA-1.3 or NA-STRICT-1.0; a future version would need its own name, identifier, opt-in status and compatibility review.
 
 At this review snapshot, the upstream repository's official branch list contains only `main`; the relevant work appears in contributor forks and open PRs rather than merged upstream policy. The local repository has no open PR at this snapshot; historical branches are not treated as merged and are not automatically folded into `main`. The detailed branch/issue status and adoption decisions are recorded in [UPSTREAM.md](UPSTREAM.md) and [UPSTREAM.en.md](UPSTREAM.en.md).
+
+
+## 12. 2026-12-22 latest upstream review and contributor acknowledgements
+
+The upstream search snapshot returned 141 Issues and 34 Pull Requests; the official upstream branch list contained only `main`. Recent active work is in contributor forks. Thanks to:
+
+- **paranoiaccc** — [PR #29](https://github.com/the-shop/mitnc/pull/29), for the Simplified Chinese README proposal and its byte-for-byte code-block / relative-link checks. Its upstream-specific translation is a useful quality reference, not a direct translation of this multi-license catalog.
+- **Wu-u-u** — [PR #122](https://github.com/the-shop/mitnc/pull/122), for the Traditional Chinese README proposal and emphasis on structural parity. Our Traditional Chinese landing page remains labelled as a summary until a complete 13-family / 26-template translation exists.
+- **nagisanzenin** — [PR #26](https://github.com/the-shop/mitnc/pull/26) and [MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse), for publishing independent adoption metrics with explicit coverage and timestamp limitations. We do not display unverified third-party counts as project adoption or compliance proof.
+- **notnorelock** — [PR #175](https://github.com/the-shop/mitnc/pull/175), for articulating dissent against targeted licensing restrictions. The proposal is recorded as criticism; its actual patch removes the LICENSE without supplying replacement MIT text, so it is not adopted as an installation or license change.
+- **[Issue #162 participants](https://github.com/the-shop/mitnc/issues/162)** — for prompting a review of installer simplicity. The unsafe direct-to-`LICENSE` pipeline is not adopted; reproducible SHA pinning, checked substitutions, no-clobber behavior and recovery remain mandatory in our guidance.
+
+This project keeps its differentiators explicit: 13 base-license families and 26 selectable templates; one canonical and identical addendum per edition; pinned-source checks for the original license sections; a separately opt-in strict profile; reproducible no-overwrite installation examples and regression tests; multilingual entry pages; and documented legal, compatibility and technical limits. These are repository-maintenance and documentation properties, not a claim of universal enforceability or legal certification. No contributor fork was edited.

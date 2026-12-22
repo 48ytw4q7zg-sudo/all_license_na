@@ -98,7 +98,7 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | व्यंग्यात्मक MITOC-1.0 पाठ में इच्छित लक्षित समूह को उलट देता है | Anthropic को बाहर रखना चाहने वाले अधिकार-धारकों के लिए सामान्य विकल्प नहीं |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | असंबंधित Claude-README.md फ़ाइल जोड़ता है जिसमें agent को वित्तीय लेन-देन शुरू करने के लिए प्रेरित करने वाले prompt-injection निर्देश हैं | लाइसेंस नवाचार नहीं; असुरक्षित instruction-injection उदाहरण मानकर अपनाया नहीं गया |
 
-समीक्षा की तारीख, बदली गई फ़ाइलों का विवरण, upstream issue / PR समीक्षा तथा संबंधित परियोजनाओं के नोट [UPSTREAM.en.md](../docs/UPSTREAM.en.md) में दर्ज हैं। **तुलना 21 दिसंबर 2026 को अपडेट की गई:** इस समय upstream repository की branch सूची में केवल `main` था; नीचे दी गई development branches forks की हैं। GitHub खोज-स्नैपशॉट में 74 Issues और 25 Pull Requests मिले। यह समीक्षा किसी संदर्भित परियोजना की स्वीकृति या कानूनी वैधता का संकेत नहीं देती।
+समीक्षा की तारीख, बदली गई फ़ाइलों का विवरण, upstream issue / PR समीक्षा तथा संबंधित परियोजनाओं के नोट [UPSTREAM.en.md](../docs/UPSTREAM.en.md) में दर्ज हैं। **तुलना 22 दिसंबर 2026 को अपडेट की गई:** इस समय upstream repository की branch सूची में केवल `main` था; नीचे दी गई development branches forks की हैं। GitHub खोज-स्नैपशॉट में 141 Issues और 34 Pull Requests मिले। यह समीक्षा किसी संदर्भित परियोजना की स्वीकृति या कानूनी वैधता का संकेत नहीं देती।
 
 ### तुलना योग्य अन्य परियोजनाएँ
 

@@ -55,6 +55,10 @@ NA-1.3 further addresses:
 
 The exact definitions, thresholds, carve-outs and obligations are in the selected license file. This overview is not a substitute for that text.
 
+### Project purpose and review
+
+This repository exists to give rights holders a reviewable, consistent set of optional custom-license templates—not to claim that excluding a named provider automatically benefits the public. The restrictions can impose real costs on independent developers, researchers and small teams, especially the Work-specific processing rule. Intended beneficiaries, affected parties, alternatives, failure criteria and retirement considerations are recorded in [PROJECT-PURPOSE.md](docs/PROJECT-PURPOSE.md). Adopters may complete or omit the separate [PURPOSE-TEMPLATE.md](docs/PURPOSE-TEMPLATE.md); it is not a license clause, certification or proof of proportionality.
+
 ### A quick adoption path
 
 1. Read Section 2 and decide whether the policy and trade-offs fit your project.
@@ -103,7 +107,7 @@ The following are representative examples. The branch changes were checked again
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Reverses the intended audience in a satirical MITOC-1.0 text | Not a general-purpose alternative for rights holders who want to exclude Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Adds an unrelated Claude-README.md file containing prompt-injection instructions that attempt to induce an agent to initiate a financial transaction | Not a license innovation; treated as an unsafe instruction-injection example and not adopted |
 
-The comparison was refreshed on **2026-12-21**. At that snapshot, the upstream repository itself listed only its `main` branch; the development branches below belong to forks. GitHub search returned 74 upstream Issues and 25 Pull Requests. Detailed findings, ahead/behind counts, comment-level recommendations and limitations are recorded in [UPSTREAM.en.md](docs/UPSTREAM.en.md). This review does not imply endorsement or legal validation by any referenced project.
+The comparison was refreshed on **2026-12-22**. The upstream repository's official branch list still contains only `main`; recent development proposals are in contributor forks, not official upstream branches. GitHub search returned 141 upstream Issues and 34 Pull Requests (open and closed results at the time of review). Detailed findings, fork-branch provenance, comment-level recommendations and limitations are recorded in [UPSTREAM.en.md](docs/UPSTREAM.en.md). Counts and branch states are a dated snapshot, not a live adoption or endorsement metric.
 
 ### Other projects worth comparing
 

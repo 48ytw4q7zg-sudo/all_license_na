@@ -98,7 +98,7 @@ Contoh berikut bersifat representatif. Perubahan tiap branch dibandingkan dengan
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Membalik sasaran audiens yang dimaksud dalam teks satiris MITOC-1.0 | Bukan alternatif umum bagi pemegang hak yang ingin mengecualikan Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Menambahkan Claude-README.md yang tidak terkait lisensi, berisi instruksi prompt injection untuk mendorong agen memulai transaksi keuangan | Bukan inovasi lisensi; diperlakukan sebagai contoh injeksi instruksi yang tidak aman dan tidak diadopsi |
 
-Tanggal tinjauan, detail berkas yang diubah, tinjauan issue / PR upstream, dan catatan proyek terkait dicatat dalam [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **Perbandingan diperbarui pada 21 Desember 2026:** pada pemeriksaan tersebut, repositori upstream hanya mencantumkan branch `main`; branch pengembangan di bawah berasal dari fork. Snapshot pencarian GitHub menemukan 74 Issue dan 25 Pull Request. Tinjauan ini tidak menyiratkan dukungan atau validasi hukum atas proyek yang dirujuk.
+Tanggal tinjauan, detail berkas yang diubah, tinjauan issue / PR upstream, dan catatan proyek terkait dicatat dalam [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **Perbandingan diperbarui pada 22 Desember 2026:** pada pemeriksaan tersebut, repositori upstream hanya mencantumkan branch `main`; branch pengembangan di bawah berasal dari fork. Snapshot pencarian GitHub menemukan 141 Issue dan 34 Pull Request. Tinjauan ini tidak menyiratkan dukungan atau validasi hukum atas proyek yang dirujuk.
 
 ### Proyek lain untuk dibandingkan
 

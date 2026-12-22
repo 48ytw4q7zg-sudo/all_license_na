@@ -1,6 +1,6 @@
 # 政策决策与许可证兼容性风险记录
 
-**审查日期：** 2026-12-21  
+**审查日期：** 2026-12-22  
 **范围：** all_license_na 的 NA-1.3 / NA-STRICT-1.0 政策设计  
 **状态：** 维护者决策记录；不是法律意见，也不是可独立适用的许可证正文。
 
@@ -100,3 +100,14 @@ NA-1.3 保留其定义的超过 1% 受益所有权/经济权益测试，并将�
 - [上游 Issue #146——对限制性许可的批评](https://github.com/the-shop/mitnc/issues/146)
 - [独立 MIT-NPAI-1.0 项目](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI)
 - [实验性 AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license)
+
+
+## 2026-12-22 复审增补
+
+- **保留不同意见。** 上游 [PR #175](https://github.com/the-shop/mitnc/pull/175) 反对厂商定向限制。本项目将其作为不同意见记录，并据此继续披露限制范围和受影响成本；不将其视为法律结论或社区共识。该 PR 实际补丁删除了原 LICENSE，却没有补入替代 MIT 正文。
+- **采用量统计不等于合规证据。** [PR #26](https://github.com/the-shop/mitnc/pull/26) 提议使用独立维护、覆盖不完整且带时间戳限制的统计。本项目不把这些数字显示为自身采用量、法律合规或模型训练证据。
+- **语言一致性属于维护实践，不是许可证政策。** [PR #29](https://github.com/the-shop/mitnc/pull/29) 和 [PR #122](https://github.com/the-shop/mitnc/pull/122) 对上游简体/繁体中文翻译提出了代码块、标题和相对链接一致性检查，值得借鉴；但其针对单一许可证的内容不直接复制进本项目多基础许可证目录。
+- **不能为了减少命令而削弱安装安全。** [Issue #162](https://github.com/the-shop/mitnc/issues/162) 建议从可变分支直接下载并写入目标文件；该方法缺少固定来源核验、覆盖保护、替换成功检查和失败恢复。本项目继续优先采用经过测试、默认不覆盖的安装器。
+- **不同政策家族保持分离。** [Issue #155 和 #156](https://github.com/the-shop/mitnc/issues/155)（本次快照中已关闭）以及 [Issue #171](https://github.com/the-shop/mitnc/issues/171) 讨论禁止所有 AI 训练、模型开放程度和互惠义务。这些方向不会并入 Anthropic 专项 NA 标识符。[Issue #144](https://github.com/the-shop/mitnc/issues/144) 中含义不明确的许可证名称，也不足以确认新的权威基础许可证原文。
+
+本次复核不导致任何规范许可证条文、规范附加条款、LicenseRef 或项目版本发生变化。

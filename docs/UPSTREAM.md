@@ -693,3 +693,28 @@ GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详
 5. 校验器现已检查新的目录路径、根目录 GPL-3.0-only 文本与 SPDX 来源（只允许明确的排版/链接格式归一化），并扫描 Markdown 相对链接，降低未来移动文件后留下隐性断链的风险。
 
 上游官方分支列表仍只显示 `main`；PR #122 属于贡献者 Fork 分支，并非上游官方分支。本项目继续维护自己的 `main`，本轮没有修改任何贡献者 Fork。
+
+
+## 18. 2026-12-22 追加复核：最新 Issue、Fork PR 与采用决策
+
+**本次快照：** GitHub 搜索返回上游 **141 个 Issue** 和 **34 个 Pull Request**（包含开放与已关闭结果）。直接查询上游仓库官方分支列表，仅返回 `main`。本项目 `all_license_na` 当前也只有 `main`，没有开放 PR。下文提及的 PR 头分支都属于贡献者 Fork，不是上游官方分支。本轮没有修改任何贡献者 Fork。
+
+### 新近的贡献者 Fork PR
+
+- **[PR #175](https://github.com/the-shop/mitnc/pull/175)——对厂商定向限制的批评和删除提案。** 作者提出了值得记录的异议，主张恢复 MIT。这里将其作为不同意见记录，不将其视为共识，也不把它当作许可法律无效的证明。但在本次检查时，实际补丁删除了原 LICENSE 文本，却没有在 diff 中补入替代 MIT 许可证正文，因此不能作为安全的替换方案，也未予采纳。本项目继续如实披露源码可见属性、受影响群体成本和法律不确定性。
+- **[PR #26](https://github.com/the-shop/mitnc/pull/26)，[nagisanzenin/mitnc](https://github.com/nagisanzenin/mitnc/tree/docs/adoption-metrics)——独立采用量统计。** 提案链接到独立统计器，并披露覆盖不完整、排除 Fork、历史迁移、时间戳和缓存等限制。这些方法论披露值得借鉴。本项目不添加实时采用量徽章，也不复述其统计数值，因为该统计由外部独立维护、覆盖不完整，且不能证明法律合规或模型训练情况。
+- **[PR #29](https://github.com/the-shop/mitnc/pull/29)，[paranoiaccc/mitnc](https://github.com/paranoiaccc/mitnc/tree/codex/readme-zh-cn)——简体中文 README。** 其代码块逐字一致和相对链接核验值得借鉴。该译文针对上游单一 MITNC 模板，不直接复制为本项目 13 种基础许可证家族、26 份模板目录的完整译文。
+- **[PR #122](https://github.com/the-shop/mitnc/pull/122)，[Wu-u-u/mitnc](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant)——繁体中文 README。** 该提案同样重视标题、代码块和链接的一致性。本仓库继续将 `readmes/README.zh-TW.md` 标记为导览摘要，而不是完整翻译；今后若制作完整版本，必须准确介绍本项目实际的模板矩阵、法律边界和采用指南。
+- **[PR #159](https://github.com/the-shop/mitnc/pull/159)——MIT + ONLY GPT 讽刺性提案。** 作为讽刺性替代方案记录，不作为本项目 Anthropic 专项政策的严肃替代文本。
+
+### 新近 Issue 与不采纳的快捷安装方式
+
+- **[Issue #162](https://github.com/the-shop/mitnc/issues/162)** 建议将从上游可变 `main` 分支下载的内容通过 `sed` 直接写入 `LICENSE`。示例可能覆盖已有许可证，没有固定经审查的提交版本，没有核对替换是否成功，也没有临时文件和失败恢复机制。本项目不采纳该示例；继续采用固定 SHA、占位符核验、临时文件和默认不覆盖的安全安装方式。
+- **[Issue #155 和 #156](https://github.com/the-shop/mitnc/issues/155)** 讨论厂商中立的“禁止所有 AI 训练”方向；本次快照中两者均已关闭。**[Issue #171](https://github.com/the-shop/mitnc/issues/171)** 继续讨论模型开放程度和互惠方案，其中包括实验性的 [AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license) 及其他开放科学思路。这些政策与 Anthropic 专项排除有实质差别。
+- **[Issue #144](https://github.com/the-shop/mitnc/issues/144)** 使用了 “APL”“Apache 2.0 NC”“BSDNC” 等含义不明确的名称。本项目已有 Apache-2.0、BSD-2-Clause 和 BSD-3-Clause 基础许可证家族。不能根据模糊名称推测并创造所谓官方新许可证；任何新家族都必须先确认准确的权威原文、来源、标识符和兼容性。
+
+### 对本项目的影响
+
+现有 NA-1.3 和 NA-STRICT-1.0 继续保持 Anthropic 专项范围。当前已发布系列中限制最严格的选项仍为 NA-STRICT-1.0：它结合了针对具体作品的限制，并另行禁止在被许可项目全生命周期使用 Anthropic 产品。它不会静默扩展为禁止所有 AI 厂商、所有闭源权重模型、所有 AI 训练，或要求公开模型权重/训练数据。任何此类政策都必须另设名称、LicenseRef、明确的选择加入方式和兼容性审查。
+
+本次仅更新研究和说明文档，不修改任何官方基础许可证原文、两个规范附加条款、26 份完整模板正文、历史 CS-1.0 文本、根目录 GPL-3.0-only LICENSE 或项目版本。

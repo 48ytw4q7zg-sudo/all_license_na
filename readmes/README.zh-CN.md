@@ -53,6 +53,10 @@ NA-1.3 还涉及：
 
 具体定义、阈值、排除项和义务以所选许可证文件为准。本介绍不能替代许可证正文。
 
+### 项目目的与复审
+
+本仓库旨在为权利人提供可审阅、统一维护、可自行选择的定制许可证模板，而不是宣称排除某个服务商本身就必然使公众受益。新增限制也可能给独立开发者、研究人员和小团队带来真实成本，尤其是针对具体作品处理行为的限制。预期受益对象、可能承担成本的人、替代措施、失败标准和退场考量见[项目目的与复审标准](../docs/PROJECT-PURPOSE.zh-CN.md)。采用者可以自行填写或不使用独立的[目的自查表](../docs/PURPOSE-TEMPLATE.zh-CN.md)；它不是许可证条款、认证或比例性证明。
+
 ### 快速采用路径
 
 1. 阅读第 2 节，判断相关政策和取舍是否适合你的项目。
@@ -101,7 +105,7 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，并
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-本次对比于 **2026-12-21** 更新。该快照中，上游仓库自身仅列出 `main` 分支；下文的开发分支均属于 Fork。最新的上游讨论、PR 状态和分支样本见 [UPSTREAM.md](../docs/UPSTREAM.md)。这些比较不代表相关项目认可本项目，也不构成法律有效性验证。
+本次对比于 **2026-12-22** 更新。上游仓库官方分支列表仍只有 `main`；近期开发提案位于贡献者 Fork，而不是上游官方分支。GitHub 搜索在本次复核时返回 141 个上游 Issue 和 34 个 Pull Request（包含开放与已关闭结果）。最新讨论、Fork 分支来源和采纳/拒绝决定见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态只是带日期的快照，不代表实时采用量或任何项目背书。
 
 ### 其他值得比较的项目
 

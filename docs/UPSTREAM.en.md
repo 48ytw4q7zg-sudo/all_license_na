@@ -694,3 +694,28 @@ The review did not rely on unsourced adoption counts or claims contained in unre
 5. The validator now checks the reorganized paths, the root GPL-3.0-only text against the SPDX source with only explicit typographic/link normalization, and relative Markdown links so future moves are less likely to leave silent broken links.
 
 The official upstream branch list still shows only `main`; PR #122 is a contributor-fork branch, not an official upstream branch. This project continues to maintain its own `main` line; no contributor fork was modified.
+
+
+## 18. 2026-12-22 follow-up: current Issues, Fork PRs and adoption decisions
+
+**Snapshot:** GitHub search returned **141 upstream Issues** and **34 Pull Requests** (open and closed results at the time of review). A direct query of the upstream repository's official branch list returned only `main`. The current `all_license_na` repository also has only `main` and no open PR at this snapshot. PR heads discussed below are contributor-Fork branches, not official upstream branches. No contributor fork was modified.
+
+### Recent contributor-Fork PRs
+
+- **[PR #175](https://github.com/the-shop/mitnc/pull/175) — criticism and proposed removal of vendor-specific terms.** The author raises a substantive objection to targeted restrictions and argues for restoring MIT. This is recorded as dissent, not dismissed as consensus or treated as proof of legal invalidity. The actual patch at review time removes the existing LICENSE text without adding a replacement MIT license, so it is not a safe drop-in correction and was not adopted. The project continues to state its source-available status, affected-party costs and legal uncertainty plainly.
+- **[PR #26](https://github.com/the-shop/mitnc/pull/26), [nagisanzenin/mitnc](https://github.com/nagisanzenin/mitnc/tree/docs/adoption-metrics) — independent adoption metrics.** The proposal links to a separate tracker and discloses partial coverage, fork exclusion, historical migrations and timestamp/caching limits. Those are useful methodology disclosures. We do not add live adoption badges or repeat the tracker's counts because its coverage is independent, partial and not a measure of legal compliance or training.
+- **[PR #29](https://github.com/the-shop/mitnc/pull/29), [paranoiaccc/mitnc](https://github.com/paranoiaccc/mitnc/tree/codex/readme-zh-cn) — Simplified Chinese README.** Its byte-for-byte code-block parity and relative-link checks are useful translation-maintenance practices. The translated content is specific to the single upstream MITNC template, so it is not copied as a translation of this repository's 13-family / 26-template catalog.
+- **[PR #122](https://github.com/the-shop/mitnc/pull/122), [Wu-u-u/mitnc](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant) — Traditional Chinese README.** The proposal likewise emphasizes heading, code-block and link parity. This repository continues to label `readmes/README.zh-TW.md` as a landing summary, not a complete translation; any future full version must describe this repository's actual template matrix and legal/adoption guidance.
+- **[PR #159](https://github.com/the-shop/mitnc/pull/159) — MIT + ONLY GPT parody proposal.** It is recorded as a satirical alternative, not a coherent replacement for this project's stated Anthropic-specific policy.
+
+### Recent Issues and rejected shortcuts
+
+- **[Issue #162](https://github.com/the-shop/mitnc/issues/162)** suggests piping a download from the mutable upstream `main` branch through `sed` directly into `LICENSE`. That example can overwrite an existing license, does not pin a reviewed revision, does not check that the replacement occurred, and has no temporary-file recovery path. We do not adopt it. The project's pinned-SHA, checked-placeholder, temporary-file and no-clobber installation guidance remains the safer pattern.
+- **[Issues #155 and #156](https://github.com/the-shop/mitnc/issues/155)** discuss a provider-neutral “No AI Training” direction; both were closed in the current snapshot. **[Issue #171](https://github.com/the-shop/mitnc/issues/171)** continues adjacent discussion of model openness and reciprocity proposals, including the experimental [AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license) and other open-science approaches. These policies are materially different from an Anthropic-specific exclusion.
+- **[Issue #144](https://github.com/the-shop/mitnc/issues/144)** uses ambiguous labels such as “APL”, “Apache 2.0 NC” and “BSDNC”. The repository already includes Apache-2.0, BSD-2-Clause and BSD-3-Clause base families. No new template is inferred from an imprecise label; a new family requires an exact authoritative text, source provenance, identifier and compatibility review.
+
+### Effect on this repository
+
+The existing NA-1.3 and NA-STRICT-1.0 editions remain Anthropic-specific. The strict edition remains the strongest currently published option within this project family: it combines the Work-specific restriction with the separate prohibition on Anthropic-product use throughout the Licensed Project lifecycle. It does not silently ban every AI provider, all closed-weight models, all AI training or impose model-weight/data reciprocity. Any such policy would require its own name, LicenseRef, explicit opt-in and compatibility review.
+
+This update changes documentation and dated research only. It does not change any official base-license text, either canonical addendum, any of the 26 complete template bodies, legacy CS-1.0 text, the root GPL-3.0-only LICENSE or the project version.
