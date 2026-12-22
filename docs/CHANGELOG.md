@@ -2,6 +2,11 @@
 
 ## Unreleased — 2026-12-22
 
+- Repaired the root README, all localized README entry pages, installation guides, legal/contribution guides, project overviews and template notices after the move into `licenses/`, `readmes/` and `docs/`; updated safe installer URLs to fetch from `licenses/`.
+- Rebased the validator's file map on the new directory layout, made language-page checks path-aware, and added a repository-wide relative Markdown link check to catch future broken paths.
+- Aligned the root GPL-3.0-only comparison with the selected SPDX source while normalizing only whitespace, straight-vs-curly quotation typography, the copyright symbol style and the documented GNU link variant; the license body remains unchanged.
+- Reviewed upstream PR #122 (Wu-u-u), Issues #161 and #171, and the updated #90 / #146 discussion. Recorded the Traditional Chinese proposal and competing community views without treating unmerged work, manifestos, comment sentiment or unverified adoption claims as upstream consensus.
+- Updated both project maps and acknowledgements to reflect the categorized directory layout and credit Wu-u-u's Traditional Chinese contribution proposal. No official base-license template body or NA canonical addendum was changed.
 - Added bilingual maintainer-authored project purpose, scope, cost, falsifiable failure criteria and review/retirement notes; kept the separate adopter worksheet blank and adopter-authored.
 - Refreshed upstream Issues #90, #144, #146 and #171, and contributor-fork PR branches #59, #62, #58, #89, #111, #73, #54 and #43; distinguished open proposals from merged upstream policy.
 - Documented why all-AI / proprietary-model restrictions and weights-or-data reciprocity remain separate policy families; did not silently broaden the Anthropic-specific NA templates.
