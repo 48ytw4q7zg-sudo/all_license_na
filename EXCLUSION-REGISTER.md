@@ -48,6 +48,15 @@ This register records the project's policy choices, their scope, evidence status
 - **Evidence status:** without telemetry or access to provider-internal routing, the project cannot independently prove every processing event. Clear notice, explicit tool choice, enabled integrations and routing configuration can be relevant to whether use was knowing; they do not make every suspected event proven.
 - **End/review status:** no automatic sunset or automatic policy reversal is defined. Review date TBD. Future policy changes require a separately identified revision and cannot be assumed to rewrite valid earlier irrevocable grants.
 
+#### E-004 boundary note — derivatives, summaries and excerpts
+
+This paragraph explains the existing definitions; it does not amend them.
+
+- Under NA-1.3, a fork, patch, adaptation, extract or other derivative is within Protected Material only to the extent it contains, reproduces, adapts or materially embodies protectable expression or other rights in the Work. Independent additions and unprotected ideas, facts, methods, functionality, styles or mathematical concepts do not become protected merely through exposure to or influence from the Work.
+- NA-STRICT-1.0 expressly enumerates additional representations such as substantial portions, translations, summaries, prompts, embeddings and indexes. Its definition still disclaims ownership of unprotected facts, ideas, methods, functionality, style, mathematical concepts and independently created material merely because they are similar to or informed by the Work.
+- There is no numeric or automatic “short excerpt” safe harbor in this register. A small excerpt may still reproduce protectable expression; whether it does depends on the actual material, rights and applicable law. Conversely, mere conceptual influence or independent creation does not automatically make material protected.
+- A summary that reproduces or embodies protected expression may be treated differently from a high-level description of unprotected facts or ideas. The exact selected template controls. This register is not a case-specific legal determination and creates no new permission or exception.
+
 ### E-005 — Crawler-derived copies and intermediated retrieval (NA-STRICT-1.0)
 
 - **Basis:** strict addendum Section 2.6.
