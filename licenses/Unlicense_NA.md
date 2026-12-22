@@ -17,7 +17,7 @@ Author of this NA edition: Qxw
 > waived, dedicated or irrevocably granted may not be available for new restrictions.
 > This combined text does not restore those rights and does not guarantee that the NA
 > restrictions can be enforced against them. **Not recommended when enforceable
-> exclusion is the objective.** See [POLICY-DECISIONS.md](POLICY-DECISIONS.md).
+> exclusion is the objective.** See [POLICY-DECISIONS.md](../docs/POLICY-DECISIONS.md).
 ---
 
 ## Original License Text — The Unlicense (Unmodified)
