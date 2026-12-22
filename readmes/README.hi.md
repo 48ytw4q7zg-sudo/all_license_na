@@ -1,21 +1,21 @@
-**🌐 भाषा:** [English](README.md) · [简体中文](README.zh-CN.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
+**🌐 भाषा:** [English](../README.md) · [简体中文](README.zh-CN.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
 
 # all_license_na
 
 **13 परिचित आधिकारिक लाइसेंस परिवारों के लिए 26 पूर्ण कस्टम टेम्पलेट: 13 NA-1.3 और 13 वैकल्पिक, अधिक सख्त NA-STRICT-1.0 संस्करण।**
 
-[![रिपॉज़िटरी लाइसेंस: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![उदाहरण टेम्पलेट: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![संस्करण](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
+[![रिपॉज़िटरी लाइसेंस: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
+[![उदाहरण टेम्पलेट: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![संस्करण](https://img.shields.io/badge/version-1.3.3-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**परियोजना संस्करण:** 1.3.3 · **वर्तमान आधार टेम्पलेट:** NA-1.3 · **पुराना वैकल्पिक रूप:** NA-1.2 + CS-1.0 · **इस NA संस्करण के लेखक:** Qxw · [परिवर्तन इतिहास](CHANGELOG.md)
+**परियोजना संस्करण:** 1.3.3 · **वर्तमान आधार टेम्पलेट:** NA-1.3 · **पुराना वैकल्पिक रूप:** NA-1.2 + CS-1.0 · **इस NA संस्करण के लेखक:** Qxw · [परिवर्तन इतिहास](../docs/CHANGELOG.md)
 
 **रिपॉज़िटरी:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **अपस्ट्रीम:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-> यह रिपॉज़िटरी लाइसेंस-पाठ और उन्हें अपनाने के दस्तावेज़ उपलब्ध कराती है। यह रनटाइम टूल, crawler blocker या तकनीकी access-control प्रणाली नहीं है। प्रत्येक NA टेम्पलेट कस्टम **source-available** लाइसेंस-पाठ है; यह न तो अपरिवर्तित मानक लाइसेंस है और न OSI द्वारा अनुमोदित open-source लाइसेंस। अपनाने से पहले चुनी गई पूरी फ़ाइल और [LEGAL.md](LEGAL.md) पढ़ें।
+> यह रिपॉज़िटरी लाइसेंस-पाठ और उन्हें अपनाने के दस्तावेज़ उपलब्ध कराती है। यह रनटाइम टूल, crawler blocker या तकनीकी access-control प्रणाली नहीं है। प्रत्येक NA टेम्पलेट कस्टम **source-available** लाइसेंस-पाठ है; यह न तो अपरिवर्तित मानक लाइसेंस है और न OSI द्वारा अनुमोदित open-source लाइसेंस। अपनाने से पहले चुनी गई पूरी फ़ाइल और [LEGAL.md](../docs/LEGAL.md) पढ़ें।
 
-**अतिरिक्त वैकल्पिक संस्करण:** अब प्रत्येक मूल लाइसेंस परिवार के लिए NA-STRICT-1.0 का एक पूरा टेम्पलेट भी उपलब्ध है। इसमें मूल आधिकारिक लाइसेंस-पाठ अपरिवर्तित रहता है और सभी 13 टेम्पलेट एक ही [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md) का उपयोग करते हैं। पूरी सूची के लिए [English README](README.md#3-license-matrix) या [简体中文 README](README.zh-CN.md#3-许可证矩阵) देखें। एक ही प्रति के लिए NA-1.3 या NA-STRICT-1.0 में से केवल एक पूरा टेम्पलेट चुनें।
+**अतिरिक्त वैकल्पिक संस्करण:** अब प्रत्येक मूल लाइसेंस परिवार के लिए NA-STRICT-1.0 का एक पूरा टेम्पलेट भी उपलब्ध है। इसमें मूल आधिकारिक लाइसेंस-पाठ अपरिवर्तित रहता है और सभी 13 टेम्पलेट एक ही [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md) का उपयोग करते हैं। पूरी सूची के लिए [English README](../README.md#3-license-matrix) या [简体中文 README](README.zh-CN.md#3-许可证矩阵) देखें। एक ही प्रति के लिए NA-1.3 या NA-STRICT-1.0 में से केवल एक पूरा टेम्पलेट चुनें।
 
 ---
 
@@ -56,9 +56,9 @@ NA-1.3 आगे इन विषयों को भी संबोधित �
 
 1. अनुभाग 2 पढ़ें और तय करें कि नीति तथा उसके trade-offs आपके प्रोजेक्ट के लिए उपयुक्त हैं या नहीं।
 2. [लाइसेंस मैट्रिक्स](#3-लाइसेंस-मैट्रिक्स) से एक आधार लाइसेंस चुनें।
-3. फ़ाइल इंस्टॉल करने के लिए [INSTALLATION.md](INSTALLATION.md) का पालन करें, केवल लागू copyright placeholders बदलें और पूरा लाइसेंस-पाठ सुरक्षित रखें।
+3. फ़ाइल इंस्टॉल करने के लिए [INSTALLATION.md](../docs/INSTALLATION.md) का पालन करें, केवल लागू copyright placeholders बदलें और पूरा लाइसेंस-पाठ सुरक्षित रखें।
 4. अपने README, NOTICE और package metadata में पूर्ण custom license और उसका LicenseRef पहचानकर्ता लिखें।
-5. विशेषकर व्यावसायिक वितरण या कई न्यायक्षेत्रों में उपयोग से पहले [LEGAL.md](LEGAL.md) पढ़ें।
+5. विशेषकर व्यावसायिक वितरण या कई न्यायक्षेत्रों में उपयोग से पहले [LEGAL.md](../docs/LEGAL.md) पढ़ें।
 
 ---
 
@@ -98,7 +98,7 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | व्यंग्यात्मक MITOC-1.0 पाठ में इच्छित लक्षित समूह को उलट देता है | Anthropic को बाहर रखना चाहने वाले अधिकार-धारकों के लिए सामान्य विकल्प नहीं |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | असंबंधित Claude-README.md फ़ाइल जोड़ता है जिसमें agent को वित्तीय लेन-देन शुरू करने के लिए प्रेरित करने वाले prompt-injection निर्देश हैं | लाइसेंस नवाचार नहीं; असुरक्षित instruction-injection उदाहरण मानकर अपनाया नहीं गया |
 
-समीक्षा की तारीख, बदली गई फ़ाइलों का विवरण, upstream issue / PR समीक्षा तथा संबंधित परियोजनाओं के नोट [UPSTREAM.en.md](UPSTREAM.en.md) में दर्ज हैं। **तुलना 21 दिसंबर 2026 को अपडेट की गई:** इस समय upstream repository की branch सूची में केवल `main` था; नीचे दी गई development branches forks की हैं। GitHub खोज-स्नैपशॉट में 74 Issues और 25 Pull Requests मिले। यह समीक्षा किसी संदर्भित परियोजना की स्वीकृति या कानूनी वैधता का संकेत नहीं देती।
+समीक्षा की तारीख, बदली गई फ़ाइलों का विवरण, upstream issue / PR समीक्षा तथा संबंधित परियोजनाओं के नोट [UPSTREAM.en.md](../docs/UPSTREAM.en.md) में दर्ज हैं। **तुलना 21 दिसंबर 2026 को अपडेट की गई:** इस समय upstream repository की branch सूची में केवल `main` था; नीचे दी गई development branches forks की हैं। GitHub खोज-स्नैपशॉट में 74 Issues और 25 Pull Requests मिले। यह समीक्षा किसी संदर्भित परियोजना की स्वीकृति या कानूनी वैधता का संकेत नहीं देती।
 
 ### तुलना योग्य अन्य परियोजनाएँ
 
@@ -123,19 +123,19 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 
 | फ़ाइल | मूल लाइसेंस | मूल SPDX पहचान | कस्टम पहचान |
 |---|---|---|---|
-| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### नामकरण परंपरा
 
@@ -143,13 +143,13 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 
 ### अलग रखी गई पुरानी CS-1.0 सामग्री
 
-[MITna-cs.md](MITna-cs.md) और [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md), **NA-1.2 + CS-1.0** पर आधारित अलग पुरानी सामग्री हैं। ये वर्तमान 13 NA-1.3 आधार टेम्पलेटों का हिस्सा नहीं हैं। यह addendum NA-1.2 आधार-पाठ के लिए लिखा गया था और इसे वर्तमान NA-1.3 टेम्पलेट के साथ नहीं जोड़ना चाहिए। पुरानी फ़ाइलों में LLM RESEARCH NOTICE है; पुराने पाठ का उपयोग करने से पहले अपनाने वाले को सत्यापित करना चाहिए कि यह तथ्यात्मक कथन सही है।
+[MITna-cs.md](../licenses/MITna-cs.md) और [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md), **NA-1.2 + CS-1.0** पर आधारित अलग पुरानी सामग्री हैं। ये वर्तमान 13 NA-1.3 आधार टेम्पलेटों का हिस्सा नहीं हैं। यह addendum NA-1.2 आधार-पाठ के लिए लिखा गया था और इसे वर्तमान NA-1.3 टेम्पलेट के साथ नहीं जोड़ना चाहिए। पुरानी फ़ाइलों में LLM RESEARCH NOTICE है; पुराने पाठ का उपयोग करने से पहले अपनाने वाले को सत्यापित करना चाहिए कि यह तथ्यात्मक कथन सही है।
 
 ---
 
 ## 4. इंस्टॉलेशन और अपनाना
 
-सुरक्षित इंस्टॉलेशन, placeholders बदलने, UTF-8 handling, package metadata, badges और reproducible references सहित पूर्ण निर्देशों के लिए [INSTALLATION.md](INSTALLATION.md) देखें।
+सुरक्षित इंस्टॉलेशन, placeholders बदलने, UTF-8 handling, package metadata, badges और reproducible references सहित पूर्ण निर्देशों के लिए [INSTALLATION.md](../docs/INSTALLATION.md) देखें।
 
 न्यूनतम डाउनलोड उदाहरण:
 
@@ -158,7 +158,7 @@ BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
 curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
-यह उदाहरण mutable main branch से फ़ाइल डाउनलोड करता है और केवल समझाने के लिए है। यह pinned release नहीं है। सभी template download commands को एक के बाद एक न चलाएँ: प्रत्येक command एक ही destination में लिखती है, इसलिए केवल एक लागू template चुनें। इंस्टॉल करने से पहले देखें कि LICENSE फ़ाइल पहले से मौजूद तो नहीं है; उसे चुपचाप overwrite करने के बजाय [INSTALLATION.md](INSTALLATION.md) की सुरक्षित प्रक्रिया अपनाएँ।
+यह उदाहरण mutable main branch से फ़ाइल डाउनलोड करता है और केवल समझाने के लिए है। यह pinned release नहीं है। सभी template download commands को एक के बाद एक न चलाएँ: प्रत्येक command एक ही destination में लिखती है, इसलिए केवल एक लागू template चुनें। इंस्टॉल करने से पहले देखें कि LICENSE फ़ाइल पहले से मौजूद तो नहीं है; उसे चुपचाप overwrite करने के बजाय [INSTALLATION.md](../docs/INSTALLATION.md) की सुरक्षित प्रक्रिया अपनाएँ।
 
 पुनरुत्पादित अपनाने के लिए सटीक source revision की समीक्षा करें और पूरा commit SHA pin करें। repository की VERSION फ़ाइल **1.3.3** बताती है, लेकिन version string इस बात का प्रमाण नहीं है कि उससे संबंधित Git tag मौजूद है। v1.3.0 tag ऐतिहासिक है और पहले की NA-1.2 generation को दर्शाता है; इसे वर्तमान NA-1.3 templates के pinned reference के रूप में उपयोग न करें।
 
@@ -172,9 +172,9 @@ curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 
 1. repository fork करें और अपने fork में branch बनाएँ।
 2. पूरा मूल license text और आवश्यक provenance सुरक्षित रखते हुए बदलाव करें।
-3. कोई नया template जोड़ने पर [README.md](README.md) और [README.zh-CN.md](README.zh-CN.md), दोनों में उसे दर्ज करें और जहाँ लागू हो validator mapping भी अपडेट करें।
+3. कोई नया template जोड़ने पर [README.md](../README.md) और [README.zh-CN.md](README.zh-CN.md), दोनों में उसे दर्ज करें और जहाँ लागू हो validator mapping भी अपडेट करें।
 4. python3 .github/scripts/validate.py चलाएँ।
-5. Pull Request खोलें और repository की [PR checklist](.github/pull_request_template.md) पूरी करें।
+5. Pull Request खोलें और repository की [PR checklist](../.github/pull_request_template.md) पूरी करें।
 
 Maintained main branch परियोजना का baseline है। Non-collaborators को अपने fork में push करके Pull Request के माध्यम से बदलाव प्रस्तावित करना चाहिए; परियोजना की main branch में सीधे बदलाव repository owner के नियंत्रण में हैं।
 
@@ -188,11 +188,11 @@ Author: Qxw
 Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc
 ~~~
 
-मूल license notices, author-of-this-NA-edition पंक्ति, लागू addendum, custom identifier या provenance को न हटाएँ, न छिपाएँ और न गलत रूप में प्रस्तुत करें। पूरी आवश्यकताओं के लिए [CONTRIBUTING.md](CONTRIBUTING.md) और चुने गए लाइसेंस का flow-down section देखें।
+मूल license notices, author-of-this-NA-edition पंक्ति, लागू addendum, custom identifier या provenance को न हटाएँ, न छिपाएँ और न गलत रूप में प्रस्तुत करें। पूरी आवश्यकताओं के लिए [CONTRIBUTING.md](../docs/CONTRIBUTING.md) और चुने गए लाइसेंस का flow-down section देखें।
 
 ### नया आधार-लाइसेंस टेम्पलेट जोड़ना
 
-[SPDX License List](https://spdx.org/licenses/) या उसके source data से आधिकारिक मूल license text लें। स्रोत-पाठ अक्षरशः पुनरुत्पादित करें, एक अद्वितीय LicenseRef-...NA-1.3 पहचान दें, पूरा वर्तमान NA-1.3 addendum जोड़ें, आवश्यक attribution और provenance सुरक्षित रखें, और फ़ाइल को English तथा Chinese matrices और validator में दर्ज करें। पूरी प्रक्रिया के लिए [CONTRIBUTING.md](CONTRIBUTING.md) देखें।
+[SPDX License List](https://spdx.org/licenses/) या उसके source data से आधिकारिक मूल license text लें। स्रोत-पाठ अक्षरशः पुनरुत्पादित करें, एक अद्वितीय LicenseRef-...NA-1.3 पहचान दें, पूरा वर्तमान NA-1.3 addendum जोड़ें, आवश्यक attribution और provenance सुरक्षित रखें, और फ़ाइल को English तथा Chinese matrices और validator में दर्ज करें। पूरी प्रक्रिया के लिए [CONTRIBUTING.md](../docs/CONTRIBUTING.md) देखें।
 
 ---
 
@@ -200,13 +200,13 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 वैकल्पिक तकनीकी अभ्यास किसी लाइसेंस के पूरक हो सकते हैं, लेकिन वे लाइसेंस में संशोधन नहीं करते और केवल इस README में लिखे होने से लाइसेंस की शर्त नहीं बन जाते।
 
-- **TDM opt-out और crawler preferences:** जिन websites पर आपका नियंत्रण है, उनके लिए [ADOPTION.md](ADOPTION.md) में robots.txt, TDM Reservation Protocol और response-header उदाहरण हैं। robots.txt, GitHub-hosted repository contents को नियंत्रित नहीं करता।
+- **TDM opt-out और crawler preferences:** जिन websites पर आपका नियंत्रण है, उनके लिए [ADOPTION.md](../docs/ADOPTION.md) में robots.txt, TDM Reservation Protocol और response-header उदाहरण हैं। robots.txt, GitHub-hosted repository contents को नियंत्रित नहीं करता।
 - **Self-hosted verification records:** परियोजना डिफ़ॉल्ट रूप से third-party verification URL, tracking pixel या telemetry callback embed नहीं करती। अधिकार-धारक स्पष्ट रूप से चिह्नित, self-hosted और non-binding record चुन सकता है। किसी endpoint तक request पहुँचना पहचान, copying या training का प्रमाण नहीं है।
 - **Source watermarking और integrity checks:** comments, structural fingerprints और distribution identifiers provenance review में मदद कर सकते हैं, लेकिन उन्हें हटाया या कॉपी किया जा सकता है और वे reading, scraping या model processing नहीं रोकते। वे यह भी सिद्ध नहीं करते कि training हुई थी।
 - **LLM processing notice:** वर्तमान 13 NA-1.3 आधार टेम्पलेट Addendum Section 10 में यह notice उपयोग करते हैं: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." यह प्रतिबंध का वर्णन करता है; यह अपनाने वाले से यह दावा नहीं करवाता कि उसका project LLM research करता है।
 - **पुराना CS-1.0 notice:** अलग पुराने NA-1.2 + CS-1.0 documents में पुराना LLM RESEARCH NOTICE ("This project involves LLM research.") है। जब तक यह कथन अपनाने वाले project के बारे में सच न हो, इसका उपयोग न करें।
 
-Upstream issues, pull requests, प्रतिनिधि forks, अपनाए या अस्वीकार किए गए निर्णयों और संबंधित परियोजनाओं की विस्तृत चर्चा [UPSTREAM.en.md](UPSTREAM.en.md) में है।
+Upstream issues, pull requests, प्रतिनिधि forks, अपनाए या अस्वीकार किए गए निर्णयों और संबंधित परियोजनाओं की विस्तृत चर्चा [UPSTREAM.en.md](../docs/UPSTREAM.en.md) में है।
 
 ---
 
@@ -214,8 +214,8 @@ Upstream issues, pull requests, प्रतिनिधि forks, अपना�
 
 ### Repository GPL-3.0-only और GPL-3.0NA टेम्पलेट दो अलग licensing tracks हैं
 
-- **Repository license:** root [LICENSE](LICENSE) अपरिवर्तित GNU GPL-3.0-only पाठ है। यह उस सीमा तक repository की सामग्री पर लागू होता है जहाँ संबंधित अधिकार repository के Rights Holders के पास हैं।
-- **GPL-3.0NA template:** [GPL-3.0_NA.md](GPL-3.0_NA.md) GPLv3 पाठ को पुनरुत्पादित करता है और custom identifier LicenseRef-GPL-3.0NA-1.3 के अंतर्गत NA-1.3 जोड़ता है। यह किसी Rights Holder द्वारा अपने अन्य, स्वयं के या लाइसेंस देने के लिए अधिकृत Work पर चुना जा सकने वाला अलग custom source-available विकल्प है।
+- **Repository license:** root [LICENSE](../LICENSE) अपरिवर्तित GNU GPL-3.0-only पाठ है। यह उस सीमा तक repository की सामग्री पर लागू होता है जहाँ संबंधित अधिकार repository के Rights Holders के पास हैं।
+- **GPL-3.0NA template:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) GPLv3 पाठ को पुनरुत्पादित करता है और custom identifier LicenseRef-GPL-3.0NA-1.3 के अंतर्गत NA-1.3 जोड़ता है। यह किसी Rights Holder द्वारा अपने अन्य, स्वयं के या लाइसेंस देने के लिए अधिकृत Work पर चुना जा सकने वाला अलग custom source-available विकल्प है।
 - **एक ही प्रति पर cumulative नहीं:** दोनों फ़ाइलें अलग licensing tracks दर्शाती हैं; GPL-3.0-only और GPL-3.0NA को एक ही प्रति के लिए बिना टकराव वाली cumulative शर्तें न बताएं। GPLv3 के Sections 7 और 10 अतिरिक्त शर्तों तथा further restrictions को सीमित करते हैं।
 
 ### वर्तमान NA-1.3 और पुराना CS-1.0 एक-दूसरे के स्थान पर उपयोग नहीं किए जा सकते
@@ -242,6 +242,6 @@ NA addendum मूल license text में अतिरिक्त प्र�
 - **अपस्ट्रीम:** [the-shop/mitnc](https://github.com/the-shop/mitnc), MITNC-1.0 अवधारणा, सार्वजनिक चर्चाओं और शुरुआती NO CLAUDE licensing approach के लिए। यह परियोजना स्वतंत्र रूप से maintained है और upstream द्वारा endorsed नहीं है।
 - **मूल license sources:** [SPDX License List](https://spdx.org/licenses/) और [spdx/license-list-data](https://github.com/spdx/license-list-data)। मूल license text का attribution उसके संबंधित अधिकार-धारकों के पास रहता है।
 - **License stewards:** जहाँ संबंधित मूल पाठ पर लागू हो, Apache Software Foundation, Free Software Foundation, Mozilla Foundation, Eclipse Foundation, Boost, Creative Commons, Unlicense के लेखक और व्यापक SPDX / OSI समुदाय।
-- **Community:** upstream issue और pull-request प्रतिभागियों तथा [UPSTREAM.en.md](UPSTREAM.en.md) में सूचीबद्ध स्वतंत्र परियोजनाओं का धन्यवाद। उल्लेख आभार और तुलना के लिए हैं, affiliation या endorsement का दावा नहीं।
+- **Community:** upstream issue और pull-request प्रतिभागियों तथा [UPSTREAM.en.md](../docs/UPSTREAM.en.md) में सूचीबद्ध स्वतंत्र परियोजनाओं का धन्यवाद। उल्लेख आभार और तुलना के लिए हैं, affiliation या endorsement का दावा नहीं।
 
 **इस NA संस्करण के लेखक:** Qxw। मूल license text का copyright उसके संबंधित अधिकार-धारकों के पास रहता है।
