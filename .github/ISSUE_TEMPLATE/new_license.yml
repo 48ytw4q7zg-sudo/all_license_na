@@ -1,5 +1,5 @@
 name: 新增或修改许可证 / Add or change a license
-description: 提议新增一个 *na.md 或修改 NA 条款 / Propose a new *na.md or an NA clause change
+description: 提议新增 licenses/ 下的 *_NA.md / *_NA_STRICT.md 模板，或修改规范附加条款 / Propose a template under licenses/ or a canonical addendum change
 labels: [license]
 body:
   - type: input
@@ -20,12 +20,12 @@ body:
     id: plan
     attributes:
       label: 打算怎么改 / Planned change
-      description: 原始文本保持逐字不变；只追加 NA-1.2 Addendum 与署名要求 / Keep original text verbatim; append NA-1.2 addendum and attribution
+      description: 原始文本必须逐字保留；模板放入 licenses/，并追加对应的规范 NA-1.3 或 NA-STRICT-1.0 附加条款 / Preserve original text verbatim; place the template under licenses/ and append the matching canonical NA-1.3 or NA-STRICT-1.0 addendum
   - type: input
     id: branch
     attributes:
       label: 你的 fork / 分支（可选） / Your fork or branch (optional)
-      placeholder: https://github.com/<you>/all_license_na/tree/<branch>
+      placeholder: https://github.com/<you>/all_license_na/tree/<branch>/licenses
   - type: checkboxes
     id: confirm
     attributes:
