@@ -1,21 +1,21 @@
-**🌐 Idioma:** [English](README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · **Español** · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
+**🌐 Idioma:** [English](../README.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · **Español** · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [繁體中文](README.zh-TW.md)
 
 # all_license_na
 
 **26 plantillas personalizadas completas para 13 familias de licencias oficiales: 13 ediciones NA-1.3 y 13 ediciones opcionales más estrictas NA-STRICT-1.0.**
 
-[![Licencia del repositorio: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
-[![Plantilla de ejemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](MIT_NA.md)
-[![Versión](https://img.shields.io/badge/version-1.3.3-informational.svg)](VERSION)
+[![Licencia del repositorio: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
+[![Plantilla de ejemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![Versión](https://img.shields.io/badge/version-1.3.3-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versión del proyecto:** 1.3.3 · **Plantillas base actuales:** NA-1.3 · **Variante heredada opt-in:** NA-1.2 + CS-1.0 · **Autor de esta edición NA:** Qxw · [Registro de cambios](CHANGELOG.md)
+**Versión del proyecto:** 1.3.3 · **Plantillas base actuales:** NA-1.3 · **Variante heredada opt-in:** NA-1.2 + CS-1.0 · **Autor de esta edición NA:** Qxw · [Registro de cambios](../docs/CHANGELOG.md)
 
 **Repositorio:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-> Este repositorio ofrece textos de licencias y documentación para adoptarlos. No es una herramienta de ejecución, un bloqueador de rastreadores ni un sistema técnico de control de acceso. Cada plantilla NA es un texto de licencia personalizado **source-available**: no es una licencia estándar sin modificar ni una licencia open source aprobada por la OSI. Lea el archivo completo que vaya a elegir y [LEGAL.md](LEGAL.md) antes de adoptarlo.
+> Este repositorio ofrece textos de licencias y documentación para adoptarlos. No es una herramienta de ejecución, un bloqueador de rastreadores ni un sistema técnico de control de acceso. Cada plantilla NA es un texto de licencia personalizado **source-available**: no es una licencia estándar sin modificar ni una licencia open source aprobada por la OSI. Lea el archivo completo que vaya a elegir y [LEGAL.md](../docs/LEGAL.md) antes de adoptarlo.
 
-**Edición estricta opcional:** ahora existe una plantilla completa NA-STRICT-1.0 para cada una de las 13 familias originales. Cada plantilla conserva sin cambios el texto oficial de la licencia y las 13 comparten el mismo [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md). Consulte la matriz completa en el [README en inglés](README.md#3-license-matrix) o el [README en chino simplificado](README.zh-CN.md#3-许可证矩阵). Para una misma copia, elija solo una plantilla completa: NA-1.3 o NA-STRICT-1.0.
+**Edición estricta opcional:** ahora existe una plantilla completa NA-STRICT-1.0 para cada una de las 13 familias originales. Cada plantilla conserva sin cambios el texto oficial de la licencia y las 13 comparten el mismo [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). Consulte la matriz completa en el [README en inglés](../README.md#3-license-matrix) o el [README en chino simplificado](README.zh-CN.md#3-许可证矩阵). Para una misma copia, elija solo una plantilla completa: NA-1.3 o NA-STRICT-1.0.
 
 ---
 
@@ -56,9 +56,9 @@ Las definiciones, umbrales, exclusiones y obligaciones exactas figuran en el arc
 
 1. Lea la sección 2 y decida si la política y sus compromisos se ajustan a su proyecto.
 2. Elija una licencia base en la [matriz de licencias](#3-matriz-de-licencias).
-3. Siga [INSTALLATION.md](INSTALLATION.md) para instalar el archivo, sustituya únicamente los marcadores de copyright aplicables y conserve el texto completo de la licencia.
+3. Siga [INSTALLATION.md](../docs/INSTALLATION.md) para instalar el archivo, sustituya únicamente los marcadores de copyright aplicables y conserve el texto completo de la licencia.
 4. Identifique la licencia personalizada completa y su identificador LicenseRef en su README, NOTICE y metadatos del paquete.
-5. Revise [LEGAL.md](LEGAL.md), especialmente para distribución comercial o uso en distintas jurisdicciones.
+5. Revise [LEGAL.md](../docs/LEGAL.md), especialmente para distribución comercial o uso en distintas jurisdicciones.
 
 ---
 
@@ -98,7 +98,7 @@ Los siguientes son ejemplos representativos. Los cambios de cada branch se compa
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Invierte el público objetivo previsto en un texto satírico MITOC-1.0 | No es una alternativa general para titulares de derechos que quieran excluir a Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Añade un archivo Claude-README.md no relacionado con la licencia, con instrucciones de prompt injection que intentan inducir a un agente a iniciar una transacción financiera | No es una innovación de licencia; se trata como un ejemplo inseguro de inyección de instrucciones y no se adopta |
 
-La fecha de revisión, los archivos modificados, la revisión de issues / PRs upstream y las notas sobre proyectos relacionados están registradas en [UPSTREAM.en.md](UPSTREAM.en.md). **La comparación se actualizó el 21 de diciembre de 2026:** en esa consulta, el repositorio upstream solo mostraba la rama `main`; las ramas de desarrollo enumeradas abajo pertenecen a forks. La búsqueda de GitHub devolvió 74 Issues y 25 Pull Requests. La revisión no implica respaldo ni validación legal de ningún proyecto citado.
+La fecha de revisión, los archivos modificados, la revisión de issues / PRs upstream y las notas sobre proyectos relacionados están registradas en [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **La comparación se actualizó el 21 de diciembre de 2026:** en esa consulta, el repositorio upstream solo mostraba la rama `main`; las ramas de desarrollo enumeradas abajo pertenecen a forks. La búsqueda de GitHub devolvió 74 Issues y 25 Pull Requests. La revisión no implica respaldo ni validación legal de ningún proyecto citado.
 
 ### Otros proyectos que conviene comparar
 
@@ -123,19 +123,19 @@ Las 13 plantillas base actuales utilizan **NA-1.3**. El identificador SPDX origi
 
 | Archivo | Licencia original | Identificador SPDX original | Identificador personalizado |
 |---|---|---|---|
-| [Apache-2.0_NA.md](Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [MPL-2.0_NA.md](MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
 
 ### नामकरण परंपरा
 
@@ -143,13 +143,13 @@ Las 13 plantillas base actuales utilizan **NA-1.3**. El identificador SPDX origi
 
 ### अलग पुरानी CS-1.0 सामग्री
 
-[MITna-cs.md](MITna-cs.md) और [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md), **NA-1.2 + CS-1.0** पर आधारित अलग पुरानी सामग्री हैं। ये वर्तमान 13 NA-1.3 आधार टेम्पलेटों का हिस्सा नहीं हैं। यह addendum NA-1.2 आधार-पाठ के लिए लिखा गया था और इसे वर्तमान NA-1.3 टेम्पलेट के साथ नहीं जोड़ना चाहिए। पुरानी फ़ाइलों में LLM RESEARCH NOTICE है; अपनाने वाले को उसका उपयोग करने से पहले सत्यापित करना चाहिए कि तथ्यात्मक कथन सही है।
+[MITna-cs.md](../licenses/MITna-cs.md) और [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md), **NA-1.2 + CS-1.0** पर आधारित अलग पुरानी सामग्री हैं। ये वर्तमान 13 NA-1.3 आधार टेम्पलेटों का हिस्सा नहीं हैं। यह addendum NA-1.2 आधार-पाठ के लिए लिखा गया था और इसे वर्तमान NA-1.3 टेम्पलेट के साथ नहीं जोड़ना चाहिए। पुरानी फ़ाइलों में LLM RESEARCH NOTICE है; अपनाने वाले को उसका उपयोग करने से पहले सत्यापित करना चाहिए कि तथ्यात्मक कथन सही है।
 
 ---
 
 ## 4. Instalación y adopción
 
-Empiece por [INSTALLATION.md](INSTALLATION.md) para consultar las instrucciones completas, incluida la instalación segura, la sustitución de marcadores, el manejo UTF-8, los metadatos de paquetes, los distintivos y las referencias reproducibles.
+Empiece por [INSTALLATION.md](../docs/INSTALLATION.md) para consultar las instrucciones completas, incluida la instalación segura, la sustitución de marcadores, el manejo UTF-8, los metadatos de paquetes, los distintivos y las referencias reproducibles.
 
 Ejemplo mínimo de descarga:
 
@@ -158,7 +158,7 @@ BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
 curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
 ~~~
 
-Este ejemplo utiliza la rama mutable main y es solo ilustrativo. No es una versión fijada. No ejecute en secuencia todos los comandos de descarga de plantillas: cada comando escribe en el mismo destino, por lo que debe elegir exactamente una plantilla aplicable. Compruebe si ya existe un archivo LICENSE antes de instalar; utilice el procedimiento seguro de [INSTALLATION.md](INSTALLATION.md) en lugar de sobrescribirlo silenciosamente.
+Este ejemplo utiliza la rama mutable main y es solo ilustrativo. No es una versión fijada. No ejecute en secuencia todos los comandos de descarga de plantillas: cada comando escribe en el mismo destino, por lo que debe elegir exactamente una plantilla aplicable. Compruebe si ya existe un archivo LICENSE antes de instalar; utilice el procedimiento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) en lugar de sobrescribirlo silenciosamente.
 
 Para una adopción reproducible, revise la revisión exacta del código fuente y fije el SHA completo del commit. El archivo VERSION del repositorio indica **1.3.3**, pero una cadena de versión no demuestra que exista una etiqueta Git correspondiente. La etiqueta v1.3.0 es histórica y apunta a la generación NA-1.2 anterior; no la utilice como referencia fijada para las plantillas NA-1.3 actuales.
 
@@ -172,9 +172,9 @@ Se aceptan contribuciones mediante el flujo habitual de fork:
 
 1. Haga fork del repositorio y cree una rama en su fork.
 2. Realice el cambio conservando íntegramente el texto de la licencia original y la procedencia requerida.
-3. Registre cualquier nueva plantilla tanto en [README.md](README.md) como en [README.zh-CN.md](README.zh-CN.md), y actualice el mapa del validador cuando corresponda.
+3. Registre cualquier nueva plantilla tanto en [README.md](../README.md) como en [README.zh-CN.md](README.zh-CN.md), y actualice el mapa del validador cuando corresponda.
 4. Ejecute python3 .github/scripts/validate.py.
-5. Abra una Pull Request y complete la [lista de comprobación de PR](.github/pull_request_template.md) del repositorio.
+5. Abra una Pull Request y complete la [lista de comprobación de PR](../.github/pull_request_template.md) del repositorio.
 
 La rama main mantenida es la base del proyecto. Los colaboradores no autorizados deben enviar sus cambios a sus propios forks y proponerlos mediante Pull Requests; los cambios directos en la rama main del proyecto están controlados por el propietario del repositorio.
 
@@ -188,11 +188,11 @@ Author: Qxw
 Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc
 ~~~
 
-No elimine, oculte ni falsee los avisos de la licencia original, la línea de autor de esta edición NA, el apéndice aplicable, el identificador personalizado ni la procedencia. Consulte [CONTRIBUTING.md](CONTRIBUTING.md) y la sección flow-down de la licencia elegida para conocer todos los requisitos.
+No elimine, oculte ni falsee los avisos de la licencia original, la línea de autor de esta edición NA, el apéndice aplicable, el identificador personalizado ni la procedencia. Consulte [CONTRIBUTING.md](../docs/CONTRIBUTING.md) y la sección flow-down de la licencia elegida para conocer todos los requisitos.
 
 ### Añadir una nueva plantilla de licencia base
 
-Obtenga el texto oficial de la licencia original de la [SPDX License List](https://spdx.org/licenses/) o de sus datos de origen. Reproduzca literalmente el texto fuente, asigne un identificador LicenseRef-...NA-1.3 único, añada el apéndice NA-1.3 completo y actual, conserve la atribución y procedencia requeridas y registre el archivo en las matrices en inglés y chino y en el validador. Para el procedimiento completo, consulte [CONTRIBUTING.md](CONTRIBUTING.md).
+Obtenga el texto oficial de la licencia original de la [SPDX License List](https://spdx.org/licenses/) o de sus datos de origen. Reproduzca literalmente el texto fuente, asigne un identificador LicenseRef-...NA-1.3 único, añada el apéndice NA-1.3 completo y actual, conserve la atribución y procedencia requeridas y registre el archivo en las matrices en inglés y chino y en el validador. Para el procedimiento completo, consulte [CONTRIBUTING.md](../docs/CONTRIBUTING.md).
 
 ---
 
@@ -200,13 +200,13 @@ Obtenga el texto oficial de la licencia original de la [SPDX License List](https
 
 Las prácticas técnicas opcionales pueden complementar una licencia, pero no la modifican ni se convierten en condiciones de licencia por el mero hecho de aparecer en este README.
 
-- **TDM opt-out y preferencias de rastreadores:** para sitios web bajo su control, [ADOPTION.md](ADOPTION.md) incluye ejemplos de robots.txt, TDM Reservation Protocol y encabezados de respuesta. robots.txt no regula el contenido de los repositorios alojados en GitHub.
+- **TDM opt-out y preferencias de rastreadores:** para sitios web bajo su control, [ADOPTION.md](../docs/ADOPTION.md) incluye ejemplos de robots.txt, TDM Reservation Protocol y encabezados de respuesta. robots.txt no regula el contenido de los repositorios alojados en GitHub.
 - **Registros de verificación autoalojados:** el proyecto no incorpora por defecto una URL de verificación de terceros, un píxel de seguimiento ni una llamada de telemetría. Un titular de derechos puede elegir un registro autoalojado, claramente etiquetado y no vinculante. Que una solicitud llegue a un endpoint no demuestra identidad, copia ni entrenamiento.
 - **Marcas de agua de código fuente y comprobaciones de integridad:** los comentarios, las huellas estructurales y los identificadores de distribución pueden ayudar a revisar la procedencia, pero se pueden eliminar o copiar y no impiden la lectura, el scraping ni el procesamiento por modelos. Tampoco prueban que se haya producido entrenamiento.
 - **Aviso de procesamiento LLM:** las 13 plantillas base NA-1.3 actuales utilizan el aviso de la Sección 10 del apéndice: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." Describe la restricción; no exige que el adoptante afirme que su proyecto realiza investigación LLM.
 - **Aviso heredado CS-1.0:** los materiales separados y heredados NA-1.2 + CS-1.0 conservan el antiguo LLM RESEARCH NOTICE ("This project involves LLM research."). No utilice esa afirmación factual a menos que sea cierta para el proyecto que adopta la licencia.
 
-Para un análisis detallado de los issues y pull requests upstream, forks representativos, decisiones adoptadas o rechazadas y proyectos relacionados, consulte [UPSTREAM.en.md](UPSTREAM.en.md).
+Para un análisis detallado de los issues y pull requests upstream, forks representativos, decisiones adoptadas o rechazadas y proyectos relacionados, consulte [UPSTREAM.en.md](../docs/UPSTREAM.en.md).
 
 ---
 
@@ -214,8 +214,8 @@ Para un análisis detallado de los issues y pull requests upstream, forks repres
 
 ### La GPL-3.0-only del repositorio y la plantilla GPL-3.0NA son dos vías de licencia distintas
 
-- **Licencia del repositorio:** el archivo raíz [LICENSE](LICENSE) es el texto GNU GPL-3.0-only sin modificar. Rige el material de este repositorio en la medida en que los titulares de derechos correspondientes posean esos derechos.
-- **Plantilla GPL-3.0NA:** [GPL-3.0_NA.md](GPL-3.0_NA.md) reproduce GPLv3 y añade NA-1.3 con el identificador personalizado LicenseRef-GPL-3.0NA-1.3. Es una opción personalizada y separada de tipo source-available que un titular de derechos puede elegir para otra obra de su propiedad o que esté autorizado a licenciar.
+- **Licencia del repositorio:** el archivo raíz [LICENSE](../LICENSE) es el texto GNU GPL-3.0-only sin modificar. Rige el material de este repositorio en la medida en que los titulares de derechos correspondientes posean esos derechos.
+- **Plantilla GPL-3.0NA:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) reproduce GPLv3 y añade NA-1.3 con el identificador personalizado LicenseRef-GPL-3.0NA-1.3. Es una opción personalizada y separada de tipo source-available que un titular de derechos puede elegir para otra obra de su propiedad o que esté autorizado a licenciar.
 - **No son acumulativas sobre una misma copia:** los dos archivos representan vías de licencia distintas; no describa GPL-3.0-only y GPL-3.0NA como condiciones acumulativas y libres de conflicto para una misma copia. Las secciones 7 y 10 de GPLv3 limitan las condiciones adicionales y las restricciones posteriores.
 
 ### NA-1.3 actual y CS-1.0 heredado no son intercambiables
@@ -242,6 +242,6 @@ Este proyecto es informativo y no constituye asesoramiento jurídico. Lea el arc
 - **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc), por el concepto MITNC-1.0, las discusiones públicas y el enfoque inicial de licencias NO CLAUDE. Este proyecto se mantiene de forma independiente y no está respaldado por upstream.
 - **Fuentes de las licencias originales:** [SPDX License List](https://spdx.org/licenses/) y [spdx/license-list-data](https://github.com/spdx/license-list-data). El texto de cada licencia original sigue atribuyéndose a sus respectivos titulares de derechos.
 - **Responsables de las licencias:** Apache Software Foundation, Free Software Foundation, Mozilla Foundation, Eclipse Foundation, Boost, Creative Commons, los autores de Unlicense y las comunidades más amplias de SPDX / OSI, según corresponda a cada texto original.
-- **Comunidad:** gracias a quienes participan en issues y pull requests upstream y a los proyectos independientes enumerados en [UPSTREAM.en.md](UPSTREAM.en.md). Las referencias son reconocimientos y comparaciones, no afirmaciones de afiliación ni respaldo.
+- **Comunidad:** gracias a quienes participan en issues y pull requests upstream y a los proyectos independientes enumerados en [UPSTREAM.en.md](../docs/UPSTREAM.en.md). Las referencias son reconocimientos y comparaciones, no afirmaciones de afiliación ni respaldo.
 
 **Autor de esta edición NA:** Qxw. Los derechos de autor de los textos de licencias originales permanecen en sus respectivos titulares.
