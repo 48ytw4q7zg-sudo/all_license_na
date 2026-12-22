@@ -2,7 +2,7 @@
 
 **Status:** published, opt-in custom license edition  
 **Complete templates:** 13 files named `*_NA_STRICT.md`  
-**Canonical shared addendum:** [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)  
+**Canonical shared addendum:** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)  
 **Standard edition:** NA-1.3 remains available and unchanged  
 **Project version:** see [VERSION](VERSION)
 
