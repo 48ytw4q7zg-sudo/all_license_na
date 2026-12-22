@@ -3,6 +3,7 @@
 ## Unreleased — 2026-12-22
 
 - Repaired the root README, all localized README entry pages, installation guides, legal/contribution guides, project overviews and template notices after the move into `licenses/`, `readmes/` and `docs/`; updated safe installer URLs to fetch from `licenses/`.
+- Pinned official SPDX text validation to the reviewed SPDX License List release `v3.29.0` rather than a moving `main` branch, so the source snapshot is reproducible until deliberately updated.
 - Rebased the validator's file map on the new directory layout, made language-page checks path-aware, and added a repository-wide relative Markdown link check to catch future broken paths.
 - Aligned the root GPL-3.0-only comparison with the selected SPDX source while normalizing only whitespace, straight-vs-curly quotation typography, the copyright symbol style and the documented GNU link variant; the license body remains unchanged.
 - Reviewed upstream PR #122 (Wu-u-u), Issues #161 and #171, and the updated #90 / #146 discussion. Recorded the Traditional Chinese proposal and competing community views without treating unmerged work, manifestos, comment sentiment or unverified adoption claims as upstream consensus.
