@@ -1,4 +1,4 @@
-**語言 / Language：** [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md)
+**語言 / Language：** [English](../README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md)
 
 # all_license_na
 
@@ -20,9 +20,9 @@
 涵蓋 MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0、GPL-2.0、GPL-3.0、LGPL-2.1、MPL-2.0 和 Unlicense。
 
 - [完整 26 份授權範本與 LicenseRef 對照表（簡體中文）](README.zh-CN.md)
-- [NA-1.3 統一附加條款](NA-1.3-ADDENDUM.md)
-- [NA-STRICT-1.0 統一附加條款](NA-STRICT-1.0-ADDENDUM.md)
-- [安裝與替換指南（簡體中文）](INSTALLATION.zh-CN.md)
+- [NA-1.3 統一附加條款](../licenses/NA-1.3-ADDENDUM.md)
+- [NA-STRICT-1.0 統一附加條款](../licenses/NA-STRICT-1.0-ADDENDUM.md)
+- [安裝與替換指南（簡體中文）](../docs/INSTALLATION.zh-CN.md)
 
 ## 特別相容性警告：CC0 與 Unlicense
 
@@ -30,13 +30,13 @@ CC0-1.0 和 Unlicense 原文包含公有領域奉獻或權利放棄內容。後�
 
 ## 登記、政策與技術邊界
 
-- [排除登記冊：範圍、依據、證據狀態與審查狀態](EXCLUSION-REGISTER.zh-CN.md)
-- [政策決策與授權相容性風險](POLICY-DECISIONS.zh-CN.md)
-- [法律範圍與相容性說明](LEGAL.zh-CN.md)
-- [網路指標與爬蟲部署說明](NETWORK-INDICATORS.zh-CN.md)
-- [上游 Issues、PR、Fork 研究與致謝](UPSTREAM.md)
-- [專案目錄、差異化優勢與社群致謝](PROJECT-OVERVIEW.zh-CN.md)
-- [貢獻與 main 分支治理](GOVERNANCE.md)
+- [排除登記冊：範圍、依據、證據狀態與審查狀態](../docs/EXCLUSION-REGISTER.zh-CN.md)
+- [政策決策與授權相容性風險](../docs/POLICY-DECISIONS.zh-CN.md)
+- [法律範圍與相容性說明](../docs/LEGAL.zh-CN.md)
+- [網路指標與爬蟲部署說明](../docs/NETWORK-INDICATORS.zh-CN.md)
+- [上游 Issues、PR、Fork 研究與致謝](../docs/UPSTREAM.md)
+- [專案目錄、差異化優勢與社群致謝](../docs/PROJECT-OVERVIEW.zh-CN.md)
+- [貢獻與 main 分支治理](../docs/GOVERNANCE.md)
 
 ## 使用與貢獻
 
