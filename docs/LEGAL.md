@@ -6,9 +6,9 @@ This document summarizes the licensing structure and the actual scope of the NA-
 
 ## 1. What the repository licenses
 
-The root [LICENSE](LICENSE) is the standard, unmodified **GNU GPL-3.0-only** text. It applies to repository material licensed under it by the relevant rights holders.
+The root [LICENSE](../LICENSE) is the standard, unmodified **GNU GPL-3.0-only** text. It applies to repository material licensed under it by the relevant rights holders.
 
-The 13 standard `*_NA.md` files listed in the [license matrix](README.md#3-license-matrix) combine an original license text with the common NA-1.3 addendum, whose canonical master is [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md). A separate opt-in set of 13 `*_NA_STRICT.md` files uses the same 13 original license families with the common NA-STRICT-1.0 addendum, whose canonical master is [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md). Each resulting combination is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in the selected complete template, and make the full combined text available to recipients.
+The 13 standard `*_NA.md` files listed in the [license matrix](../README.md#3-license-matrix) combine an original license text with the common NA-1.3 addendum, whose canonical master is [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md). A separate opt-in set of 13 `*_NA_STRICT.md` files uses the same 13 original license families with the common NA-STRICT-1.0 addendum, whose canonical master is [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md). Each resulting combination is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in the selected complete template, and make the full combined text available to recipients.
 
 The author of the NA edition does not acquire ownership of third-party original license text merely by reproducing it. Copyright and other rights in original license texts remain with their respective rights holders.
 
@@ -77,7 +77,7 @@ NA-1.3 applies only to the Work and rights for which the relevant Rights Holder 
 There are two distinct licensing tracks:
 
 - **Repository:** the root LICENSE is standard GPL-3.0-only for repository material licensed under it.
-- **Optional custom template:** [GPL-3.0_NA.md](GPL-3.0_NA.md) combines GPL-3.0 text with NA-1.3 and uses **LicenseRef-GPL-3.0NA-1.3**. It is a custom source-available license option for a work whose Rights Holder separately chooses and is authorized to use it.
+- **Optional custom template:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) combines GPL-3.0 text with NA-1.3 and uses **LicenseRef-GPL-3.0NA-1.3**. It is a custom source-available license option for a work whose Rights Holder separately chooses and is authorized to use it.
 
 Do not state that the root GPL-3.0-only and GPL-3.0NA are cumulative terms that can be stacked without conflict on the same copy. GPLv3 contains conditions governing additional terms and further restrictions, including in Sections 7 and 10. The custom LicenseRef must not be presented as the standard GPL-3.0 identifier.
 
@@ -89,7 +89,7 @@ Compatibility must be assessed separately for each original base license. Do not
 
 CS-1.0 is a separately opted-in source-sharing obligation and is not part of the current 13 NA-1.3 base templates. Under the legacy NA-1.2 + CS-1.0 variant, the obligation is triggered only when a licensee knowingly uses Claude or another Anthropic Product or Service to produce a result that incorporates or adapts protected parts of the Work. Before production use, internal deployment or distribution of that result, the licensee must publish the resulting Covered Change and its Preferred Form for Modification under the same CS-1.0 variant, with the required notices and attribution, free of charge and in a form that permits further modification.
 
-Temporary drafts may remain private while publication is prepared, but internal company use is not an exception. If the required material cannot lawfully be published, the licensee must not use Claude for that processing. The obligation does not extend to general advice, independently authored material, unrelated repository content or results that do not incorporate or adapt protected parts of the Work. Publication does not authorize Anthropic or override the underlying NA-1.2 exclusions. See the complete [MITna-cs.md](MITna-cs.md) and [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) texts.
+Temporary drafts may remain private while publication is prepared, but internal company use is not an exception. If the required material cannot lawfully be published, the licensee must not use Claude for that processing. The obligation does not extend to general advice, independently authored material, unrelated repository content or results that do not incorporate or adapt protected parts of the Work. Publication does not authorize Anthropic or override the underlying NA-1.2 exclusions. See the complete [MITna-cs.md](../licenses/MITna-cs.md) and [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) texts.
 
 ## 8. Third-party material and source authority
 
@@ -118,7 +118,7 @@ See [ADOPTION.md](ADOPTION.md) for optional technical practices and their limita
 
 ## 10. NA-STRICT-1.0: separate opt-in, stricter project-lifecycle condition
 
-The repository now provides 13 additional complete `*_NA_STRICT.md` templates, one for each original license family. Each strict template preserves the corresponding original license text without changing its wording and appends the same common [NA-STRICT-1.0 Addendum](NA-STRICT-1.0-ADDENDUM.md). The canonical addendum file is the master copy; an adopter must use one of the complete strict templates, not the addendum by itself.
+The repository now provides 13 additional complete `*_NA_STRICT.md` templates, one for each original license family. Each strict template preserves the corresponding original license text without changing its wording and appends the same common [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). The canonical addendum file is the master copy; an adopter must use one of the complete strict templates, not the addendum by itself.
 
 NA-STRICT-1.0 is an opt-in alternative to NA-1.3, not a cumulative layer. Select exactly one complete template for a given copy of a Work. Do not append NA-STRICT-1.0 to an NA-1.3 template, and do not describe both editions as simultaneously governing the same copy.
 
@@ -134,13 +134,13 @@ No ZDR, no-training, short-retention, private workspace, enterprise plan or thir
 
 ## 11. References
 
-- Repository license: [LICENSE](LICENSE) — standard GPL-3.0-only.
-- GPL-3.0NA template: [GPL-3.0_NA.md](GPL-3.0_NA.md) — custom LicenseRef-GPL-3.0NA-1.3.
-- GPL-3.0NA strict template: [GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) — custom LicenseRef-GPL-3.0NA-Strict-1.0.
-- Canonical addenda: [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) and [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md).
-- Current NA-1.3 and NA-STRICT-1.0 template sets: [README license matrix](README.md#3-license-matrix).
-- Canonical strict addendum: [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md).
-- Legacy CS materials: [MITna-cs.md](MITna-cs.md) and [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md).
+- Repository license: [LICENSE](../LICENSE) — standard GPL-3.0-only.
+- GPL-3.0NA template: [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) — custom LicenseRef-GPL-3.0NA-1.3.
+- GPL-3.0NA strict template: [GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) — custom LicenseRef-GPL-3.0NA-Strict-1.0.
+- Canonical addenda: [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) and [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md).
+- Current NA-1.3 and NA-STRICT-1.0 template sets: [README license matrix](../README.md#3-license-matrix).
+- Canonical strict addendum: [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md).
+- Legacy CS materials: [MITna-cs.md](../licenses/MITna-cs.md) and [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md).
 - Upstream issue and fork review: [UPSTREAM.en.md](UPSTREAM.en.md).
 
 **Author:** Qxw. This document is informational, is not legal advice, and does not guarantee enforceability in every jurisdiction.
