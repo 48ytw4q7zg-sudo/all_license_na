@@ -64,8 +64,8 @@ Retirement may mean stopping new releases, recommending a different license arch
 
 ## 8. Related documents
 
-- [NA-1.3 canonical addendum](NA-1.3-ADDENDUM.md)
-- [NA-STRICT-1.0 canonical addendum](NA-STRICT-1.0-ADDENDUM.md)
+- [NA-1.3 canonical addendum](../licenses/NA-1.3-ADDENDUM.md)
+- [NA-STRICT-1.0 canonical addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md)
 - [Optional adopter purpose worksheet](PURPOSE-TEMPLATE.md)
 - [Policy decisions and compatibility risks](POLICY-DECISIONS.md)
 - [Exclusion register](EXCLUSION-REGISTER.md)
