@@ -1,7 +1,7 @@
 # Anthropic 网络指标与部署说明
 
 **快照日期：** 2026-12-21  
-**规范法律文本：** [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)，附表 A  
+**规范法律文本：** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)，附表 A  
 **用途：** 为自行管理网站、API、仓库、WAF 或网络边界的采用者提供补充技术参考。
 
 ## 1. Robotic 项目实际包含什么
@@ -86,7 +86,7 @@ GitHub 托管仓库的所有者不能在 GitHub 的基础设施上安装 nftable
 ## 7. 与许可证及维护的关系
 
 - 13 份 NA-1.3 模板不因本网络附录而改变。
-- 13 份 NA-STRICT-1.0 模板均包含相同的带日期附表 A，其内容逐字来自 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。
+- 13 份 NA-STRICT-1.0 模板均包含相同的带日期附表 A，其内容逐字来自 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
 - 更新独立技术 Feed 不会追溯修改已发布的许可证授权。未来若要修改法律条款，必须另行发布版本化附加条款，并明确对未来权利的采用。
 - 本配套文档不修改任何官方基础许可证正文。
 
