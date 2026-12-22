@@ -35,7 +35,7 @@ if [ "${#REVISION}" -ne 40 ]; then
   exit 1
 fi
 
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 # 只选择以下一组。标准版：
 FILE="MIT_NA.md"
 EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"
@@ -120,7 +120,7 @@ $REVISION = "<reviewed-40-character-commit-sha>"
 if ($REVISION -notmatch '^[0-9a-f]{40}$') {
     throw "REVISION 必须是 40 个字符的小写十六进制提交 SHA。"
 }
-$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION"
+$Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 $File = "MIT_NA.md"
 $ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
 # 若采用严格版，必须同时修改这两个值：
@@ -247,7 +247,7 @@ license-files = ["LICENSE"]
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -277,7 +277,7 @@ license_link: LICENSE
 MITNA-1.3 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -387,7 +387,7 @@ license-files = ["LICENSE"]
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -417,7 +417,7 @@ license_link: LICENSE
 MITNA-1.3 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -540,7 +540,7 @@ license-files = ["LICENSE"]
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -570,7 +570,7 @@ license_link: LICENSE
 MITNA-1.3 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -680,7 +680,7 @@ license-files = ["LICENSE"]
 <licenses>
   <license>
     <name>MITNA-1.3</name>
-    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md</url>
+    <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
 ~~~
@@ -710,7 +710,7 @@ license_link: LICENSE
 MITNA-1.3 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/MIT_NA.md)
+[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
