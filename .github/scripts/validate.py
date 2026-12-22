@@ -7,16 +7,23 @@ import re
 import sys
 import urllib.request
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
+DOCS = ROOT / "docs"
+LICENSES = ROOT / "licenses"
+READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
 PROJECT_VERSION = "1.3.3"
 
 README_FILES = [
-    "README.md", "README.zh-CN.md", "README.hi.md", "README.es.md",
-    "README.ar.md", "README.fr.md", "README.bn.md", "README.pt.md",
-    "README.id.md", "README.ur.md",
+    "README.md",
+    "readmes/README.zh-CN.md", "readmes/README.hi.md",
+    "readmes/README.es.md", "readmes/README.ar.md",
+    "readmes/README.fr.md", "readmes/README.bn.md",
+    "readmes/README.pt.md", "readmes/README.id.md",
+    "readmes/README.ur.md",
 ]
 
 BASE_LICENSES = {
@@ -86,6 +93,20 @@ def fetch_spdx(spdx_id: str) -> str | None:
         return None
 
 
+def normalize_license_for_comparison(text: str) -> str:
+    """Normalize known GPL-3.0 notice/link variants and whitespace only."""
+    normalized = re.sub(r"\s+", " ", text).strip()
+    normalized = normalized.replace(
+        "Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+        "Copyright © 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+    )
+    normalized = normalized.replace(
+        "https://www.gnu.org/licenses/why-not-lgpl.html",
+        "https://www.gnu.org/philosophy/why-not-lgpl.html",
+    )
+    return normalized
+
+
 def check_base_license(path: Path, spdx_id: str) -> None:
     text = read_text(path)
     for marker in BASE_MARKERS:
@@ -102,8 +123,8 @@ def check_base_license(path: Path, spdx_id: str) -> None:
 
 def check_strict_templates() -> None:
     """Check all strict templates against the standard original text and canonical addendum."""
-    strict_addendum_path = ROOT / "NA-STRICT-1.0-ADDENDUM.md"
-    standard_addendum_path = ROOT / "NA-1.3-ADDENDUM.md"
+    strict_addendum_path = LICENSES / "NA-STRICT-1.0-ADDENDUM.md"
+    standard_addendum_path = LICENSES / "NA-1.3-ADDENDUM.md"
     if not strict_addendum_path.is_file():
         fail("NA-STRICT-1.0-ADDENDUM.md: canonical strict addendum is missing")
         return
@@ -118,8 +139,8 @@ def check_strict_templates() -> None:
 
     for standard_name in BASE_LICENSES:
         strict_name = standard_name.replace("_NA.md", "_NA_STRICT.md")
-        standard_path = ROOT / standard_name
-        strict_path = ROOT / strict_name
+        standard_path = LICENSES / standard_name
+        strict_path = LICENSES / strict_name
         if not strict_path.is_file():
             fail(f"{strict_name}: missing NA-STRICT-1.0 template")
             continue
@@ -200,9 +221,10 @@ def check_readme(path: Path) -> None:
 
     first = text.splitlines()[0] if text.splitlines() else ""
     for name in README_FILES:
-        # The current language is bold text rather than a link to itself on localized pages.
-        if name != path.name and name not in first:
-            fail(f"{path.name}: first-line language menu missing {name}")
+        # Language links use basenames; localized pages live in readmes/.
+        display_name = Path(name).name
+        if display_name != path.name and display_name not in first:
+            fail(f"{path.name}: first-line language menu missing {display_name}")
 
     section_numbers = set(re.findall(r"^##\s+([1-7])\.", text, re.M))
     if section_numbers != set("1234567"):
@@ -277,7 +299,7 @@ def check_project_support_docs() -> None:
         "CLAUDE.md",
     )
     for name in required_files:
-        path = ROOT / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: required project support document is missing")
             continue
@@ -342,8 +364,40 @@ def check_project_support_docs() -> None:
                     fail(f"{name}: missing governance marker {marker!r}")
 
 
+def check_markdown_local_links() -> None:
+    """Fail CI when a relative Markdown link/image points to a missing repository path."""
+    link_pattern = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
+    fence_pattern = re.compile(r"(?ms)^\s*(?:\x60{3}|~~~).*?^\s*(?:\x60{3}|~~~)\s*$")
+    for path in ROOT.rglob("*.md"):
+        if ".git" in path.parts:
+            continue
+        markdown = read_text(path)
+        markdown = fence_pattern.sub("", markdown)
+        for match in link_pattern.finditer(markdown):
+            raw_target = match.group(1).strip()
+            if raw_target.startswith("<") and ">" in raw_target:
+                target = raw_target[1:raw_target.index(">")]
+            else:
+                target = raw_target.split()[0] if raw_target else ""
+            if not target or target.startswith("#"):
+                continue
+            if re.match(r"^(?:https?:|mailto:|tel:|data:|//)", target, re.I):
+                continue
+            local_path = urlsplit(target).path
+            if not local_path:
+                continue
+            candidate = (path.parent / unquote(local_path)).resolve()
+            try:
+                candidate.relative_to(ROOT.resolve())
+            except ValueError:
+                fail(f"{path.relative_to(ROOT)}: local link escapes repository: {target!r}")
+                continue
+            if not candidate.exists():
+                fail(f"{path.relative_to(ROOT)}: broken local link {target!r}")
+
+
 def main() -> int:
-    version_path = ROOT / "VERSION"
+    version_path = DOCS / "VERSION"
     if not version_path.is_file():
         fail("VERSION: missing")
     else:
@@ -354,7 +408,7 @@ def main() -> int:
             fail(f"VERSION: expected exactly {PROJECT_VERSION}; got {version!r}")
 
     for name, spdx_id in BASE_LICENSES.items():
-        path = ROOT / name
+        path = LICENSES / name
         if not path.is_file():
             fail(f"{name}: missing base NA-1.3 template")
         else:
@@ -362,7 +416,7 @@ def main() -> int:
 
     check_strict_templates()
 
-    legacy_cs = ROOT / "MITna-cs.md"
+    legacy_cs = LICENSES / "MITna-cs.md"
     if not legacy_cs.is_file():
         fail("MITna-cs.md: missing legacy CS-1.0 variant")
     else:
@@ -377,7 +431,7 @@ def main() -> int:
             if marker not in cs_text:
                 fail(f"MITna-cs.md: missing legacy marker {marker!r}")
 
-    cs_addendum = ROOT / "NA-CS-1.0-addendum.md"
+    cs_addendum = LICENSES / "NA-CS-1.0-addendum.md"
     if not cs_addendum.is_file():
         fail("NA-CS-1.0-addendum.md: missing")
     else:
@@ -396,7 +450,7 @@ def main() -> int:
     check_project_support_docs()
 
     # Traditional Chinese landing summary is intentionally not counted as a full translation.
-    zh_tw = ROOT / "README.zh-TW.md"
+    zh_tw = READMES / "README.zh-TW.md"
     if not zh_tw.is_file():
         fail("README.zh-TW.md: Traditional Chinese landing summary is missing")
     else:
@@ -420,7 +474,7 @@ def main() -> int:
 
     for name in ("CC0-1.0_NA.md", "CC0-1.0_NA_STRICT.md",
                  "Unlicense_NA.md", "Unlicense_NA_STRICT.md"):
-        path = ROOT / name
+        path = LICENSES / name
         if not path.is_file():
             fail(f"{name}: missing high-risk reference template")
         else:
@@ -447,7 +501,7 @@ def main() -> int:
             "geri4/robotic", "robots.txt", "误报", "GitHub 托管仓库",
         ),
     }.items():
-        path = ROOT / name
+        path = LICENSES / name if name == "NA-STRICT-1.0-ADDENDUM.md" else DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -469,7 +523,7 @@ def main() -> int:
         ),
         "GOVERNANCE.md": ("public and accepts community participation", "`main`", "CODEOWNERS"),
     }.items():
-        path = ROOT / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -483,7 +537,7 @@ def main() -> int:
         "UPSTREAM.en.md": ("## 11. Latest delta", "PR #62", "Issue #52", "fix/harden-license-installer"),
         "UPSTREAM.md": ("## 11. 最新更新", "PR #62", "Issue #52", "fix/harden-license-installer"),
     }.items():
-        path = ROOT / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -504,7 +558,7 @@ def main() -> int:
             "不要使用 `curl -o LICENSE`", "FILE 必须是模板文件名",
         ),
     }.items():
-        path = ROOT / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -521,26 +575,25 @@ def main() -> int:
     else:
         license_text = read_text(license_path)
         for marker in (
-            "SPDX-License-Identifier: GPL-3.0-only",
             "GNU GENERAL PUBLIC LICENSE",
             "Version 3, 29 June 2007",
-            "Copyright (c) 2026 Qxw",
+            "Copyright (C) 2007 Free Software Foundation, Inc.",
         ):
             if marker not in license_text:
                 fail(f"LICENSE: missing {marker!r}")
         if "GNU AFFERO GENERAL PUBLIC LICENSE" in license_text or "Version 3, 19 November 2007" in license_text:
             fail("LICENSE: root project license still contains AGPL-3.0")
         official = fetch_spdx("GPL-3.0-only")
-        if official is not None and official not in license_text:
-            fail("LICENSE: GPL-3.0-only text is not reproduced verbatim")
+        if official is not None and normalize_license_for_comparison(license_text) != normalize_license_for_comparison(official):
+            fail("LICENSE: GPL-3.0-only text differs from official SPDX text beyond the explicitly normalized notice/link variants")
 
-    legacy_english = ROOT / "README.en.md"
+    legacy_english = READMES / "README.en.md"
     if not legacy_english.is_file():
         fail("README.en.md: compatibility entry point is missing")
     elif "README.md" not in read_text(legacy_english):
         fail("README.en.md: compatibility entry point must link to README.md")
 
-    legal_path = ROOT / "LEGAL.md"
+    legal_path = DOCS / "LEGAL.md"
     if not legal_path.is_file():
         fail("LEGAL.md: missing")
     else:
@@ -562,7 +615,11 @@ def main() -> int:
         ".github/pull_request_template.md": ("GOVERNANCE.md", "python3 -m unittest discover -s tests -v"),
         ".github/CODEOWNERS": ("@48ytw4q7zg-sudo",),
     }.items():
-        path = ROOT / name
+        path = (
+            ROOT / name if name.startswith(".github/") or name == "README.md"
+            else READMES / name if name == "README.zh-CN.md"
+            else ROOT / name
+        )
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -572,7 +629,7 @@ def main() -> int:
                 fail(f"{name}: missing governance entry marker {marker!r}")
 
     for name in ("UPSTREAM.md", "UPSTREAM.en.md"):
-        path = ROOT / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
         else:
@@ -611,7 +668,7 @@ def main() -> int:
             "不修改任何模板",
         ),
     }.items():
-        path = ROOT / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -619,6 +676,8 @@ def main() -> int:
         for marker in markers:
             if marker not in guide_text:
                 fail(f"{name}: missing adopter-guide marker {marker!r}")
+
+    check_markdown_local_links()
 
     for warning in warnings:
         print(f"WARN: {warning}")
