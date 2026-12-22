@@ -15,7 +15,7 @@
 
 > 本仓库提供许可证文本和采用文档，不是运行时工具、爬虫拦截器或技术访问控制系统。每个 NA 模板都是定制的**源码可见许可证（source-available license）**，既不是未经修改的标准许可证，也不是 OSI 认可的开源许可证。采用前请阅读所选文件全文及 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
 
-**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [许可证扫描器与 SBOM 兼容性](LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [采用者可选目的自查表](PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md) · [政策决策与兼容性风险](POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](GOVERNANCE.md)。
+**项目目录与致谢：** [仓库结构、项目优势和社区致谢](PROJECT-OVERVIEW.zh-CN.md) · [许可证扫描器与 SBOM 兼容性](LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [项目目的与复审标准](PROJECT-PURPOSE.zh-CN.md) · [采用者可选目的自查表](PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](UPSTREAM.md) · [政策决策与兼容性风险](POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](GOVERNANCE.md)。
 
 ---
 
@@ -188,7 +188,7 @@ CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知�
 
 不要使用一行式 `curl -o LICENSE` 命令：它可能截断或替换已有文件，也不会核验所选自定义标识。请遵循 [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md) 中固定 commit、临时文件和拒绝覆盖的安全流程。每个作品只选择一份完整模板。
 
-如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.3.1**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
+如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.3.3**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
 
 ---
 
