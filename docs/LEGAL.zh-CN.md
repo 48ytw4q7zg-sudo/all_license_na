@@ -4,7 +4,7 @@
 
 ## 1. NA 模板是定制的 source-available 条款
 
-当前 13 份 NA-1.3 模板分别复现对应的原始许可证文本，并追加统一的 NA-1.3 附加条款；其规范母本为 [NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md)。另有 13 份 NA-STRICT-1.0 模板，分别复现相同的 13 种原始许可证文本，并追加统一的严格版附加条款；其规范母本为 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。每份组合文本均属于定制的源码可见（source-available）许可证，而不是未经修改的原始许可证，也不是 OSI 认可的开源许可证。
+当前 13 份 NA-1.3 模板分别复现对应的原始许可证文本，并追加统一的 NA-1.3 附加条款；其规范母本为 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md)。另有 13 份 NA-STRICT-1.0 模板，分别复现相同的 13 种原始许可证文本，并追加统一的严格版附加条款；其规范母本为 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。每份组合文本均属于定制的源码可见（source-available）许可证，而不是未经修改的原始许可证，也不是 OSI 认可的开源许可证。
 
 不要只使用原始许可证标识来描述完整的 NA 模板。应使用所选文件中印出的自定义 LicenseRef 标识，并随项目提供完整许可证文本。
 
@@ -34,8 +34,8 @@
 这里存在两条不同的授权轨道：
 
 - **仓库自身：** 根目录 LICENSE 对相关权利人拥有或控制的仓库材料适用标准 GNU GPL-3.0-only。
-- **标准可选模板：** [GPL-3.0_NA.md](GPL-3.0_NA.md) 复现 GPL-3.0 文本并附加 NA-1.3 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-1.3`。
-- **严格可选模板：** [GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) 复现相同的 GPL-3.0 原文并附加 NA-STRICT-1.0 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-Strict-1.0`。两个版本均须由有权利的权利人对其有权许可的作品单独选择使用。
+- **标准可选模板：** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) 复现 GPL-3.0 文本并附加 NA-1.3 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-1.3`。
+- **严格可选模板：** [GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) 复现相同的 GPL-3.0 原文并附加 NA-STRICT-1.0 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-Strict-1.0`。两个版本均须由有权利的权利人对其有权许可的作品单独选择使用。
 
 不得声称根目录 GPL-3.0-only 与 GPL-3.0NA 可以毫无冲突地作为累计条件叠加到同一副本上。GPLv3 第 7 节和第 10 节包含关于附加条件和进一步限制的规定。自定义 LicenseRef 不应被描述成标准 GPL-3.0 标识。
 
@@ -47,7 +47,7 @@ MITna-cs.md 和 NA-CS-1.0-addendum.md 是历史 NA-1.2 + CS-1.0 材料，与当�
 
 不得将 NA-CS-1.0-addendum.md 追加到当前 NA-1.3 模板。旧版材料保留较早的 LLM RESEARCH NOTICE。采用者在使用旧版文本前，必须核实通知中的事实陈述是否真实。
 
-CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知地使用 Claude 或其他 Anthropic 产品/服务，生成了包含或改编本作品受保护部分的结果时，才会触发该义务。在将相关结果投入生产使用、内部部署或分发之前，被许可人必须按照同一个 CS-1.0 变体，免费公开由此产生的 Covered Change（受覆盖修改）及其 Preferred Form for Modification（首选修改形式），附带必要通知和署名，且公开形式必须允许后续修改。准备公开期间，临时草稿可以保持私有；但公司内部使用不构成例外。如果无法合法公开所要求的材料，就不得使用 Claude 处理该材料。该义务不适用于一般建议、独立撰写的材料、仓库中无关的部分，或不包含/改编作品受保护部分的结果。公开结果不会授权 Anthropic，也不会推翻底层 NA-1.2 的排除规则。完整条件以 [MITna-cs.md](MITna-cs.md) 和 [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md) 为准。
+CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知地使用 Claude 或其他 Anthropic 产品/服务，生成了包含或改编本作品受保护部分的结果时，才会触发该义务。在将相关结果投入生产使用、内部部署或分发之前，被许可人必须按照同一个 CS-1.0 变体，免费公开由此产生的 Covered Change（受覆盖修改）及其 Preferred Form for Modification（首选修改形式），附带必要通知和署名，且公开形式必须允许后续修改。准备公开期间，临时草稿可以保持私有；但公司内部使用不构成例外。如果无法合法公开所要求的材料，就不得使用 Claude 处理该材料。该义务不适用于一般建议、独立撰写的材料、仓库中无关的部分，或不包含/改编作品受保护部分的结果。公开结果不会授权 Anthropic，也不会推翻底层 NA-1.2 的排除规则。完整条件以 [MITna-cs.md](../licenses/MITna-cs.md) 和 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 为准。
 
 当前 13 个 NA-1.3 基础模板使用以下 LLM PROCESSING NOTICE：
 
@@ -94,7 +94,7 @@ This license restricts the use of Anthropic/Claude systems to access or process 
 
 ## 9. NA-STRICT-1.0：独立选择加入的更严格项目全周期限制
 
-本仓库现在另外提供 13 份完整的 `*_NA_STRICT.md` 模板，分别对应 13 种原始许可证家族。每份严格版均保留对应原始许可证正文，不改变其原文措辞，并追加完全相同的 [NA-STRICT-1.0 附加条款](NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是规范母本；采用者必须选择一份完整严格版模板，不能只采用附加条款文件。
+本仓库现在另外提供 13 份完整的 `*_NA_STRICT.md` 模板，分别对应 13 种原始许可证家族。每份严格版均保留对应原始许可证正文，不改变其原文措辞，并追加完全相同的 [NA-STRICT-1.0 附加条款](../licenses/NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是规范母本；采用者必须选择一份完整严格版模板，不能只采用附加条款文件。
 
 NA-STRICT-1.0 是 NA-1.3 的独立可选替代版本，不是叠加层。同一作品副本只能选择一份完整模板。不得将 NA-STRICT-1.0 追加到 NA-1.3 模板，也不得声称两个版本同时累计适用于同一副本。
 
@@ -110,13 +110,13 @@ ZDR、关闭训练、短期数据留存、私有工作区、企业套餐或第�
 
 ## 10. 项目参考
 
-- 仓库许可证：[LICENSE](LICENSE) —— 标准 GPL-3.0-only。
-- GPL-3.0NA 标准模板：[GPL-3.0_NA.md](GPL-3.0_NA.md) —— 自定义 LicenseRef-GPL-3.0NA-1.3。
-- GPL-3.0NA 严格模板：[GPL-3.0_NA_STRICT.md](GPL-3.0_NA_STRICT.md) —— 自定义 LicenseRef-GPL-3.0NA-Strict-1.0。
-- 两个版本的附加条款母本：[NA-1.3-ADDENDUM.md](NA-1.3-ADDENDUM.md) 和 [NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。
-- 当前 NA-1.3 与 NA-STRICT-1.0 模板集合：见 [许可证矩阵](README.zh-CN.md#3-许可证矩阵)。
-- 严格版附加条款规范母本：[NA-STRICT-1.0-ADDENDUM.md](NA-STRICT-1.0-ADDENDUM.md)。
-- 历史 CS 材料：[MITna-cs.md](MITna-cs.md) 和 [NA-CS-1.0-addendum.md](NA-CS-1.0-addendum.md)。
+- 仓库许可证：[LICENSE](../LICENSE) —— 标准 GPL-3.0-only。
+- GPL-3.0NA 标准模板：[GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) —— 自定义 LicenseRef-GPL-3.0NA-1.3。
+- GPL-3.0NA 严格模板：[GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) —— 自定义 LicenseRef-GPL-3.0NA-Strict-1.0。
+- 两个版本的附加条款母本：[NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 和 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
+- 当前 NA-1.3 与 NA-STRICT-1.0 模板集合：见 [许可证矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)。
+- 严格版附加条款规范母本：[NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
+- 历史 CS 材料：[MITna-cs.md](../licenses/MITna-cs.md) 和 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md)。
 
 **作者：** Qxw。本文仅供信息参考，不构成法律意见。
 
