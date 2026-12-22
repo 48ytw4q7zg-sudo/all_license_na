@@ -100,7 +100,7 @@ def normalize_license_for_comparison(text: str) -> str:
         "Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
         "Copyright © 2007 Free Software Foundation, Inc. <https://fsf.org/>",
     )
-    normalized = re.sub(r'"([^"]+)"', r"“\\1”", normalized)
+    normalized = re.sub(r'"([^"]+)"', lambda match: "“" + match.group(1) + "”", normalized)
     normalized = normalized.replace(
         "https://www.gnu.org/licenses/why-not-lgpl.html",
         "https://www.gnu.org/philosophy/why-not-lgpl.html",
