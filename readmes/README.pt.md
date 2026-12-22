@@ -154,8 +154,8 @@ Consulte [INSTALLATION.md](../docs/INSTALLATION.md) para obter as instruções c
 Exemplo mínimo de download:
 
 ~~~bash
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main/licenses"
+curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 ~~~
 
 Este exemplo usa a branch main, que é mutável, e serve apenas para ilustrar. Não é uma versão fixada. Não execute todos os comandos de download dos modelos em sequência: cada comando grava no mesmo destino, portanto escolha exatamente um modelo aplicável. Verifique se já existe um arquivo LICENSE antes da instalação; use o procedimento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) em vez de sobrescrevê-lo silenciosamente.
