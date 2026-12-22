@@ -47,6 +47,8 @@ all_license_na/
 │   └── Public Fork/PR contribution model and maintainer-controlled main policy
 ├── POLICY-DECISIONS.md / POLICY-DECISIONS.zh-CN.md
 │   └── Documented policy choices and high-risk compatibility decisions
+├── PROJECT-PURPOSE.md / PROJECT-PURPOSE.zh-CN.md
+│   └── Maintainer purpose, scope, costs, failure tests and review/retirement criteria
 ├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
 │   └── This repository map, project differentiators and acknowledgements
 ├── CLAUDE.md
@@ -170,3 +172,18 @@ Thanks to [Kevin233B](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1)
 We also acknowledge the MIT + NO AI discussion (Issue #156, following closed Issue #155) and the KCRL reciprocity draft discussed in Issue #153. They explore materially different policies—vendor-neutral training restrictions and reciprocal model openness—so they are not silently added to this Anthropic-specific license family.
 
 The strictest current choice remains NA-STRICT-1.0: it prohibits knowing processing of the Work through Anthropic products and separately excludes Anthropic products from the Licensed Project lifecycle. It does not ban every AI provider. The upstream MITNC-1.1 draft's narrower incidental-processing route is not copied because it conflicts with this project's strict-profile choice. Current review and fork-branch provenance are recorded in UPSTREAM.en.md and UPSTREAM.md.
+
+
+## 11. 2026-12-22 policy discussion and additional acknowledgements
+
+This follow-up records additional public discussion reviewed after the earlier snapshot. It does not imply that an open upstream proposal has been merged or endorsed.
+
+- **1-dcjiang** — [repository Issue #12](https://github.com/48ytw4q7zg-sudo/all_license_na/issues/12) and [closed, unmerged PR #13](https://github.com/48ytw4q7zg-sudo/all_license_na/pull/13): thanks for the detailed prompt on stating purpose, affected parties, proportionality, falsifiable failure criteria and review/retirement conditions. This repository now records its own maintainer purpose and review criteria in [PROJECT-PURPOSE.md](PROJECT-PURPOSE.md). The separate [PURPOSE-TEMPLATE.md](PURPOSE-TEMPLATE.md) remains a blank worksheet for each adopting rights holder; neither document is a license clause or certification.
+- **CodingLikeCoking** — [MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI): an independent MITNC-derived design that targets development of proprietary AI models while preserving ordinary independent assistant use. It illustrates a narrower model-development policy distinct from the current NA rule.
+- **Andy7yan** — [AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license): an experimental reciprocal proposal that offers a choice between publishing usable model weights and the training data for each covered stage. It is an adjacent architecture, not an exclusion clause.
+- **Upstream Issue #90** raises whether the restriction should extend to every closed AI provider; comments express competing positions and do not establish consensus. Issue #144's “APL”, “Apache 2.0 NC” and “BSDNC” suggestions are not precise enough to define authoritative source texts or scope; this repository already includes Apache-2.0, BSD-2-Clause and BSD-3-Clause.
+- **Upstream Issue #146** contains strongly worded criticism of restrictive licensing. The project treats criticism as a reason to disclose scope, costs, source-available status and legal uncertainty—not as proof of invalidity, validity or community consensus. See [UPSTREAM.en.md](UPSTREAM.en.md) and [POLICY-DECISIONS.md](POLICY-DECISIONS.md).
+
+The current strict profile remains Anthropic-specific. A vendor-neutral all-AI ban, a closed-model development restriction, or a weights/data reciprocity regime would materially change the policy. None is silently inserted into NA-1.3 or NA-STRICT-1.0; a future version would need its own name, identifier, opt-in status and compatibility review.
+
+At this review snapshot, the upstream repository's official branch list contains only `main`; the relevant work appears in contributor forks and open PRs rather than merged upstream policy. The local repository has no open PR at this snapshot; historical branches are not treated as merged and are not automatically folded into `main`. The detailed branch/issue status and adoption decisions are recorded in [UPSTREAM.md](UPSTREAM.md) and [UPSTREAM.en.md](UPSTREAM.en.md).
