@@ -58,3 +58,45 @@ The warnings are deliberately outside the reproduced official text. The official
 - [Upstream the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 **Maintainer:** all_license_na. This document records project policy, not legal advice.
+
+
+## Decision 3 — Do not fold an all-closed-AI or all-AI rule into the Anthropic-specific family
+
+**Trigger:** upstream Issue #90 (updated 2026-12-22) and the related open/closed discussions around Issues #155–#156 and #171.
+
+**Decision:** keep NA-1.3 and NA-STRICT-1.0 Anthropic-specific. The discussion includes materially different positions: a narrower focus on Anthropic; restrictions on development of proprietary AI models offered to others; a vendor-neutral rule for all closed-weight or all AI systems; and reciprocal approaches that require sharing weights or training data. These are not the same policy.
+
+The independent MIT-NPAI-1.0 project (CodingLikeCoking) focuses on proprietary AI model development while retaining ordinary independent tool use. Andy7yan's experimental AICL draft proposes stage-based reciprocity (publish usable weights or the relevant training data). Issue #90 comments also caution against banning general research or every closed-model provider. These are useful comparisons, not adopted upstream policy or community consensus.
+
+A future all-AI or proprietary-model restriction must be a separately named, versioned, opt-in license family with its own scope definitions, compatibility analysis, identifiers and adoption guide. “Closed weights” alone is not a sufficiently precise operative test: availability, use rights, redistribution, commercial restrictions, training stages and the model's intended availability would all require explicit definitions. Do not silently expand an Anthropic-specific LicenseRef.
+
+## Decision 4 — Do not add ambiguous “APL”, “Apache 2.0 NC” or “BSDNC” templates yet
+
+**Trigger:** upstream Issue #144, which proposes APL and BSD variants; its comment asks for “Apache 2.0 NC” and “BSDNC”.
+
+**Decision:** no new templates are added from those labels alone. This repository already contains Apache-2.0, BSD-2-Clause and BSD-3-Clause base families. “APL” and “NC” can refer to different instruments or additional conditions; the exact authoritative text, SPDX identifier (if one exists), rights holder, non-commercial definition and relationship to the underlying standard license must be established before a new template is considered.
+
+Do not invent a supposed official “Apache 2.0 NC” or “BSDNC” text, and do not relabel an existing Apache/BSD text as a new standard license. Any new custom variant must remain visibly custom, preserve the exact source text it claims to reproduce, and receive a separate compatibility review.
+
+## Decision 5 — Clarify derivative and excerpt boundaries without changing the operative addenda
+
+**Trigger:** repository Issue #12 feedback on whether submitting a fork, derivative, summary or excerpt counts as processing the Work; upstream PR #59 and #43 also discuss derivatives, outputs and provenance.
+
+**Decision:** keep the existing definitions and add an explanatory boundary note in the exclusion register only. Under NA-1.3, a copy, extract, adaptation or modification is within Protected Material only to the extent it contains, reproduces, adapts or materially embodies protectable expression or other rights in the Work. NA-STRICT-1.0 expressly lists further representations such as summaries, prompts, embeddings and indexes, but does not claim rights over unprotected facts, ideas, methods, functionality or independently created material merely because it was exposed to or influenced by the Work.
+
+No numeric “short excerpt” safe harbor is created by this note. A small extract may still contain protectable expression, depending on the material and applicable law; conversely, mere exposure, conceptual influence, facts or independently created additions do not automatically become Protected Material. The selected template's definitions and applicable law control. This explanatory note does not amend the operative text or decide an individual case.
+
+## Decision 6 — Keep criticism visible; do not turn controversy into a legal conclusion
+
+**Trigger:** upstream Issue #146 and its highly contentious comments.
+
+**Decision:** retain precise disclosure that the combined templates are custom source-available texts, not standard unmodified licenses or OSI-approved open-source licenses. Criticism about openness, proportionality, targeting or fairness is not a finding of legal invalidity, and support from other commenters is not proof of legal validity or consensus. The project will state scope, policy choices, affected parties, evidence limits and alternatives plainly, without importing personal attacks or presenting an emotional reaction as a factual basis.
+
+## Additional discussion sources
+
+- [Upstream Issue #90 — whether to extend restrictions to closed AI](https://github.com/the-shop/mitnc/issues/90)
+- [Upstream Issue #144 — proposed APL / BSD variants](https://github.com/the-shop/mitnc/issues/144)
+- [Upstream Issue #171 — AI copyleft proposal](https://github.com/the-shop/mitnc/issues/171)
+- [Upstream Issue #146 — criticism of restrictive licensing](https://github.com/the-shop/mitnc/issues/146)
+- [Independent MIT-NPAI-1.0 project](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI)
+- [Experimental AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license)
