@@ -154,8 +154,8 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 ন্যূনতম download উদাহরণ:
 
 ~~~bash
-BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main"
-curl -fsSL "$BASE/MIT_NA.md" -o LICENSE
+BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/main/licenses"
+curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 ~~~
 
 এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](../docs/INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
