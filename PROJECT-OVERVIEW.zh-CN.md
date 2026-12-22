@@ -48,7 +48,7 @@ all_license_na/
 ├── POLICY-DECISIONS.md / POLICY-DECISIONS.zh-CN.md
 │   └── 政策取舍和高风险兼容性决策记录
 ├── PROJECT-PURPOSE.md / PROJECT-PURPOSE.zh-CN.md
-│   └── Maintainer purpose, scope, costs, failure tests and review/retirement criteria
+│   └── 维护者编写的项目目的、适用范围、成本、失败检验和复审/退场标准
 ├── PROJECT-OVERVIEW.md / PROJECT-OVERVIEW.zh-CN.md
 │   └── 本目录说明、项目优势、研究致谢
 ├── CLAUDE.md
