@@ -616,3 +616,50 @@ GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详
 4. 继续改进安全采用、准确元数据、逐级传递、权利来源和法律局限；不引入未经审查的自动重许可工具、追踪像素或自报日志作为“证明”。
 
 快照限制：PR 搜索返回 28 条开放结果；开放 Issue 搜索达到 100 条结果上限，因此不把 100 当作精确总数。上游官方分支列表只返回 main。
+
+
+## 16. 2026-12-22 10:56 追加复核：新 Issue、Fork 分支与政策边界
+
+**复核时间：** 2026-12-22 10:56（UTC+08:00）。本节是新的时间点快照；开放 Issue、PR 和 Fork 提案均不等于上游已经采纳。
+
+### 新增 / 更新的上游讨论
+
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) 继续讨论是否将限制扩展到所有闭源 AI。最新评论提出互相不同的方向：保持只针对 Anthropic；限制对外提供的专有模型开发；对所有闭源 AI 施加限制；以及要求按训练阶段公开权重或数据的互惠方案。评论也有人提醒不要禁止一般研究。该讨论尚未建立共识。
+- [Issue #144](https://github.com/the-shop/mitnc/issues/144) 有评论要求加入 “Apache 2.0 NC” 与 “BSDNC”。名称不足以确认具体许可证、权威文本、SPDX 标识或 Non-Commercial 的准确范围。本项目已含 Apache-2.0、BSD-2-Clause 和 BSD-3-Clause；在确认来源和政策含义前不新增猜测性模板。
+- [Issue #171](https://github.com/the-shop/mitnc/issues/171) 指向 Andy7yan 的实验性 [AI Copyleft License](https://github.com/Andy7yan/ai-copyleft-license)。其 v0.1 草案提出针对不同训练阶段，在公开可用模型权重和相应训练数据之间进行互惠选择；它与按 Anthropic 主体/处理行为作排除的 NA 家族是不同架构。
+- [Issue #146](https://github.com/the-shop/mitnc/issues/146) 出现大量激烈的反对和支持意见。它提醒项目应准确披露 source-available / 非 OSI 开源身份、范围和成本，但评论热度或立场都不能代替法律结论或共识。
+- 既有 [Issue #155](https://github.com/the-shop/mitnc/issues/155)（MITNAI）已关闭，[Issue #156](https://github.com/the-shop/mitnc/issues/156)（MIT + NO AI）仍开放；[Issue #153](https://github.com/the-shop/mitnc/issues/153) 的 KCRL 是互惠模型开放方向。它们不应混入 Anthropic 专项 NA 版本。
+
+### 最新审阅的 PR / 贡献者 Fork 分支
+
+下列分支属于贡献者 Fork，不能说成 the-shop/mitnc 的官方分支，也不能说成已合并上游 main。审查时这些 PR 处于开放状态：
+
+| PR / 贡献者 | Fork 分支 | 可借鉴之处 | 本项目决定 |
+|---|---|---|---|
+| [#59 Kevin233B](https://github.com/Kevin233B/mitnc/tree/propose-mitnc-1.1) | `propose-mitnc-1.1` | 区分排除主体和处理系统、衍生材料、逐级传递、专项目的资助/委托、真实权利人授权、TDM/RMI 和安全采用工具 | 借鉴定义和结构；不复制其允许独立用户为自身目的进行附带 Claude 处理的例外，该例外与本项目的 Work-specific 严格路径不符 |
+| [#62 debug-zhang](https://github.com/debug-zhang/mitnc/tree/fix/harden-license-installer) | `fix/harden-license-installer` | 固定来源 SHA、UTF-8、安全占位符精确校验、默认不覆盖、失败清理、原子创建和离线测试 | 本项目已采用相同安全原则并维护自己的 POSIX/PowerShell 流程及回归测试；不照搬 MITNC 单文件脚本 |
+| [#58 minwiki7456](https://github.com/minwiki7456/mitnc/tree/feat/mitnc-strict-variant) | `feat/mitnc-strict-variant` | 处理代理路由、合成数据、嵌入、分词器、RL 轨迹、结果型评估和间接利益；保持 Strict 独立选择加入 | 本项目已有独立 NA-STRICT-1.0 版本，继续版本隔离 |
+| [#89 LeonardoKidd](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0) | `add-mitnc-strict-1.0` | 独立标识的严格版、无 ZDR/企业绕过、第三方路由、意外路由与补救流程 | 借鉴独立版本和边界说明；不复制未合并文本 |
+| [#111 1-dcjiang](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register) | `add-exclusion-register` | 按依据、范围、证据状态和结束/审查状态进行登记 | 本项目已采纳登记册结构，但保留 Work-specific 政策，不采用其主体排除方案 |
+| [#73 1-dcjiang](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation) | `add-usage-attestation` | 可选本地 Agent 工作记录及其局限说明 | 不加入为合规证明：自报日志可被禁用、伪造或漏记，缺失不证明未使用 |
+| [#54 aya71404](https://github.com/aya71404/mitnc/tree/patch-1) | `patch-1` | 批量采用工具的贡献者/GPL 预检、元数据维护和默认不覆盖 | 只参考预检原则；不集成未经适配的第三方批量重许可工具 |
+| [#43 0xsylum / NCSAL](https://github.com/0xsylum/NCSAL) | Fork 的 `main` | 区分知识产权许可与合同接受、来源证明、输出与衍生作品边界、专利贡献者协议 | 作为独立许可架构研究；不将其合同层或专利条款并入本项目现有模板 |
+
+### 新审阅的相邻独立项目
+
+- [CodingLikeCoking/MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) 的 MIT-NPAI-1.0 保留 Anthropic 专项排除，同时增加对开发并对外提供的专有 AI 模型的限制，仍允许一般独立助手使用。它展示了一个不同的政策边界。
+- [Andy7yan/ai-copyleft-license](https://github.com/Andy7yan/ai-copyleft-license) 的 AICL v0.1 草案按训练阶段提出“公开权重或数据”的互惠选择，并承认模型权重版权及下游条款范围仍有不确定性。
+- 两者仅作为独立方案致谢和比较，不是上游正式政策，也不自动构成本项目的兼容条款。
+
+### 本项目新增的文档落实
+
+- 依据本项目 Issue #12 对项目目的、受益者、承担成本、失败条件与退场标准的建议，新增双语 `PROJECT-PURPOSE.md` / `PROJECT-PURPOSE.zh-CN.md`。它是维护者的治理说明；原有 `PURPOSE-TEMPLATE` 仍是采用者自行填写的空白问卷。
+- 在 `EXCLUSION-REGISTER` 双语文件中澄清衍生作品、摘要、嵌入、索引和摘录的边界：以各模板的 Protected Material 定义和可保护权利为准，不创设“短摘录”数值安全港，也不将未受保护事实/思想或独立创作自动纳入。此说明不修改许可证正文。
+- 在 `POLICY-DECISIONS` 双语文件中记录 #90、#144、#171、#146 的政策取舍：不把所有闭源/所有 AI 限制、含糊的 NC 许可证名称、或权重/数据互惠义务静默塞进 Anthropic 专项文本。
+- 修复简体中文 README 内残留的 1.3.1 版本陈述，并把项目目的说明链接加入中英文 README 和项目总览。
+
+### 分支和提交状态说明
+
+本轮核对时 the-shop/mitnc 官方分支列表仅返回 `main`；以上开发分支均位于 Fork。本项目仍以 `main` 为权威开发线，当前没有开放 PR。旧的历史分支不会整体合并，因为它们落后且可能覆盖当前规范文件；未声称这些分支已删除。本轮直接向本项目 `main` 提交文档变更，没有创建新分支。
+
+**没有修改** 26 份模板的官方基础许可证原文、NA-1.3 或 NA-STRICT-1.0 规范附加条款、任何 LicenseRef、历史 CS-1.0 文本或根目录 GPL-3.0-only LICENSE。所有新边界说明均在许可证正文之外。
