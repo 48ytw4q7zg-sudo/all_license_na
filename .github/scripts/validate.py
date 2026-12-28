@@ -407,7 +407,7 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.zh-CN.md":
-            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "Issue #90", "Issue #211", "1.1.458"):
+            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "#90", "#211", "1.1.458"):
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "PROJECT-PURPOSE.md":
