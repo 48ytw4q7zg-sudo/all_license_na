@@ -71,6 +71,16 @@ all_license_na/
 
 不得将根目录 GPL-3.0-only 与 GPL-3.0_NA 描述为同一份副本上可无冲突累计适用的条件。采用前应阅读 [LEGAL.zh-CN.md](LEGAL.zh-CN.md) 和所选模板全文。
 
+## 3.1 项目差异化优势与边界（2026-12-27 复核）
+
+- **13 种官方许可证家族、26 份完整可选模板：** 每个家族均提供标准 NA-1.3 和独立选择的 NA-STRICT-1.0；采用者选择一份完整文件，不叠加两个版本。
+- **可验证的原文完整性：** 每份官方基础许可证正文均与固定的 SPDX License List v3.29.0 来源进行校验；同一版本的项目附加条款在 13 份模板中保持完全一致，并为组合文本分配自定义 LicenseRef。
+- **两条明确的限制轨道：** NA-1.3 限制明知地通过 Anthropic 产品处理受许可作品；NA-STRICT-1.0 进一步增加被许可项目全生命周期不得使用 Anthropic 产品/服务的条件。二者不是对所有闭源模型供应商的一刀切禁令，也不能叠加到同一副本。
+- **可操作的采用控制：** 指南使用不可变的 40 位 commit SHA、拒绝静默覆盖、说明包元数据和自托管 TDM 信号，并提醒保留第三方 LICENSE/SPDX 声明及贡献者权利。
+- **可审查的维护体系：** 包含验证器与 CI、双语法律/政策/证据文档、许可证兼容性警告、排除登记册、贡献指南和带日期的上游/Fork 研究。
+- **多语言导航：** 十种完整语言的 README 导览、繁体中文入口摘要和兼容英文入口，配合分类后的 licenses/、docs/ 与 readmes/ 目录。
+
+这些是仓库工程和维护方面的优势，不表示每项定制条款都能在所有司法辖区执行，也不表示与所有基础许可证兼容。CC0/Unlicense 组合仍有明确的高风险警告；Copyleft 与附加限制的兼容性需要独立法律审查。根目录 GPL-3.0-only LICENSE 仅在相应权利人拥有并授权的范围内适用于本仓库材料，它不是 NA 模板。
 ## 4. 致谢与研究借鉴
 
 本项目独立维护。以下列出的内容用于致谢公开讨论和说明研究参考，不表示对方背书、隶属关系、法律认可，也不表示直接复制了其他项目的代码或许可证正文。
@@ -98,6 +108,11 @@ all_license_na/
 | **CTanNH** — [mit-minus](https://github.com/CTanNH/mit-minus) | 覆盖多个实体类别和基础许可证家族的逐公司政策生成器 | 展示限制政策可以模块化、按实体分类 | 不并入 NA 模板：本项目仍专门针对 Anthropic；扩大到多家厂商须另行命名并审查 |
 | **jiwangyihao** — [no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) | 独立的多许可证家族 No-Anthropic 套件 | 22 种参考许可证配置中的逐级传递和路由处理场景 | 作为独立、更严格的架构致谢；其许可证套件和同意机制并非本项目“所选官方原文 + 统一附加条款”的直接替代品，因此不复制 |
 | **Wu-u-u** — [PR #122](https://github.com/the-shop/mitnc/pull/122)、[Fork 分支](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant) | 上游完整繁体中文 README 开放提案 | 母语导航、标题和代码示例一致性 | 感谢该提案；本项目继续将 `README.zh-TW.md` 明确标为 13 种基础许可/26 份模板目录的导览摘要，不把 MITNC 专用内容冒充为本项目完整译文 |
+| **yun109172457** — [PR #230](https://github.com/the-shop/mitnc/pull/230)、[Fork 分支](https://github.com/yun109172457/mitnc/tree/feat/anti-capture-countermeasures) | MITNC-1.1 的 TDMRep 部署文档提案（开放的 Fork PR） | 机器可读 TDM 保留声明、线上部署验证、第三方 SPDX 声明保留和发布产物来源证明 | 在本项目采用通用部署/验证和来源证明经验；不照搬 MITNC 专属法律结论，也不把未合并 PR 描述为上游现行规则 |
+| **HezyyyCode** — [PR #195](https://github.com/the-shop/mitnc/pull/195)、[Fork 分支](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0) | 尚未合并的 MITNC-1.0 起草澄清提案 | 区分法律主体与产品/系统，并指出授权措辞、下游通知和公开托管边界的歧义 | 吸收起草审查思路；本项目附加条款已分别定义 Excluded Party 与 Product/Service，不复制未合并的上游文本 |
+| **LoopyBrainie / PNAL** — [PR #214](https://github.com/the-shop/mitnc/pull/214)、[PNAL 项目](https://github.com/LoopyBrainie/PNAL) | 独立的 Permissive No-Anthropic 许可证提案 | 提醒许可证名称中出现 “MIT” 可能导致扫描器把自定义许可证误识别为未修改的 MIT | 本项目已采用自定义 LicenseRef 标识并提供扫描器兼容性指南；PNAL 属于不同许可模型，不并入现有模板 |
+| **Felix-daoyu 与 Issue #211 讨论参与者** | [No Double-Standard 行为对等讨论](https://github.com/the-shop/mitnc/issues/211) | 探索以可核查行为而非公司名称作为触发条件，并讨论证据、对等性和范围 | 记录为独立政策方向；不将与作品无关的市场行为测试混入现有 NA-1.3 作品限制或 NA-STRICT-1.0 项目全周期限制 |
+| **aya71404** — [PR #54](https://github.com/the-shop/mitnc/pull/54)、[Fork 分支](https://github.com/aya71404/mitnc/tree/patch-1) | 可选零依赖采用 CLI 与贡献者预检提案 | 多贡献者/GPL 检查、包元数据更新和可逆采用防护 | 作为可选外部工具致谢；本模板仓库不增加自动批量重新许可依赖 |
 | **SPDX 与原始许可证维护者** | [SPDX License List](https://spdx.org/licenses/) 及各基础许可证原文 | 基础许可证家族的正式标识和原始文本来源 | 原始版权及许可证声明仍归各自权利人；列出不代表其认可本项目 |
 
 本轮审阅涉及的 PR #58、#59、#62、#73、#89 和 #108 均按其 GitHub 当前状态区分提案与已合并规则；未合并内容不称为上游现行政策。新审阅的社区工具仅作为独立项目致谢，不表示本项目已集成或背书。当前分支快照和审查日期见 [UPSTREAM.md](UPSTREAM.md)。
