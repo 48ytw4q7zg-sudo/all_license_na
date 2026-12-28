@@ -837,3 +837,54 @@ ISC 官方原文包含 <year> 与 <owner> 占位符，安装指南现已说明�
 5. **本项目自身分支状态。** 上一轮 [PR #14](https://github.com/48ytw4q7zg-sudo/all_license_na/pull/14) 已由 GitHub 标记为 merged。`maintenance/upstream-review-2026-12-27` 是该次维护工作的历史分支；与 `main` 的提交祖先关系因 squash merge 而分叉（比较结果为 ahead 44 / behind 5），不能再次整支合并。`main` 是唯一权威工作线；本次没有改写或删除任何 Fork/历史分支。
 
 感谢 [yun1091724578](https://github.com/yun1091724578) 对 PR #230 提出的 TDMRep / 部署与发布证明整理，感谢 [HezyyyCode](https://github.com/HezyyyCode) 的 MITNC-1.1 起草审查（Issue #227），以及 [dSupertramp](https://github.com/dSupertramp)、[lorin-aokami](https://github.com/lorin-aokami) 和 [Bortor](https://github.com/Bortor) 对范围选择提出的不同意见。致谢表示记录和审阅，不代表赞同、背书或将提案视为已生效条款。
+## 16. 2026-12-28 UTC 增量复核：PR #230 合并、Issue #227 关闭与新增 Fork/工具
+
+**本节是对第 15 节旧快照的后续更正，不删除历史记录。** 上游 `main` 已从此前记录的 `8dea197` 前进到 [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，该提交于 2026-12-28 合并 PR #230。上游官方分支列表仍只有 `main`；本次 GitHub 搜索总数仍为 181 个 Issue、48 个 PR（包含开放与关闭结果），属于带日期快照，不是采用量。
+
+### 16.1 已合并上游内容与维护者正式答复
+
+- **[PR #230](https://github.com/the-shop/mitnc/pull/230) 已合并（2026-12-28）。** 合并提交为 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，只增加 `docs/COUNTERMEASURES.md` 和 `templates/tdmrep.json` 两个文件；上游 `LICENSE` 和冻结的 `versions/MITNC-1.0/LICENSE` 均未修改。内容涵盖：第三方 SPDX/版权声明保留；在自托管站点发布 `/.well-known/tdmrep.json` 与 `TDM-Reservation: 1` 并检查实际部署；区分许可证与托管平台 ToS 的独立授权；以及将签名绑定到实际发布物的 in-toto / SLSA / Sigstore 来源证明。感谢作者 [yun1091724578](https://github.com/yun1091724578)。
+- **[Issue #227](https://github.com/the-shop/mitnc/issues/227) 已关闭（2026-12-28）。** 维护者 [lotar](https://github.com/lotar) 在关闭前逐项答复：No Claude 转向 No Capture 是有意的；MITNC-1.1 §2(d) 的 `Notwithstanding` 文字构成 §§1、2(a)、2(c) 的明确窄例外，允许独立、非排除的被许可人为自身非排除用途向任何第三方 AI 服务提交 Covered Artifact，但服务只可进行临时会话推理、短暂提示缓存及法律要求的安全/滥用日志，不获训练、保留或其他使用权；没有黑名单或登记机构，排除状态依据许可证条文和受控集团行为判断，按条文即时并向未来生效（受安全港约束），连续 30 天公开可核验补救后前瞻性恢复权利。维护者还说明 `Licensor` / `You` 不在 v1.1 正文中，`Public Terms` 已在 §2(a)(ii) 定义，§2(a) 要求训练条件与 (i)/(ii) 任一条件同时满足。
+- 以上是对现行 v1.1 的维护者解释，不是 v1.2，也没有改变已发布许可证文字。v1.1 仍固定于 `v1.1` 发布标签；本项目不把评论答复描述成正文修订或司法裁定。
+
+### 16.2 最新仍未合并的提案与本项目决策
+
+| 讨论/提案 | 当前状态 | 本项目处理 |
+|---|---|---|
+| [PR #54](https://github.com/the-shop/mitnc/pull/54) `no-claude/guard` | 仍开放；社区零依赖 CLI / GitHub Action，涉及 LICENSE、npm/Cargo/Python/Hugging Face 元数据与多贡献者/GPL 预检 | 作为外部可选工具记录，不加入本仓库依赖，不运行批量迁移或历史清理。任何 `--apply`、仓库写入或清理历史均必须由采用者自行审查、备份并明确授权。 |
+| [PR #195](https://github.com/the-shop/mitnc/pull/195) | 仍开放；建议分开定义法律主体与技术产品、明确授权和 TDM | 对应概念已在本项目定义中分开；该补丁包含版本/正文混杂，不能安全复制为规范文本。 |
+| [PR #214](https://github.com/the-shop/mitnc/pull/214) PNAL-1.0 | 仍开放；独立许可证架构，含衍生索引/嵌入与 ZDR 条件 | 不属于官方基础许可证文本；ZDR 不作为本项目严格版例外，不复制该许可证。 |
+| [PR #201](https://github.com/the-shop/mitnc/pull/201) | 仍开放；提出 ISC/BSD/zlib/Boost 变体及 PatentNC | ISC 与 zlib 已从固定 SPDX v3.29.0 纳入本项目；BSD 与 BSL 已存在。PatentNC 是独立草拟的 Apache 风格文本，不是官方 Apache-2.0，不能冒称官方基础许可证。 |
+| [PR #202](https://github.com/the-shop/mitnc/pull/202) | 仍开放；不可变提交 SHA 下载建议 | 本项目已有固定 40 位 SHA、精确 LicenseRef 校验、临时文件和默认不覆盖的安装要求。 |
+| [Issue #211](https://github.com/the-shop/mitnc/issues/211) / [Issue #233](https://github.com/the-shop/mitnc/issues/233) | 行为互惠提案仍开放；#233 只有“例如 OpenAI”的一句建议 | 缺少客观触发条件、主体/控制范围、证据、通知、补救和安全港；不扩展现有 Anthropic 专项 NA。未来如采用，应另设名称、版本、LicenseRef、规范母本和完整模板矩阵。 |
+
+### 16.3 严格版提案复核：避免重复堆叠与过度扩大
+
+上游 [PR #58](https://github.com/the-shop/mitnc/pull/58) 已关闭但未合并，提出单独的 MITNC-1.0-STRICT，重点涉及合成训练数据、嵌入、tokenizer 词表、RL 轨迹、奖励信号、评测痕迹、数据代理、合资/SPV、多层分包、第三方云托管 Claude、ZDR 以及“只交付结果”的代理评测。逐项对照本项目的 `NA-STRICT-1.0-ADDENDUM.md`，这些主题已在 `Protected Material` / `Excluded Party` / `Prohibited Processing` / `Project-Linked Anthropic Use` 定义、§2.6 中间副本与检索、§3.2–3.4 项目全生命周期/第三方路由，以及 §4.1–4.3 反规避与结果交付条款中有对应覆盖。故本次不再重复追加类似句子，不另造未审查的 LicenseRef，也不将 PR #58 的整份文字复制进本项目。
+
+本项目严格版继续采用其自身已发布的规则：Anthropic 产品在该 Licensed Project 生命周期中的使用受限；ZDR、短保留、企业方案或第三方托管不自动构成豁免。限制仍是 Anthropic 专项，不等于禁止一切闭源 AI 服务。任何新增供应商或行为类别都必须经过定义、边界、例外和版本兼容审查。
+
+### 16.4 新抽样 Fork 与相邻社区工具
+
+下列为按仓库 README、实际分支列表和文件抽样所作的记录，并非穷尽 GitHub 全部 Fork；产品/工具仓库也不等同于上游许可证分支：
+
+- **旧文本镜像样本：** [Orange-CJ/mitnc](https://github.com/Orange-CJ/mitnc)、[wmxl/mitnc](https://github.com/wmxl/mitnc)、[mrigankswork/mitnc](https://github.com/mrigankswork/mitnc)、[dimassujiwo/mitnc](https://github.com/dimassujiwo/mitnc) 和 [xcouturecc/mitnc](https://github.com/xcouturecc/mitnc) 的默认分支均为 `main`；抽样 README 仍主要展示 MITNC-1.0。它们能说明旧版复制仍存在，但不代表上游当前版本或新的独立许可规则。
+- **批量迁移脚本：** [wwxxzz666/open-knowledge-mitnc](https://github.com/wwxxzz666/open-knowledge-mitnc) 提供 Python 批量迁移示例，具有默认 dry-run、跳过 Fork/归档仓库、检查既有版权归属等保护思路。可借鉴“预览优先、第三方版权预检”的设计；不将其脚本接入本项目，也不代采用者执行仓库批量写入。
+- **多厂商规则生成器：** [CTanNH/mit-minus](https://github.com/CTanNH/mit-minus) 提供按公司/类别组合限制的生成器。这是独立政策构建器，不是上游官方文本；其公司清单、排序或估值不能作为本项目的排除名单。现有 NA 系列不因此自动扩大至多供应商。
+- **采用者索引：** [manuelpaulo/awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) 区分 MITNC-1.0/1.1 采用案例；这是独立维护的索引，可能不完整，索引声明不等于逐项核实法律授权。本项目不把其统计转化成自身采用量或合规证明。
+- **采用/迁移工具：** [no-claude/guard](https://github.com/no-claude/guard) 展示零依赖 CLI、GitHub Action、元数据同步和多贡献者预检。工具包含可能修改 LICENSE、仓库文件或历史记录的能力，因此仅列为外部可选工具；应先在 dry-run、备份和逐文件权利审查后由仓库所有者自行决定。
+- **采用追踪与扫描：** [nagisanzenin/mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) 明确披露部分覆盖、批量扫描延迟和历史变更；[alesha-pro/mitnc-radar](https://github.com/alesha-pro/mitnc-radar) 展示了自定义 LicenseRef 在扫描器/SBOM 中可能被误识别的测试方向。其数量、工具结论和扫描器结果均为第三方独立快照，不外推为所有扫描器的统一结论；本项目继续要求保存扫描器版本、原始证据和人工复核。
+- **其它历史 Fork：** [Raindow-dev/mitnc:docs/add-claude-md](https://github.com/Raindow-dev/mitnc/tree/docs/add-claude-md) 的 CLAUDE.md 只是面向 Agent 的非约束提示；[eyes-through-the-crack/mitnc:only-claude](https://github.com/eyes-through-the-crack/mitnc/tree/only-claude) 是讽刺性反向授权文本，不适合真实授权。
+
+### 16.5 TDMRep 辅助模板与项目目录
+
+本项目新增 `templates/tdmrep.json`，内容与上游 PR #230 合并的示例相同，用于采用者在**自己控制的网站**上复制为 `/.well-known/tdmrep.json` 后自行调整。配套的 [ADOPTION.md](ADOPTION.md) 与 [ADOPTION.zh-CN.md](ADOPTION.zh-CN.md) 说明如何检查实际 HTTP 响应。TDMRep 是 W3C Community Group 规范/报告，不是正式 W3C Standard，也不是访问控制、防火墙或单独证明爬取/训练的证据；该文件仅是可选部署辅助样例，不是许可证条款、不增加一个许可证模板，也不表示本 GitHub 仓库本身已经部署该信号。
+
+### 16.6 本项目采用决定、优势与致谢
+
+1. 保留 15 个官方基础许可证家族和 30 份完整模板；官方基础正文逐字保留，标准与严格版仍分别只有唯一规范附加条款母本。本轮没有修改模板法律正文、LicenseRef、历史 CS-1.0 或根目录 GPL-3.0-only。
+2. 仅采用兼容的工程/文档改进：添加可选 TDMRep 样例、采用部署验证说明、扩展 Fork/工具研究、强化 JSON 模板回归校验。没有把 TDMRep 或 Agent 指令伪装成法律强制或技术拦截。
+3. 不把 MITNC-1.1 临时推理例外移植到 NA-1.3 或 NA-STRICT-1.0；不把 Issue #233 的未定义多厂商提议塞入现有 NA 标识；不把未合并的 PNAL / PatentNC 当成官方基础许可证。
+4. 本仓库维护分支 `maintenance/upstream-review-2026-12-27` 与 main 仍是分叉历史（本次比较为 ahead 44 / behind 12），不整体合并旧分支；`main` 保持唯一权威工作线。
+
+致谢 [yun1091724578](https://github.com/yun1091724578) 提交并推动 PR #230 部署文档合并；感谢上游维护者 [lotar](https://github.com/lotar) 对 Issue #227 作出的明确解释；感谢 [HezyyyCode](https://github.com/HezyyyCode)、[dSupertramp](https://github.com/dSupertramp) 和 [toneywoo](https://github.com/toneywoo) 等参与范围/互惠讨论；感谢 [wwxxzz666](https://github.com/wwxxzz666)、[CTanNH](https://github.com/CTanNH)、[manuelpaulo](https://github.com/manuelpaulo)、[no-claude](https://github.com/no-claude)、[nagisanzenin](https://github.com/nagisanzenin) 和 [alesha-pro](https://github.com/alesha-pro) 发布可供比较的工具与索引。致谢仅表示公开参考和审阅，不代表背书、采用其整个许可文本或证明其项目统计准确。
