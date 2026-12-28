@@ -4,7 +4,7 @@
 **NA 改编作者 / 维护者：** Qxw  
 **上游思路来源：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-本文说明重新分类后的仓库目录、项目的主要优势，以及本项目研究和借鉴过的上游/社区工作。根目录保留主要入口文件 `LICENSE` 与 `README.md`；可复用许可证模板、多语言入口和配套文档分别归入 `licenses/`、`readmes/` 和 `docs/`。本文仅为项目说明，不构成许可授权、法律意见或任何被引用项目的背书，也不表示所有被引用分支均已合并。
+本文说明重新分类后的仓库目录、项目的主要优势，以及本项目研究和借鉴过的上游/社区工作。根目录保留主要入口文件 `LICENSE` 与 `README.md`；许可证模板、非许可证部署示例、多语言入口和配套文档分别归入 `licenses/`、`templates/`、`readmes/` 和 `docs/`。`templates/` 下的辅助资源不是许可证正文。本文仅为项目说明，不构成许可授权、法律意见或任何被引用项目的背书，也不表示所有被引用分支均已合并。
 
 ## 1. 仓库目录说明
 
@@ -19,6 +19,8 @@ all_license_na/
 │   ├── NA-1.3-ADDENDUM.md
 │   ├── NA-STRICT-1.0-ADDENDUM.md
 │   └── NA-1.2 + CS-1.0 历史文件
+├── templates/
+│   └── tdmrep.json（可选网站部署示例，不是许可证）
 ├── readmes/
 │   ├── README.zh-CN.md 和其他八种完整翻译
 │   ├── README.zh-TW.md（繁体中文导览摘要）
@@ -49,6 +51,7 @@ all_license_na/
 - **更明确的主体与路由边界。** NA-1.3 涉及定义中的 Anthropic 相关主体、所有权/控制关系、定向活动、中介、隐藏路由、权利人自我授权限制、禁止转交和反规避。最终应以所选模板中的完整定义和阈值为准。
 - **授权轨道分离。** 历史 NA-1.2 + CS-1.0 材料继续单独命名，不会被静默拼进当前 15 个 NA-1.3 模板。
 - **来源和采用配套。** 仓库提供安装说明、包元数据示例、归属/逐级传递要求、法律边界文档、验证脚本和 GitHub Actions。
+- **可选 TDM 部署资源。** `templates/tdmrep.json` 提供自托管网站的机器可读 TDM 保留样例，并由验证器检查 JSON 结构；它不是许可证条款、访问控制或法律证明。
 - **多语言项目入口。** 十种完整语言的项目介绍，另有繁体中文导览摘要，有助于采用者先理解规则，再决定选用哪份许可证。
 - **明确的排除登记册。** 双语登记册区分外部可核查事实、权利人政策选择和未经核实的假设，并记录适用范围、证据局限、审查状态及没有自动日落的现状。
 - **安装安全回归测试。** 离线测试覆盖本项目 POSIX 安装示例，包括固定 SHA、无效内容、目标文件竞态和拒绝覆盖。
@@ -225,3 +228,16 @@ all_license_na/
 - 本项目的比较优势是基础许可证覆盖、两套限制等级供采用者自行选择、统一附加条款母本、官方原文来源校验、固定 SHA 且默认不覆盖的安装流程、离线测试、多语言文档，以及对许可证兼容性/法律/技术局限的透明披露。这些是工程与文档维护特征，不是法律认证或普遍可执行性保证。
 
 感谢 [yun1091724578](https://github.com/yun1091724578) 的 PR #230 部署与 TDMRep 文档建议、[HezyyyCode](https://github.com/HezyyyCode) 对 MITNC-1.1 起草问题的审查，以及 [dSupertramp](https://github.com/dSupertramp)、[lorin-aokami](https://github.com/lorin-aokami)、[Bortor](https://github.com/Bortor) 对许可范围提出的不同意见。致谢仅表示已记录和审阅，不代表背书或把未合并提案说成有效条款。
+## 16. 2026-12-28 增量复核：上游更新与社区工具
+
+上游 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的 `main` 最新提交为 [ae1b101](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，即 PR #230 于 2026-12-28 合并后的文档更新。该 PR 只增加上游 `docs/COUNTERMEASURES.md` 和 `templates/tdmrep.json`，未修改 LICENSE 或冻结的 MITNC-1.0。Issue #227 已在维护者答复后关闭；答复解释 v1.1 的临时推理窄例外、按许可证行为判断排除状态（无登记册）及 30 天公开补救机制。详细记录见 [UPSTREAM.md](UPSTREAM.md) 第 16 节。
+
+### 新目录资源与社区方案
+
+- 新增的 `templates/tdmrep.json` 是可选自托管部署样例，不是许可证正文、不计入 30 份许可模板，也不代表 GitHub 仓库自身已部署。采用者可复制到自己网站的 `/.well-known/tdmrep.json` 并按资源路径调整，再检查真实 HTTP 响应；TDMRep 不能替代访问控制或法律分析。
+- 上游 PR #230 的部署验证、第三方 SPDX 保留、托管平台 ToS 边界和发布来源证明思路已反映到双语采用指南。
+- PR #58 的衍生材料、嵌入/索引、数据代理、多层中介、第三方托管 Claude、ZDR 不构成自动豁免、结果型代理评测等方向，已在现有 NA-STRICT-1.0 定义及 §§2.6、3.2–3.4、4.1–4.3 中得到对应处理。本轮避免重复堆叠条款，不更改现行严格版。
+- 新抽样工具包括 [CTanNH/mit-minus](https://github.com/CTanNH/mit-minus)、[wwxxzz666/open-knowledge-mitnc](https://github.com/wwxxzz666/open-knowledge-mitnc)、[manuelpaulo/awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc)、[no-claude/guard](https://github.com/no-claude/guard)、[nagisanzenin/mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) 和 [alesha-pro/mitnc-radar](https://github.com/alesha-pro/mitnc-radar)。它们是独立生成器、迁移工具、采用索引或扫描项目，不是上游官方许可证；其统计与扫描结论不能外推为普遍事实，也未被接入本仓库。
+- Issue #211 的行为互惠讨论和 Issue #233 扩大至其他公司的建议仍是独立政策方向；现有 NA 继续保持 Anthropic 专项。未来若采纳厂商中立规则，应另设名称、版本、LicenseRef、规范母本和完整模板矩阵。
+
+本项目优势仍在于 15 个官方基础许可证家族、30 份完整可选模板、每个版本唯一统一的附加条款母本、固定 SPDX 来源校验、固定 SHA/默认防覆盖安装、离线回归测试、多语言采用文档，以及对社区提案状态和法律/技术边界的透明披露。感谢 [yun1091724578](https://github.com/yun1091724578) 与上游维护者 [lotar](https://github.com/lotar) 对 PR #230 / Issue #227 的贡献和解释，并感谢上述独立工具作者公开其方案；致谢不代表背书或采纳其完整许可文本。
