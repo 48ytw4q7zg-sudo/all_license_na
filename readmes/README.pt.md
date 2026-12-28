@@ -6,12 +6,12 @@
 
 [![Licença do repositório: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Modelo de exemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Versão](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
+[![Versão](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versão do projeto:** 1.1.458 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](../docs/CHANGELOG.md)
+**Versão do projeto:** 1.1.461 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](../docs/CHANGELOG.md)
 
-**Novidade 1.1.458 — ampliação do escopo de IA:** Os 30 modelos-base completos e seus identificadores LicenseRef permanecem inalterados. O titular dos direitos pode acrescentar o [adendo NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md), que reserva, para todos os provedores, usos de treinamento, fine-tuning, destilação, avaliação para melhoria de modelos, embeddings persistentes, RAG e bases de conhecimento de IA; ou escolher o [adendo mais rigoroso NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md), que proíbe qualquer sistema de IA durante o ciclo de vida do Projeto Licenciado. São adendos opcionais separados mantidos por este projeto, não licenças autônomas nem termos do MITNC upstream. Consulte o [guia de escopo e reciprocidade](../docs/AI-SCOPE-AND-RECIPROCITY.md), use um LicenseRef composto próprio e confirme a autoridade do titular antes da combinação.
+**Novidade 1.1.461 — exclusão da rede de investimentos da Anthropic:** O projeto continua especificamente direcionado à Anthropic / Claude. O adendo [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) amplia a rede de Partes Excluídas para incluir investidores da Anthropic, outras empresas de portfólio desses investidores e o pessoal atual ou anterior dessas entidades; o adendo mais rigoroso [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) é combinado com o modelo-base estrito. Não há percentual mínimo de investimento nem exceção geral para fundos passivos: uma participação pequena que satisfaça a definição pode incluir outra empresa do portfólio, inclusive uma companhia aberta. Parentesco, amizade ou contato social, por si só, não bastam; é necessário comprovar uma relação definida de investimento, propriedade, controle, governança, emprego ou agência. Não existe uma proibição geral de IA fechada: outros provedores sem vínculo com a rede Anthropic não são excluídos apenas por terem pesos fechados; a regra só se aplica quando atendem às definições da rede ou encaminham conscientemente a Obra para a Anthropic. São adendos anexados ao texto, não licenças independentes; mantenha todo o texto-base e use um novo LicenseRef composto. Consulte o [guia de escopo Anthropic e rede de investimentos](../docs/AI-SCOPE-AND-RECIPROCITY.md).
 
 Não há percentual mínimo de investimento nem exceção geral para fundos passivos: uma participação pequena que satisfaça a definição pode incluir outra empresa do portfólio, inclusive uma companhia aberta. Também estão incluídos os atuais e antigos profissionais das entidades da rede. Parentesco, amizade ou contato social, por si só, não bastam; é necessário comprovar uma relação definida de investimento, propriedade, controle, governança, emprego ou agência.
 
@@ -170,7 +170,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Este exemplo usa a branch main, que é mutável, e serve apenas para ilustrar. Não é uma versão fixada. Não execute todos os comandos de download dos modelos em sequência: cada comando grava no mesmo destino, portanto escolha exatamente um modelo aplicável. Verifique se já existe um arquivo LICENSE antes da instalação; use o procedimento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) em vez de sobrescrevê-lo silenciosamente.
 
-Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.1.458**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
+Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.1.461**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
 
 ---
 

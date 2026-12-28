@@ -6,12 +6,12 @@
 
 [![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![版本](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
+[![版本](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**项目版本：** 1.1.458 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
+**项目版本：** 1.1.461 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
 
-**1.1.458 新增：AI 适用范围扩展。** 原有 30 份完整基础模板及其 LicenseRef 保持不变。权利人现在可以选择追加供应商中立的 [NA-AI-RESERVATION-1.0 附加条款](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)，对所有供应商保留训练、微调、蒸馏、模型改进评测、持久化嵌入、RAG 和 AI 知识库用途；或者选择更严格的 [NA-AI-STRICT-1.0 附加条款](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)，禁止在被许可项目生命周期中使用任何 AI 系统。它们是本项目单独维护的附加模块，不是独立许可证，也不是上游 MITNC 条款。组合采用前请阅读[适用范围与互惠决策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)和[英文说明](../docs/AI-SCOPE-AND-RECIPROCITY.md)，为组合文本设置独立 LicenseRef，并确认权利人授权。
+**1.1.461 更新：Anthropic 投资网络连带排除。** 本项目仍明确专门针对 Anthropic / Claude。[NA-ANTHROPIC-NETWORK-1.0 附加条款](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md)将 Excluded Party 扩展到 Anthropic 投资者、这些投资者投资的其他投资组合公司，以及相关实体的现任/前任人员；更严格的 [NA-ANTHROPIC-NETWORK-STRICT-1.0 附加条款](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)则与严格基础版本组合使用。投资不设最低比例，也没有一般性的被动基金例外；符合定义的小额持股也可能使其他投资组合公司（包括上市公司）进入范围。仅有亲属、朋友或社交关系不足以触发排除，必须满足明确的投资、所有权、控制、治理、任职或代理关系，并有证据支持。不再采用“一概禁止闭源 AI”的方案：与 Anthropic 网络无关的其他 AI 服务商不因闭源而被排除，只有自身符合 Anthropic 网络定义或明知将作品路由至 Anthropic 时才会被覆盖。这些是追加模块，不是独立许可证；采用时必须保留完整基础文本并使用新的复合 LicenseRef。详见[Anthropic 适用范围与投资网络决策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
 
 **范围边界：** 投资不设最低比例，也没有一般性的被动基金例外；符合定义的小额持股也可能使其他投资组合公司（包括上市公司）进入范围。相关实体的现任和前任人员也会被覆盖。仅有亲属、朋友或社交关系不足以触发排除，必须满足明确的投资、所有权、控制、治理、任职或代理关系，并有证据支持。
 
@@ -204,7 +204,7 @@ CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知�
 
 不要使用一行式 `curl -o LICENSE` 命令：它可能截断或替换已有文件，也不会核验所选自定义标识。请遵循 [INSTALLATION.zh-CN.md](../docs/INSTALLATION.zh-CN.md) 中固定 commit、临时文件和拒绝覆盖的安全流程。每个作品只选择一份完整模板。
 
-如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.1.458**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
+如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.1.461**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
 
 ---
 
