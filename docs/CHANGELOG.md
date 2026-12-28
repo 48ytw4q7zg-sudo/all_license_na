@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — upstream review and adoption documentation follow-up (2026-12-28)
+
+- Refreshed the bilingual upstream review after upstream PR #230 merged into `main` at `ae1b101`; corrected the previous open/unmerged status and recorded the two documentation-only files it added, with no upstream LICENSE change.
+- Recorded the upstream maintainer's closing response on Issue #227, including the intentionally behavior-based MITNC-1.1 scope, the narrow §2(d) ephemeral-inference exception, status-by-conduct without a registry, and the 30-day publicly verifiable cure mechanism.
+- Sampled additional Forks and adjacent projects: older MITNC-1.0 mirrors, the `mit-minus` generator, bulk-migration and adoption-index projects, `no-claude/guard`, MITNC Pulse and the MITNC Radar/SBOM audit. Documented scope and evidence limitations; did not integrate external automation or adopt unmerged legal text.
+- Added optional `templates/tdmrep.json`, linked it from both adoption guides, and validated its JSON structure. It is a self-hosted deployment example, not a license term, template-count addition, access-control guarantee or proof of scraping.
+- Updated bilingual primary READMEs and project maps/acknowledgements with the 2026-12-28 upstream status, the helper-template directory and community review decisions.
+- Compared upstream PR #58 strict-profile ideas with the existing NA-STRICT-1.0 addendum; confirmed the main derived-material, intermediary, hosted-route and results-only themes are already addressed. No duplicate clauses were stacked.
+- No official base-license text, either canonical addendum, any of the 30 license-template bodies, any LicenseRef identifier, legacy CS-1.0 material, root GPL-3.0-only LICENSE or project version was changed.
+
 ## 1.4.0 — 2026-12-27
 
 - Expanded the catalog from 13 to 15 official SPDX base-license families by adding ISC and zlib; added four complete opt-in templates (standard NA-1.3 and strict NA-STRICT-1.0 for each).
