@@ -67,6 +67,11 @@
 
 ## Unreleased — future maintenance
 
+- Refreshed bilingual upstream research on 2026-12-28 UTC / 2026-12-27 Los Angeles against upstream commit `8dea197` and release `v1.1`; reconfirmed the official upstream branch list (`main`) and search totals (181 Issues / 48 Pull Requests).
+- Reviewed upstream Issues #227/#228/#231/#233/#208/#232, PRs #230/#195/#214/#201/#202/#54, and representative new Fork branches. Distinguished published upstream terms from open proposals, mirrors, advisory agent notices, and satire.
+- Updated the primary English and Simplified Chinese README snapshots and both project overviews with the new upstream comparison, contributor acknowledgements, and current project differentiators.
+- Preserved all 30 license-template bodies, both canonical addenda, all LicenseRef identifiers, legacy CS-1.0 material, and root GPL-3.0-only text byte-for-byte; no license-policy or project version change.
+
 - Added a bilingual exclusion register recording scope, grounds, evidence labels, review/end status and verification limits; adopted the register structure from upstream PR #111 without importing its different entity-only exclusion policy.
 - Added bilingual policy-decision records for repository Issues #10 and #11. Preserved the deliberate Work-specific NA policy and recorded its telemetry/1% threshold trade-offs; prominently warned that the CC0 and Unlicense combinations are high-risk and not recommended when enforceable exclusion is the objective.
 - Preserved the official CC0-1.0 and Unlicense source sections verbatim in all four templates; no public-domain dedication or waiver language was deleted or rewritten.
