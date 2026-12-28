@@ -15,7 +15,7 @@
 
 > 本仓库提供许可证文本和采用文档，不是运行时工具、爬虫拦截器或技术访问控制系统。每个 NA 模板都是定制的**源码可见许可证（source-available license）**，既不是未经修改的标准许可证，也不是 OSI 认可的开源许可证。采用前请阅读所选文件全文及 [LEGAL.zh-CN.md](../docs/LEGAL.zh-CN.md)。
 
-**项目目录与致谢：** [仓库结构、项目优势和社区致谢](../docs/PROJECT-OVERVIEW.zh-CN.md) · [许可证扫描器与 SBOM 兼容性](../docs/LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [项目目的与复审标准](../docs/PROJECT-PURPOSE.zh-CN.md) · [采用者可选目的自查表](../docs/PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](../docs/STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](../docs/UPSTREAM.md) · [政策决策与兼容性风险](../docs/POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](../docs/EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](../docs/GOVERNANCE.md)。
+**项目目录与致谢：** [仓库结构、项目优势和社区致谢](../docs/PROJECT-OVERVIEW.zh-CN.md) · [可选 TDMRep 部署清单](../templates/tdmrep.json) · [许可证扫描器与 SBOM 兼容性](../docs/LICENSE-SCANNER-COMPATIBILITY.zh-CN.md) · [项目目的与复审标准](../docs/PROJECT-PURPOSE.zh-CN.md) · [采用者可选目的自查表](../docs/PURPOSE-TEMPLATE.zh-CN.md) · [NA-STRICT-1.0 严格版说明](../docs/STRICT-PROFILE.zh-CN.md) · [上游/Fork 研究记录](../docs/UPSTREAM.md) · [政策决策与兼容性风险](../docs/POLICY-DECISIONS.zh-CN.md) · [排除登记册与适用范围](../docs/EXCLUSION-REGISTER.zh-CN.md) · [贡献与分支治理](../docs/GOVERNANCE.md)。
 
 ---
 
@@ -77,7 +77,7 @@ NA-1.3 还涉及：
 
 all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路，并将其扩展为两套可选择的多基础许可证模板：NA-1.3 和更严格的 NA-STRICT-1.0。本项目不会把尚未合并的上游提案或社区 Fork 描述成上游正式政策。
 
-**上游当前状态（2026-12-27）：** 上游于 2026-12-24 发布 **MITNC-1.1 / v1.1**，并将 **MITNC-1.0 / v1.0** 冻结为历史版本。MITNC-1.1 是行为触发、平台无关的“No Capture”许可，并非简单将“No Claude”改名：其排除条件与特定训练行为及不对称研究限制或 VIP 准入有关，并设有安全港和 30 天公开补救机制。其有限的临时推理例外及部分核心定义，仍在 [Issue #227](https://github.com/the-shop/mitnc/issues/227) 中接受起草审查。下方比较表中的 MITNC-1.0 内容仅描述历史版本；当前 v1.1 的区别和未解决的起草问题详见 [UPSTREAM.md](../docs/UPSTREAM.md)。
+**上游当前状态（2026-12-28）：** **MITNC-1.1 / v1.1** 仍是上游当前许可证；**MITNC-1.0 / v1.0** 仍冻结为历史文本。上游 `main` 现指向 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，该提交合并了 [PR #230](https://github.com/the-shop/mitnc/pull/230)，仅新增 TDMRep 部署文档和可复用清单模板；没有修改当前 `LICENSE` 或冻结的 1.0 原文。[Issue #227](https://github.com/the-shop/mitnc/issues/227) 已在维护者答复后关闭：维护者确认从 No Claude 转为 No Capture 是有意的，§2(d) 是独立用户临时会话推理的明确窄例外，排除状态由许可证规定的行为决定而非登记册，并设有 30 天公开补救期。这些答复解释现行 v1.1，并不构成新版本。PR #54 仍是开放的社区工具提案；[Issue #233](https://github.com/the-shop/mitnc/issues/233) 仍只有一句扩展至其他公司的建议。历史文本与最新对比见 [UPSTREAM.md](../docs/UPSTREAM.md)。
 
 ### 主要差异
 
@@ -107,9 +107,7 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-本次对比于 **2026-12-27** 更新。上游仓库官方分支列表仍只有 `main`；近期开发提案位于贡献者 Fork，而不是上游官方分支。GitHub 搜索在本次复核时返回 181 个上游 Issue 和 48 个 Pull Request（包含开放与已关闭结果）。最新讨论、Fork 分支来源和采纳/拒绝决定见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态只是带日期的快照，不代表实时采用量或任何项目背书。
-
-**最新复核（2026-12-28 UTC / 洛杉矶时间 2026-12-27）：** 上游 `main` 仍指向 [`8dea197`](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198)，即已发布的 [`v1.1`](https://github.com/the-shop/mitnc/releases/tag/v1.1)；官方分支列表仍只有 `main`，搜索统计仍为 181 个 Issue / 48 个 Pull Request。新增讨论包括 Issue #233（仅提出扩展到其他 AI 公司）、Issue #227/#228/#231（仍未解决的范围与起草争议），以及开放 PR #230（部署文档提案，不修改 LICENSE）。详细审查和 Fork 分支抽样见 [UPSTREAM.md](../docs/UPSTREAM.md)。
+本次对比于 **2026-12-28** 更新。上游官方分支列表仍只有 `main`；最新提交为 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，即 PR #230 的纯文档合并。GitHub 搜索本次返回 181 个上游 Issue 和 48 个 Pull Request（包含开放与已关闭结果）。新增 Fork 样本、社区工具、维护者答复和采纳边界见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态均为带日期的快照，不代表实时采用量或任何背书。
 
 ### 其他值得比较的项目
 
