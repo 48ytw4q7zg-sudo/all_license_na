@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 import urllib.request
@@ -76,6 +77,25 @@ def read_text(path: Path) -> str:
     except UnicodeDecodeError as exc:
         fail(f"{path.relative_to(ROOT)}: invalid UTF-8: {exc}")
         return ""
+
+
+def check_tdmrep_template() -> None:
+    """Validate the optional, non-license TDMRep deployment example."""
+    path = ROOT / "templates" / "tdmrep.json"
+    if not path.is_file():
+        fail("templates/tdmrep.json: optional TDMRep manifest template is missing")
+        return
+    try:
+        rules = json.loads(read_text(path))
+    except json.JSONDecodeError as exc:
+        fail(f"templates/tdmrep.json: invalid JSON: {exc}")
+        return
+    expected = [{"location": "/", "tdm-reservation": 1}]
+    if rules != expected:
+        fail(
+            "templates/tdmrep.json: expected the documented site-wide "
+            "reservation example; do not add repository-specific host data"
+        )
 
 
 def fetch_spdx(spdx_id: str) -> str | None:
@@ -215,11 +235,11 @@ def check_readme(path: Path) -> None:
     if "MITNC-1.1" not in text:
         fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
     if path.name == "README.md":
-        for marker in ("2026-12-27", "181 upstream Issues", "48 Pull Requests"):
+        for marker in ("2026-12-28", "ae1b101", "181 upstream Issues", "48 Pull Requests", "templates/tdmrep.json"):
             if marker not in text:
                 fail(f"README.md: missing current upstream snapshot marker {marker!r}")
     if path.name == "README.zh-CN.md":
-        for marker in ("2026-12-27", "181 个上游 Issue", "48 个 Pull Request"):
+        for marker in ("2026-12-28", "ae1b101", "181 个上游 Issue", "48 个 Pull Request", "templates/tdmrep.json"):
             if marker not in text:
                 fail(f"README.zh-CN.md: missing current upstream snapshot marker {marker!r}")
     if "GPL-3.0-only" not in text:
@@ -657,6 +677,10 @@ def main() -> int:
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
                 "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
                 "#211", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
+                "ae1b101", "2026-12-28", "TDMRep", "templates/tdmrep.json",
+                "CTanNH/mit-minus", "wwxxzz666/open-knowledge-mitnc",
+                "manuelpaulo/awesome-mitnc", "no-claude/guard",
+                "nagisanzenin/mitnc-pulse", "alesha-pro/mitnc-radar",
             ):
                 if marker not in upstream_text:
                     fail(f"{name}: missing upstream review item {marker}")
@@ -693,6 +717,7 @@ def main() -> int:
             if marker not in guide_text:
                 fail(f"{name}: missing adopter-guide marker {marker!r}")
 
+    check_tdmrep_template()
     check_markdown_local_links()
 
     for warning in warnings:
@@ -705,7 +730,7 @@ def main() -> int:
     print(
         f"OK: {len(BASE_LICENSES)} NA-1.3 base templates, legacy CS-1.0/NA-1.2, "
         f"{len(README_FILES)} full localized READMEs, project guides, strict-profile notes, "
-        "upstream research, VERSION and GPL-3.0-only LICENSE validated"
+        "upstream research, TDMRep manifest, VERSION and GPL-3.0-only LICENSE validated"
     )
     return 0
 
