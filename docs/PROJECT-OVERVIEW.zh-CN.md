@@ -209,3 +209,19 @@ all_license_na/
 依据上游 PR #201 的基础许可证扩展建议，本项目从固定的 SPDX License List v3.29.0 中新增 ISC 与 zlib。原有目录已经覆盖 BSD-2-Clause、BSD-3-Clause 和 Boost BSL-1.0，因此不重复增加。感谢 suiren0219 提出补充家族的比较建议。提案中的 PatentNC 并非官方 Apache 许可证，本项目不将其冒充官方基础许可证纳入目录。
 
 扩展后的目录共包含 15 种官方基础许可证家族、30 份完整可选模板。新增的 ISC/zlib 四份模板继续逐字复用现有两份规范附加条款。这是目录扩展，不改变 Anthropic 专项政策范围。
+## 15. 2026-12-28 增量复核：上游发布、社区提案与分支借鉴
+
+本节更新本项目目录说明与优势比较所依据的最新公开快照。上游 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的 `main` 指向 [8dea197](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198)，最新发布为 [MITNC-1.1 / v1.1](https://github.com/the-shop/mitnc/releases/tag/v1.1)；官方分支列表仍只有 `main`。GitHub 搜索当前返回 181 个 Issue、48 个 Pull Request。当前上游已将 MITNC-1.0 冻结为历史文本，MITNC-1.1 则采用行为触发的 No Capture 规则，并包含安全港、独立用户临时推理路径和 30 天公开补救机制。
+
+本次审查了 [Issue #227](https://github.com/the-shop/mitnc/issues/227)、[#228](https://github.com/the-shop/mitnc/issues/228)、[#231](https://github.com/the-shop/mitnc/issues/231)、[#233](https://github.com/the-shop/mitnc/issues/233)、[#208](https://github.com/the-shop/mitnc/issues/208) 与 [#232](https://github.com/the-shop/mitnc/issues/232)，以及 [PR #230](https://github.com/the-shop/mitnc/pull/230)、[#195](https://github.com/the-shop/mitnc/pull/195)、[#214](https://github.com/the-shop/mitnc/pull/214)、[#201](https://github.com/the-shop/mitnc/pull/201)、[#202](https://github.com/the-shop/mitnc/pull/202) 和 [#54](https://github.com/the-shop/mitnc/pull/54)。可借鉴的内容集中在 TDM/部署信号、第三方 SPDX 保留、平台条款披露、发布来源证明、定义拆分和固定 SHA 安装；未合并 PR 仍是提案，不能称作上游正式许可条款。Issue #233 目前只有扩展其他 AI 公司的一句话，没有可审查的触发标准和定义，因此不加入现有 NA 条款。
+
+新抽样 Fork 包括 [MITNC/mitnc](https://github.com/MITNC/mitnc/tree/main) 的 v1.1 镜像、[Raindow-dev/mitnc](https://github.com/Raindow-dev/mitnc/tree/docs/add-claude-md) 的代理提示文件、[eyes-through-the-crack/mitnc](https://github.com/eyes-through-the-crack/mitnc/tree/only-claude) 的讽刺性反向授权文本，以及仍展示 MITNC-1.0 的 Galygious、af0b9b 和 antartica0000 Fork。代理提示不是许可证条款；讽刺性文本不适合真实授权。详细来源、分支名、PR 状态和逐项采纳理由见 [UPSTREAM.md](UPSTREAM.md) 与 [UPSTREAM.en.md](UPSTREAM.en.md)。
+
+### 本项目的政策决定与优势定位
+
+- 保留 15 种官方基础许可证家族、30 份完整可选模板；官方基础许可证正文继续逐字保留，标准 NA-1.3 和严格 NA-STRICT-1.0 分别只使用各自唯一的规范附加条款母本。此轮没有修改任何模板正文、LicenseRef、历史 CS-1.0 文本或根目录 GPL-3.0-only。
+- 不将 MITNC-1.1 直接替换 NA-1.3 / NA-STRICT-1.0。NA-1.3 针对明知地通过 Anthropic 产品处理本作品；NA-STRICT-1.0 进一步限制 Anthropic 产品在被许可项目开发、构建、测试、部署、运行、维护及支持全周期的使用。因此在 Claude/Anthropic 使用维度上更严格，但仍不是禁止所有 AI 厂商的通用许可。
+- 不将 Issue #233 的未定义扩展建议、未合并 PR 或社区 Fork 静默并入现有条款。若将来新增厂商中立的 No Capture 体系，应使用独立名称、版本、LicenseRef、模板矩阵和明确选择加入流程。
+- 本项目的比较优势是基础许可证覆盖、两套限制等级供采用者自行选择、统一附加条款母本、官方原文来源校验、固定 SHA 且默认不覆盖的安装流程、离线测试、多语言文档，以及对许可证兼容性/法律/技术局限的透明披露。这些是工程与文档维护特征，不是法律认证或普遍可执行性保证。
+
+感谢 [yun1091724578](https://github.com/yun1091724578) 的 PR #230 部署与 TDMRep 文档建议、[HezyyyCode](https://github.com/HezyyyCode) 对 MITNC-1.1 起草问题的审查，以及 [dSupertramp](https://github.com/dSupertramp)、[lorin-aokami](https://github.com/lorin-aokami)、[Bortor](https://github.com/Bortor) 对许可范围提出的不同意见。致谢仅表示已记录和审阅，不代表背书或把未合并提案说成有效条款。
