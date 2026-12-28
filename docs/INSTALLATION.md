@@ -197,11 +197,11 @@ path.write_text(text, encoding="utf-8")
 
 Placeholder names differ by license. Inspect the selected file before using a replacement script; do not assume every template contains the same tokens.
 
+## 5. Preserve the complete license and provenance
+
 ### Replace the project's LICENSE only after rights review
 
 Adopting a template is an explicit license-selection and replacement decision, not an instruction to append the NA addendum to an existing LICENSE. After confirming that you own or are authorized to license the relevant rights, select exactly one complete template and use that complete file as the license for the covered work. Make a dated backup of the previous project LICENSE and record the migration decision before replacing it. The repository's safe installer intentionally refuses to overwrite an existing LICENSE; move the old file to your backup location first, then install the reviewed template. Do not delete or overwrite third-party, vendored, forked or separately licensed component notices and LICENSE files. For multi-author or mixed-license projects, obtain the necessary contributor permissions and preserve each component's original licensing boundary; do not assume repository ownership grants all rights.
-
-## 5. Preserve the complete license and provenance
 
 Do not remove or rewrite:
 
