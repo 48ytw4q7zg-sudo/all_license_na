@@ -156,7 +156,7 @@ For the dated Anthropic IP prefixes, ASN references, service hostnames, crawler 
 For template meanings and legal boundaries, see [LEGAL.md](LEGAL.md). For installation, see [INSTALLATION.md](INSTALLATION.md).
 
 
-## 7. Hosting-platform terms and release provenance
+## 10. Hosting-platform terms and release provenance
 
 A repository license and a hosting provider's Terms of Service are separate instruments. Before publishing source, datasets, model weights or evaluation material on a forge or registry, read the current platform terms and feature-specific settings. Do not assume a project LICENSE can cancel rights independently granted to the hosting provider, or that disabling one AI feature disables every platform-level permission. Preserve third-party copyright notices and SPDX identifiers; never overwrite the license of vendored, forked or separately authored material merely because the repository adopts an NA template.
 
