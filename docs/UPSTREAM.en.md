@@ -794,3 +794,6 @@ The catalog now contains **15 official base-license families and 30 complete opt
 The ISC source includes <year> and <owner> placeholders; the installation guide now documents both. The pinned zlib source has no copyright placeholder, so no placeholder is added or invented. PatentNC mentioned in PR #201 is an independently authored Apache-style text, not an official Apache License, and is not represented as an official base family here.
 
 This is a catalog expansion only. The policy scope of NA-1.3 and NA-STRICT-1.0 remains Anthropic-specific. Neither the upstream MITNC-1.1 / No Capture architecture nor model-weight/data reciprocity requirements are silently incorporated.
+
+
+The upstream No Claude / No Capture debate remains unresolved in [Issue #228](https://github.com/the-shop/mitnc/issues/228) and [Issue #231](https://github.com/the-shop/mitnc/issues/231). These are distinct from the short company-expansion suggestion in Issue #233; none establishes a merged policy that changes this project's Anthropic-specific identifiers.

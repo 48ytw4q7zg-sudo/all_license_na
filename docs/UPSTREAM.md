@@ -793,3 +793,6 @@ TDMRep 示例现在链接到 2026-09-03 发布的 TDM Reservation Protocol Commu
 ISC 官方原文包含 <year> 与 <owner> 占位符，安装指南现已说明两者的替换方式。固定版本的 zlib 原文没有版权占位符，不得自行添加或编造。PR #201 提到的 PatentNC 是独立创作的 Apache 风格文本，并非官方 Apache License，不将其冒充官方基础许可证家族。
 
 本次仅扩展目录。NA-1.3 和 NA-STRICT-1.0 的政策范围继续保持 Anthropic 专项；上游 MITNC-1.1 / No Capture 架构以及模型权重/训练数据互惠要求，均不会被静默并入现有系列。
+
+
+上游 No Claude / No Capture 方向之争仍见 [Issue #228](https://github.com/the-shop/mitnc/issues/228) 和 [Issue #231](https://github.com/the-shop/mitnc/issues/231)，目前尚未形成明确共识。这两项讨论与 Issue #233 中简短的增加其他公司建议不同；它们都不构成已合并政策，也不会自动改变本项目 Anthropic 专项标识符。
