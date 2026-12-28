@@ -10,6 +10,7 @@
 - Synchronized VERSION, validator and ten full-language README introductions to 1.3.4; fixed the stale version reference in the root English README.
 - Preserved all 26 template bodies, both canonical addenda, 13 official base-license source sections, all LicenseRef identifiers, historical CS-1.0 files and the root GPL-3.0-only LICENSE. The official base text source remains pinned to SPDX License List v3.29.0.
 - This is a documentation/maintenance version only; no Git tag or GitHub Release is implied.
+
 ## Documentation follow-up — 2026-12-22
 
 - Refreshed the upstream snapshot to 2026-12-22: 141 Issues, 34 Pull Requests and only the official `main` branch; distinguished new contributor-Fork PRs from upstream branches.
