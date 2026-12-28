@@ -160,7 +160,7 @@ The NA-1.3 greater-than-1% beneficial-ownership/economic-interest threshold and 
 The bilingual [EXCLUSION-REGISTER.md](EXCLUSION-REGISTER.md) records the grounds, Work/project scope, evidence status, review state and limitations for each exclusion category. It is explanatory only and does not replace or amend the selected complete license template. [GOVERNANCE.md](GOVERNANCE.md) describes public Fork/PR contributions and the maintainer-controlled main-branch model; the actual technical enforcement of branch protection depends on GitHub repository settings.
 
 
-### 2.4 Current upstream release is a different license model
+## 14. Current upstream release is a different license model
 
 The upstream repository published **MITNC-1.1** on 2026-12-24 and now preserves MITNC-1.0 as a frozen historical version. MITNC-1.1 is a behavior-based “No Capture” model: its Excluded Party definition focuses on a Controlled Group that trains or commissions models on public third-party works and then applies specified asymmetric research restrictions or exclusive capability gating, subject to express safe harbors. It also contains a limited independent-user path for session-scoped third-party inference. Those are materially different triggers and exceptions from this repository's Work-specific NA-1.3 restriction and NA-STRICT-1.0 project-lifecycle condition.
 
