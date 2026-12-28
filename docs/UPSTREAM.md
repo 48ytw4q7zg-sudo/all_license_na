@@ -731,7 +731,7 @@ GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详
 
 ### 本轮审阅的新 PR 与 Fork 分支
 
-- [PR #230](https://github.com/the-shop/mitnc/pull/230)，Fork 分支 [`yun109172457/mitnc:feat/anti-capture-countermeasures`](https://github.com/yun109172457/mitnc/tree/feat/anti-capture-countermeasures)，是仍开放的文档提案。值得吸收的内容包括 TDMRep 清单、线上部署验证、保留第三方 SPDX 声明、区分托管平台条款与仓库许可证，以及将来源证明绑定到真实发布产物。本项目已把通用 TDMRep 规范链接、线上核验示例、第三方声明保留警告和发布产物来源/证据边界补入 `ADOPTION.md`；未复制其 MITNC 专属法律结论。
+- [PR #230](https://github.com/the-shop/mitnc/pull/230)，Fork 分支 [`yun1091724578/mitnc:feat/anti-capture-countermeasures`](https://github.com/yun1091724578/mitnc/tree/feat/anti-capture-countermeasures)，是仍开放的文档提案。值得吸收的内容包括 TDMRep 清单、线上部署验证、保留第三方 SPDX 声明、区分托管平台条款与仓库许可证，以及将来源证明绑定到真实发布产物。本项目已把通用 TDMRep 规范链接、线上核验示例、第三方声明保留警告和发布产物来源/证据边界补入 `ADOPTION.md`；未复制其 MITNC 专属法律结论。
 - [PR #195](https://github.com/the-shop/mitnc/pull/195)，Fork 分支 [`HezyyyCode/mitnc:clarify-mitnc-1.0`](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0)，是尚未合并的起草澄清提案。它提醒不要把法律主体与技术产品合并成同一个定义，也不要用可能覆盖后续排除条款的宽泛授权措辞。本项目附加条款已区分 Excluded Party 与 Anthropic Product/Service，并明确附加条款对授权范围的限制；该 PR 仍是提案，不是上游现行条款。
 - [PR #214](https://github.com/the-shop/mitnc/pull/214) 提议新增独立的 [PNAL-1.0](https://github.com/LoopyBrainie/PNAL)。值得吸收的是扫描器识别问题：名称含有 “MIT” 的自定义许可证可能被启发式扫描误判为未修改的 MIT。本项目已使用自定义 LicenseRef 并有扫描器兼容性说明；PNAL 的授权结构不同，不复制其模板。
 - [PR #54](https://github.com/the-shop/mitnc/pull/54)，Fork 分支 [`aya71404/mitnc:patch-1`](https://github.com/aya71404/mitnc/tree/patch-1)，提出零依赖 CLI 和贡献者/GPL 采用前检查。权利人、多贡献者预检是有价值的安全思路，但仅适用于上游 MITNC 的安装器不会直接用于本项目 26 份模板；本项目没有增加自动批量重新许可依赖。
