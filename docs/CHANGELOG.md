@@ -1,6 +1,16 @@
 # Changelog
 
-## Unreleased — 2026-12-22
+## 1.3.4 — 2026-12-27
+
+- Re-audited upstream `the-shop/mitnc` after its 2026-12-24 MITNC-1.1 release; recorded that its behavior-based No Capture model differs from this project's Anthropic/Work-specific NA-1.3 and project-lifecycle NA-STRICT-1.0 profiles.
+- Reviewed newly active contributor-Fork proposals including PR #230 (TDMRep/deployment/provenance), PR #195 (grant and party/system drafting), PR #214 (PNAL scanner identity), PR #54 (adoption preflight), PR #201 (additional variants), PR #202 (immutable source pinning), and Issue #211 (behavior-based reciprocity). Documented adopted ideas and reasons for not importing incompatible or unmerged terms.
+- Updated bilingual TDMRep guidance with the 2026-09-03 Community Group Final Specification, a live deployment check and an explicit warning that preference signals are not universal technical blocking or evidence of crawler conduct.
+- Clarified that adopters deliberately replace only their own authorized project's root LICENSE with one complete selected template after backup and rights review; third-party, vendored and mixed-license notices must remain intact.
+- Expanded English and Chinese project maps, differentiators and acknowledgements; refreshed legal and policy decision notes to separate MITNC-1.1 from the existing NA profiles.
+- Synchronized VERSION, validator and ten full-language README introductions to 1.3.4; fixed the stale version reference in the root English README.
+- Preserved all 26 template bodies, both canonical addenda, 13 official base-license source sections, all LicenseRef identifiers, historical CS-1.0 files and the root GPL-3.0-only LICENSE. The official base text source remains pinned to SPDX License List v3.29.0.
+- This is a documentation/maintenance version only; no Git tag or GitHub Release is implied.
+## Documentation follow-up — 2026-12-22
 
 - Refreshed the upstream snapshot to 2026-12-22: 141 Issues, 34 Pull Requests and only the official `main` branch; distinguished new contributor-Fork PRs from upstream branches.
 - Reviewed PR #175 criticism, PR #26 independent metrics, PR #29 / #122 Chinese translation proposals and Issue #162's unsafe direct-to-LICENSE installer shortcut; recorded what is useful and why unsafe or unverified material was not adopted.
