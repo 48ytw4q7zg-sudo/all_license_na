@@ -6,10 +6,14 @@
 
 [![Licence du dépôt : GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Modèle d’exemple : MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Version](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
+[![Version](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Version du projet :** 1.4.0 · **Modèles de base actuels :** NA-1.3 · **Variante héritée facultative :** NA-1.2 + CS-1.0 · **Auteur de cette édition NA :** Qxw · [Journal des modifications](../docs/CHANGELOG.md)
+**Version du projet :** 1.1.458 · **Modèles de base actuels :** NA-1.3 · **Variante héritée facultative :** NA-1.2 + CS-1.0 · **Auteur de cette édition NA :** Qxw · [Journal des modifications](../docs/CHANGELOG.md)
+
+**Nouveauté 1.1.458 — extension du périmètre de l’IA :** Les 30 modèles de base complets et leurs identifiants LicenseRef restent inchangés. Le titulaire des droits peut ajouter l’[addendum NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md), qui réserve, pour tous les fournisseurs, l’entraînement, le fine-tuning, la distillation, l’évaluation destinée à améliorer les modèles, les embeddings persistants, le RAG et les bases de connaissances IA ; ou choisir l’[addendum plus strict NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md), qui interdit tout système d’IA dans le cycle de vie du Projet sous licence. Ce sont des modules facultatifs distincts maintenus par ce projet, et non des licences autonomes ni des clauses MITNC upstream. Consultez le [guide de périmètre et de réciprocité](../docs/AI-SCOPE-AND-RECIPROCITY.md), créez un LicenseRef composite distinct et vérifiez l’autorité du titulaire avant toute combinaison.
+
+**Mise à jour upstream (28 décembre 2026) :** la PR #230 a été fusionnée pour la documentation uniquement ; l’Issue #227 a été clôturée après les clarifications du mainteneur sur le texte v1.1 publié. La PR #54 reste une proposition d’outil communautaire non fusionnée ; ses précautions de réécriture de l’historique Git sont documentées, mais aucune réécriture n’est exécutée ici. L’interdiction générale des modèles fermés de l’Issue #90 et la réciprocité comportementale de l’Issue #211 restent débattues ou insuffisamment définies ; aucune n’est une règle upstream officielle. Voir le [journal de recherche upstream](../docs/UPSTREAM.en.md).
 
 **Dépôt :** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Projet amont :** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -164,7 +168,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Cet exemple utilise la branche main, qui est modifiable, et ne sert qu’à illustrer la procédure. Il ne s’agit pas d’une version figée. N’exécutez pas tous les téléchargements de modèles à la suite : chaque commande écrit dans la même destination et vous devez choisir exactement un modèle applicable. Vérifiez si un fichier LICENSE existe déjà avant l’installation ; utilisez la procédure sécurisée de [INSTALLATION.md](../docs/INSTALLATION.md) au lieu de l’écraser silencieusement.
 
-Pour une adoption reproductible, examinez la révision source exacte et épinglez le SHA complet du commit. Le fichier VERSION du dépôt indique **1.4.0**, mais une chaîne de version ne prouve pas qu’un tag Git correspondant existe. Le tag v1.3.0 est historique et désigne la génération NA-1.2 précédente ; ne l’utilisez pas comme référence épinglée des modèles NA-1.3 actuels.
+Pour une adoption reproductible, examinez la révision source exacte et épinglez le SHA complet du commit. Le fichier VERSION du dépôt indique **1.1.458**, mais une chaîne de version ne prouve pas qu’un tag Git correspondant existe. Le tag v1.3.0 est historique et désigne la génération NA-1.2 précédente ; ne l’utilisez pas comme référence épinglée des modèles NA-1.3 actuels.
 
 ---
 

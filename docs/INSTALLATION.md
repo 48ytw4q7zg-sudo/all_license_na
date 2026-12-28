@@ -773,3 +773,21 @@ Before publishing:
 6. Have qualified counsel review important or commercial deployments.
 
 For optional self-hosted TDM notices and other technical practices, see [ADOPTION.md](ADOPTION.md). For scope and compatibility boundaries, see [LEGAL.md](LEGAL.md).
+
+
+## 9. Optional provider-neutral AI scope addenda
+
+The existing 30 complete templates remain unchanged. A Rights Holder may optionally combine **one** additional provider-neutral module with one complete base template:
+
+- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) reserves model-development uses and persistent AI retrieval/knowledge-base uses across providers. Its narrowly conditioned session-assistance allowance applies only when the chosen base license does not already prohibit the route.
+- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) is the strongest option: it prohibits any AI System in the Licensed Project lifecycle, including local, self-hosted, open-weight, enterprise and zero-retention systems.
+
+These are addenda, not complete licenses. To adopt one:
+
+1. Download and review one complete base template at a pinned commit SHA, as described above.
+2. Download the full selected addendum from the same reviewed commit and append it **after the entire base template**, without removing or editing either the official original-license section or the base NA addendum.
+3. Replace the base template's single SPDX-License-Identifier value with one new composite LicenseRef value that identifies both the base edition and the addendum. Example: LicenseRef-MITNA-1.3-AI-RESERVATION-1.0 or LicenseRef-MITNA-Strict-1.0-AI-STRICT-1.0. Use the same identifier in package metadata and notices.
+4. Retain the full combined text, original copyright and third-party notices, and provenance/flow-down information. Do not apply it to components or contributions you do not own or have authority to relicense.
+5. Review compatibility with the chosen base license and contributor agreements. CC0/Unlicense combinations and copyleft additional-restriction rules require particular care. Obtain qualified jurisdiction-specific legal review for significant deployments.
+
+Choose one provider-neutral module; do not stack both. The strict module is a no-AI project-lifecycle condition, not merely a stricter training opt-out. Read the [AI scope and reciprocity guide](AI-SCOPE-AND-RECIPROCITY.md) before adoption.

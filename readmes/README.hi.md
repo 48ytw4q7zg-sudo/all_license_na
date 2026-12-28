@@ -6,10 +6,14 @@
 
 [![रिपॉज़िटरी लाइसेंस: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![उदाहरण टेम्पलेट: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![संस्करण](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
+[![संस्करण](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**परियोजना संस्करण:** 1.4.0 · **वर्तमान आधार टेम्पलेट:** NA-1.3 · **पुराना वैकल्पिक रूप:** NA-1.2 + CS-1.0 · **इस NA संस्करण के लेखक:** Qxw · [परिवर्तन इतिहास](../docs/CHANGELOG.md)
+**परियोजना संस्करण:** 1.1.458 · **वर्तमान आधार टेम्पलेट:** NA-1.3 · **पुराना वैकल्पिक रूप:** NA-1.2 + CS-1.0 · **इस NA संस्करण के लेखक:** Qxw · [परिवर्तन इतिहास](../docs/CHANGELOG.md)
+
+**1.1.458 अपडेट — AI उपयोग का दायरा विस्तृत:** मौजूदा 30 पूर्ण base templates और उनके LicenseRef अपरिवर्तित हैं। अधिकार-धारक [NA-AI-RESERVATION-1.0 addendum](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) जोड़ सकते हैं, जो सभी providers के लिए training, fine-tuning, distillation, model-improvement evaluation, persistent embeddings, RAG और AI knowledge-base उपयोग के अधिकार सुरक्षित रखता है; या अधिक कठोर [NA-AI-STRICT-1.0 addendum](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) चुन सकते हैं, जो Licensed Project के जीवनचक्र में किसी भी AI system के उपयोग को रोकता है। ये इस परियोजना द्वारा अलग से बनाए गए वैकल्पिक addenda हैं, स्वतंत्र लाइसेंस या upstream MITNC शर्तें नहीं। संयोजन से पहले [AI scope और reciprocity guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) पढ़ें, अलग composite LicenseRef दें और अधिकार-धारक की अनुमति सुनिश्चित करें।
+
+**Upstream अपडेट (28 दिसंबर 2026):** PR #230 केवल दस्तावेज़ी बदलाव के रूप में merge हुआ; Issue #227 प्रकाशित v1.1 पाठ पर maintainer की व्याख्या के बाद बंद हुआ। PR #54 अभी unmerged community-tool प्रस्ताव है; उसकी Git-history rewrite सुरक्षा सावधानियाँ दर्ज की गई हैं, लेकिन यहाँ कोई automatic rewrite नहीं किया जाता। Issue #90 का blanket closed-model ban और Issue #211 का behavior-based reciprocity प्रस्ताव अभी विवादित/अपर्याप्त रूप से परिभाषित हैं; इनमें से कोई भी upstream policy नहीं है। [Upstream research log](../docs/UPSTREAM.en.md) देखें।
 
 **रिपॉज़िटरी:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **अपस्ट्रीम:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -164,7 +168,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 यह उदाहरण mutable main branch से फ़ाइल डाउनलोड करता है और केवल समझाने के लिए है। यह pinned release नहीं है। सभी template download commands को एक के बाद एक न चलाएँ: प्रत्येक command एक ही destination में लिखती है, इसलिए केवल एक लागू template चुनें। इंस्टॉल करने से पहले देखें कि LICENSE फ़ाइल पहले से मौजूद तो नहीं है; उसे चुपचाप overwrite करने के बजाय [INSTALLATION.md](../docs/INSTALLATION.md) की सुरक्षित प्रक्रिया अपनाएँ।
 
-पुनरुत्पादित अपनाने के लिए सटीक source revision की समीक्षा करें और पूरा commit SHA pin करें। repository की VERSION फ़ाइल **1.4.0** बताती है, लेकिन version string इस बात का प्रमाण नहीं है कि उससे संबंधित Git tag मौजूद है। v1.3.0 tag ऐतिहासिक है और पहले की NA-1.2 generation को दर्शाता है; इसे वर्तमान NA-1.3 templates के pinned reference के रूप में उपयोग न करें।
+पुनरुत्पादित अपनाने के लिए सटीक source revision की समीक्षा करें और पूरा commit SHA pin करें। repository की VERSION फ़ाइल **1.1.458** बताती है, लेकिन version string इस बात का प्रमाण नहीं है कि उससे संबंधित Git tag मौजूद है। v1.3.0 tag ऐतिहासिक है और पहले की NA-1.2 generation को दर्शाता है; इसे वर्तमान NA-1.3 templates के pinned reference के रूप में उपयोग न करें।
 
 ---
 

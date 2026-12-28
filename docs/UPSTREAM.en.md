@@ -889,3 +889,40 @@ This project now includes `templates/tdmrep.json`, matching the optional sample 
 4. The local `maintenance/upstream-review-2026-12-27` branch remains divergent from `main` (this comparison: 44 ahead / 12 behind). Do not wholesale merge the old branch; `main` remains the single authoritative work line.
 
 Thanks to [yun1091724578](https://github.com/yun1091724578) for the merged PR #230 deployment documentation; upstream maintainer [lotar](https://github.com/lotar) for the clarifications on Issue #227; [HezyyyCode](https://github.com/HezyyyCode), [dSupertramp](https://github.com/dSupertramp) and [toneywoo](https://github.com/toneywoo) for scope and reciprocity discussion; and [wwxxzz666](https://github.com/wwxxzz666), [CTanNH](https://github.com/CTanNH), [manuelpaulo](https://github.com/manuelpaulo), [no-claude](https://github.com/no-claude), [nagisanzenin](https://github.com/nagisanzenin) and [alesha-pro](https://github.com/alesha-pro) for independent tools and indexes worth comparing. Acknowledgement records public references and review; it is not endorsement, adoption of their entire license text or verification of their project statistics.
+
+
+## 17. 2026-12-28 follow-up: upstream clarification, new scope debate, and PR #54 safeguards
+
+**Snapshot date:** 2026-12-28. Upstream official branch listing contains only `main`, at [`ae1b101db4b537710ae8634c95a265a903932d22`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22). This update supplements the preceding dated snapshot; it does not imply every Fork or branch on GitHub was exhaustively reviewed.
+
+### 17.1 Latest merged and maintainer-confirmed items
+
+- [PR #230](https://github.com/the-shop/mitnc/pull/230) merged on 2026-12-28. It added deployment-countermeasure documentation and a TDMRep JSON example only; upstream `LICENSE` and frozen MITNC-1.0 were not rewritten.
+- [Issue #227](https://github.com/the-shop/mitnc/issues/227) closed after maintainer [lotar](https://github.com/lotar) clarified that MITNC-1.1 intentionally replaces named No-Claude exclusion with conduct-based No-Capture; §2(d) is an express narrow exception allowing an independent non-Excluded licensee's session-scoped inference at a third-party AI service, with no model training, persistent retention or other Excluded Use; there is no blacklist registry; status follows the published text and conduct; and prospective rights resume after 30 consecutive days of publicly verifiable cure. These are maintainer explanations of published v1.1, not a new release or text amendment.
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) remains open and unmerged. Its latest discussion includes useful safeguards from [ajowens001](https://github.com/ajowens001) and [aya71404](https://github.com/aya71404): support current MITNC-1.1 rather than only frozen 1.0; refuse shallow clones and dirty worktrees before history rewrites; preview by default; preserve unaffected commit IDs/signatures; back up refs; verify tree hashes; use atomic ref updates with rollback; and do not force-push automatically. This repository records these practices but does not run identity scrubbing or destructive migration against adopters' repositories.
+- PR #54's discussion also distinguishes crawler controls from third-party platform processing: robots.txt and provider-published CIDR ranges address declared network crawlers, not a model API invoked through a cloud reseller or another platform. Such signals are neither a firewall nor proof that model training did or did not occur.
+
+### 17.2 Recent proposals that remain unmerged or contested
+
+| Item | Current state as checked | Project decision |
+|---|---|---|
+| [Issue #90](https://github.com/the-shop/mitnc/issues/90), broad ban on closed AI | Open; comments show conflicting views on blanket provider exclusion versus use-specific reservations | Do not define the legal trigger as "closed weights" alone. Use separate provider-neutral reservation modules tied to concrete model-development and persistent retrieval uses. |
+| [Issue #233](https://github.com/the-shop/mitnc/issues/233), "Like OpenAI for instance" | Open; only a one-line suggestion, without trigger, entity or evidence definitions | Do not append an undefined company list or silently extend the existing Anthropic-specific LicenseRefs. |
+| [Issue #211](https://github.com/the-shop/mitnc/issues/211), No Double-Standard reciprocity | Open; conceptual draft remains under-defined | Keep as a possible future independent module; it needs objective comparators, covered-party tests, evidence, notice, cure and legal/safety safe harbors before becoming operative. |
+| [Issue #234](https://github.com/the-shop/mitnc/issues/234), retain explicit No-Claude naming | Open opinion opposing the v1.1 naming shift | Retain this project's separate Anthropic-specific NA editions; provider-neutral extensions do not erase the original use case. |
+| [PR #225](https://github.com/the-shop/mitnc/pull/225) | Closed; proposed MITNC-1.c text changes | Do not treat it as published upstream license text. |
+| [PR #217](https://github.com/the-shop/mitnc/pull/217) | Open; proposes automatic, reason-free rejection of appeals | Not adopted; this is not a reliable notice or due-process mechanism. |
+
+### 17.3 Scope expansion adopted in this repository
+
+This project now maintains two additional **optional addenda**, not replacement templates:
+- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) reserves model-development uses (training, fine-tuning, post-training, distillation, model-improvement evaluation) and persistent model-directed uses (embeddings, indexes, RAG and knowledge bases) across all AI providers and model types. A narrow verified temporary user-assistance path does not override stricter terms in the chosen NA base template.
+- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) prohibits all AI-system participation in the Licensed Project lifecycle, including local/self-hosted and open-weight systems. This is the strictest separate opt-in route, not a claim that every independent AI use is unlawful.
+
+Existing 30 base templates, both original NA canonical addenda and all existing LicenseRef identifiers remain unchanged. A combined text must include a full base template plus the complete selected module, use a new composite LicenseRef, and be adopted only by a Rights Holder with authority over the relevant contributions. The modules are custom source-available restrictions, not stand-alone licenses, not upstream MITNC clauses and not OSI-approved open-source licenses.
+
+### 17.4 Community tooling and acknowledgement boundaries
+
+Thanks to [ajowens001](https://github.com/ajowens001) for the review comments on history-rewrite safety and crawler/API boundaries; [aya71404](https://github.com/aya71404) for documenting the updated no-claude/guard safeguards; [lotar](https://github.com/lotar) for the maintainer clarification of Issue #227 and PR #54; and [toneywoo](https://github.com/toneywoo) for the layered treatment of training authorization and reciprocity discussion. Earlier sections credit other forks, scanners, registries and tools.
+
+Fork and tool sampling remains representative rather than exhaustive. External adoption indexes, scan results, badges and network feeds are snapshots with their own coverage limits; they are not independently verified adoption totals, legal determinations or proof of training.

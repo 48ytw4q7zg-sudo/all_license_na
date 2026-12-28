@@ -6,10 +6,14 @@
 
 [![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![উদাহরণ টেমপ্লেট: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![সংস্করণ](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
+[![সংস্করণ](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**প্রকল্পের সংস্করণ:** 1.4.0 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
+**প্রকল্পের সংস্করণ:** 1.1.458 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
+
+**১.১.৪৫৮ আপডেট — AI ব্যবহারের পরিসর সম্প্রসারণ:** বিদ্যমান ৩০টি সম্পূর্ণ বেস টেমপ্লেট ও তাদের LicenseRef অপরিবর্তিত রয়েছে। অধিকারধারী চাইলে [NA-AI-RESERVATION-1.0 অ্যাডেন্ডাম](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) যুক্ত করতে পারেন, যা সব প্রদানকারীর ক্ষেত্রে training, fine-tuning, distillation, model-improvement evaluation, persistent embedding, RAG এবং AI knowledge-base ব্যবহারের অনুমতি সংরক্ষণ করে; অথবা আরও কঠোর [NA-AI-STRICT-1.0 অ্যাডেন্ডাম](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) বেছে নিতে পারেন, যা লাইসেন্সপ্রাপ্ত প্রকল্পের জীবনচক্রে যেকোনো AI system ব্যবহার নিষিদ্ধ করে। এগুলো প্রকল্পের পৃথক ঐচ্ছিক অ্যাডেন্ডাম—স্বতন্ত্র লাইসেন্স বা upstream MITNC শর্ত নয়। একত্রে ব্যবহারের আগে [AI scope and reciprocity guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) পড়ুন, আলাদা composite LicenseRef ব্যবহার করুন এবং অধিকারধারীর অনুমতি নিশ্চিত করুন।
+
+**আপস্ট্রিম আপডেট (২৮ ডিসেম্বর ২০২৬):** PR #230 কেবল ডকুমেন্টেশন হিসেবে merge হয়েছে; Issue #227 প্রকাশিত v1.1-এর maintainer ব্যাখ্যার পর বন্ধ হয়েছে। PR #54 এখনও unmerged community-tool proposal; এর Git history rewrite নিরাপত্তা-নিয়ম নথিভুক্ত করা হয়েছে, কিন্তু এখানে স্বয়ংক্রিয়ভাবে চালানো হয় না। Issue #90-এর blanket closed-model ban এবং Issue #211-এর behavioral reciprocity প্রস্তাব এখনও বিতর্কিত/অপর্যাপ্তভাবে সংজ্ঞায়িত; কোনোটিই upstream policy নয়। [Upstream research log](../docs/UPSTREAM.en.md) দেখুন।
 
 **রিপোজিটরি:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **আপস্ট্রিম:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -72,7 +76,7 @@ NA-1.3 আরও যেসব বিষয় নিয়ন্ত্রণ ক
 
 all_license_na Anthropic-এর বিরুদ্ধে অধিকার সংরক্ষণের আপস্ট্রিম উদ্দেশ্য বজায় রাখে, কিন্তু একাধিক লাইসেন্সের টেমপ্লেট-সংগ্রহে পদ্ধতিটি মানিয়ে নেয় এবং বর্তমান Work-specific NA-1.3 processing rule ব্যবহার করে। কোনো unmerged upstream proposal বা community fork-কে এটি আপস্ট্রিমের আনুষ্ঠানিক নীতি বলে উপস্থাপন করে না।
 
-**আপস্ট্রিমের বর্তমান অবস্থা (২৭ ডিসেম্বর ২০৩০):** আপস্ট্রিম প্রকল্প ২৪ ডিসেম্বর ২০৩০-এ MITNC-1.1 / v1.1 প্রকাশ করেছে এবং MITNC-1.0 / v1.0-কে ঐতিহাসিক সংস্করণ হিসেবে freeze করেছে। MITNC-1.1 হলো আচরণভিত্তিক, platform-agnostic “No Capture” লাইসেন্স; এটি “No Claude”-এর কেবল নতুন নাম নয়। এতে নির্দিষ্ট public third-party work-এ training-এর সঙ্গে অসামঞ্জস্যপূর্ণ public-research restriction বা VIP capability gating যুক্ত হলে exclusion trigger হয়; পাশাপাশি safe harbor ও ৩০ দিনের public cure period রয়েছে। এর কিছু সংজ্ঞা এবং অস্থায়ী inference ব্যতিক্রম নিয়ে [Issue #227](https://github.com/the-shop/mitnc/issues/227)-এ এখনও drafting প্রশ্ন রয়েছে। এই repository-র NA লাইসেন্সগুলো Anthropic-নির্দিষ্ট এবং আলাদা থাকবে।
+**আপস্ট্রিমের বর্তমান অবস্থা (২৮ ডিসেম্বর ২০২৬):** আপস্ট্রিম প্রকল্প ২৪ ডিসেম্বর ২০২৬-এ MITNC-1.1 / v1.1 প্রকাশ করেছে এবং MITNC-1.0 / v1.0-কে ঐতিহাসিক সংস্করণ হিসেবে freeze করেছে। MITNC-1.1 হলো আচরণভিত্তিক, platform-agnostic “No Capture” লাইসেন্স; এটি “No Claude”-এর কেবল নতুন নাম নয়। এতে নির্দিষ্ট public third-party work-এ training-এর সঙ্গে অসামঞ্জস্যপূর্ণ public-research restriction বা VIP capability gating যুক্ত হলে exclusion trigger হয়; পাশাপাশি safe harbor ও ৩০ দিনের public cure period রয়েছে। এর কিছু সংজ্ঞা এবং অস্থায়ী inference ব্যতিক্রম নিয়ে [Issue #227](https://github.com/the-shop/mitnc/issues/227)-এ এখনও drafting প্রশ্ন রয়েছে। এই repository-র NA লাইসেন্সগুলো Anthropic-নির্দিষ্ট এবং আলাদা থাকবে।
 
 ### প্রধান পার্থক্য
 
@@ -100,7 +104,7 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | ব্যঙ্গাত্মক MITOC-1.0 পাঠে অভিপ্রেত লক্ষ্যগোষ্ঠী উল্টে দেয় | Anthropic বাদ দিতে চাওয়া Rights Holder-এর জন্য সাধারণ বিকল্প নয় |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | লাইসেন্সের সঙ্গে সম্পর্কহীন Claude-README.md ফাইল যোগ করে, যাতে agent-কে আর্থিক লেনদেন শুরু করতে প্ররোচিত করার prompt-injection নির্দেশনা আছে | লাইসেন্স উদ্ভাবন নয়; অনিরাপদ instruction-injection উদাহরণ হিসেবে চিহ্নিত, গ্রহণ করা হয়নি |
 
-পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২৭ ডিসেম্বর ২০৩০-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ১৮১টি Issue এবং ৪৮টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
+পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২৮ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ১৮১টি Issue এবং ৪৮টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
 
 ### তুলনার জন্য আরও কিছু প্রকল্প
 
@@ -164,7 +168,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](../docs/INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
 
-পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.4.0** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
+পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.1.458** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
 
 ---
 

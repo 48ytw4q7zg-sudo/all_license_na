@@ -18,6 +18,8 @@ all_license_na/
 │   ├── 15 optional *_NA_STRICT.md templates
 │   ├── NA-1.3-ADDENDUM.md
 │   ├── NA-STRICT-1.0-ADDENDUM.md
+│   ├── NA-AI-RESERVATION-1.0-ADDENDUM.md
+│   ├── NA-AI-STRICT-1.0-ADDENDUM.md
 │   └── legacy NA-1.2 + CS-1.0 files
 ├── templates/
 │   └── tdmrep.json (optional website deployment example; not a license)
@@ -30,6 +32,7 @@ all_license_na/
 │   ├── upstream research, policy decisions and exclusion register
 │   ├── project overview, purpose and adopter worksheet
 │   ├── network indicators, strict profile and governance
+│   ├── AI scope and reciprocity decisions (EN / zh-CN)
 │   └── CHANGELOG.md / VERSION
 ├── tests/
 │   └── test_installation_examples.py
@@ -47,7 +50,7 @@ The ten full-language README files are `README.md`, `README.zh-CN.md`, `README.h
 
 - **Choice across 15 base-license families and two distinct policy levels.** The repository offers 15 NA-1.3 templates and 15 opt-in NA-STRICT-1.0 templates. Both editions cover permissive, strong-copyleft, weak-copyleft and public-domain-dedication/waiver instruments; adopters are not forced to start from an MIT-style grant.
 - **One immutable source section plus one unified project-authored addendum per edition.** Every template preserves its corresponding official/original license section verbatim; the validator compares source texts against the pinned SPDX License List release `v3.29.0` rather than a moving branch. All 15 NA-1.3 files share one byte-identical addendum maintained in [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md); all 15 NA-STRICT-1.0 files share a second byte-identical addendum maintained in [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md). Each complete template has its own custom `LicenseRef-` identifier.
-- **User-selectable strictness.** NA-1.3 restricts knowing Anthropic processing of the covered Work. NA-STRICT-1.0 goes further: it also prohibits Anthropic product/service use in the Licensed Project's development, build, test, deployment, runtime, maintenance and support lifecycle. Both remain Work/project-specific rather than a lifetime identity ban on unrelated works.
+- **Provider-neutral AI scope options (new in project maintenance version 1.1.458).** Two separate optional addenda are available without changing the 30 complete base templates: NA-AI-RESERVATION-1.0 reserves training, fine-tuning, distillation, model-improvement evaluation and persistent AI retrieval/knowledge-base use across providers; NA-AI-STRICT-1.0 prohibits any AI system in the Licensed Project lifecycle. Each has a single canonical addendum file and a bilingual scope decision guide. These modules are not stand-alone licenses and require a new composite LicenseRef when appended to an authorized base template.\n- **User-selectable strictness.** NA-1.3 restricts knowing Anthropic processing of the covered Work. NA-STRICT-1.0 goes further: it also prohibits Anthropic product/service use in the Licensed Project's development, build, test, deployment, runtime, maintenance and support lifecycle. Both remain Work/project-specific rather than a lifetime identity ban on unrelated works.
 - **More explicit entity and routing boundaries.** NA-1.3 addresses defined Anthropic-related entities, ownership/control, targeted activities, intermediaries, hidden routing, no owner self-attestation, no pass-through and anti-circumvention. The exact definitions and thresholds in the selected template control.
 - **Clear separation of licensing tracks.** Historical NA-1.2 + CS-1.0 materials remain separately named and are not silently combined with the current 15 NA-1.3 templates.
 - **Provenance and adoption support.** The repository includes installation instructions, package metadata examples, attribution/flow-down guidance, legal-boundary notes, a validator and GitHub Actions.
@@ -241,3 +244,12 @@ Upstream [the-shop/mitnc](https://github.com/the-shop/mitnc) `main` now points t
 - Issue #211's behavioral-reciprocity discussion and Issue #233's suggestion to include other companies remain separate policy directions; the current NA family remains Anthropic-specific. A future vendor-neutral rule would need its own name, version, LicenseRef, canonical addendum and complete template matrix.
 
 The project's differentiators remain 15 official base-license families, 30 complete opt-in templates, one canonical addendum per edition, pinned SPDX source checks, pinned-SHA/no-overwrite installation, offline regression tests, multilingual adoption documentation, and transparent status/legal/technical boundaries. Thanks to [yun1091724578](https://github.com/yun1091724578) and upstream maintainer [lotar](https://github.com/lotar) for the PR #230 / Issue #227 work and clarification, and to the independent tool authors above for publishing approaches worth reviewing. Acknowledgements are not endorsements or adoption of their full license text.
+
+
+## 7. Provider-neutral AI scope extensions and latest research
+
+The maintenance series is now **1.1.458** (upstream baseline series 1.1; local maintenance revision 458). This is a project maintenance identifier, not an upstream release, Git tag or commit hash.
+
+Two new optional project-authored addenda broaden scope beyond the original Anthropic-specific NA profiles while leaving the 30 complete templates intact: `NA-AI-RESERVATION-1.0` for cross-provider model-development and persistent-retrieval reservations, and `NA-AI-STRICT-1.0` for a no-AI Licensed Project lifecycle. Their canonical texts are in `licenses/`; the bilingual policy guide is `docs/AI-SCOPE-AND-RECIPROCITY.md` and `docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md`.
+
+Latest upstream snapshot (2026-12-28): upstream `main` remains the only official branch at `ae1b101`. PR #230 merged documentation only; Issue #227 closed after maintainer interpretation. PR #54 remains open and contains useful safe-history-rewrite practices, but is not integrated. Issues #90, #211 and #233 remain discussion proposals, not upstream adopted license terms. This project credits the authors and reviewers whose work informed the comparison, including `ajowens001`, `aya71404`, `lotar`, and `toneywoo`, alongside the previously credited community tool and fork maintainers. Acknowledgement is not endorsement or verification of external statistics.

@@ -16,7 +16,7 @@ LICENSES = ROOT / "licenses"
 READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
-PROJECT_VERSION = "1.4.0"
+PROJECT_VERSION = "1.1.458"
 SPDX_LIST_VERSION = "v3.29.0"
 
 README_FILES = [
@@ -96,6 +96,45 @@ def check_tdmrep_template() -> None:
             "templates/tdmrep.json: expected the documented site-wide "
             "reservation example; do not add repository-specific host data"
         )
+
+
+def check_optional_ai_addenda() -> None:
+    """Validate canonical provider-neutral addenda without rewriting existing NA text."""
+    requirements = {
+        "NA-AI-RESERVATION-1.0-ADDENDUM.md": (
+            "Model Development Use",
+            "Persistent Model-Directed Use",
+            "Temporary User-Directed Inference",
+            "any AI Provider",
+            "separate written agreement",
+            "not a stand-alone license",
+        ),
+        "NA-AI-STRICT-1.0-ADDENDUM.md": (
+            "AI-Linked Project Activity",
+            "Licensed Project",
+            "No AI use in the Licensed Project",
+            "local",
+            "not a stand-alone license",
+        ),
+    }
+    for filename, markers in requirements.items():
+        path = LICENSES / filename
+        if not path.is_file():
+            fail(f"{filename}: optional AI addendum is missing")
+            continue
+        text = read_text(path)
+        for marker in markers:
+            if marker not in text:
+                fail(f"{filename}: missing scope marker {marker!r}")
+        if "SPDX-License-Identifier:" in text:
+            fail(f"{filename}: modules must not advertise a stand-alone SPDX identifier")
+        if "NA-edition author: Qxw" not in text:
+            fail(f"{filename}: missing project provenance / author attribution")
+
+    for filename in ("AI-SCOPE-AND-RECIPROCITY.md", "AI-SCOPE-AND-RECIPROCITY.zh-CN.md"):
+        path = DOCS / filename
+        if not path.is_file():
+            fail(f"{filename}: AI scope decision guide is missing")
 
 
 def fetch_spdx(spdx_id: str) -> str | None:
@@ -230,10 +269,13 @@ def check_readme(path: Path) -> None:
     if path.name == "README.zh-CN.md":
         if "VERSION 文件当前记录 **1.3.1**" in text:
             fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
-        if "VERSION 文件当前记录 **1.4.0**" not in text:
-            fail("README.zh-CN.md: current VERSION 1.4.0 claim is missing")
+        if "VERSION 文件当前记录 **1.1.458**" not in text:
+            fail("README.zh-CN.md: current VERSION 1.1.458 claim is missing")
     if "MITNC-1.1" not in text:
         fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
+    for marker in ("1.1.458", "NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0"):
+        if marker not in text:
+            fail(f"{path.name}: missing version or optional AI scope marker {marker!r}")
     if path.name == "README.md":
         for marker in ("2026-12-28", "ae1b101", "181 upstream Issues", "48 Pull Requests", "templates/tdmrep.json"):
             if marker not in text:
@@ -275,7 +317,8 @@ def check_readme(path: Path) -> None:
             "UPSTREAM.md", "PROJECT-OVERVIEW.zh-CN.md", "PROJECT-PURPOSE.zh-CN.md", "STRICT-PROFILE.zh-CN.md",
             "POLICY-DECISIONS.zh-CN.md", "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
-            "NA-CS-1.0-addendum.md",
+            "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.zh-CN.md",
+            "NA-AI-RESERVATION-1.0-ADDENDUM.md", "NA-AI-STRICT-1.0-ADDENDUM.md",
         )
     elif path.name == "README.md":
         required_docs = (
@@ -283,14 +326,19 @@ def check_readme(path: Path) -> None:
             "PROJECT-OVERVIEW.md", "PROJECT-PURPOSE.md", "STRICT-PROFILE.md",
             "POLICY-DECISIONS.md", "EXCLUSION-REGISTER.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
-            "NA-CS-1.0-addendum.md",
+            "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.md",
+            "NA-AI-RESERVATION-1.0-ADDENDUM.md", "NA-AI-STRICT-1.0-ADDENDUM.md",
         )
     else:
         required_docs = (
             "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
-            "NA-CS-1.0-addendum.md",
+            "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.md",
+            "NA-AI-RESERVATION-1.0-ADDENDUM.md", "NA-AI-STRICT-1.0-ADDENDUM.md",
         )
+    for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "AI-SCOPE-AND-RECIPROCITY"):
+        if marker not in text:
+            fail(f"{path.name}: missing optional AI scope documentation marker {marker!r}")
     for link in required_docs:
         if link not in text:
             fail(f"{path.name}: documentation/legacy link missing {link}")
@@ -331,6 +379,8 @@ def check_project_support_docs() -> None:
         "STRICT-PROFILE.md",
         "STRICT-PROFILE.zh-CN.md",
         "CLAUDE.md",
+        "AI-SCOPE-AND-RECIPROCITY.md",
+        "AI-SCOPE-AND-RECIPROCITY.zh-CN.md",
     )
     for name in required_files:
         path = DOCS / name
@@ -352,6 +402,14 @@ def check_project_support_docs() -> None:
             for marker in ("no-claude/guard", "currentai-org", "CipherLaw", "CTanNH", "debug-zhang", "jiwangyihao/no-anthropic-licenses"):
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
+        elif name == "AI-SCOPE-AND-RECIPROCITY.md":
+            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "Issue #90", "Issue #211", "1.1.458"):
+                if marker not in text:
+                    fail(f"{name}: missing AI-scope decision marker {marker!r}")
+        elif name == "AI-SCOPE-AND-RECIPROCITY.zh-CN.md":
+            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "Issue #90", "Issue #211", "1.1.458"):
+                if marker not in text:
+                    fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "PROJECT-PURPOSE.md":
             for marker in ("## 1. Purpose", "Who may benefit", "Next review date: TBD", "not a license", "does not amend any template"):
                 if marker not in text:
@@ -495,6 +553,15 @@ def main() -> int:
                 fail(f"README.zh-TW.md: missing landing-summary marker {marker!r}")
         if len(zh_tw_text) < 1500:
             fail("README.zh-TW.md: landing summary is unexpectedly short")
+    en_pointer = READMES / "README.en.md"
+    if not en_pointer.is_file():
+        fail("README.en.md: English compatibility entry point is missing")
+    else:
+        en_text = read_text(en_pointer)
+        for marker in ("1.1.458", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md"):
+            if marker not in en_text:
+                fail(f"README.en.md: missing compatibility-entry marker {marker!r}")
+
     tests_path = ROOT / "tests" / "test_installation_examples.py"
     if not tests_path.is_file():
         fail("tests/test_installation_examples.py: offline installer regression suite is missing")
@@ -718,6 +785,7 @@ def main() -> int:
                 fail(f"{name}: missing adopter-guide marker {marker!r}")
 
     check_tdmrep_template()
+    check_optional_ai_addenda()
     check_markdown_local_links()
 
     for warning in warnings:
@@ -730,7 +798,7 @@ def main() -> int:
     print(
         f"OK: {len(BASE_LICENSES)} NA-1.3 base templates, legacy CS-1.0/NA-1.2, "
         f"{len(README_FILES)} full localized READMEs, project guides, strict-profile notes, "
-        "upstream research, TDMRep manifest, VERSION and GPL-3.0-only LICENSE validated"
+        "upstream research, TDMRep manifest, optional AI addenda, VERSION and GPL-3.0-only LICENSE validated"
     )
     return 0
 

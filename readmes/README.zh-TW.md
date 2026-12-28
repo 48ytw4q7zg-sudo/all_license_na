@@ -4,6 +4,10 @@
 
 **提供 15 個原始授權家族、共 30 份可選的完整改編範本：15 份 NA-1.3，以及 15 份更嚴格的 NA-STRICT-1.0。每份範本保留相應原始授權正文，並附加本專案統一維護的條款。**
 
+**專案版本：** 1.1.458（前兩段跟隨上游基線 1.1，第三段 458 為本專案維護修訂計數）。既有 30 份完整基礎範本與其 LicenseRef 不變；可另選擇[跨供應商 AI 用途保留附加條款](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)，或最嚴格的[專案全週期禁用 AI 附加條款](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)。這兩者是可選模組，不是獨立授權，也不會自動改寫既有範本。請先閱讀[AI 適用範圍與互惠決策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
+
+**上游更新（2026-12-28）：** PR #230 已合併且只增加部署文件；Issue #227 已在維護者解釋 v1.1 後關閉。PR #54 仍未合併；Issue #90 / #211 / #233 仍是提案或未充分定義的討論，不視為上游正式條款。
+
 本專案延伸自 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的 NO CLAUDE / NO ANTHROPIC 授權構想，獨立維護，並不代表上游背書。
 
 > **重要：** NA 範本是自訂的 source-available 授權，不是未修改的標準 MIT、Apache、GPL、BSD、CC0 或 Unlicense，也不是 OSI 認可的開源授權。請使用範本中的完整 `LicenseRef-` 識別碼，不要只標示原始 SPDX 識別碼。
@@ -44,6 +48,6 @@ CC0-1.0 和 Unlicense 原文包含公有領域奉獻或權利放棄內容。後�
 
 本倉庫為公開儲存庫，任何人都可 Fork、提交 Issue 或提出 Pull Request。請從自己的 Fork 建立修改並提交 PR；`main` 是正式基準，需由專案維護者審查。請勿直接修改或要求外部使用者取得主分支寫入權限。
 
-**專案版本：** 1.4.0 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
+**專案版本：** 1.1.458 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 本文件為繁體中文導覽摘要；各範本的實際條款以所選完整授權檔案為準，不構成法律意見。

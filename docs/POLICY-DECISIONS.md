@@ -148,3 +148,20 @@ No current license wording, canonical addendum, LicenseRef, template body or pro
 **Decision:** add ISC and zlib because each has an identifiable official SPDX License List entry and a source text that can be pinned and validated. The catalog already contains BSD-2-Clause, BSD-3-Clause and BSL-1.0 (Boost), so these are not duplicated. The new ISC and zlib templates use the pinned SPDX v3.29.0 text and reuse the existing canonical addenda without edits. PatentNC is separately authored Apache-style text, not an official Apache license, and is excluded from this official-base-family catalog.
 
 The four new complete templates have distinct LicenseRef identifiers and are included in the validator, README matrices and adoption guidance. The ISC <year> / <owner> placeholders are documented; zlib has no such placeholder and its notice must remain intact. This decision expands catalog choice but does not change the Anthropic-specific policy scope.
+
+
+## Decision 3 — Cross-provider AI reservations are optional, separate modules
+
+**Trigger:** upstream Issues [#90](https://github.com/the-shop/mitnc/issues/90), [#211](https://github.com/the-shop/mitnc/issues/211), [#233](https://github.com/the-shop/mitnc/issues/233), and the continuing No-Claude / No-Capture discussion.
+
+**Decision:** preserve all published NA-1.3 and NA-STRICT-1.0 template bodies, canonical addenda and LicenseRef identifiers. Add two independent optional modules instead of silently broadening an already published license:
+- `NA-AI-RESERVATION-1.0` reserves training, fine-tuning, post-training, distillation, model-improvement evaluation, persistent embeddings/indexes, RAG and AI knowledge-base uses across all providers and model types. A narrow verified session-assistance route exists only where the provider's actual terms/settings prohibit training and persistent retention, and it does not override any stricter Base License restriction.
+- `NA-AI-STRICT-1.0` prohibits any AI System use in the Licensed Project lifecycle, including local or self-hosted, open-weight, zero-retention and enterprise deployments. Unrelated AI use outside the Work and Licensed Project is not covered.
+
+A blanket closed-weight ban is not used as the trigger: "closed" is not a sufficiently precise legal category, and upstream Issue #90 contains materially conflicting views. The use-based reservation instead follows concrete processing functions and applies equally to open- and closed-weight systems. The maximum-strict option is the separate no-AI project-lifecycle module.
+
+Issue #211's "No Double-Standard" reciprocity idea is **not** made an automatic termination rule. It still needs objective criteria for comparable restrictions, attribution to affiliates, evidence, notice, cure and mandatory legal/safety safe harbors. Issue #233's one-line company expansion proposal is likewise insufficiently specified. A future reciprocity module must be separately named and versioned.
+
+The new addenda are not stand-alone licenses and do not increase the 30 complete base-template count. Adopters must append the entire module to one complete base template, preserve its official source text and third-party notices, assign a new composite `LicenseRef-`, and verify that they own or are authorized to license all affected rights. This combination is source-available/custom licensing and may conflict with a base license, contributor agreements, public-domain dedications, or mandatory law. It requires project-specific legal review.
+
+See [AI scope and reciprocity (English)](AI-SCOPE-AND-RECIPROCITY.md) and [中文说明](AI-SCOPE-AND-RECIPROCITY.zh-CN.md).

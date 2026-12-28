@@ -6,10 +6,14 @@
 
 [![ریپوزٹری لائسنس: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![مثالی ٹیمپلیٹ: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![ورژن](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
+[![ورژن](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**پروجیکٹ ورژن:** 1.4.0 · **موجودہ بنیادی ٹیمپلیٹس:** NA-1.3 · **پرانا اختیاری متبادل:** NA-1.2 + CS-1.0 · **اس NA ایڈیشن کے مصنف:** Qxw · [تبدیلیوں کی فہرست](../docs/CHANGELOG.md)
+**پروجیکٹ ورژن:** 1.1.458 · **موجودہ بنیادی ٹیمپلیٹس:** NA-1.3 · **پرانا اختیاری متبادل:** NA-1.2 + CS-1.0 · **اس NA ایڈیشن کے مصنف:** Qxw · [تبدیلیوں کی فہرست](../docs/CHANGELOG.md)
+
+**1.1.458 اپ ڈیٹ — AI کے دائرۂ استعمال میں توسیع:** موجودہ 30 مکمل بنیادی ٹیمپلیٹس اور ان کے LicenseRef بدستور غیر تبدیل شدہ ہیں۔ حقوق رکھنے والا [NA-AI-RESERVATION-1.0 ضمیمہ](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) شامل کر سکتا ہے، جو تمام فراہم کنندگان کے لیے training، fine-tuning، distillation، model-improvement evaluation، مستقل embeddings، RAG اور AI knowledge bases کے استعمال کے حقوق محفوظ رکھتا ہے؛ یا زیادہ سخت [NA-AI-STRICT-1.0 ضمیمہ](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) منتخب کر سکتا ہے، جو Licensed Project کی پوری زندگی میں کسی بھی AI نظام کے استعمال کو ممنوع کرتا ہے۔ یہ اس منصوبے کے الگ اختیاری ضمیمے ہیں، خودمختار لائسنس یا upstream MITNC شرائط نہیں۔ انہیں ملانے سے پہلے [AI scope and reciprocity guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) پڑھیں، الگ composite LicenseRef مقرر کریں اور حقوق رکھنے والے کی اجازت کی تصدیق کریں۔
+
+**Upstream اپ ڈیٹ (28 دسمبر 2026):** PR #230 صرف دستاویزات کے طور پر merge ہوا؛ Issue #227 شائع شدہ v1.1 متن پر maintainer کی وضاحت کے بعد بند ہوا۔ PR #54 اب بھی ایک غیر ضم شدہ community-tool تجویز ہے؛ Git history rewrite کے حفاظتی اصول درج کیے گئے ہیں مگر یہاں خودکار طور پر نافذ نہیں کیے جاتے۔ Issue #90 کی تمام closed-models پر پابندی اور Issue #211 کی رویّے پر مبنی reciprocity تجویز ابھی متنازع/ناکافی طور پر متعین ہیں؛ ان میں سے کوئی upstream کی سرکاری پالیسی نہیں۔ [Upstream research log](../docs/UPSTREAM.en.md) ملاحظہ کریں۔
 
 **ریپوزٹری:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **اپ اسٹریم:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -164,7 +168,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 یہ مثال mutable main branch سے فائل ڈاؤن لوڈ کرتی ہے اور صرف وضاحت کے لیے ہے۔ یہ pinned release نہیں۔ تمام template download commands ایک کے بعد ایک نہ چلائیں: ہر command ایک ہی destination میں لکھتی ہے، اس لیے صرف ایک قابلِ اطلاق template منتخب کریں۔ انسٹال کرنے سے پہلے دیکھیں کہ LICENSE فائل پہلے سے موجود ہے یا نہیں؛ خاموشی سے overwrite کرنے کے بجائے [INSTALLATION.md](../docs/INSTALLATION.md) کا محفوظ طریقہ اپنائیں۔
 
-قابلِ تکرار adoption کے لیے مخصوص source revision کا جائزہ لیں اور مکمل commit SHA pin کریں۔ repository کی VERSION فائل **1.4.0** بتاتی ہے، لیکن version string یہ ثابت نہیں کرتی کہ اسی نام کا Git tag موجود ہے۔ v1.3.0 tag تاریخی ہے اور سابقہ NA-1.2 generation کی طرف اشارہ کرتا ہے؛ اسے موجودہ NA-1.3 templates کے pinned reference کے طور پر استعمال نہ کریں۔
+قابلِ تکرار adoption کے لیے مخصوص source revision کا جائزہ لیں اور مکمل commit SHA pin کریں۔ repository کی VERSION فائل **1.1.458** بتاتی ہے، لیکن version string یہ ثابت نہیں کرتی کہ اسی نام کا Git tag موجود ہے۔ v1.3.0 tag تاریخی ہے اور سابقہ NA-1.2 generation کی طرف اشارہ کرتا ہے؛ اسے موجودہ NA-1.3 templates کے pinned reference کے طور پر استعمال نہ کریں۔
 
 ---
 

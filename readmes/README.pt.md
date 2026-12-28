@@ -6,10 +6,14 @@
 
 [![Licença do repositório: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Modelo de exemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Versão](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
+[![Versão](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versão do projeto:** 1.4.0 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](../docs/CHANGELOG.md)
+**Versão do projeto:** 1.1.458 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](../docs/CHANGELOG.md)
+
+**Novidade 1.1.458 — ampliação do escopo de IA:** Os 30 modelos-base completos e seus identificadores LicenseRef permanecem inalterados. O titular dos direitos pode acrescentar o [adendo NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md), que reserva, para todos os provedores, usos de treinamento, fine-tuning, destilação, avaliação para melhoria de modelos, embeddings persistentes, RAG e bases de conhecimento de IA; ou escolher o [adendo mais rigoroso NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md), que proíbe qualquer sistema de IA durante o ciclo de vida do Projeto Licenciado. São adendos opcionais separados mantidos por este projeto, não licenças autônomas nem termos do MITNC upstream. Consulte o [guia de escopo e reciprocidade](../docs/AI-SCOPE-AND-RECIPROCITY.md), use um LicenseRef composto próprio e confirme a autoridade do titular antes da combinação.
+
+**Atualização upstream (28 de dezembro de 2026):** a PR #230 foi incorporada apenas como documentação; a Issue #227 foi encerrada após esclarecimentos do mantenedor sobre o texto v1.1 publicado. A PR #54 continua sendo uma proposta de ferramenta comunitária não incorporada; suas salvaguardas para reescrita do histórico Git estão documentadas, mas não são executadas aqui. A proibição geral de modelos fechados da Issue #90 e a reciprocidade comportamental da Issue #211 continuam debatidas ou insuficientemente definidas; nenhuma delas é política oficial upstream. Consulte o [registro de pesquisa upstream](../docs/UPSTREAM.en.md).
 
 **Repositório:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -164,7 +168,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Este exemplo usa a branch main, que é mutável, e serve apenas para ilustrar. Não é uma versão fixada. Não execute todos os comandos de download dos modelos em sequência: cada comando grava no mesmo destino, portanto escolha exatamente um modelo aplicável. Verifique se já existe um arquivo LICENSE antes da instalação; use o procedimento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) em vez de sobrescrevê-lo silenciosamente.
 
-Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.4.0**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
+Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.1.458**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
 
 ---
 

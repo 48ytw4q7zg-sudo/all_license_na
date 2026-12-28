@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.458 — 2026-12-28 (project maintenance revision)
+
+- Set the project maintenance version to 1.1.458: the first two components follow the upstream baseline series (MITNC 1.1); the third component is the local maintenance revision counter. This is not an upstream release, Git tag, or commit hash.
+- Added two optional provider-neutral AI scope addenda: NA-AI-RESERVATION-1.0 (cross-provider reservation for model development and persistent retrieval) and NA-AI-STRICT-1.0 (no AI-system use in the Licensed Project lifecycle).
+- Added bilingual AI scope/reciprocity decision guides; documented why Issue #90's broad closed-model category and Issue #211's under-defined reciprocity trigger are not automatically adopted.
+- Updated all full and summary language README entry points, project directory guides, legal guidance, strict-profile guidance, upstream research and validation rules.
+- Recorded upstream PR #54 history-rewrite safeguards, the Issue #227 maintainer clarification, and the distinction between merged upstream policy, unmerged proposals and independent Fork/tool work.
+- Preserved the 30 complete base templates, original official license sections, both existing NA canonical addenda, all existing LicenseRef identifiers, legacy CS-1.0 material and root GPL-3.0-only LICENSE.
+
+
 ## Unreleased — upstream review and adoption documentation follow-up (2026-12-28)
 
 - Refreshed the bilingual upstream review after upstream PR #230 merged into `main` at `ae1b101`; corrected the previous open/unmerged status and recorded the two documentation-only files it added, with no upstream LICENSE change.

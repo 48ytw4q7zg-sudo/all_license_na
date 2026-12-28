@@ -6,10 +6,14 @@
 
 [![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![版本](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
+[![版本](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**项目版本：** 1.4.0 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
+**项目版本：** 1.1.458 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
+
+**1.1.458 新增：AI 适用范围扩展。** 原有 30 份完整基础模板及其 LicenseRef 保持不变。权利人现在可以选择追加供应商中立的 [NA-AI-RESERVATION-1.0 附加条款](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)，对所有供应商保留训练、微调、蒸馏、模型改进评测、持久化嵌入、RAG 和 AI 知识库用途；或者选择更严格的 [NA-AI-STRICT-1.0 附加条款](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)，禁止在被许可项目生命周期中使用任何 AI 系统。它们是本项目单独维护的附加模块，不是独立许可证，也不是上游 MITNC 条款。组合采用前请阅读[适用范围与互惠决策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)和[英文说明](../docs/AI-SCOPE-AND-RECIPROCITY.md)，为组合文本设置独立 LicenseRef，并确认权利人授权。
+
+**上游讨论更新（2026-12-28）：** PR #230 已合并，但仅更新部署文档；Issue #227 已在维护者解释现行 v1.1 后关闭。PR #54 仍是未合并的社区工具提案，其新增历史重写安全措施仅作为参考，本项目不会自动改写采用者历史。Issue #90 的“一概禁止闭源模型”及 Issue #211 的行为互惠方案仍有争议/定义不充分，均未被当作上游正式规则。详见[上游研究记录](../docs/UPSTREAM.md)。
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -198,7 +202,7 @@ CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知�
 
 不要使用一行式 `curl -o LICENSE` 命令：它可能截断或替换已有文件，也不会核验所选自定义标识。请遵循 [INSTALLATION.zh-CN.md](../docs/INSTALLATION.zh-CN.md) 中固定 commit、临时文件和拒绝覆盖的安全流程。每个作品只选择一份完整模板。
 
-如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.4.0**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
+如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.1.458**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
 
 ---
 

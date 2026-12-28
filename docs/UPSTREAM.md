@@ -888,3 +888,40 @@ ISC 官方原文包含 <year> 与 <owner> 占位符，安装指南现已说明�
 4. 本仓库维护分支 `maintenance/upstream-review-2026-12-27` 与 main 仍是分叉历史（本次比较为 ahead 44 / behind 12），不整体合并旧分支；`main` 保持唯一权威工作线。
 
 致谢 [yun1091724578](https://github.com/yun1091724578) 提交并推动 PR #230 部署文档合并；感谢上游维护者 [lotar](https://github.com/lotar) 对 Issue #227 作出的明确解释；感谢 [HezyyyCode](https://github.com/HezyyyCode)、[dSupertramp](https://github.com/dSupertramp) 和 [toneywoo](https://github.com/toneywoo) 等参与范围/互惠讨论；感谢 [wwxxzz666](https://github.com/wwxxzz666)、[CTanNH](https://github.com/CTanNH)、[manuelpaulo](https://github.com/manuelpaulo)、[no-claude](https://github.com/no-claude)、[nagisanzenin](https://github.com/nagisanzenin) 和 [alesha-pro](https://github.com/alesha-pro) 发布可供比较的工具与索引。致谢仅表示公开参考和审阅，不代表背书、采用其整个许可文本或证明其项目统计准确。
+
+
+## 17. 2026-12-28 增量复核：上游答复、范围争议与 PR #54 安全措施
+
+**快照日期：** 2026-12-28。上游官方分支列表只有 `main`，当前指向 [`ae1b101db4b537710ae8634c95a265a903932d22`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。本节补充此前带日期的快照，不代表穷尽审查了 GitHub 上的所有 Fork 或分支。
+
+### 17.1 最新合并与维护者明确答复
+
+- [PR #230](https://github.com/the-shop/mitnc/pull/230) 于 2026-12-28 合并，仅增加部署反制措施文档和 TDMRep JSON 示例；上游 `LICENSE` 与冻结的 MITNC-1.0 正文没有被改写。
+- [Issue #227](https://github.com/the-shop/mitnc/issues/227) 在维护者 [lotar](https://github.com/lotar) 答复后关闭。维护者确认：MITNC-1.1 有意从点名 No-Claude 转为基于行为的 No-Capture；§2(d) 是明确窄例外，允许独立且非排除的被许可人为了自己的非排除目的，在第三方 AI 服务上进行仅限会话的临时推理，但不允许模型训练、持久留存或其他排除用途；不存在黑名单登记册；主体状态由已发布文本及实际行为判断；连续 30 天公开可核验补救后，未来权利恢复。这些是维护者对现行 v1.1 的解释，不是新版本，也不是正文修订。
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) 仍开放、未合并。其最新讨论由 [ajowens001](https://github.com/ajowens001) 和 [aya71404](https://github.com/aya71404) 展示了可借鉴的安全措施：支持当前 MITNC-1.1 而不只支持冻结的 1.0；执行历史重写前拒绝浅克隆和存在未提交改动的工作区；默认先预览；保留未受影响提交 ID/签名；备份 refs；验证重写前后的树对象；用带回滚的原子引用更新；不得自动强制推送。本项目只记录这些原则，不对采用者仓库执行身份清理或破坏性迁移。
+- PR #54 讨论还区分了爬虫拦截和第三方平台处理：robots.txt 与供应商公布的 CIDR 范围仅针对已声明的网络爬虫，无法阻止经云转售商或其他平台调用模型 API。这些信号不是防火墙，也不是模型训练发生与否的证明。
+
+### 17.2 仍未合并或尚有争议的提案
+
+| 项目 | 本次核查状态 | 本项目处理 |
+|---|---|---|
+| [Issue #90](https://github.com/the-shop/mitnc/issues/90)，广泛禁止闭源 AI | 开放；评论对一概排除供应商或按具体用途保留授权存在分歧 | 不把“闭源权重”单独作为法律触发条件；新增基于具体模型开发和持久化检索用途的供应商中立模块。 |
+| [Issue #233](https://github.com/the-shop/mitnc/issues/233)，扩展其他公司 | 开放；只有“例如 OpenAI”一句，没有触发条件、主体或证据定义 | 不添加未定义的公司清单，也不静默扩大现有 Anthropic 专项 LicenseRef。 |
+| [Issue #211](https://github.com/the-shop/mitnc/issues/211)，No Double-Standard 互惠 | 开放；概念草案定义仍不完整 | 保留为未来独立模块候选；成为可执行条款前，必须定义客观比较标准、主体判断、证据、通知、补救和法律/安全港。 |
+| [Issue #234](https://github.com/the-shop/mitnc/issues/234)，保留明确 No-Claude 命名 | 开放意见，反对 v1.1 命名转向 | 保留本项目独立的 Anthropic 专项 NA 版本；供应商中立扩展不会抹去原始使用场景。 |
+| [PR #225](https://github.com/the-shop/mitnc/pull/225) | 已关闭；提出 MITNC-1.c 正文变更 | 不将其视为上游已发布许可证文本。 |
+| [PR #217](https://github.com/the-shop/mitnc/pull/217) | 开放；提出自动、无理由拒绝申诉 | 不采纳；这不是可靠的通知或程序保障机制。 |
+
+### 17.3 本项目本次采用的适用范围扩展
+
+本项目新增两份**可选附加条款**，不是替换模板：
+- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)：对所有 AI 供应商和模型类型保留模型开发用途（训练、微调、后训练、蒸馏、模型改进评测）以及持续模型用途处理（嵌入、索引、RAG 和知识库）。经核实的临时用户辅助路径不会覆盖所选 NA 基础模板中更严格的限制。
+- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)：禁止在被许可项目全生命周期中使用任何 AI 系统，包括本地/自托管和开放权重系统。这是最严格的独立可选方案，不代表任何独立 AI 使用在法律上都违法。
+
+原有 30 份基础模板、两份旧 NA 规范附加条款以及所有既有 LicenseRef 均保持不变。组合文本必须包含完整基础模板和所选附加条款全文，另设复合 LicenseRef，并由拥有相关权利的权利人采用。新增模块是自定义 source-available 限制，不是独立许可证、上游 MITNC 条款或 OSI 批准的开源许可证。
+
+### 17.4 社区工具与致谢边界
+
+感谢 [ajowens001](https://github.com/ajowens001) 关于历史重写安全与爬虫/API 边界的审查意见；感谢 [aya71404](https://github.com/aya71404) 整理 no-claude/guard 更新后的安全措施；感谢 [lotar](https://github.com/lotar) 对 Issue #227 和 PR #54 的维护者说明；感谢 [toneywoo](https://github.com/toneywoo) 对训练授权与互惠模块分层的讨论。前文也已致谢其他 Fork、扫描器、索引和工具作者。
+
+Fork 和工具抽样仍是代表性样本，不是穷尽列表。外部采用者索引、扫描结果、徽章和网络数据均有自己的覆盖边界；它们不是经独立核验的采用总数、法律认定或模型训练证据。

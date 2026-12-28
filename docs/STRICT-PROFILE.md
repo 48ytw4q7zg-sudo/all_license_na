@@ -129,3 +129,8 @@ The CC0-1.0 and Unlicense strict combinations reproduce public-domain dedication
 ## 10. Exclusion register and review status
 
 See [EXCLUSION-REGISTER.md](EXCLUSION-REGISTER.md) for the recorded exclusion grounds, Work/project scope, evidence labels, review/end status and verification limits. It is an explanatory record only; the selected complete `*_NA_STRICT.md` file remains the operative text. See [POLICY-DECISIONS.md](POLICY-DECISIONS.md) for the policy trade-offs and the CC0/Unlicense compatibility warning.
+
+
+## Separate provider-neutral strict option
+
+For Rights Holders who want to prohibit **all AI participation**, not only Anthropic products, see [NA-AI-STRICT-1.0-ADDENDUM.md](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md). It is a separate optional module: it prohibits any AI System in the Licensed Project lifecycle, including local, self-hosted, open-weight, enterprise and zero-retention systems. It does not replace NA-STRICT-1.0, change that existing addendum, or operate as a stand-alone license. The module must be appended in full to an authorized base template using a new composite LicenseRef. See [AI scope and reciprocity](AI-SCOPE-AND-RECIPROCITY.md).
