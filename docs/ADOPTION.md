@@ -72,6 +72,8 @@ curl -fsSI https://<your-domain>/ | grep -i '^TDM-Reservation:'
 curl -fsS https://<your-domain>/.well-known/tdmrep.json | python -m json.tool
 ~~~
 
+The repository also provides a reusable [TDMRep manifest example](../templates/tdmrep.json). Copy it to `/.well-known/tdmrep.json` on a website you control and adapt the `location` rules to that host; the file in this repository is only a template and does not mean the repository itself has deployed a web reservation.
+
 The signal communicates a reservation to compatible systems; it does not authenticate clients, technically block all access, prove that a crawler complied, or override statutory exceptions. Interpret its legal effect under the applicable law and facts.
 
 ## 4. Optional HTTP response headers
