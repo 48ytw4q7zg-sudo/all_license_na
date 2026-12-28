@@ -15,7 +15,7 @@ LICENSES = ROOT / "licenses"
 READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
-PROJECT_VERSION = "1.3.3"
+PROJECT_VERSION = "1.3.4"
 SPDX_LIST_VERSION = "v3.29.0"
 
 README_FILES = [
@@ -208,8 +208,8 @@ def check_readme(path: Path) -> None:
     if path.name == "README.zh-CN.md":
         if "VERSION 文件当前记录 **1.3.1**" in text:
             fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
-        if "VERSION 文件当前记录 **1.3.3**" not in text:
-            fail("README.zh-CN.md: current VERSION 1.3.3 claim is missing")
+        if "VERSION 文件当前记录 **1.3.4**" not in text:
+            fail("README.zh-CN.md: current VERSION 1.3.4 claim is missing")
     if "GPL-3.0-only" not in text:
         fail(f"{path.name}: missing project GPL-3.0-only statement")
     if "LicenseRef-GPL-3.0NA-1.3" not in text:
