@@ -775,19 +775,21 @@ MITNA-1.3 示例：
 可选的自托管 TDM 通知及其他技术实践见 [ADOPTION.zh-CN.md](ADOPTION.zh-CN.md)。授权范围和兼容性边界见 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
 
 
-## 9. 可选的供应商中立 AI 范围附加条款
+## 9. 可选的 Anthropic 投资网络附加条款
 
-现有 30 份完整模板保持不变。权利人可以选择将**一份**供应商中立模块与一份完整基础模板组合：
+现有 30 份完整基础模板保持不变。权利人可以选择将一份 Anthropic 网络扩展追加到匹配的基础版本：
 
-- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)：对所有供应商保留模型开发用途和持久化 AI 检索/知识库用途。其严格限制条件下的临时会话辅助，仅在所选基础许可证本身没有禁止该路径时才适用。
-- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)：最严格选项，禁止在被许可项目生命周期内使用任何 AI 系统，包括本地、自托管、开放权重、企业版和零数据留存系统。
+- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) 必须追加到一份完整 NA-1.3 模板。
+- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) 必须追加到一份完整 NA-STRICT-1.0 模板。
 
-它们是附加条款，不是完整独立许可证。采用步骤：
+两个模块针对 Anthropic、其直接/间接投资者、这些投资者的其他投资组合公司，以及定义中的现任/前任网络人员。投资不设最低比例，也没有一般性的被动基金例外。它们不会仅因其他 AI 服务商使用闭源权重而禁止该服务商。
 
-1. 按前文方法，在固定且经过审查的 commit SHA 上下载一份完整基础模板。
-2. 从同一审查版本下载所选附加条款全文，并将其追加在**整个基础模板之后**。不得删除或改写官方原始许可证正文，也不得删除基础 NA 附加条款。
-3. 将基础模板原有的单个 SPDX-License-Identifier 值替换为一个新的复合 LicenseRef，同时标识基础版本和附加条款。例如：LicenseRef-MITNA-1.3-AI-RESERVATION-1.0 或 LicenseRef-MITNA-Strict-1.0-AI-STRICT-1.0。包元数据和通知中也必须使用同一个标识。
-4. 保留完整组合文本、原始版权和第三方声明，以及来源/逐级传递信息。不得将其应用于你不拥有或无权重新许可的组件与贡献。
-5. 审查其与所选基础许可证及贡献者协议的兼容性。CC0/Unlicense 组合和 copyleft 许可证的附加限制尤其需要谨慎。重要部署应取得适用于具体法域的专业法律审查。
+采用步骤：
 
-只能选择一份供应商中立模块，不要同时堆叠两份。严格模块要求项目全生命周期不使用 AI，并非只是更严格的训练退出声明。采用前请阅读 [AI 适用范围与互惠说明](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
+1. 在固定且经过审查的 commit SHA 上下载一份完整兼容的基础模板。
+2. 从同一审查版本下载匹配的 Anthropic Network Addendum 全文，并追加在整个基础模板之后；不得改动官方 Original License 正文或现有规范 NA 附加条款。
+3. 将基础模板原有的单个 SPDX-License-Identifier 替换为独立的复合 LicenseRef。例如：LicenseRef-MITNA-1.3-ANTHROPIC-NETWORK-1.0 或 LicenseRef-MITNA-Strict-1.0-ANTHROPIC-NETWORK-STRICT-1.0。包元数据和通知中也必须使用同一个标识。
+4. 保留所有版权声明、第三方许可证通知、来源信息及逐级传递条款。组合条款仅适用于你拥有或获得授权许可的权利。
+5. 仔细审查无最低比例的投资规则：投资者持有上市公司的一小部分权益，也可能使该公司被纳入。检查贡献者授权、Copyleft 附加限制、公有领域 CC0/Unlicense 冲突及下游义务；重要项目应取得适用于具体法域的专业法律意见。
+
+不要同时堆叠两个网络模块。标准模块追加到 NA-1.3；严格模块追加到 NA-STRICT-1.0。两者都不是独立许可证，也不是禁止所有闭源 AI 的规则。采用前请阅读[适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。

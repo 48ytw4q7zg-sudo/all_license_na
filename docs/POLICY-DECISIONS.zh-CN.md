@@ -148,3 +148,22 @@ NA-1.3 保留其定义的超过 1% 受益所有权/经济权益测试，并将�
 **决定：** 只增加具有明确 SPDX License List 条目、且可以固定来源并校验原文的 ISC 与 zlib。本项目已经包含 BSD-2-Clause、BSD-3-Clause 和 BSL-1.0（Boost），不重复增加。新的 ISC/zlib 模板使用固定的 SPDX v3.29.0 原文，并继续复用既有规范附加条款，不修改母本。PatentNC 是另行创作的 Apache 风格文本，并非官方 Apache 许可证，因此不纳入本项目的官方基础许可证目录。
 
 四份新增完整模板具有独立 LicenseRef，并已纳入验证器、README 矩阵和采用指南。ISC 的 <year> / <owner> 占位符已有替换说明；zlib 不含此类占位符，应保留其原始通知。该决策扩大了采用者的基础许可选择，但不改变 Anthropic 专项政策范围。
+
+
+## 决策八：保留 Anthropic 点名目标，只扩展其可核验的投资/人员关系网络
+
+**触发事项：** 上游 Issue [#90](https://github.com/the-shop/mitnc/issues/90)、[#233](https://github.com/the-shop/mitnc/issues/233)、[#234](https://github.com/the-shop/mitnc/issues/234)、[#211](https://github.com/the-shop/mitnc/issues/211)，以及 No-Claude 与平台中立 No-Capture 之间的持续讨论。
+
+**决定：** 撤回项目版本 1.1.458 中短暂加入的供应商中立 AI 模块。不一概禁止所有闭源 AI，也不禁止所有 AI 系统。本项目继续明确针对 Anthropic，并只扩展其可定义的公司、资本投资、投资组合和人员网络。
+
+新增两份可选、追加式模块：
+- `NA-ANTHROPIC-NETWORK-1.0` 追加到一份完整 NA-1.3 模板，覆盖直接/间接投资 Anthropic 或持有 Anthropic 投资的投资载体的投资者、这些投资者的其他投资组合公司，以及相关网络现任/前任人员。
+- `NA-ANTHROPIC-NETWORK-STRICT-1.0` 追加到一份完整 NA-STRICT-1.0 模板，保留严格版 Anthropic 项目全周期限制，并增加相同的资本/人员网络排除。
+
+投资不设最低比例，也没有一般性的多元化基金/被动持有例外。小额公开市场持股也可能使投资组合公司纳入。投资退出或人员离职后，既有关系仍然相关。这是刻意宽泛的政策选择，可能覆盖大型上市投资组合公司；采用者必须先评估该后果是否适合自己的项目。亲属、朋友、政治、国籍、共同学校或社交关联本身不足以触发；必须符合明确的投资、所有权、控制、治理、任职、代理或代表关系，并有可核验证据。
+
+AI 服务商不会仅因其模型闭源、商业化或训练数据不公开而被排除。与 Anthropic 无关的服务商，除非自身符合 Anthropic 网络定义或明知将作品路由给 Anthropic，否则不在范围内。对 Anthropic 的独立批评、研究、安全审查或与作品无关的一般 AI 使用，不会仅因涉及 Anthropic 就被禁止。
+
+完整基础许可证原文、现有规范附加条款和 LicenseRef 均保持不变。每份新增模块必须追加到一份兼容的完整基础模板，并使用新的复合 LicenseRef。仅实际权利人可针对其拥有或控制的权利采用。组合文本属于自定义 source-available 许可，可能与基础许可证、Copyleft 附加限制、公有领域奉献、贡献者授权及强制性法律冲突；CC0/Unlicense 和多贡献者项目仍是高风险组合。
+
+本决策仅在此范围内取代上文曾将跨供应商模块列为当前选项的旧 Decision 3；旧讨论保留为历史记录。详见 [Anthropic 适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)及[英文版](AI-SCOPE-AND-RECIPROCITY.md)。

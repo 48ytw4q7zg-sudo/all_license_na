@@ -13,6 +13,8 @@
 
 **1.1.458 新增：AI 适用范围扩展。** 原有 30 份完整基础模板及其 LicenseRef 保持不变。权利人现在可以选择追加供应商中立的 [NA-AI-RESERVATION-1.0 附加条款](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)，对所有供应商保留训练、微调、蒸馏、模型改进评测、持久化嵌入、RAG 和 AI 知识库用途；或者选择更严格的 [NA-AI-STRICT-1.0 附加条款](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)，禁止在被许可项目生命周期中使用任何 AI 系统。它们是本项目单独维护的附加模块，不是独立许可证，也不是上游 MITNC 条款。组合采用前请阅读[适用范围与互惠决策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)和[英文说明](../docs/AI-SCOPE-AND-RECIPROCITY.md)，为组合文本设置独立 LicenseRef，并确认权利人授权。
 
+**范围边界：** 投资不设最低比例，也没有一般性的被动基金例外；符合定义的小额持股也可能使其他投资组合公司（包括上市公司）进入范围。相关实体的现任和前任人员也会被覆盖。仅有亲属、朋友或社交关系不足以触发排除，必须满足明确的投资、所有权、控制、治理、任职或代理关系，并有证据支持。
+
 **上游讨论更新（2026-12-28）：** PR #230 已合并，但仅更新部署文档；Issue #227 已在维护者解释现行 v1.1 后关闭。PR #54 仍是未合并的社区工具提案，其新增历史重写安全措施仅作为参考，本项目不会自动改写采用者历史。Issue #90 的“一概禁止闭源模型”及 Issue #211 的行为互惠方案仍有争议/定义不充分，均未被当作上游正式规则。详见[上游研究记录](../docs/UPSTREAM.md)。
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)

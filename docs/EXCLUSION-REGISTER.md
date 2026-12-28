@@ -86,3 +86,14 @@ The templates also state that a later version does not automatically revoke, rew
 [Repository Issue #10](https://github.com/48ytw4q7zg-sudo/all_license_na/issues/10) records the competing entity-based and tool-use-based approaches. The actual policy decision and trade-offs are in [POLICY-DECISIONS.md](POLICY-DECISIONS.md).
 
 **Maintainer:** all_license_na. This register is informational and not legal advice.
+
+
+## E-006 — Anthropic investment, portfolio-company and personnel network
+
+- **Basis:** optional project-authored modules NA-ANTHROPIC-NETWORK-1.0 and NA-ANTHROPIC-NETWORK-STRICT-1.0, read together with the selected complete base template.
+- **Covered network:** Anthropic Group; direct/indirect investors in Anthropic or an investment vehicle holding an Anthropic investment; other portfolio entities in which those investors have held a qualifying investment/equity/economic/governance interest; parent/subsidiary/common-control entities; and current/former personnel in the defined network.
+- **Threshold:** no minimum percentage or investment amount, and no general diversified-fund/passive-investment exception. A small public-market holding may cause a portfolio company to be included. A qualifying relationship remains relevant after divestment or departure.
+- **Not covered by association alone:** family/kinship, friendship, nationality, political views, common education, social contact, or unrelated professional contact. A defined investment, ownership, control, governance, employment, agency or representative relationship must be established.
+- **Evidence status:** use public filings, official company/fund records, audited statements, investor/portfolio announcements, regulator/court records, authorized disclosures or written admissions. Rumor, brand/name similarity or an unverified database is not enough by itself.
+- **Other AI providers:** no blanket closed-AI or all-AI ban is created. An unrelated provider is not excluded merely because its model is closed-weight; it is covered only if it independently meets the Anthropic-network definition or knowingly routes the Work to Anthropic.
+- **Review / compatibility:** this is a Rights Holder policy choice and not an institutional or legal finding. The broad no-threshold test can include public portfolio companies and is difficult to audit; check actual ownership authority, contributor consent, copyleft restrictions, public-domain dedications and applicable law before adoption.

@@ -6,12 +6,14 @@
 
 [![Licencia del repositorio: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Plantilla de ejemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Versión](https://img.shields.io/badge/version-1.1.458-informational.svg)](../docs/VERSION)
+[![Versión](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versión del proyecto:** 1.1.458 · **Plantillas base actuales:** NA-1.3 · **Variante heredada opt-in:** NA-1.2 + CS-1.0 · **Autor de esta edición NA:** Qxw · [Registro de cambios](../docs/CHANGELOG.md)
+**Versión del proyecto:** 1.1.461 · **Plantillas base actuales:** NA-1.3 · **Variante heredada opt-in:** NA-1.2 + CS-1.0 · **Autor de esta edición NA:** Qxw · [Registro de cambios](../docs/CHANGELOG.md)
 
-**Novedad de 1.1.458 — ampliación del alcance de IA:** Las 30 plantillas base completas y sus identificadores LicenseRef permanecen sin cambios. El titular de derechos puede añadir el [anexo NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md), que reserva para todos los proveedores el entrenamiento, ajuste fino, destilación, evaluación para mejorar modelos, embeddings persistentes, RAG y bases de conocimiento de IA; o elegir el anexo más estricto [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md), que prohíbe cualquier sistema de IA durante el ciclo de vida del Proyecto Licenciado. Son anexos opcionales separados mantenidos por este proyecto, no licencias independientes ni términos del MITNC upstream. Consulte la [guía de alcance y reciprocidad](../docs/AI-SCOPE-AND-RECIPROCITY.md), use un LicenseRef compuesto propio y confirme la autoridad del titular antes de combinarlos.
+**Novedad 1.1.461 — exclusión de la red de inversión de Anthropic:** El proyecto sigue dirigido específicamente a Anthropic / Claude. El anexo [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) amplía la red de Partes Excluidas a los inversores de Anthropic, sus otras empresas de cartera y el personal actual o anterior de esas entidades; el anexo más estricto [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) se combina con la plantilla base estricta. No se establece una prohibición general de IA cerrada: otros proveedores sin vínculo con la red Anthropic no quedan excluidos solo por usar pesos cerrados; solo se aplica si encajan en las definiciones de la red o enrutan el Trabajo a Anthropic a sabiendas. Son anexos que se añaden al texto, no licencias autónomas; conserve toda la licencia base y use un LicenseRef compuesto nuevo. Consulte la [guía de alcance y red de inversión de Anthropic](../docs/AI-SCOPE-AND-RECIPROCITY.md).
+
+No existe un porcentaje mínimo de inversión ni una excepción general para fondos pasivos: una participación pequeña que cumpla la definición puede incluir a otra empresa de cartera, incluso cotizada. También se incluye al personal actual y anterior de las entidades de la red. El parentesco, la amistad o el contacto social por sí solos no bastan; debe acreditarse una relación definida de inversión, propiedad, control, gobierno, empleo o agencia.
 
 **Actualización upstream (28 de diciembre de 2026):** PR #230 se fusionó únicamente como documentación; Issue #227 se cerró tras la aclaración del mantenedor sobre el texto v1.1 publicado. PR #54 sigue siendo una propuesta comunitaria sin fusionar; aquí se documentan sus salvaguardas para reescritura del historial Git, pero no se ejecutan. La prohibición general de modelos cerrados de Issue #90 y la reciprocidad conductual de Issue #211 siguen debatidas o insuficientemente definidas; ninguna es política oficial upstream. Consulte el [registro de investigación upstream](../docs/UPSTREAM.en.md).
 
@@ -168,7 +170,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Este ejemplo utiliza la rama mutable main y es solo ilustrativo. No es una versión fijada. No ejecute en secuencia todos los comandos de descarga de plantillas: cada comando escribe en el mismo destino, por lo que debe elegir exactamente una plantilla aplicable. Compruebe si ya existe un archivo LICENSE antes de instalar; utilice el procedimiento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) en lugar de sobrescribirlo silenciosamente.
 
-Para una adopción reproducible, revise la revisión exacta del código fuente y fije el SHA completo del commit. El archivo VERSION del repositorio indica **1.1.458**, pero una cadena de versión no demuestra que exista una etiqueta Git correspondiente. La etiqueta v1.3.0 es histórica y apunta a la generación NA-1.2 anterior; no la utilice como referencia fijada para las plantillas NA-1.3 actuales.
+Para una adopción reproducible, revise la revisión exacta del código fuente y fije el SHA completo del commit. El archivo VERSION del repositorio indica **1.1.461**, pero una cadena de versión no demuestra que exista una etiqueta Git correspondiente. La etiqueta v1.3.0 es histórica y apunta a la generación NA-1.2 anterior; no la utilice como referencia fijada para las plantillas NA-1.3 actuales.
 
 ---
 

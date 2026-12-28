@@ -906,23 +906,42 @@ Thanks to [yun1091724578](https://github.com/yun1091724578) for the merged PR #2
 
 | Item | Current state as checked | Project decision |
 |---|---|---|
-| [Issue #90](https://github.com/the-shop/mitnc/issues/90), broad ban on closed AI | Open; comments show conflicting views on blanket provider exclusion versus use-specific reservations | Do not define the legal trigger as "closed weights" alone. Use separate provider-neutral reservation modules tied to concrete model-development and persistent retrieval uses. |
+| [Issue #90](https://github.com/the-shop/mitnc/issues/90), broad ban on closed AI | Open; comments show conflicting views on blanket provider exclusion versus use-specific reservations | Do not adopt a blanket closed-model ban. Keep the explicit Anthropic target and define its linked capital/personnel network. |
 | [Issue #233](https://github.com/the-shop/mitnc/issues/233), "Like OpenAI for instance" | Open; only a one-line suggestion, without trigger, entity or evidence definitions | Do not append an undefined company list or silently extend the existing Anthropic-specific LicenseRefs. |
 | [Issue #211](https://github.com/the-shop/mitnc/issues/211), No Double-Standard reciprocity | Open; conceptual draft remains under-defined | Keep as a possible future independent module; it needs objective comparators, covered-party tests, evidence, notice, cure and legal/safety safe harbors before becoming operative. |
-| [Issue #234](https://github.com/the-shop/mitnc/issues/234), retain explicit No-Claude naming | Open opinion opposing the v1.1 naming shift | Retain this project's separate Anthropic-specific NA editions; provider-neutral extensions do not erase the original use case. |
+| [Issue #234](https://github.com/the-shop/mitnc/issues/234), retain explicit No-Claude naming | Open opinion opposing the v1.1 naming shift | Keep the No-Anthropic / No-Claude identity explicit and extend only the documented Anthropic network. |
 | [PR #225](https://github.com/the-shop/mitnc/pull/225) | Closed; proposed MITNC-1.c text changes | Do not treat it as published upstream license text. |
 | [PR #217](https://github.com/the-shop/mitnc/pull/217) | Open; proposes automatic, reason-free rejection of appeals | Not adopted; this is not a reliable notice or due-process mechanism. |
 
-### 17.3 Scope expansion adopted in this repository
+### 17.3 Scope update adopted in this repository
 
-This project now maintains two additional **optional addenda**, not replacement templates:
-- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) reserves model-development uses (training, fine-tuning, post-training, distillation, model-improvement evaluation) and persistent model-directed uses (embeddings, indexes, RAG and knowledge bases) across all AI providers and model types. A narrow verified temporary user-assistance path does not override stricter terms in the chosen NA base template.
-- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) prohibits all AI-system participation in the Licensed Project lifecycle, including local/self-hosted and open-weight systems. This is the strictest separate opt-in route, not a claim that every independent AI use is unlawful.
+This project withdraws the provider-neutral modules temporarily introduced in version 1.1.458. They are replaced by two targeted optional modules:
+- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) appends to one complete NA-1.3 base template and extends the Anthropic Excluded Party definition to investors, their other portfolio companies and current/former network personnel.
+- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) appends to one complete NA-STRICT-1.0 base template and adds the same capital/personnel network to the strict Anthropic-specific project restriction.
 
-Existing 30 base templates, both original NA canonical addenda and all existing LicenseRef identifiers remain unchanged. A combined text must include a full base template plus the complete selected module, use a new composite LicenseRef, and be adopted only by a Rights Holder with authority over the relevant contributions. The modules are custom source-available restrictions, not stand-alone licenses, not upstream MITNC clauses and not OSI-approved open-source licenses.
+No minimum investment threshold or general diversified-fund/passive-holding exception is used. A small public-market position may bring a portfolio company into the network. Family, social or political association alone is not enough; a defined investment, ownership, control, governance, employment, agency or representative link must be evidenced. The addenda explicitly do not prohibit unrelated AI providers solely because they are closed-weight.
+
+Existing 30 complete base templates, original NA canonical addenda, official license source sections and current LicenseRef identifiers remain unchanged. Each network module is appended to one compatible full base template and requires a new composite LicenseRef. The cross-provider addendum files have been removed from the current project tree; their historical drafting is retained only in version history.
 
 ### 17.4 Community tooling and acknowledgement boundaries
 
 Thanks to [ajowens001](https://github.com/ajowens001) for the review comments on history-rewrite safety and crawler/API boundaries; [aya71404](https://github.com/aya71404) for documenting the updated no-claude/guard safeguards; [lotar](https://github.com/lotar) for the maintainer clarification of Issue #227 and PR #54; and [toneywoo](https://github.com/toneywoo) for the layered treatment of training authorization and reciprocity discussion. Earlier sections credit other forks, scanners, registries and tools.
 
 Fork and tool sampling remains representative rather than exhaustive. External adoption indexes, scan results, badges and network feeds are snapshots with their own coverage limits; they are not independently verified adoption totals, legal determinations or proof of training.
+
+
+## 18. 2026-12-28 policy clarification: keep the Anthropic target, extend its documented network
+
+**Review date:** 2026-12-28. Upstream main remains the only official branch and is at [ae1b101](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22), merged from PR #230. The latest issue/PR search snapshot includes new opinions and discussions, but no upstream license amendment supersedes published MITNC-1.1.
+
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) remains open. Recent comments argue for separating input-side authorization from post-deployment duties such as weights-or-data disclosure, and caution that "ban all closed AI" is imprecise. This project rejects a blanket closed-model rule.
+- [Issue #234](https://github.com/the-shop/mitnc/issues/234) is an open opinion that No-Claude resistance should remain explicit. This project follows the explicit Anthropic-targeted approach.
+- [Issue #233](https://github.com/the-shop/mitnc/issues/233) remains an under-specified one-line suggestion to include another company; it does not provide an objective trigger or entity/relationship definitions.
+- [Issue #211](https://github.com/the-shop/mitnc/issues/211) remains a separate behavior-reciprocity proposal. It needs objective comparator criteria, attribution to controlled/affiliated entities, evidence, notice, cure and legal/safety exceptions before it could become an operative module.
+- [Issue #208](https://github.com/the-shop/mitnc/issues/208) concerns a separate Claude-GPL / model-weight release architecture, not an amendment to the current No-Anthropic exclusion.
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) remains open and unmerged. The safety learnings around dry-run migration, shallow-clone refusal, clean worktree checks, ref backups, tree verification, signatures and rollback remain useful, but the tool is not integrated and no history rewriting is run by this project.
+- [PR #230](https://github.com/the-shop/mitnc/pull/230) remains a documentation-only merge. Issue #227 maintainer comments explain current MITNC-1.1 and do not create a new text version.
+
+The project version is now **1.1.461** (upstream baseline 1.1 plus local maintenance revision 461). Its policy update withdraws the temporary cross-provider AI modules and adds the Anthropic-specific capital/personnel network addenda. The no-minimum investment test is intentionally broad and may include publicly traded portfolio companies; the scope guide explains the evidence standard and practical impact. This is a project-authored choice, not an upstream MITNC amendment.
+
+Fork and tooling review remains representative, not exhaustive. Acknowledgements are not endorsements, verified adoption totals or legal determinations.

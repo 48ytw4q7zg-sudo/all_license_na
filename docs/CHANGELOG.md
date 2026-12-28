@@ -1,9 +1,20 @@
 # Changelog
 
-## 1.1.458 — 2026-12-28 (project maintenance revision)
+## 1.1.461 — 2026-12-28 (project maintenance revision)
+
+- Set project version to 1.1.461: upstream baseline series 1.1 plus local maintenance revision 461. This is not an upstream release, Git tag or commit hash.
+- Replaced the temporary provider-neutral AI modules from 1.1.458 with two Anthropic-specific network addenda: NA-ANTHROPIC-NETWORK-1.0 for NA-1.3 and NA-ANTHROPIC-NETWORK-STRICT-1.0 for NA-STRICT-1.0.
+- Extended the Anthropic Excluded Party network to direct/indirect investors in Anthropic, those investors' other portfolio companies, and current/former personnel of the defined network. The investment test has no minimum percentage or general passive-fund exception; the documentation warns that small public-market holdings can bring portfolio companies within scope.
+- Explicitly rejected a blanket closed-weight AI ban. Unrelated AI providers remain outside the restriction unless independently network-linked or knowingly routing the Work to Anthropic.
+- Updated every language README, bilingual installation instructions, scope/reciprocity decisions, legal guidance, strict-profile guide, exclusion register, project maps, upstream comparison and repository validator.
+- Preserved all 30 complete base templates, official source-license text, existing canonical NA addenda, existing LicenseRef identifiers, legacy CS-1.0 materials and root GPL-3.0-only LICENSE.
+
+# Changelog
+
+## 1.1.458 — 2026-12-28 (historical project maintenance revision; superseded)
 
 - Set the project maintenance version to 1.1.458: the first two components follow the upstream baseline series (MITNC 1.1); the third component is the local maintenance revision counter. This is not an upstream release, Git tag, or commit hash.
-- Added two optional provider-neutral AI scope addenda: NA-AI-RESERVATION-1.0 (cross-provider reservation for model development and persistent retrieval) and NA-AI-STRICT-1.0 (no AI-system use in the Licensed Project lifecycle).
+- Temporarily introduced provider-neutral AI addenda. These were withdrawn in project maintenance version 1.1.461 after the scope was clarified to remain exclusively Anthropic-targeted; those files are no longer current options.
 - Added bilingual AI scope/reciprocity decision guides; documented why Issue #90's broad closed-model category and Issue #211's under-defined reciprocity trigger are not automatically adopted.
 - Updated all full and summary language README entry points, project directory guides, legal guidance, strict-profile guidance, upstream research and validation rules.
 - Recorded upstream PR #54 history-rewrite safeguards, the Issue #227 maintainer clarification, and the distinction between merged upstream policy, unmerged proposals and independent Fork/tool work.
@@ -163,3 +174,4 @@
 - Refreshed upstream research for PR #156 / Issue #155 (all-AI-training proposal), PR #59, PR #95, Issue #154 and Issue #15 discussion; recorded newly observed Fork branches and the Robotic gcore-exports branch.
 - Verified the Robotic gcore-exports rules use the same 19 IP/CIDR entries and five ASNs already covered; no new crawler-domain inventory or additional IP prefix was found.
 - Rechecked local branches: ten owner-attributed historical branches remain divergent/stale; no whole-branch merge was made because it would risk reverting newer main content. GitHub currently marks main protected, but detailed rules remain inaccessible to the connected integration.
+

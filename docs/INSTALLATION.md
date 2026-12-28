@@ -775,19 +775,21 @@ Before publishing:
 For optional self-hosted TDM notices and other technical practices, see [ADOPTION.md](ADOPTION.md). For scope and compatibility boundaries, see [LEGAL.md](LEGAL.md).
 
 
-## 9. Optional provider-neutral AI scope addenda
+## 9. Optional Anthropic investment-network addenda
 
-The existing 30 complete templates remain unchanged. A Rights Holder may optionally combine **one** additional provider-neutral module with one complete base template:
+The existing 30 complete base templates remain unchanged. Rights Holders may optionally append one Anthropic-network extension to its matching base edition:
 
-- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md) reserves model-development uses and persistent AI retrieval/knowledge-base uses across providers. Its narrowly conditioned session-assistance allowance applies only when the chosen base license does not already prohibit the route.
-- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md) is the strongest option: it prohibits any AI System in the Licensed Project lifecycle, including local, self-hosted, open-weight, enterprise and zero-retention systems.
+- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) must be appended to one complete NA-1.3 template.
+- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) must be appended to one complete NA-STRICT-1.0 template.
 
-These are addenda, not complete licenses. To adopt one:
+The modules target Anthropic, its direct/indirect investors, those investors' other portfolio companies, and defined current/former personnel. There is no minimum investment percentage or general passive-fund exception. They do not prohibit unrelated AI providers merely because they are closed-weight.
 
-1. Download and review one complete base template at a pinned commit SHA, as described above.
-2. Download the full selected addendum from the same reviewed commit and append it **after the entire base template**, without removing or editing either the official original-license section or the base NA addendum.
-3. Replace the base template's single SPDX-License-Identifier value with one new composite LicenseRef value that identifies both the base edition and the addendum. Example: LicenseRef-MITNA-1.3-AI-RESERVATION-1.0 or LicenseRef-MITNA-Strict-1.0-AI-STRICT-1.0. Use the same identifier in package metadata and notices.
-4. Retain the full combined text, original copyright and third-party notices, and provenance/flow-down information. Do not apply it to components or contributions you do not own or have authority to relicense.
-5. Review compatibility with the chosen base license and contributor agreements. CC0/Unlicense combinations and copyleft additional-restriction rules require particular care. Obtain qualified jurisdiction-specific legal review for significant deployments.
+Adoption procedure:
 
-Choose one provider-neutral module; do not stack both. The strict module is a no-AI project-lifecycle condition, not merely a stricter training opt-out. Read the [AI scope and reciprocity guide](AI-SCOPE-AND-RECIPROCITY.md) before adoption.
+1. Download and review one complete compatible base template at a pinned commit SHA.
+2. Download the full matching Anthropic Network Addendum from the same reviewed commit. Append it after the entire base template; do not edit the official Original License text or existing canonical NA addendum.
+3. Replace the base template's single SPDX-License-Identifier value with a distinct composite LicenseRef. For example: LicenseRef-MITNA-1.3-ANTHROPIC-NETWORK-1.0 or LicenseRef-MITNA-Strict-1.0-ANTHROPIC-NETWORK-STRICT-1.0. Use the same identifier in package metadata and notices.
+4. Retain all copyright notices, third-party license notices, provenance and flow-down information. Apply the combined terms only to rights you own or are authorized to license.
+5. Review the no-minimum investment test carefully: a small interest in a public portfolio company can cause it to be included. Check contributor authority, copyleft additional-restriction rules, CC0/Unlicense conflicts, and downstream terms. Obtain qualified jurisdiction-specific legal review.
+
+Do not stack both network modules. The standard module supplements NA-1.3; the strict module supplements NA-STRICT-1.0. Neither is a stand-alone license or a ban on all closed AI. Read the [scope and investment-network guide](AI-SCOPE-AND-RECIPROCITY.md) before adoption.

@@ -16,7 +16,7 @@ LICENSES = ROOT / "licenses"
 READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
-PROJECT_VERSION = "1.1.458"
+PROJECT_VERSION = "1.1.461"
 SPDX_LIST_VERSION = "v3.29.0"
 
 README_FILES = [
@@ -98,43 +98,51 @@ def check_tdmrep_template() -> None:
         )
 
 
-def check_optional_ai_addenda() -> None:
-    """Validate canonical provider-neutral addenda without rewriting existing NA text."""
+def check_anthropic_network_addenda() -> None:
+    """Validate the two optional Anthropic-only network modules."""
     requirements = {
-        "NA-AI-RESERVATION-1.0-ADDENDUM.md": (
-            "Model Development Use",
-            "Persistent Model-Directed Use",
-            "Temporary User-Directed Inference",
-            "any AI Provider",
-            "specific written agreement",
+        "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md": (
+            "Anthropic Investor",
+            "Investor Portfolio Entity",
+            "Anthropic Network Personnel",
+            "No percentage or passive-investment safe harbor",
+            "Other AI providers are not categorically excluded",
             "not a stand-alone license",
         ),
-        "NA-AI-STRICT-1.0-ADDENDUM.md": (
-            "AI-Linked Project Activity",
-            "Licensed Project",
-            "No AI use in the Licensed Project",
-            "local",
+        "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md": (
+            "Anthropic Investor",
+            "Investor Portfolio Entity",
+            "Anthropic Network Personnel",
+            "Strict Anthropic-only project condition",
+            "Other AI providers remain outside this restriction",
             "not a stand-alone license",
         ),
     }
     for filename, markers in requirements.items():
         path = LICENSES / filename
         if not path.is_file():
-            fail(f"{filename}: optional AI addendum is missing")
+            fail(f"{filename}: Anthropic network addendum is missing")
             continue
         text = read_text(path)
         for marker in markers:
             if marker not in text:
-                fail(f"{filename}: missing scope marker {marker!r}")
+                fail(f"{filename}: missing Anthropic-network marker {marker!r}")
         if "SPDX-License-Identifier:" in text:
-            fail(f"{filename}: modules must not advertise a stand-alone SPDX identifier")
+            fail(f"{filename}: addendum must not advertise a stand-alone SPDX identifier")
         if "NA-edition author:** Qxw" not in text or "Upstream concept" not in text:
             fail(f"{filename}: missing project provenance / author attribution")
+
+    for obsolete in (
+        "NA-AI-RESERVATION-1.0-ADDENDUM.md",
+        "NA-AI-STRICT-1.0-ADDENDUM.md",
+    ):
+        if (LICENSES / obsolete).exists():
+            fail(f"{obsolete}: obsolete provider-neutral addendum must be removed")
 
     for filename in ("AI-SCOPE-AND-RECIPROCITY.md", "AI-SCOPE-AND-RECIPROCITY.zh-CN.md"):
         path = DOCS / filename
         if not path.is_file():
-            fail(f"{filename}: AI scope decision guide is missing")
+            fail(f"{filename}: Anthropic scope decision guide is missing")
 
 
 def fetch_spdx(spdx_id: str) -> str | None:
@@ -269,11 +277,11 @@ def check_readme(path: Path) -> None:
     if path.name == "README.zh-CN.md":
         if "VERSION 文件当前记录 **1.3.1**" in text:
             fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
-        if "VERSION 文件当前记录 **1.1.458**" not in text:
-            fail("README.zh-CN.md: current VERSION 1.1.458 claim is missing")
+        if "VERSION 文件当前记录 **1.1.461**" not in text:
+            fail("README.zh-CN.md: current VERSION 1.1.461 claim is missing")
     if "MITNC-1.1" not in text:
         fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
-    for marker in ("1.1.458", "NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0"):
+    for marker in ("1.1.461", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0"):
         if marker not in text:
             fail(f"{path.name}: missing version or optional AI scope marker {marker!r}")
     if path.name == "README.md":
@@ -318,7 +326,7 @@ def check_readme(path: Path) -> None:
             "POLICY-DECISIONS.zh-CN.md", "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.zh-CN.md",
-            "NA-AI-RESERVATION-1.0-ADDENDUM.md", "NA-AI-STRICT-1.0-ADDENDUM.md",
+            "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md", "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md",
         )
     elif path.name == "README.md":
         required_docs = (
@@ -327,16 +335,16 @@ def check_readme(path: Path) -> None:
             "POLICY-DECISIONS.md", "EXCLUSION-REGISTER.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.md",
-            "NA-AI-RESERVATION-1.0-ADDENDUM.md", "NA-AI-STRICT-1.0-ADDENDUM.md",
+            "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md", "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md",
         )
     else:
         required_docs = (
             "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.md",
-            "NA-AI-RESERVATION-1.0-ADDENDUM.md", "NA-AI-STRICT-1.0-ADDENDUM.md",
+            "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md", "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md",
         )
-    for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "AI-SCOPE-AND-RECIPROCITY"):
+    for marker in ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "AI-SCOPE-AND-RECIPROCITY"):
         if marker not in text:
             fail(f"{path.name}: missing optional AI scope documentation marker {marker!r}")
     for link in required_docs:
@@ -403,11 +411,11 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.md":
-            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "#90", "#211", "1.1.458"):
+            for marker in ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211", "1.1.461"):
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.zh-CN.md":
-            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "#90", "#211", "1.1.458"):
+            for marker in ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211", "1.1.461"):
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "PROJECT-PURPOSE.md":
@@ -439,7 +447,7 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing exclusion-register marker {marker!r}")
         elif name == "EXCLUSION-REGISTER.zh-CN.md":
-            for marker in ("外部事实 / 来源记录", "权利人政策选择", "未经核实 / 证据受限", "E-005", "未规定自动日落"):
+            for marker in ("外部事实 / 来源记录", "权利人政策选择", "未经核实 / 证据受限", "E-005", "E-006", "未规定自动日落"):
                 if marker not in text:
                     fail(f"{name}: missing exclusion-register marker {marker!r}")
         elif name == "POLICY-DECISIONS.md":
@@ -548,7 +556,9 @@ def main() -> int:
     else:
         zh_tw_text = read_text(zh_tw)
         for marker in ("# all_license_na", "README.zh-CN.md", "NA-1.3", "NA-STRICT-1.0",
-                       "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md", "source-available"):
+                       "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md", "source-available",
+                       "1.1.461", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0",
+                       "不設最低比例", "不會只因閉源而被禁止"):
             if marker not in zh_tw_text:
                 fail(f"README.zh-TW.md: missing landing-summary marker {marker!r}")
         if len(zh_tw_text) < 1500:
@@ -558,7 +568,7 @@ def main() -> int:
         fail("README.en.md: English compatibility entry point is missing")
     else:
         en_text = read_text(en_pointer)
-        for marker in ("1.1.458", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md"):
+        for marker in ("1.1.461", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md", "NA-ANTHROPIC-NETWORK-1.0"):
             if marker not in en_text:
                 fail(f"README.en.md: missing compatibility-entry marker {marker!r}")
 
@@ -743,8 +753,8 @@ def main() -> int:
                 "gcore-exports", "PURPOSE-TEMPLATE", "LICENSE-SCANNER-COMPATIBILITY",
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
                 "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
-                "#211", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
-                "ae1b101", "2026-12-28", "TDMRep", "templates/tdmrep.json",
+                "#211", "#234", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
+                "ae1b101", "2026-12-28", "TDMRep", "templates/tdmrep.json", "#234", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.",
                 "CTanNH/mit-minus", "wwxxzz666/open-knowledge-mitnc",
                 "manuelpaulo/awesome-mitnc", "no-claude/guard",
                 "nagisanzenin/mitnc-pulse", "alesha-pro/mitnc-radar",
@@ -785,7 +795,7 @@ def main() -> int:
                 fail(f"{name}: missing adopter-guide marker {marker!r}")
 
     check_tdmrep_template()
-    check_optional_ai_addenda()
+    check_anthropic_network_addenda()
     check_markdown_local_links()
 
     for warning in warnings:
@@ -798,7 +808,7 @@ def main() -> int:
     print(
         f"OK: {len(BASE_LICENSES)} NA-1.3 base templates, legacy CS-1.0/NA-1.2, "
         f"{len(README_FILES)} full localized READMEs, project guides, strict-profile notes, "
-        "upstream research, TDMRep manifest, optional AI addenda, VERSION and GPL-3.0-only LICENSE validated"
+        "upstream research, TDMRep manifest, Anthropic-network addenda, VERSION and GPL-3.0-only LICENSE validated"
     )
     return 0
 

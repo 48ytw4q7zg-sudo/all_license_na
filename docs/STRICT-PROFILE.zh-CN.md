@@ -129,3 +129,10 @@ CC0-1.0 和 Unlicense 严格版保留了公有领域奉献/权利放弃内容。
 ## 10. 排除登记册与审查状态
 
 各类排除的依据、作品/项目范围、证据标签、审查/结束状态和核验局限见 [EXCLUSION-REGISTER.zh-CN.md](EXCLUSION-REGISTER.zh-CN.md)。该文件仅供说明；真正适用的仍是采用者选择的完整 `*_NA_STRICT.md` 文件。政策取舍与 CC0/Unlicense 兼容性警告见 [POLICY-DECISIONS.zh-CN.md](POLICY-DECISIONS.zh-CN.md)。
+
+
+## 可选的严格 Anthropic 投资网络扩展
+
+如权利人希望 NA-STRICT-1.0 同时覆盖 Anthropic 的资本和人员关系网络，可将[NA-ANTHROPIC-NETWORK-STRICT-1.0 附加条款](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)完整追加到一份 NA-STRICT-1.0 模板之后。它覆盖 Anthropic 投资者、这些投资者投资的其他投资组合公司，以及定义网络中现任/前任人员；不设置最低投资比例，也没有一般性的被动基金安全港，并保留严格版对 Anthropic 产品/服务在被许可项目全生命周期中的限制。
+
+这**不是**禁止所有 AI 服务商或所有闭源模型。与 Anthropic 无关的服务商仅在其自身符合 Anthropic 网络定义或明知将作品路由给 Anthropic 时才被覆盖。追加时必须保留官方基础许可证正文和现有严格版附加条款，并使用新的复合 LicenseRef。采用前请阅读[Anthropic 投资网络说明](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)及其法律/兼容性警告。

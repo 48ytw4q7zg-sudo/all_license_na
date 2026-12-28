@@ -1,55 +1,79 @@
-# AI Scope, Provider Neutrality, and Optional Strict Addenda
+# Anthropic Scope, Investment-Network Exclusion and Policy Decisions
 
-**Project version:** 1.1.458  
+**Project version:** 1.1.461  
 **Review snapshot:** 2026-12-28  
-**Current upstream baseline:** the-shop/mitnc MITNC-1.1, upstream `main` at [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22).
+**Upstream baseline:** the-shop/mitnc MITNC-1.1; upstream main at [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22).
 
-## 1. Decision
+## 1. Scope decision
 
-The project keeps its published `NA-1.3` and `NA-STRICT-1.0` canonical addenda and all 30 complete templates unchanged. Existing custom license texts and their LicenseRef identifiers are compatibility-sensitive; a scope expansion must not silently rewrite a version that adopters may already have copied.
+This project is explicitly and exclusively targeted at **Anthropic, PBC and the objectively defined people and entities connected to its corporate, capital-investment, portfolio and personnel network**. It does not impose a general ban on all closed-weight AI, all proprietary models, all commercial AI providers, or AI use in general.
 
-To extend coverage beyond Anthropic without confusing different policy choices, this project now maintains two **official, optional, provider-neutral addenda**:
+The 1.1.461 update replaces the provider-neutral AI modules previously drafted in project version 1.1.458. Those cross-provider modules are withdrawn from this repository and are not operative project options. Their files have been removed. The current optional modules are:
 
-- [`NA-AI-RESERVATION-1.0`](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md): reserves model-development and persistent model-directed uses across **all AI providers and model types**. It covers training, fine-tuning, post-training, distillation, model-improvement evaluation, synthetic training data, embeddings, persistent retrieval indexes, and AI knowledge bases. It permits only a narrow, verified, session-scoped user-assistance path where the provider's actual terms/settings prohibit training and persistent retention. It does not override a stricter Anthropic-specific prohibition already present in the selected NA template.
-- [`NA-AI-STRICT-1.0`](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md): the most restrictive optional module. It prohibits **any AI System use in the Licensed Project lifecycle**, whether the system is local or remote, open-weight or closed-weight, paid or free, and whether or not it retains prompts or trains on them. It still permits unrelated AI use that does not involve the Work or Licensed Project.
+- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md): appends to one complete NA-1.3 template. It expands the existing Anthropic-specific Excluded Party definition to include Anthropic investors, those investors' other portfolio companies, and current/former personnel in the defined network.
+- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md): appends to one complete NA-STRICT-1.0 template. It applies the same extended capital/personnel network and retains the strict prohibition on using Anthropic products/services in the Licensed Project lifecycle.
 
-These modules are appended to one complete base template. They are not stand-alone licenses and do not increase the count of the repository's 30 complete base templates. The full Base License and chosen addendum must be included in the adopter's own LICENSE file. The composite must receive its own `LicenseRef-` identifier; for example, `LicenseRef-MITNA-1.3-AI-RESERVATION-1.0` or `LicenseRef-MITNA-Strict-1.0-AI-STRICT-1.0`. Preserve the official base-license portion exactly. Do not replace the original license text, strip third-party notices, or apply the combined terms to material the adopter does not own or have authority to relicense.
+Neither module is a stand-alone license. Append exactly one applicable module after the complete compatible base template; retain the complete Original License and existing NA addendum unchanged; replace the single base SPDX-License-Identifier value with a distinct composite LicenseRef; and use the same identifier in package metadata. Example identifiers are:
 
-## 2. Why not simply ban every closed AI model?
+- LicenseRef-MITNA-1.3-ANTHROPIC-NETWORK-1.0
+- LicenseRef-MITNA-Strict-1.0-ANTHROPIC-NETWORK-STRICT-1.0
 
-Upstream Issue [#90](https://github.com/the-shop/mitnc/issues/90) proposed prohibiting systems with closed weights, datasets, and training methodologies. The discussion contained materially different views: some contributors supported broad restrictions; others warned that a blanket ban could target unrelated research and give every closed-model provider an incentive to impose the same restrictions. Issue [#233](https://github.com/the-shop/mitnc/issues/233), saying only "Like OpenAI for instance", did not specify an objective trigger or covered entities.
+The composite is a custom, source-available license text, not the unmodified base license and not an OSI-approved open-source license. Only the actual Rights Holder, or an authorized representative, may adopt it for rights they own or control.
 
-The project therefore chose a stronger and more operationally precise boundary: **the reservation follows the use of the Work, not a provider blacklist or the mere closed/open label of a model**. The baseline addendum reserves training and persistent model-directed uses from every provider, including open-weight providers. A conventional, transient AI-assistance request is allowed only under the explicit conditions in the addendum and only where the selected Base License does not prohibit it. A rights holder who wants the maximum restriction can choose the strict module, which prohibits all AI involvement in the Licensed Project.
+## 2. How the Anthropic network is defined
 
-This approach responds to the broad-scope concern without making "closed AI" a vague legal category. It also retains the original Anthropic-specific NA policy for adopters who specifically want that named exclusion.
+The extension uses explicit relationship categories rather than an AI-provider blacklist:
 
-## 3. Reciprocity proposal: considered, not merged as an automatic trigger
+1. **Anthropic Group:** Anthropic, PBC, entities under direct or indirect control/common control, and successors or entities acquiring substantially all relevant business/assets.
+2. **Anthropic Investors:** every direct or indirect investor in Anthropic or in a vehicle holding an Anthropic investment. The definition includes investment funds, SPVs, beneficial owners, GP/managing members, fund managers/advisers/sponsors, LPs or participants with an economic interest in the Anthropic investment, and co-investors whose capital is pooled or syndicated into it.
+3. **Investor Portfolio Entities:** any company or legal entity in which an Anthropic Investor has ever held any direct or indirect investment, equity, beneficial, voting, profit, distribution, economic or governance interest. This includes the investor's other portfolio companies and their parent/subsidiary/common-control entities.
+4. **Network Personnel:** current and former owners, beneficial owners, partners, directors, board members, officers, executives, employees, interns, contractors, consultants, advisers, agents and representatives of the defined network entities, including board appointees of Anthropic Investors.
 
-[Issue #211](https://github.com/the-shop/mitnc/issues/211) proposed a behavior-based "No Double-Standard" reciprocity rule for entities that benefit from a work while imposing asymmetrical restrictions on external research. The concept may be useful as a separate future option, but its current draft does not yet define sufficiently objective thresholds for comparable restrictions, attribution across affiliates, admissible evidence, notice, cure, and mandatory safety/legal exceptions. A public terms-of-service page alone should not automatically terminate every license held by every related entity.
+There is **no minimum investment percentage** and no general safe harbor for diversified funds, passive holdings, public-market shares, small investments, former employment, divestment or retirement. A qualifying link remains relevant even after it ends. Accordingly, a venture investor with a small holding in a public company may cause that public company to fall within the defined network. A pooled vehicle's participants may also be covered to the extent they have a beneficial or economic interest in the Anthropic investment.
 
-This project therefore does **not** make Issue #211's unfinished reciprocity trigger an automatic condition of the existing NA templates. The provider-neutral addenda instead reserve concrete uses of the licensed Work. A future reciprocity module should have its own name, LicenseRef, notice procedure, evidence standard, cure path, safe harbors, and versioned canonical text.
+The scope is deliberately broad because the requested policy is network-wide. It is not an unlimited theory of guilt by association: family or kinship, friendship, nationality, politics, shared education, common customers, suppliers or social contacts do not alone establish a connection. A person or entity must meet a defined investment, ownership, control, governance, employment, agency or representation test. The relationship relied on must be supported by Publicly Verifiable Evidence or other lawfully available records.
 
-## 4. Upstream status and community implementation ideas
+## 3. Other AI providers and ordinary research
 
-As checked on 2026-12-28:
+A company is **not** excluded merely because it develops a closed-weight model, keeps its datasets private, operates commercially, or offers a hosted AI service. Open-weight/local models are not automatically exempt either: they are treated like any other provider, and are affected only if they independently meet the Anthropic-network definitions or knowingly route the Work to Anthropic.
 
-- Upstream `main` contains only the `main` branch and points to commit [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22).
-- [PR #230](https://github.com/the-shop/mitnc/pull/230) merged documentation and a TDMRep manifest; it did not change the upstream license text.
-- [Issue #227](https://github.com/the-shop/mitnc/issues/227) closed after maintainer [lotar](https://github.com/lotar) clarified that the No-Claude-to-No-Capture shift in MITNC-1.1 is intentional; §2(d) is a narrow, express exception for session-scoped inference by an independent user; status follows conduct under the text without a blacklist registry; and public cure is based on 30 consecutive days of verifiable remediation. These are maintainer explanations of the published v1.1 text, not a new release or amendment.
-- [PR #54](https://github.com/the-shop/mitnc/pull/54) remains an open community CLI / GitHub Action proposal. Its discussion now documents useful safeguards for any history-rewrite tool: dry-run by default, refuse shallow clones and dirty worktrees, preserve unaffected commit IDs/signatures, back up refs, verify rewritten trees, and never push automatically. This repository documents those practices but does not run history scrubbing or integrate a destructive migration tool.
-- The same PR discussion emphasizes that robots.txt and published CIDR blocks cover only declared network crawlers; they do not stop a cloud AI API being invoked through another hosting platform. Machine-readable reservations are signals, not firewalls or proof of training.
+Examples:
+- A closed-weight model provider with no defined Anthropic capital, control, personnel or agency link is not excluded by these modules.
+- A local open-weight model unrelated to Anthropic is not excluded by these modules.
+- A portfolio company in which an Anthropic Investor holds any qualifying investment interest is excluded even if it is not an AI company and has no product integration with Anthropic.
+- A third-party model router is covered only when it knowingly routes the Work to Anthropic or acts for a Network Excluded Party.
 
-## 5. Compatibility, consent, and legal boundaries
+Unrelated AI use, independent criticism, public-interest research, security auditing, benchmarking or commentary about Anthropic is not prohibited merely because it concerns AI or Anthropic, provided it does not involve an Excluded Use of the Work or project-specific work for a Network Excluded Party. The existing NA-1.3 rule against knowingly processing the covered Work through an Anthropic Product or Service remains in force.
 
-1. A new addendum applies only when a Rights Holder knowingly adopts the complete combined text for rights it owns or controls. It does not retroactively revoke irrevocable permissions already granted under an earlier version.
-2. A repository may contain third-party, vendored, generated, or multi-contributor material. The repository maintainer cannot necessarily relicense every file. Keep upstream notices and obtain the required contributor / rights-holder permissions.
-3. The added restrictions may conflict with the permissions, additional-restriction rules, patent grants, downstream terms, or public-domain mechanisms of a chosen base license. Compatibility must be reviewed for the actual project and jurisdiction. A complete combined text is a custom, source-available license, not the unmodified base license and not an OSI-approved open-source license.
-4. The addenda do not claim that every model weight, output, embedding, parameter, or learned fact is automatically a copyright derivative. Contractual restrictions apply only to conduct within the scope of a valid agreement and only to the extent applicable law permits.
-5. TDMRep, robots.txt, HTTP headers, watermarks, and network indicators are complementary notices or evidentiary aids. None guarantees technical prevention, complete coverage, or proof of model training.
+## 4. Upstream discussion and project decision
 
-## 6. Versioning
+The latest upstream discussion does not establish a community consensus for banning every closed model:
 
-The repository maintenance version `1.1.458` uses the first two components to track the upstream baseline series (`1.1`) and the third component as this project's independent maintenance revision counter. It is not an upstream release number, a Git commit SHA, a Git tag, or a statement that upstream adopted these addenda. The custom license edition identifiers remain independent and are shown in each complete template or optional addendum.
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90), "Maybe ban all closed ai?", remains an open proposal. The latest comments include a more precise distinction between input-side authorization and optional post-deployment reciprocity, and caution against the loose phrase "ban them all." The project therefore does not adopt a blanket closed-model ban.
+- [Issue #233](https://github.com/the-shop/mitnc/issues/233) remains a one-line suggestion to extend to another company. It does not define covered entities, thresholds, evidence, notice or cure.
+- [Issue #234](https://github.com/the-shop/mitnc/issues/234) explicitly argues that No-Claude should remain clearly named. The project preserves the Anthropic-specific target and makes the expanded relationship network explicit.
+- [Issue #211](https://github.com/the-shop/mitnc/issues/211) proposes conduct-based "No Double-Standard" reciprocity. Its comparator, scope, evidence and safe-harbor details remain under-defined; it is not made an automatic trigger in the NA templates.
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) remains open and unmerged. Its latest discussion documents useful safeguards for migration/history tooling: dry-run first, refuse shallow clones and dirty worktrees, preserve unaffected commit IDs/signatures, back up refs, verify tree hashes, use rollback and never push rewritten history automatically. This repository documents those safeguards but does not run destructive migration on adopters' repositories.
+- [PR #230](https://github.com/the-shop/mitnc/pull/230) merged documentation and a TDMRep manifest only; it did not amend the upstream license text. The maintainer's [Issue #227 clarification](https://github.com/the-shop/mitnc/issues/227) explains the published MITNC-1.1 text and is not a new release.
+
+## 5. Legal, evidence and compatibility boundaries
+
+1. The addenda define who receives no public grant under the combined license. They do not declare that every covered person has committed wrongdoing, infringed copyright or violated a law.
+2. The Rights Holder must own or control the rights in each covered contribution. Repository ownership, employment, upload access or maintainership alone does not confer relicensing authority over third-party material.
+3. Public filings, company/fund records, audited financial statements, investor announcements and authorized disclosures can support a relationship determination. Rumor, model name similarity, social relationships or unverified database records are not enough by themselves.
+4. No kinship-only exclusion is imposed. Family members are covered only if they independently satisfy an investment, ownership, control, governance, employment, agency or representative test.
+5. The restrictions do not claim ownership over facts, ideas, methods, functionality or every model output. Statutory exceptions, fair use, TDM rules, non-waivable rights and other mandatory law remain applicable.
+6. The very broad no-threshold investment test may include publicly traded portfolio companies and fund participants. That is a deliberate consequence of the requested policy, not a statement that the rule is easy to audit or enforce. It may make the combined license unsuitable for projects whose users, dependencies or distribution channels include broad institutional investors.
+7. These modules may conflict with copyleft additional-restriction rules, public-domain dedications, contributor agreements or downstream obligations. In particular, CC0 and Unlicense combinations remain high-risk. Obtain qualified, jurisdiction-specific legal review before adoption.
+
+## 6. Adoption instructions
+
+1. Choose one complete NA-1.3 base template for the standard network extension, or one complete NA-STRICT-1.0 template for the strict extension.
+2. Append the full matching Anthropic Network Addendum after the complete base template. Do not remove or rewrite the official source license text or the existing canonical NA addendum.
+3. Replace the base template's single SPDX-License-Identifier with the correct composite LicenseRef and use it consistently in the package metadata, notices and repository documentation.
+4. Retain all original notices, third-party license notices, provenance and downstream flow-down terms.
+5. Apply the combined license only to rights the adopting Rights Holder owns or is authorized to license. Do not relicense vendored or multi-contributor components without the necessary permissions.
+6. Keep technical controls separate. Robots.txt, TDMRep, HTTP headers, CIDR lists and watermarks are supplementary notices/signals, not firewalls or proof that model training occurred.
 
 ---
 

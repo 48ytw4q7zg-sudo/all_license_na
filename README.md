@@ -13,6 +13,10 @@
 
 **AI-use scope options (new in 1.1.458):** The original 30 complete base templates and their LicenseRefs remain unchanged. Rights holders may optionally append the provider-neutral [NA-AI-RESERVATION-1.0 addendum](licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md), reserving training, fine-tuning, distillation, model-improvement evaluation, persistent embeddings, RAG and AI knowledge-base use across all providers; or choose the stricter [NA-AI-STRICT-1.0 addendum](licenses/NA-AI-STRICT-1.0-ADDENDUM.md), which prohibits any AI system in the Licensed Project lifecycle. These are separate, project-maintained addenda, not stand-alone licenses or upstream MITNC terms. Read the [scope and reciprocity decision](docs/AI-SCOPE-AND-RECIPROCITY.md) and [Chinese guide](docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md) before combining one with a base template. A composite needs its own LicenseRef and rights-holder authority.
 
+
+
+The investment test has no minimum investment percentage or general passive-fund exception: a qualifying small holding can bring another portfolio company, including a public company, into scope. Current and former personnel of covered network entities are included. Family, friendship or social contact alone does not trigger exclusion; the connection must meet a defined investment, ownership, control, governance, employment or agency test supported by evidence.
+
 **Upstream follow-up (2026-12-28):** PR #230 has merged as documentation only; Issue #227 is closed with maintainer clarification of the published v1.1 text. PR #54 remains an unmerged community tool proposal; its new history-rewrite safety practices are documented, not run here. Issue #90's blanket closed-model proposal and Issue #211's behavior-based reciprocity idea remain contested/under-defined; neither is treated as upstream policy. See the dated [upstream research log](docs/UPSTREAM.en.md).
 
 **Repository:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)

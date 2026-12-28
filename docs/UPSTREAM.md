@@ -905,23 +905,42 @@ ISC 官方原文包含 <year> 与 <owner> 占位符，安装指南现已说明�
 
 | 项目 | 本次核查状态 | 本项目处理 |
 |---|---|---|
-| [Issue #90](https://github.com/the-shop/mitnc/issues/90)，广泛禁止闭源 AI | 开放；评论对一概排除供应商或按具体用途保留授权存在分歧 | 不把“闭源权重”单独作为法律触发条件；新增基于具体模型开发和持久化检索用途的供应商中立模块。 |
+| [Issue #90](https://github.com/the-shop/mitnc/issues/90)，广泛禁止闭源 AI | 开放；评论对一概排除供应商或按具体用途保留授权存在分歧 | 不采纳一概禁止闭源模型；保留 Anthropic 明确目标，扩展其可核验的资本/人员网络。 |
 | [Issue #233](https://github.com/the-shop/mitnc/issues/233)，扩展其他公司 | 开放；只有“例如 OpenAI”一句，没有触发条件、主体或证据定义 | 不添加未定义的公司清单，也不静默扩大现有 Anthropic 专项 LicenseRef。 |
 | [Issue #211](https://github.com/the-shop/mitnc/issues/211)，No Double-Standard 互惠 | 开放；概念草案定义仍不完整 | 保留为未来独立模块候选；成为可执行条款前，必须定义客观比较标准、主体判断、证据、通知、补救和法律/安全港。 |
-| [Issue #234](https://github.com/the-shop/mitnc/issues/234)，保留明确 No-Claude 命名 | 开放意见，反对 v1.1 命名转向 | 保留本项目独立的 Anthropic 专项 NA 版本；供应商中立扩展不会抹去原始使用场景。 |
+| [Issue #234](https://github.com/the-shop/mitnc/issues/234)，保留明确 No-Claude 命名 | 开放意见，反对 v1.1 命名转向 | 保持 No-Anthropic / No-Claude 的明确身份，只扩展已定义的 Anthropic 关系网络。 |
 | [PR #225](https://github.com/the-shop/mitnc/pull/225) | 已关闭；提出 MITNC-1.c 正文变更 | 不将其视为上游已发布许可证文本。 |
 | [PR #217](https://github.com/the-shop/mitnc/pull/217) | 开放；提出自动、无理由拒绝申诉 | 不采纳；这不是可靠的通知或程序保障机制。 |
 
-### 17.3 本项目本次采用的适用范围扩展
+### 17.3 本项目本次采用的范围调整
 
-本项目新增两份**可选附加条款**，不是替换模板：
-- [NA-AI-RESERVATION-1.0](../licenses/NA-AI-RESERVATION-1.0-ADDENDUM.md)：对所有 AI 供应商和模型类型保留模型开发用途（训练、微调、后训练、蒸馏、模型改进评测）以及持续模型用途处理（嵌入、索引、RAG 和知识库）。经核实的临时用户辅助路径不会覆盖所选 NA 基础模板中更严格的限制。
-- [NA-AI-STRICT-1.0](../licenses/NA-AI-STRICT-1.0-ADDENDUM.md)：禁止在被许可项目全生命周期中使用任何 AI 系统，包括本地/自托管和开放权重系统。这是最严格的独立可选方案，不代表任何独立 AI 使用在法律上都违法。
+本项目撤回 1.1.458 版本中临时引入的供应商中立模块，改为两份明确针对 Anthropic 的可选附加条款：
+- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) 追加到一份完整 NA-1.3 基础模板，将 Anthropic 排除网络扩展到投资者、这些投资者投资的其他投资组合公司以及相关现任/前任人员。
+- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) 追加到一份完整 NA-STRICT-1.0 基础模板，在严格版 Anthropic 限制之上增加相同的资本/人员网络。
 
-原有 30 份基础模板、两份旧 NA 规范附加条款以及所有既有 LicenseRef 均保持不变。组合文本必须包含完整基础模板和所选附加条款全文，另设复合 LicenseRef，并由拥有相关权利的权利人采用。新增模块是自定义 source-available 限制，不是独立许可证、上游 MITNC 条款或 OSI 批准的开源许可证。
+投资不设最低比例，也没有一般性的多元化基金/被动持有例外。小额公开市场持股也可能使投资组合公司纳入。单纯亲属、社交或政治关系不够；必须有明确投资、所有权、控制、治理、任职、代理或代表关系，并有证据支持。附加条款明确不因其他 AI 服务商使用闭源权重而禁止无关供应商。
+
+原有 30 份完整基础模板、两份旧 NA 规范附加条款、官方许可证正文和现有 LicenseRef 均保持不变。每份网络模块应追加到一份兼容的完整基础模板后，并为组合文本使用新的复合 LicenseRef。跨供应商附加条款已从当前项目文件树移除，仅保留在版本历史中。
 
 ### 17.4 社区工具与致谢边界
 
 感谢 [ajowens001](https://github.com/ajowens001) 关于历史重写安全与爬虫/API 边界的审查意见；感谢 [aya71404](https://github.com/aya71404) 整理 no-claude/guard 更新后的安全措施；感谢 [lotar](https://github.com/lotar) 对 Issue #227 和 PR #54 的维护者说明；感谢 [toneywoo](https://github.com/toneywoo) 对训练授权与互惠模块分层的讨论。前文也已致谢其他 Fork、扫描器、索引和工具作者。
 
 Fork 和工具抽样仍是代表性样本，不是穷尽列表。外部采用者索引、扫描结果、徽章和网络数据均有自己的覆盖边界；它们不是经独立核验的采用总数、法律认定或模型训练证据。
+
+
+## 18. 2026-12-28 政策澄清：保持 Anthropic 专项目标，扩大其可核验关系网络
+
+**复核日期：** 2026-12-28。上游官方唯一分支仍为 main，当前为 PR #230 合并后的 [ae1b101](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。最新 Issue/PR 搜索快照包含新的意见和讨论，但没有任何新的上游许可证正文修订取代已发布的 MITNC-1.1。
+
+- [Issue #90](https://github.com/the-shop/mitnc/issues/90) 仍开放。近期评论提出区分输入侧授权和部署后义务（如权重/数据披露），并指出“禁止所有闭源 AI”过于不精确。本项目不采纳一概禁止闭源模型。
+- [Issue #234](https://github.com/the-shop/mitnc/issues/234) 是一项开放意见，主张明确保留 No-Claude 抵制目标。本项目采用明确针对 Anthropic 的路线。
+- [Issue #233](https://github.com/the-shop/mitnc/issues/233) 仍只是要求包含另一家公司的单句建议，没有提供客观触发条件或主体/关系定义。
+- [Issue #211](https://github.com/the-shop/mitnc/issues/211) 仍是独立的行为互惠提案。成为可执行模块前，需要明确客观比较标准、关联实体归责、证据、通知、补救和法律/安全例外。
+- [Issue #208](https://github.com/the-shop/mitnc/issues/208) 讨论独立的 Claude-GPL / 模型权重发布架构，并非当前 No-Anthropic 排除条款的修订。
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) 仍开放且未合并。默认 dry-run、拒绝浅克隆、工作区干净检查、备份 refs、树对象核验、签名保留和回滚等安全经验值得借鉴，但本项目没有集成该工具，也不会替采用者执行历史重写。
+- [PR #230](https://github.com/the-shop/mitnc/pull/230) 仍是纯文档合并。Issue #227 的维护者评论是对现行 MITNC-1.1 的解释，不是新版本正文。
+
+本项目版本现为 **1.1.461**（上游基线 1.1 + 本地维护修订 461）。本次政策更新撤回此前的跨供应商 AI 模块，新增针对 Anthropic 资本/人员网络的附加条款。无最低比例的投资测试刻意保持宽泛，可能涵盖公开上市投资组合公司；适用范围指南说明了证据标准和实际影响。这是本项目自行作出的政策选择，不是上游 MITNC 修订。
+
+Fork 和工具审查仍是代表性样本，不是穷尽调查。致谢不代表背书、经核验的采用总数或法律认定。
