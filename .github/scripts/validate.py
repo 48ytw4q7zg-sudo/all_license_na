@@ -106,7 +106,7 @@ def check_optional_ai_addenda() -> None:
             "Persistent Model-Directed Use",
             "Temporary User-Directed Inference",
             "any AI Provider",
-            "separate written agreement",
+            "specific written agreement",
             "not a stand-alone license",
         ),
         "NA-AI-STRICT-1.0-ADDENDUM.md": (
@@ -128,7 +128,7 @@ def check_optional_ai_addenda() -> None:
                 fail(f"{filename}: missing scope marker {marker!r}")
         if "SPDX-License-Identifier:" in text:
             fail(f"{filename}: modules must not advertise a stand-alone SPDX identifier")
-        if "NA-edition author: Qxw" not in text:
+        if "NA-edition author:** Qxw" not in text or "Upstream concept" not in text:
             fail(f"{filename}: missing project provenance / author attribution")
 
     for filename in ("AI-SCOPE-AND-RECIPROCITY.md", "AI-SCOPE-AND-RECIPROCITY.zh-CN.md"):
@@ -403,7 +403,7 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.md":
-            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "Issue #90", "Issue #211", "1.1.458"):
+            for marker in ("NA-AI-RESERVATION-1.0", "NA-AI-STRICT-1.0", "#90", "#211", "1.1.458"):
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.zh-CN.md":
