@@ -72,6 +72,8 @@ curl -fsSI https://<your-domain>/ | grep -i '^TDM-Reservation:'
 curl -fsS https://<your-domain>/.well-known/tdmrep.json | python -m json.tool
 ~~~
 
+本仓库另外提供可复用的 [TDMRep 清单示例](../templates/tdmrep.json)。可将其复制到你所控制网站的 `/.well-known/tdmrep.json`，并按该主机实际资源调整 `location` 规则；仓库内的文件只是模板，不代表本仓库自身已经部署了网站保留声明。
+
 该信号是向兼容系统传达保留意愿；它不能验证客户端身份、从技术上阻止所有访问、证明某个爬虫是否遵守，也不能排除法定例外。其法律效果仍取决于适用法律和具体事实。
 
 ## 4. 可选 HTTP 响应头
