@@ -87,9 +87,9 @@ all_license_na/
 
 | 个人 / 项目 | 审阅的工作 | 有价值的思路 | 本项目的处理 |
 |---|---|---|---|
-| **The Shop** — [the-shop/mitnc](https://github.com/the-shop/mitnc) | MITNC-1.0、上游 Issues 和 Pull Requests | MIT + NO CLAUDE 思路的源头，以及 NA 改编所参考的公开讨论 | 标明上游思路来源；本项目独立维护，不代表上游背书 |
+| **The Shop** — [the-shop/mitnc](https://github.com/the-shop/mitnc) | MITNC-1.0（冻结历史文本）、MITNC-1.1 / No Capture，以及上游 Issues 和 Pull Requests | MIT + NO CLAUDE 思路的源头、后续政策演进和公开技术讨论 | 明确区分历史版本与当前行为触发版本；本项目独立维护，不代表上游背书 |
 | **LeonardoKidd** — [MITNC Strict 分支](https://github.com/leonardokidd/mitnc/tree/add-mitnc-strict-1.0)、[PR #89](https://github.com/the-shop/mitnc/pull/89) | 独立命名的 Strict 方案 | 单独版本/标识、明确路由范围、无 ZDR/企业计划捷径、输出洗白分析和补救机制 | 借鉴单独版本治理原则；不复制未合并的许可证文本，也不静默修改 NA-1.3 |
-| **debug-zhang** — [PR #62](https://github.com/the-shop/mitnc/pull/62) | 安全安装 LICENSE 的提案 | UTF-8 安全输入、固定来源提交、精确占位符校验、原子化防覆盖和离线回归测试 | 已为本项目自己的 POSIX/PowerShell 安装说明增加离线回归测试；保留本项目 13 种 LicenseRef 和严格版检查，不复制仅适用于 MITNC 的脚本 |
+| **debug-zhang** — [PR #62](https://github.com/the-shop/mitnc/pull/62) | 安全安装 LICENSE 的提案 | UTF-8 安全输入、固定来源提交、精确占位符校验、原子化防覆盖和离线回归测试 | 已为本项目自己的 POSIX/PowerShell 安装说明增加离线回归测试；保留本项目 15 种 LicenseRef 和严格版检查，不复制仅适用于 MITNC 的脚本 |
 | **TurtlesMaster1** — [工具分支](https://github.com/TurtlesMaster1/mitnc/tree/improve-tooling)、[PR #108](https://github.com/the-shop/mitnc/pull/108) | Bash/PowerShell 安装脚本、TDMRep/robots 模板和测试 | 跨平台采用流程、避免意外覆盖、写入前校验、安装逻辑可测试 | 将安全校验与测试原则用于本项目固定版本的安装示例；不直接复制针对 MITNC 单文件的脚本或执行可变 main 的安装命令 |
 | **1-dcjiang** — [排除登记分支](https://github.com/1-dcjiang/mitnc/tree/add-exclusion-register)、[使用声明分支](https://github.com/1-dcjiang/mitnc/tree/add-usage-attestation)、[终止日期分支](https://github.com/1-dcjiang/mitnc/tree/add-sunset-clause)、[PR #111](https://github.com/the-shop/mitnc/pull/111) | 排除对象登记表、可选 Agent 自报日志和日落提案 | 明确列出排除依据、范围、状态与局限；说明自报日志的证据弱点 | 仅采纳登记结构，并建立符合 NA 政策的双语登记册；不导入上游按主体排除的实质政策、自动日落或自报日志 |
 | **Raindow-dev** — [CLAUDE.md 分支](https://github.com/Raindow-dev/mitnc/tree/docs/add-claude-md) | 非约束性的 Agent 提示 | 人类阅读完整许可证前，机器可读提示可以传达作者意愿 | 保留与 NA-1.3 一致的信息提示，同时明确其不具约束性且不能阻止访问 |
@@ -107,7 +107,7 @@ all_license_na/
 | **CipherLaw** — [expand-anthropic-exclusion](https://github.com/CipherLaw/mitnc/tree/expand-anthropic-exclusion) | 包含 MITNC-1.1 风格排除条款的社区分支 | 更明确地处理定向资助项目、间接中介和多层分包商 | 作为提案分支致谢；不是上游官方政策，也未复制为本项目有效条款 |
 | **CTanNH** — [mit-minus](https://github.com/CTanNH/mit-minus) | 覆盖多个实体类别和基础许可证家族的逐公司政策生成器 | 展示限制政策可以模块化、按实体分类 | 不并入 NA 模板：本项目仍专门针对 Anthropic；扩大到多家厂商须另行命名并审查 |
 | **jiwangyihao** — [no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) | 独立的多许可证家族 No-Anthropic 套件 | 22 种参考许可证配置中的逐级传递和路由处理场景 | 作为独立、更严格的架构致谢；其许可证套件和同意机制并非本项目“所选官方原文 + 统一附加条款”的直接替代品，因此不复制 |
-| **Wu-u-u** — [PR #122](https://github.com/the-shop/mitnc/pull/122)、[Fork 分支](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant) | 上游完整繁体中文 README 开放提案 | 母语导航、标题和代码示例一致性 | 感谢该提案；本项目继续将 `README.zh-TW.md` 明确标为 13 种基础许可/26 份模板目录的导览摘要，不把 MITNC 专用内容冒充为本项目完整译文 |
+| **Wu-u-u** — [PR #122](https://github.com/the-shop/mitnc/pull/122)、[Fork 分支](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant) | 上游完整繁体中文 README 开放提案 | 母语导航、标题和代码示例一致性 | 感谢该提案；本项目继续将 `README.zh-TW.md` 明确标为 15 种基础许可/30 份模板目录的导览摘要，不把 MITNC 专用内容冒充为本项目完整译文 |
 | **yun109172457** — [PR #230](https://github.com/the-shop/mitnc/pull/230)、[Fork 分支](https://github.com/yun1091724578/mitnc/tree/feat/anti-capture-countermeasures) | MITNC-1.1 的 TDMRep 部署文档提案（开放的 Fork PR） | 机器可读 TDM 保留声明、线上部署验证、第三方 SPDX 声明保留和发布产物来源证明 | 在本项目采用通用部署/验证和来源证明经验；不照搬 MITNC 专属法律结论，也不把未合并 PR 描述为上游现行规则 |
 | **HezyyyCode** — [PR #195](https://github.com/the-shop/mitnc/pull/195)、[Fork 分支](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0) | 尚未合并的 MITNC-1.0 起草澄清提案 | 区分法律主体与产品/系统，并指出授权措辞、下游通知和公开托管边界的歧义 | 吸收起草审查思路；本项目附加条款已分别定义 Excluded Party 与 Product/Service，不复制未合并的上游文本 |
 | **LoopyBrainie / PNAL** — [PR #214](https://github.com/the-shop/mitnc/pull/214)、[PNAL 项目](https://github.com/LoopyBrainie/PNAL) | 独立的 Permissive No-Anthropic 许可证提案 | 提醒许可证名称中出现 “MIT” 可能导致扫描器把自定义许可证误识别为未修改的 MIT | 本项目已采用自定义 LicenseRef 标识并提供扫描器兼容性指南；PNAL 属于不同许可模型，不并入现有模板 |
@@ -121,7 +121,7 @@ all_license_na/
 
 
 **NA 改编作者：** Qxw。  
-**NO CLAUDE 思路的上游来源：** The Shop，MITNC-1.0。  
+**NO CLAUDE 思路的上游来源：** The Shop，MITNC-1.0（现已冻结为历史版本）；上游当前发布版本为 MITNC-1.1 / No Capture。两者政策架构不同，本项目的 NA-1.3 与 NA-STRICT-1.0 继续独立维护。  
 **项目地址：** https://github.com/48ytw4q7zg-sudo/all_license_na
 
 再使用或改编 NA 模板文本时，必须保留所选模板要求的完整归属和来源信息，包括自定义标识与适用的逐级传递条款。本文致谢某个参考项目，不等于授予复制其代码或许可证文本的权利。
@@ -182,7 +182,7 @@ all_license_na/
 本次上游搜索快照返回 141 个 Issue 和 34 个 Pull Request；上游官方分支列表只有 `main`，近期开发主要位于贡献者 Fork。感谢：
 
 - **paranoiaccc**——[PR #29](https://github.com/the-shop/mitnc/pull/29)：提出简体中文 README，并进行代码块逐字一致性和相对链接检查。这是值得借鉴的翻译质量控制方式，但该译文针对上游单一许可证，不直接等同于本项目多基础许可证目录的完整翻译。
-- **Wu-u-u**——[PR #122](https://github.com/the-shop/mitnc/pull/122)：提出繁体中文 README，并重视文档结构一致性。在本项目完成覆盖 13 个基础许可证家族、26 份模板的完整译文前，现有繁体中文入口仍明确标注为导览摘要。
+- **Wu-u-u**——[PR #122](https://github.com/the-shop/mitnc/pull/122)：提出繁体中文 README，并重视文档结构一致性。在本项目完成覆盖 15 个基础许可证家族、30 份模板的完整译文前，现有繁体中文入口仍明确标注为导览摘要。
 - **nagisanzenin**——[PR #26](https://github.com/the-shop/mitnc/pull/26) 和 [MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse)：提供独立采用量统计，并披露覆盖范围和时间戳局限。本项目不将未经独立核实的第三方统计显示为本项目采用量或合规证明。
 - **notnorelock**——[PR #175](https://github.com/the-shop/mitnc/pull/175)：提出反对厂商定向限制的异议。本项目将其作为批评意见记录；但其实际补丁删除 LICENSE 且未提供替代 MIT 正文，因此不采纳为许可证或安装改动。
 - **[Issue #162 参与者](https://github.com/the-shop/mitnc/issues/162)**：促使本项目重新审视安装指引是否易用。其直接写入 `LICENSE` 的不安全管道示例不予采纳；固定 SHA、核验替换内容、默认不覆盖和失败恢复仍是本项目安装指引的必要要求。
@@ -196,7 +196,7 @@ all_license_na/
 
 - **Issue #233 和 #212** 分别讨论扩大至其他公司、采用行为触发范围，以及对取消点名主体的批评。这些是相互竞争的政策意见。现有 NA 标识继续保持 Anthropic 专项；任何更广泛的设计都必须明确客观标准、定义、证据规则、安全港，并独立命名为可选版本。
 - **Issue #208** 提出 Claude-GPL / 模型权重公开义务；**Issue #182 和 #211** 探索训练授权与互惠许可。它们涉及独立的披露和下游义务，不等于当前针对具体作品的排除，因此不加入 NA-1.3 或 NA-STRICT-1.0。
-- **Issue #163** 中有人向上游提出付费日文 README 翻译。这不是对本项目的贡献，也不授予本项目复用该译文的权利。未来翻译必须覆盖本项目的 13 个基础许可证家族、26 份模板及法律/采用指南。
+- **Issue #163** 中有人向上游提出付费日文 README 翻译。这不是对本项目的贡献，也不授予本项目复用该译文的权利。未来翻译必须覆盖本项目的 15 个基础许可证家族、30 份模板及法律/采用指南。
 - **PR #180** 提醒采用记录应由真实维护者确认，并固定到具体许可证版本；本项目不增加未经核实的采用量或徽章。**PR #217** 提出的自动拒绝申诉条款具有讽刺性质，不予采用。
 - **PR #195** 提醒区分法律主体与技术产品，这一点已体现在 NA 定义中；但其实际检查的补丁包含第二段相互冲突的许可证正文和字面量合并冲突分隔符，不适合复用。**PR #175** 继续作为不同意见记录，不是法律结论或共识。
 - 本项目在 PR #14 合并后保留的维护分支，与 `main` 的文件树完全相同，但因 squash merge 导致提交历史分叉。受保护的 `main` 仍是权威基准；不再整体合并该维护分支。
