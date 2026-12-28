@@ -111,6 +111,8 @@ The following are representative examples. The branch changes were checked again
 
 The comparison was refreshed on **2026-12-27**. The upstream repository's official branch list still contains only `main`; recent development proposals are in contributor forks, not official upstream branches. GitHub search returned 181 upstream Issues and 48 Pull Requests (open and closed results at the time of review). Detailed findings, fork-branch provenance, comment-level recommendations and limitations are recorded in [UPSTREAM.en.md](docs/UPSTREAM.en.md). Counts and branch states are a dated snapshot, not a live adoption or endorsement metric.
 
+**Latest recheck (2026-12-28 UTC / 2026-12-27 Los Angeles):** upstream `main` still points to [`8dea197`](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198), the published [`v1.1` release](https://github.com/the-shop/mitnc/releases/tag/v1.1); its official branch list remains `main`, and search totals remain 181 Issues / 48 Pull Requests. New discussion includes Issue #233 (a one-line proposal to include other AI companies), Issues #227/#228/#231 (unresolved scope and drafting concerns), and open PR #230 (deployment notes, not a LICENSE change). Detailed review and sampled Fork branches are in [UPSTREAM.en.md](docs/UPSTREAM.en.md).
+
 ### Other projects worth comparing
 
 - [jiwangyihao/no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) offers 22 license profiles and compatibility analysis. Its strengths include breadth and per-family classification.
