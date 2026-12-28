@@ -6,10 +6,10 @@
 
 [![Repository license: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Example template: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](licenses/MIT_NA.md)
-[![Version](https://img.shields.io/badge/version-1.3.3-informational.svg)](docs/VERSION)
+[![Version](https://img.shields.io/badge/version-1.3.4-informational.svg)](docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Project version:** 1.3.3 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](docs/CHANGELOG.md)
+**Project version:** 1.3.4 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](docs/CHANGELOG.md)
 
 **Repository:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -194,7 +194,7 @@ Start with [INSTALLATION.md](docs/INSTALLATION.md) for the complete instructions
 
 Do not use a one-line `curl -o LICENSE` command: it can truncate or replace an existing file and does not validate the selected custom identifier. Follow the pinned, temporary-file, no-overwrite procedure in [INSTALLATION.md](docs/INSTALLATION.md). Choose exactly one complete template.
 
-For reproducible adoption, review the exact source revision and pin its full commit SHA. The repository's VERSION file states **1.3.1**, but a version string is not proof that a corresponding Git tag exists. The v1.3.0 tag is historical and points to the earlier NA-1.2 generation; do not use it as a pinned reference for current NA-1.3 templates.
+For reproducible adoption, review the exact source revision and pin its full commit SHA. The repository's VERSION file states **1.3.4**, but a version string is not proof that a corresponding Git tag exists. The v1.3.0 tag is historical and points to the earlier NA-1.2 generation; do not use it as a pinned reference for current NA-1.3 templates.
 
 ---
 

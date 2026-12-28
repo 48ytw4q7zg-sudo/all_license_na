@@ -1,6 +1,6 @@
 # License Scope, Compatibility and Legal Boundaries
 
-**Review status: 2026-12-20 · Project version: 1.3.1**
+**Review status: 2026-12-27 · Project version: 1.3.4**
 
 This document summarizes the licensing structure and the actual scope of the NA-1.3 terms. It is informational, not legal advice, and does not replace the complete license text. The selected license file controls if this summary differs from it.
 
@@ -32,7 +32,7 @@ There is **no independent-user exception for processing this Work**. An independ
 
 A person who knowingly causes this Work to be processed through an Anthropic Product or Service is excluded **with respect to this Work and the rights governed by this addendum**. Unrelated Claude use, where this Work is not used, accessed, disclosed or processed, does not by itself create a permanent identity-based exclusion.
 
-This is a deliberate policy choice and is stricter for the covered Work than upstream MITNC-1.0's independent-user tool-choice approach. The upstream Issue #15 comments show that this is disputed: one comment proposed a narrow exception where Anthropic cannot access the data on a verifiable basis; an adopter argued that independent users should retain tool choice and any stricter rule should be a separate opt-in variant. NA-1.3 adopts the stricter Work-specific rule; it should not be described as upstream consensus.
+This is a deliberate policy choice and is stricter for the covered Work than archived upstream MITNC-1.0's independent-user tool-choice approach. The upstream Issue #15 comments show that this is disputed: one comment proposed a narrow exception where Anthropic cannot access the data on a verifiable basis; an adopter argued that independent users should retain tool choice and any stricter rule should be a separate opt-in variant. NA-1.3 adopts the stricter Work-specific rule; it should not be described as upstream consensus.
 
 ### 2.3 Undisclosed routing and notice
 
@@ -158,3 +158,10 @@ The NA-1.3 greater-than-1% beneficial-ownership/economic-interest threshold and 
 ## 13. Exclusion register and repository governance
 
 The bilingual [EXCLUSION-REGISTER.md](EXCLUSION-REGISTER.md) records the grounds, Work/project scope, evidence status, review state and limitations for each exclusion category. It is explanatory only and does not replace or amend the selected complete license template. [GOVERNANCE.md](GOVERNANCE.md) describes public Fork/PR contributions and the maintainer-controlled main-branch model; the actual technical enforcement of branch protection depends on GitHub repository settings.
+
+
+## 14. Current upstream release is a different license model
+
+The upstream repository published **MITNC-1.1** on 2026-12-24 and now preserves MITNC-1.0 as a frozen historical version. MITNC-1.1 is a behavior-based “No Capture” model: its Excluded Party definition focuses on a Controlled Group that trains or commissions models on public third-party works and then applies specified asymmetric research restrictions or exclusive capability gating, subject to express safe harbors. It also contains a limited independent-user path for session-scoped third-party inference. Those are materially different triggers and exceptions from this repository's Work-specific NA-1.3 restriction and NA-STRICT-1.0 project-lifecycle condition.
+
+The NA templates are not automatic upgrades, mirrors or equivalents of MITNC-1.1. They remain independently versioned custom source-available combinations. Do not replace their addenda with MITNC-1.1 language, mix clauses from the two models, or describe either model as a consensus position. Any future behavior-based option would require a separately named edition, a new canonical addendum, matching template/validator changes and an explicit compatibility review. See [UPSTREAM.en.md](UPSTREAM.en.md) for the dated comparison.

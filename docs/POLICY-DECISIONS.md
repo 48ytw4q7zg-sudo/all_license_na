@@ -1,10 +1,10 @@
 # Policy Decisions and Open Compatibility Risks
 
-**Review date:** 2026-12-22  
+**Review date:** 2026-12-27  
 **Scope:** all_license_na NA-1.3 / NA-STRICT-1.0 policy design  
 **Status:** maintainer policy record; not legal advice and not an operative license.
 
-This record turns the two newest repository discussions into explicit, auditable decisions. It does not claim that an issue comment establishes law or community consensus.
+This record turns current repository and upstream discussions into explicit, auditable decisions. It does not claim that an issue comment establishes law or community consensus.
 
 ## Decision 1 — Exclusion should be recorded by basis, scope and review status
 
@@ -111,3 +111,20 @@ No numeric “short excerpt” safe harbor is created by this note. A small extr
 - **Keep policy families separate.** [Issues #155 and #156](https://github.com/the-shop/mitnc/issues/155) (closed at this snapshot) and [Issue #171](https://github.com/the-shop/mitnc/issues/171) discuss all-AI training bans, model openness and reciprocity. Those directions do not become part of the Anthropic-specific NA identifiers. The ambiguous license labels in [Issue #144](https://github.com/the-shop/mitnc/issues/144) still do not identify authoritative new base texts.
 
 No operative license wording, canonical addendum, LicenseRef or project version changes as a result of this review.
+
+
+## Decision 5 — Keep official MITNC-1.1 separate from the existing NA editions
+
+**Trigger:** the upstream `the-shop/mitnc` repository published MITNC-1.1 on 2026-12-24, replacing its current root license while preserving MITNC-1.0 as a frozen historical version; see the dated comparison in [UPSTREAM.en.md](UPSTREAM.en.md).
+
+**Decision:** do not replace the NA-1.3 or NA-STRICT-1.0 addenda with MITNC-1.1 text, and do not combine their rules. MITNC-1.1 uses a behavior-based Controlled Group trigger with defined safe harbors and a limited independent-user service path. NA-1.3 deliberately targets knowing Anthropic processing of the covered Work, while NA-STRICT-1.0 additionally imposes a project-lifecycle condition. These are different policy models, not sequential patch versions of one text.
+
+A future behavior-based edition would require a separate name, LicenseRef, canonical addendum, full set of base-family templates, validator rules, compatibility review and adopter-facing migration notes. It must not silently change rights in the existing versions.
+
+## Decision 6 — Keep technical reservations and provenance as supplementary layers
+
+**Trigger:** upstream PR #230 and the 2026-09-03 TDM Reservation Protocol Community Group Final Specification.
+
+**Decision:** provide generic TDMRep and live-deployment guidance for adopters who control their own hosts, while explicitly stating that the Community Group report is not a formal W3C Standard and the signals do not authenticate visitors, block all access or prove crawler conduct. Keep robots.txt, TDMRep, training-preference tokens, network rules and license conditions distinct.
+
+Preserve third-party and vendored license notices, and review hosting-platform Terms of Service separately from a repository LICENSE. Optional signatures/provenance should be bound to delivered release artifacts. None of these technical or provenance measures is described as proof of training, infringement or universal prevention.

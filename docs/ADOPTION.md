@@ -54,7 +54,7 @@ This signal is distinct from the W3C TDM Reservation Protocol example below. Do 
 
 ## 3. TDM Reservation Protocol example
 
-For a site you control, a /.well-known/tdmrep.json file may be used to publish a text-and-data-mining reservation:
+For a site you control, a `/.well-known/tdmrep.json` file may publish a text-and-data-mining (TDM) reservation. Follow the [TDM Reservation Protocol Community Group Final Specification](https://w3c-cg.github.io/tdm-reservation-protocol/spec/) (published 2026-09-03). It is a W3C Community Group report, not a formal W3C Standard or a universal access-control mechanism:
 
 ~~~json
 [
@@ -65,13 +65,21 @@ For a site you control, a /.well-known/tdmrep.json file may be used to publish a
 ]
 ~~~
 
-Implement the protocol according to its current specification and your hosting environment. Do not imply that adding this file alone creates universal technical blocking.
+The example is a site-wide reservation. For path-specific rules, follow the specification's matching and precedence rules rather than assuming every path inherits the root entry. Validate the deployed response, not only the file in Git:
+
+~~~bash
+curl -fsSI https://<your-domain>/ | grep -i '^TDM-Reservation:'
+curl -fsS https://<your-domain>/.well-known/tdmrep.json | python -m json.tool
+~~~
+
+The signal communicates a reservation to compatible systems; it does not authenticate clients, technically block all access, prove that a crawler complied, or override statutory exceptions. Interpret its legal effect under the applicable law and facts.
 
 ## 4. Optional HTTP response headers
 
 A self-hosted site may publish headers such as:
 
 ~~~text
+TDM-Reservation: 1
 TDM-a: 0
 X-Robots-Tag: noai, noimageai
 ~~~
@@ -146,3 +154,10 @@ For the dated Anthropic IP prefixes, ASN references, service hostnames, crawler 
 - Keep records proportionate to the project's risk and privacy obligations.
 
 For template meanings and legal boundaries, see [LEGAL.md](LEGAL.md). For installation, see [INSTALLATION.md](INSTALLATION.md).
+
+
+## 10. Hosting-platform terms and release provenance
+
+A repository license and a hosting provider's Terms of Service are separate instruments. Before publishing source, datasets, model weights or evaluation material on a forge or registry, read the current platform terms and feature-specific settings. Do not assume a project LICENSE can cancel rights independently granted to the hosting provider, or that disabling one AI feature disables every platform-level permission. Preserve third-party copyright notices and SPDX identifiers; never overwrite the license of vendored, forked or separately authored material merely because the repository adopts an NA template.
+
+For releases that need stronger provenance, consider signing the actual archive or release artifact and attaching a verifiable provenance statement (for example, Sigstore with in-toto or SLSA attestations). Bind the signature to the delivered artifact, not only to a detached hash. Signatures and build attestations can help establish artifact origin and integrity; they do not, by themselves, prove that a particular crawler accessed the Work, that model training occurred, or that infringement took place.

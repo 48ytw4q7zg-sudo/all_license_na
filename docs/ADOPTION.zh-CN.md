@@ -54,7 +54,7 @@ Disallow: /
 
 ## 3. TDM Reservation Protocol 示例
 
-对于你控制的网站，可以使用 /.well-known/tdmrep.json 文件发布文本与数据挖掘（TDM）保留声明：
+对于你控制的网站，可以通过 `/.well-known/tdmrep.json` 发布文本与数据挖掘（TDM）保留声明。请依照 [TDM Reservation Protocol Community Group 最终规范](https://w3c-cg.github.io/tdm-reservation-protocol/spec/)（2026-09-03 发布）实施。该文件属于 W3C 社区组报告，并非正式 W3C 标准，也不是通用访问控制机制：
 
 ~~~json
 [
@@ -65,13 +65,21 @@ Disallow: /
 ]
 ~~~
 
-应根据该协议当前的规范和你的托管环境进行实现。不要暗示仅添加这个文件就能在技术上普遍阻断访问。
+上例表示全站保留声明。若需要按路径区分，应遵循规范中的匹配和优先级规则，不能假设根路径声明会自动覆盖所有路径。应检查实际部署响应，而不仅是 Git 中的文件：
+
+~~~bash
+curl -fsSI https://<your-domain>/ | grep -i '^TDM-Reservation:'
+curl -fsS https://<your-domain>/.well-known/tdmrep.json | python -m json.tool
+~~~
+
+该信号是向兼容系统传达保留意愿；它不能验证客户端身份、从技术上阻止所有访问、证明某个爬虫是否遵守，也不能排除法定例外。其法律效果仍取决于适用法律和具体事实。
 
 ## 4. 可选 HTTP 响应头
 
 自托管网站可以发布如下响应头：
 
 ~~~text
+TDM-Reservation: 1
 TDM-a: 0
 X-Robots-Tag: noai, noimageai
 ~~~
@@ -146,3 +154,10 @@ Anthropic 的日期化 IP 前缀、ASN 参考、服务主机名、爬虫名称�
 - 根据项目风险和隐私义务，按比例保存记录。
 
 模板含义与法律边界见 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。安装说明见 [INSTALLATION.zh-CN.md](INSTALLATION.zh-CN.md)。
+
+
+## 10. 托管平台条款与发布来源证明
+
+仓库许可证与代码托管平台的服务条款是不同的法律文件。在公开源代码、数据集、模型权重或评测材料前，应阅读当前平台条款及具体功能设置。不要假设项目 LICENSE 能撤销平台依据其自身服务条款独立取得的权利，也不要假设关闭某一项 AI 功能就会关闭平台层面的所有权限。应保留第三方版权声明和 SPDX 标识；项目采用 NA 模板并不意味着可以覆盖 vendored、fork 或由其他作者单独创作材料的许可证。
+
+若发布过程需要更强的来源证明，可以考虑对实际交付的压缩包或发布产物签名，并附带可验证的构建来源声明（例如 Sigstore 搭配 in-toto 或 SLSA attestations）。签名应绑定实际交付的产物，而不只是一个分离的哈希值。签名和构建证明可以帮助验证产物来源与完整性，但本身不能证明某个爬虫访问过作品、模型训练确实发生或已经构成侵权。

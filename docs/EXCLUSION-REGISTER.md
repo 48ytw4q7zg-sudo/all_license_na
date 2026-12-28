@@ -1,10 +1,10 @@
 # Exclusion Register and Scope Record
 
-**Snapshot:** 2026-12-21  
+**Snapshot:** 2026-12-27  
 **Status:** Explanatory register only — not an operative license, institutional finding, legal opinion, or amendment.  
 **Controlling text:** the complete NA-1.3 or NA-STRICT-1.0 template selected by the actual Rights Holder for the specific Work.
 
-This register records the project's policy choices, their scope, evidence status and review/end state. It is designed to prevent readers from having to infer whether an item is an externally documented fact, a Rights Holder policy choice, or an unverified hypothesis. These categories must not be conflated.
+This register records the project's policy choices, their scope, evidence status and review/end state. The E-004 derivative/summary/excerpt boundary note was rechecked on 2026-12-27; it remains explanatory only and does not amend either canonical addendum. It is designed to prevent readers from having to infer whether an item is an externally documented fact, a Rights Holder policy choice, or an unverified hypothesis. These categories must not be conflated.
 
 ## 1. Evidence and decision labels
 

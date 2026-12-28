@@ -718,3 +718,39 @@ GitHub 分支列表目前将 main 标记为 protected: true。但保护规则详
 现有 NA-1.3 和 NA-STRICT-1.0 继续保持 Anthropic 专项范围。当前已发布系列中限制最严格的选项仍为 NA-STRICT-1.0：它结合了针对具体作品的限制，并另行禁止在被许可项目全生命周期使用 Anthropic 产品。它不会静默扩展为禁止所有 AI 厂商、所有闭源权重模型、所有 AI 训练，或要求公开模型权重/训练数据。任何此类政策都必须另设名称、LicenseRef、明确的选择加入方式和兼容性审查。
 
 本次仅更新研究和说明文档，不修改任何官方基础许可证原文、两个规范附加条款、26 份完整模板正文、历史 CS-1.0 文本、根目录 GPL-3.0-only LICENSE 或项目版本。
+
+## 9. 2026-12-27 更新：上游 MITNC-1.1 正式发布、新 Fork 提案与采用安全
+
+**快照：** 本次于 2026-12-27 审查，上游 main 提交为 `8dea197056e82416279401cd7223d6ff8ad0f198`。当时上游官方分支列表仅显示 `main`；下文所列开发分支均属于贡献者独立 Fork，不是上游官方分支。上游已于 2026-12-24 发布 `v1.1`，并将 `v1.0` 保留为冻结的历史版本。
+
+### 上游正式许可政策的变化
+
+当前上游根目录 LICENSE 已是 **MITNC-1.1（MIT + No Capture License）**，不再是 MITNC-1.0。其核心改为行为触发、面向不同平台的规则：定义中的 Controlled Group 必须同时关联到在公开第三方作品上训练/委托训练模型，以及实施条款列明的不对称研究限制或独占能力准入门槛，并设置明确的安全港。因此它不是把原先 Anthropic 单一对象排除条款简单加严。其独立用户/第三方服务条款与本项目 NA-1.3 不设独立用户处理例外的规则也不同。
+
+**本项目决定：** 保留现有 13 份 NA-1.3 和 13 份 NA-STRICT-1.0 模板的独立版本。NA-1.3 仍是针对 Anthropic 的作品范围知情处理限制；NA-STRICT-1.0 进一步禁止在被许可项目全生命周期使用 Anthropic 产品/服务。二者都不是 MITNC-1.1 镜像，也不是针对所有厂商的行为对等许可证。上游新触发条件会改变授权主体、证据负担、适用范围与例外，不能静默混入现有附加条款。未来若增加行为触发式版本，必须另行命名、分配 LicenseRef、建立独立规范附加条款、同步全部基础模板并重新审查兼容性。
+
+### 本轮审阅的新 PR 与 Fork 分支
+
+- [PR #230](https://github.com/the-shop/mitnc/pull/230)，Fork 分支 [`yun1091724578/mitnc:feat/anti-capture-countermeasures`](https://github.com/yun1091724578/mitnc/tree/feat/anti-capture-countermeasures)，是仍开放的文档提案。值得吸收的内容包括 TDMRep 清单、线上部署验证、保留第三方 SPDX 声明、区分托管平台条款与仓库许可证，以及将来源证明绑定到真实发布产物。本项目已把通用 TDMRep 规范链接、线上核验示例、第三方声明保留警告和发布产物来源/证据边界补入 `ADOPTION.md`；未复制其 MITNC 专属法律结论。
+- [PR #195](https://github.com/the-shop/mitnc/pull/195)，Fork 分支 [`HezyyyCode/mitnc:clarify-mitnc-1.0`](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0)，是尚未合并的起草澄清提案。它提醒不要把法律主体与技术产品合并成同一个定义，也不要用可能覆盖后续排除条款的宽泛授权措辞。本项目附加条款已区分 Excluded Party 与 Anthropic Product/Service，并明确附加条款对授权范围的限制；该 PR 仍是提案，不是上游现行条款。
+- [PR #214](https://github.com/the-shop/mitnc/pull/214) 提议新增独立的 [PNAL-1.0](https://github.com/LoopyBrainie/PNAL)。值得吸收的是扫描器识别问题：名称含有 “MIT” 的自定义许可证可能被启发式扫描误判为未修改的 MIT。本项目已使用自定义 LicenseRef 并有扫描器兼容性说明；PNAL 的授权结构不同，不复制其模板。
+- [PR #54](https://github.com/the-shop/mitnc/pull/54)，Fork 分支 [`aya71404/mitnc:patch-1`](https://github.com/aya71404/mitnc/tree/patch-1)，提出零依赖 CLI 和贡献者/GPL 采用前检查。权利人、多贡献者预检是有价值的安全思路，但仅适用于上游 MITNC 的安装器不会直接用于本项目 26 份模板；本项目没有增加自动批量重新许可依赖。
+- [PR #202](https://github.com/the-shop/mitnc/pull/202) 强调下载说明应固定不可变来源版本。本项目原本已要求审查后的 40 位完整 commit SHA，并在安装前校验准确 LicenseRef；本轮进一步明确先备份再替换的采用步骤。
+- [PR #201](https://github.com/the-shop/mitnc/pull/201) 提议增加更多宽松许可证变体和专利取向配套文本。本项目目前覆盖 13 种选定的基础许可证家族，其中包含 Copyleft 和公有领域类型文本。新增家族或专利条款需要单独核对官方原文和兼容性，不能未经审查复制。
+- [Issue #211](https://github.com/the-shop/mitnc/issues/211) 讨论基于行为的 “No Double-Standard” 对等条款。这是不同于本项目作品范围限制的政策方向；新发布的 MITNC-1.1 也说明行为触发规则必须具有客观、有限的定义和明确的安全港。本项目未将其加入任何现有 NA 版本。
+- [PR #220](https://github.com/the-shop/mitnc/pull/220) 提议使用 `AGENTS.md` 指令。面向 Agent 的提示可以传递作者意愿，但指令文件不能替代许可证授权、访问控制或可核验的执行机制；本项目不会把纯提示文本当作具有法律效力的新增限制。
+
+### 技术规范与证据边界
+
+TDMRep 示例现在链接到 2026-09-03 发布的 TDM Reservation Protocol Community Group Final Specification，并明确说明它属于 W3C 社区组报告，而非正式 W3C 标准。JSON 清单和可选的 `TDM-Reservation: 1` 响应头只是向兼容系统传达保留意愿的信号，不是身份验证、通用访问封锁或爬虫活动证明。指南区分了该协议、robots.txt 和 IETF AI 训练偏好草案。
+
+采用说明还提醒：托管平台当前服务条款可能独立于仓库 LICENSE 运行；应保留第三方许可声明，不能假设项目许可证会撤销平台独立取得的授权。Sigstore/in-toto/SLSA 可选证明应绑定实际发布产物。签名、水印、响应头和文本暴露匹配属于来源或调查信号，本身不能单独证明访问、训练或侵权。
+
+### 本项目本轮修改
+
+- 更新双语法律/采用指南、安装指南、目录说明和变更记录；将项目维护版本同步到 `1.3.4`，并同步十种完整语言 README 与验证器。
+- 在致谢目录中增加新上游 PR 和 Fork 分支，明确区分仍开放的提案，并说明本项目采纳、已有或拒绝的具体内容。
+- 保留 26 份完整模板正文、两份规范 NA 附加条款、13 种官方基础许可证原文、所有 LicenseRef、历史 CS-1.0 材料和根目录 GPL-3.0-only LICENSE。SPDX 固定来源仍为 `v3.29.0`。
+- CC0/Unlicense 兼容性讨论仍未解决：逐字保留公有领域奉献/权利放弃原文，并不意味着后加限制因此可执行。详见双语政策决策和排除登记册。
+
+以上为带日期的抽样审查记录，不表示已审阅所有 Fork，不表示未合并 PR 已成为上游政策，也不表示本自定义许可家族获得法律认可或保证可执行。

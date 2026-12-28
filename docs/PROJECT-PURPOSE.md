@@ -73,3 +73,10 @@ Retirement may mean stopping new releases, recommending a different license arch
 - [Upstream and contributor-branch review](UPSTREAM.en.md)
 
 **Maintainer:** all_license_na. This document is an accountable statement of intended purpose and review criteria, not legal advice.
+
+
+## 9. Review of the 2026-12-27 upstream release
+
+The upstream policy-change review trigger in Section 6 occurred when `the-shop/mitnc` published MITNC-1.1 on 2026-12-24. This repository reviewed the new text and the related fork proposals. The current decision is to keep the existing NA-1.3 and NA-STRICT-1.0 editions unchanged because the new behavior-based No Capture model has materially different triggers, safe harbors and independent-user provisions. This is a documented scope decision, not a claim that the upstream model is inferior or that the current NA policy is legally required.
+
+The review also resulted in clearer adoption instructions, TDMRep deployment notes, platform-terms separation, release-provenance cautions and additional acknowledgements. The next review date remains TBD; the upstream change does not automatically amend existing grants or create a new license version.
