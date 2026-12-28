@@ -796,3 +796,44 @@ ISC 官方原文包含 <year> 与 <owner> 占位符，安装指南现已说明�
 
 
 上游 No Claude / No Capture 方向之争仍见 [Issue #228](https://github.com/the-shop/mitnc/issues/228) 和 [Issue #231](https://github.com/the-shop/mitnc/issues/231)，目前尚未形成明确共识。这两项讨论与 Issue #233 中简短的增加其他公司建议不同；它们都不构成已合并政策，也不会自动改变本项目 Anthropic 专项标识符。
+## 15. 2026-12-28 UTC / 2026-12-27（洛杉矶时间）增量复核：MITNC-1.1、最新讨论与 Fork 分支
+
+**复核范围与可核验快照。** 本次重新读取上游 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的默认分支、发布页、README、LICENSE、Issue/PR 搜索结果及代表性 Fork 分支。上游 `main` 当前提交为 [8dea197056e82416279401cd7223d6ff8ad0f198](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198)，发布标签为 [v1.1](https://github.com/the-shop/mitnc/releases/tag/v1.1)；官方分支 API 仍只列出 `main`。本次 GitHub Search API 返回 **181 个 Issue、48 个 Pull Request**，包含开放与已关闭记录；这些数量不是采用量、背书或执行效果指标。
+
+### 15.1 当前上游许可证和最新未决问题
+
+- `main` 现行文本是 **MITNC-1.1 / MIT + No Capture License**；`MITNC-1.0 / No Claude` 已冻结为历史版本，保存在 `versions/MITNC-1.0/LICENSE`。v1.1 并非给 No Claude 简单换名，而是改为行为触发：受控集团先在公开第三方作品上训练通用/基础模型，并且对公众施加不对称研究限制，或对前沿模型/能力实行不对称 VIP 准入，才触发排除；另设安全港和连续 30 天公开可核验补救机制。
+- [Issue #227](https://github.com/the-shop/mitnc/issues/227) 对 v1.1 提出实质性起草审查：`Licensor`、`You`、`frontier model`、`capability tier`、`Public Terms`、`funded proxy`、`materially degrades`、`publicly verifiable cure` 等用语定义不足；§2(d) 的临时推理许可与 §2(a)/§2(c) 的排除范围可能冲突；TDM 权利保留与授权表述可能双重解读；排除主体语法、状态改变通知和数据集/权重是否属于衍生作品也需澄清。该 Issue 尚未解决，不能把这些疑问视为已由上游正式修订。
+- [Issue #228](https://github.com/the-shop/mitnc/issues/228) 与 [Issue #231](https://github.com/the-shop/mitnc/issues/231) 代表反对从 No Claude 转向 No Capture 的意见，评论中有人主张仍应明确针对 Anthropic；[Issue #233](https://github.com/the-shop/mitnc/issues/233) 则只有一句扩展到其他公司（例如 OpenAI）的提议，尚无客观触发标准、主体定义、证据规则、安全港或具体条款。这些是相互竞争的未决意见，不构成上游共识。
+- [Issue #208](https://github.com/the-shop/mitnc/issues/208) 提出 Claude-GPL / 训练后模型权重公开义务，属于模型成果披露或互惠授权架构，不是现有 NA 条款的直接补丁；[Issue #232](https://github.com/the-shop/mitnc/issues/232) 的每行代码静默一分钟是讽刺性提案，不构成可采用的法律条件。
+
+### 15.2 新 PR 的审查与本项目可借鉴项
+
+| 上游提案 | 状态与内容 | 本项目处理 |
+|---|---|---|
+| [PR #230](https://github.com/the-shop/mitnc/pull/230) | 开放、未合并；增加 TDMRep `/.well-known/tdmrep.json`、HTTP `TDM-Reservation: 1`、第三方原始 SPDX/许可证保留、托管平台 ToS 与 `in-toto` / SLSA / Sigstore 发布来源说明；不修改 LICENSE | 借鉴部署提示与证据边界。本项目已有 TDM/网络指标、第三方许可证保留、平台条款及发布来源说明；不把 TDMRep 或黑盒 canary 描述成阻断访问或单独证明侵权的机制。 |
+| [PR #195](https://github.com/the-shop/mitnc/pull/195) | 开放、未合并；讨论分开定义 Excluded Party / Excluded Product、明确授权与 TDM、下游分发 | 相关区分已在本项目附加条款的 `Excluded Party`、`Anthropic Product or Service`、`Protected Material` 等定义中分别处理。该提案补丁混合了 MITNC-1.1 标题/内容与 MITNC-1.0 说明，不适合直接复制为规范文本。 |
+| [PR #214](https://github.com/the-shop/mitnc/pull/214) | 开放、未合并；提出独立 PNAL-1.0，并加入对派生索引/嵌入的限制及 ZDR 条件例外 | 属于新的独立许可证架构，不是官方基础许可证；本项目 NA-STRICT-1.0 已对被许可项目全生命周期的 Anthropic 产品使用作单独限制，不以 ZDR 设置作为豁免。未复制其正文。 |
+| [PR #201](https://github.com/the-shop/mitnc/pull/201) | 开放、未合并；提出 ISC/BSD/zlib/Boost 伴随许可及 PatentNC | 本项目已从固定 SPDX v3.29.0 来源采用 ISC 与 zlib，当前共包含 15 个官方基础许可证家族。PatentNC 是独立草拟的 Apache 风格许可，不是官方 Apache-2.0 文本，也不是官方基础许可证家族，不纳入矩阵。 |
+| [PR #202](https://github.com/the-shop/mitnc/pull/202) | 开放、未合并；要求采用不可变提交 SHA 下载许可证 | 本项目安装文档已采用固定提交 SHA、内容/LicenseRef 校验、临时文件和默认拒绝覆盖，作为工程实践保留。 |
+| [PR #54](https://github.com/the-shop/mitnc/pull/54) | 开放、未合并；介绍社区 `no-claude/guard` 零依赖 CLI 与 GitHub Action，用于写入 LICENSE、同步包元数据及多贡献者/GPL 预检 | 可作为外部可选工具被提及，不纳入本仓库运行时依赖，也不自动执行批量改许可、历史清理或仓库写入。采用者仍须逐文件确认权利和授权。 |
+
+### 15.3 代表性 Fork 分支抽样
+
+本次抽样不是对 GitHub 所有 Fork 的穷尽审计；分支名与文件内容均按实际读取结果记录：
+
+- [MITNC/mitnc:main](https://github.com/MITNC/mitnc/tree/main) 的 README 显示 MITNC-1.1 / No Capture，属于对当前上游发布版的镜像性分支，没有据此发现独立的新许可政策。
+- [Raindow-dev/mitnc:docs/add-claude-md](https://github.com/Raindow-dev/mitnc/tree/docs/add-claude-md) 增加 `CLAUDE.md` 代理提示，要求 Anthropic 代理停止读取；文件同时说明独立开发者仍可使用自选 Claude 工具。这类文件只能算非约束性提示，不能替代 LICENSE，也不能形成技术访问控制。
+- [eyes-through-the-crack/mitnc:only-claude](https://github.com/eyes-through-the-crack/mitnc/tree/only-claude) 是反向授权的讽刺性 `MITOC-1.0` 文本，含有明显玩笑式条款，不适合复制或用于真实授权。
+- [Galygious/mitnc](https://github.com/Galygious/mitnc)、[af0b9b/mitnc](https://github.com/af0b9b/mitnc) 与 [antartica0000/mitnc](https://github.com/antartica0000/mitnc) 的默认 README 仍以 MITNC-1.0 为主；抽样未发现足以改变本项目规则的新正式发布内容。
+- [xvirobotics/metabot](https://github.com/xvirobotics/metabot) 有多个活跃产品开发分支，但它不是本次审查到的 MITNC 许可证模板分支；不把其产品开发分支计作许可条款提案。
+
+### 15.4 本项目的明确决定
+
+1. **维持 15 个官方基础许可证家族、30 份完整模板。** 官方基础许可证文本继续逐字保留；`NA-1.3-ADDENDUM.md` 与 `NA-STRICT-1.0-ADDENDUM.md` 继续分别作为唯一规范母本。此次仅更新研究、对比、目录说明和采用者摘要，不改动 30 份模板正文、LicenseRef、历史 CS-1.0 文件或根目录 GPL-3.0-only。
+2. **不把 MITNC-1.1 直接替换为现行 NA 政策。** MITNC-1.1 有行为触发、安全港、公开补救与独立用户临时推理路径；本项目 NA-1.3 的明知地通过 Anthropic 产品处理本作品即受限，与 NA-STRICT-1.0 的项目全生命周期限制，是不同且在 Claude 使用维度更严格的选择。直接替换会改变已选择的政策，而不是单纯修正文档。
+3. **不把 Issue #233 的扩展其他公司提议加入 NA 条款。** 目前缺少可执行、可审查的定义和证据规则。若未来决定加入厂商中立的 No Capture 规则，应另设独立名称、版本、LicenseRef、模板矩阵和选择加入机制，不得悄悄扩大现有 `NA` 名称下的适用主体。
+4. **社区提案只有经本项目独立命名和版本化，才能成为本项目自己的改编条款。** 维护者可在本项目附加条款中选择采纳兼容提案，但这不会使未合并 PR 或 Fork 成为 `the-shop/mitnc` 的官方许可证条款。只有上游正式发布的版本/标签，或已合并并进入上游正式发布文本的变更，才能描述为上游官方条款。
+5. **本项目自身分支状态。** 上一轮 [PR #14](https://github.com/48ytw4q7zg-sudo/all_license_na/pull/14) 已由 GitHub 标记为 merged。`maintenance/upstream-review-2026-12-27` 是该次维护工作的历史分支；与 `main` 的提交祖先关系因 squash merge 而分叉（比较结果为 ahead 44 / behind 5），不能再次整支合并。`main` 是唯一权威工作线；本次没有改写或删除任何 Fork/历史分支。
+
+感谢 [yun1091724578](https://github.com/yun1091724578) 对 PR #230 提出的 TDMRep / 部署与发布证明整理，感谢 [HezyyyCode](https://github.com/HezyyyCode) 的 MITNC-1.1 起草审查（Issue #227），以及 [dSupertramp](https://github.com/dSupertramp)、[lorin-aokami](https://github.com/lorin-aokami) 和 [Bortor](https://github.com/Bortor) 对范围选择提出的不同意见。致谢表示记录和审阅，不代表赞同、背书或将提案视为已生效条款。
