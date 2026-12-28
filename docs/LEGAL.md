@@ -1,6 +1,6 @@
 # License Scope, Compatibility and Legal Boundaries
 
-**Review status: 2026-12-27 · Project version: 1.3.4**
+**Review status: 2026-12-27 · Project version: 1.4.0**
 
 This document summarizes the licensing structure and the actual scope of the NA-1.3 terms. It is informational, not legal advice, and does not replace the complete license text. The selected license file controls if this summary differs from it.
 
@@ -8,13 +8,13 @@ This document summarizes the licensing structure and the actual scope of the NA-
 
 The root [LICENSE](../LICENSE) is the standard, unmodified **GNU GPL-3.0-only** text. It applies to repository material licensed under it by the relevant rights holders.
 
-The 13 standard `*_NA.md` files listed in the [license matrix](../README.md#3-license-matrix) combine an original license text with the common NA-1.3 addendum, whose canonical master is [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md). A separate opt-in set of 13 `*_NA_STRICT.md` files uses the same 13 original license families with the common NA-STRICT-1.0 addendum, whose canonical master is [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md). Each resulting combination is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in the selected complete template, and make the full combined text available to recipients.
+The 15 standard `*_NA.md` files listed in the [license matrix](../README.md#3-license-matrix) combine an original license text with the common NA-1.3 addendum, whose canonical master is [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md). A separate opt-in set of 15 `*_NA_STRICT.md` files uses the same 15 original license families with the common NA-STRICT-1.0 addendum, whose canonical master is [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md). Each resulting combination is a custom source-available license, not the unmodified original license and not an OSI-approved open-source license. Use the custom LicenseRef identifier printed in the selected complete template, and make the full combined text available to recipients.
 
 The author of the NA edition does not acquire ownership of third-party original license text merely by reproducing it. Copyright and other rights in original license texts remain with their respective rights holders.
 
 ## 2. What NA-1.3 actually restricts
 
-The 13 current base templates use the same NA-1.3 policy framework. In summary, it defines:
+The 15 current base templates use the same NA-1.3 policy framework. In summary, it defines:
 
 - the covered Work and Protected Material, including copies, extracts, adaptations and material embodying protectable expression;
 - Anthropic Group and the products/services owned, operated, controlled or provided by or on behalf of that group;
@@ -87,7 +87,7 @@ Compatibility must be assessed separately for each original base license. Do not
 
 ## 7. Legacy CS-1.0 source-sharing scope
 
-CS-1.0 is a separately opted-in source-sharing obligation and is not part of the current 13 NA-1.3 base templates. Under the legacy NA-1.2 + CS-1.0 variant, the obligation is triggered only when a licensee knowingly uses Claude or another Anthropic Product or Service to produce a result that incorporates or adapts protected parts of the Work. Before production use, internal deployment or distribution of that result, the licensee must publish the resulting Covered Change and its Preferred Form for Modification under the same CS-1.0 variant, with the required notices and attribution, free of charge and in a form that permits further modification.
+CS-1.0 is a separately opted-in source-sharing obligation and is not part of the current 15 NA-1.3 base templates. Under the legacy NA-1.2 + CS-1.0 variant, the obligation is triggered only when a licensee knowingly uses Claude or another Anthropic Product or Service to produce a result that incorporates or adapts protected parts of the Work. Before production use, internal deployment or distribution of that result, the licensee must publish the resulting Covered Change and its Preferred Form for Modification under the same CS-1.0 variant, with the required notices and attribution, free of charge and in a form that permits further modification.
 
 Temporary drafts may remain private while publication is prepared, but internal company use is not an exception. If the required material cannot lawfully be published, the licensee must not use Claude for that processing. The obligation does not extend to general advice, independently authored material, unrelated repository content or results that do not incorporate or adapt protected parts of the Work. Publication does not authorize Anthropic or override the underlying NA-1.2 exclusions. See the complete [MITna-cs.md](../licenses/MITna-cs.md) and [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) texts.
 
@@ -118,7 +118,7 @@ See [ADOPTION.md](ADOPTION.md) for optional technical practices and their limita
 
 ## 10. NA-STRICT-1.0: separate opt-in, stricter project-lifecycle condition
 
-The repository now provides 13 additional complete `*_NA_STRICT.md` templates, one for each original license family. Each strict template preserves the corresponding original license text without changing its wording and appends the same common [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). The canonical addendum file is the master copy; an adopter must use one of the complete strict templates, not the addendum by itself.
+The repository now provides 15 additional complete `*_NA_STRICT.md` templates, one for each original license family. Each strict template preserves the corresponding original license text without changing its wording and appends the same common [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). The canonical addendum file is the master copy; an adopter must use one of the complete strict templates, not the addendum by itself.
 
 NA-STRICT-1.0 is an opt-in alternative to NA-1.3, not a cumulative layer. Select exactly one complete template for a given copy of a Work. Do not append NA-STRICT-1.0 to an NA-1.3 template, and do not describe both editions as simultaneously governing the same copy.
 

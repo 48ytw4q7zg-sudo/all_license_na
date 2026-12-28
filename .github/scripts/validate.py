@@ -15,7 +15,7 @@ LICENSES = ROOT / "licenses"
 READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
-PROJECT_VERSION = "1.3.4"
+PROJECT_VERSION = "1.4.0"
 SPDX_LIST_VERSION = "v3.29.0"
 
 README_FILES = [
@@ -41,6 +41,8 @@ BASE_LICENSES = {
     "LGPL-2.1_NA.md": "LGPL-2.1-only",
     "MPL-2.0_NA.md": "MPL-2.0",
     "Unlicense_NA.md": "Unlicense",
+    "ISC_NA.md": "ISC",
+    "Zlib_NA.md": "Zlib",
 }
 
 BASE_MARKERS = [
@@ -208,8 +210,8 @@ def check_readme(path: Path) -> None:
     if path.name == "README.zh-CN.md":
         if "VERSION 文件当前记录 **1.3.1**" in text:
             fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
-        if "VERSION 文件当前记录 **1.3.4**" not in text:
-            fail("README.zh-CN.md: current VERSION 1.3.4 claim is missing")
+        if "VERSION 文件当前记录 **1.4.0**" not in text:
+            fail("README.zh-CN.md: current VERSION 1.4.0 claim is missing")
     if "MITNC-1.1" not in text:
         fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
     if path.name == "README.md":
@@ -654,17 +656,17 @@ def main() -> int:
                 "gcore-exports", "PURPOSE-TEMPLATE", "LICENSE-SCANNER-COMPATIBILITY",
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
                 "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
-                "#211", "#163", "#180", "#217", "#195", "#175", "#220",
+                "#211", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
             ):
                 if marker not in upstream_text:
                     fail(f"{name}: missing upstream review item {marker}")
 
     for name, markers in {
         "LICENSE-SCANNER-COMPATIBILITY.md": (
-            "exact", "LicenseRef", "Issue #154", "scanner", "SBOM",
+            "exact", "LicenseRef", "Issue #154", "scanner", "SBOM", "PNAL", "ISC", "zlib",
         ),
         "LICENSE-SCANNER-COMPATIBILITY.zh-CN.md": (
-            "LicenseRef", "Issue #154", "扫描器", "SBOM",
+            "LicenseRef", "Issue #154", "扫描器", "SBOM", "PNAL", "ISC", "zlib",
         ),
         "PURPOSE-TEMPLATE.md": (
             "Who is expected to benefit", "What evidence would count as failure",

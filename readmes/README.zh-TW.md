@@ -2,7 +2,7 @@
 
 # all_license_na
 
-**提供 13 個原始授權家族、共 26 份可選的完整改編範本：13 份 NA-1.3，以及 13 份更嚴格的 NA-STRICT-1.0。每份範本保留相應原始授權正文，並附加本專案統一維護的條款。**
+**提供 15 個原始授權家族、共 30 份可選的完整改編範本：15 份 NA-1.3，以及 15 份更嚴格的 NA-STRICT-1.0。每份範本保留相應原始授權正文，並附加本專案統一維護的條款。**
 
 本專案延伸自 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的 NO CLAUDE / NO ANTHROPIC 授權構想，獨立維護，並不代表上游背書。
 
@@ -15,11 +15,11 @@
 - **NA-1.3（標準改編版）：** 限制明知地透過 Anthropic / Claude 產品或服務存取或處理受授權作品；不設獨立使用者自行提交本作品的例外。限制針對該作品，不會因與作品無關的 Claude 使用而永久排除某個人。
 - **NA-STRICT-1.0（可選嚴格版）：** 除上述作品處理限制外，還禁止在被授權專案的規劃、設計、開發、程式碼審查、建置、測試、部署、執行、託管、維護和支援生命週期中使用 Anthropic 產品或服務。其受益所有權定義不採用 NA-1.3 的 1% 最低門檻。
 
-## 13 個原始授權家族
+## 15 個原始授權家族
 
-涵蓋 MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0、GPL-2.0、GPL-3.0、LGPL-2.1、MPL-2.0 和 Unlicense。
+涵蓋 MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0、GPL-2.0、GPL-3.0、LGPL-2.1、MPL-2.0、Unlicense、ISC 和 zlib。
 
-- [完整 26 份授權範本與 LicenseRef 對照表（簡體中文）](README.zh-CN.md)
+- [完整 30 份授權範本與 LicenseRef 對照表（簡體中文）](README.zh-CN.md)
 - [NA-1.3 統一附加條款](../licenses/NA-1.3-ADDENDUM.md)
 - [NA-STRICT-1.0 統一附加條款](../licenses/NA-STRICT-1.0-ADDENDUM.md)
 - [安裝與替換指南（簡體中文）](../docs/INSTALLATION.zh-CN.md)
@@ -44,6 +44,6 @@ CC0-1.0 和 Unlicense 原文包含公有領域奉獻或權利放棄內容。後�
 
 本倉庫為公開儲存庫，任何人都可 Fork、提交 Issue 或提出 Pull Request。請從自己的 Fork 建立修改並提交 PR；`main` 是正式基準，需由專案維護者審查。請勿直接修改或要求外部使用者取得主分支寫入權限。
 
-**專案版本：** 1.3.4 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
+**專案版本：** 1.4.0 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 本文件為繁體中文導覽摘要；各範本的實際條款以所選完整授權檔案為準，不構成法律意見。

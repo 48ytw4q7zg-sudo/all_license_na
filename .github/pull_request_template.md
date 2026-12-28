@@ -8,7 +8,7 @@
 - [ ] 保留并展示了项目地址与致谢：`https://github.com/48ytw4q7zg-sudo/all_license_na`、作者 `Qxw`、上游 `the-shop/mitnc`（MITNC-1.0） / Project URL and acknowledgements kept visible
 - [ ] Current base templates keep `Author of this NA edition: Qxw`, `NA-1.3 Addendum`, the LLM PROCESSING NOTICE and `LicenseRef-...NA-1.3`; legacy CS-1.0 changes retain their separate NA-1.2 / CS-1.0 notices
 - [ ] 若使用 CS-1.0 变体，保留完整 CS-1.0 Addendum 与独立 SPDX 标识 / If using the CS-1.0 variant, the full CS-1.0 Addendum and its own SPDX id are kept
-- [ ] 新增许可证已在 `README.md` 和 `README.zh-CN.md` 的许可证表中登记 / New licenses listed in both READMEs
+- [ ] 新增许可证已在 `README.md` 和 `readmes/README.zh-CN.md` 的许可证表中登记 / New licenses listed in both READMEs
 - [ ] 本地运行 `python3 .github/scripts/validate.py` 通过 / Local validation passes
 - [ ] 如修改安装示例/测试/CI，运行 `python3 -m unittest discover -s tests -v` 通过 / Offline installer regression suite passes when affected
 - [ ] 本 PR 来自本人 Fork；未要求 main 直接写入权限 / This PR is submitted from my own Fork; no direct main write access requested

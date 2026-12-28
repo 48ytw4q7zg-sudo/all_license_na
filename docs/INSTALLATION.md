@@ -4,7 +4,7 @@ This guide explains how to adopt one all_license_na template. It does not replac
 
 ## 1. Choose one template
 
-Choose the original license family that matches the rights and distribution model of your project. The 13 standard NA-1.3 templates and 13 optional NA-STRICT-1.0 alternatives are listed in [README.md](../README.md).
+Choose the original license family that matches the rights and distribution model of your project. The 15 standard NA-1.3 templates and 15 optional NA-STRICT-1.0 alternatives are listed in [README.md](../README.md).
 
 Do not combine multiple template files into one LICENSE. Choose one applicable license for the work or clearly document separately licensed components.
 
@@ -14,7 +14,7 @@ For each original license family, the repository offers two separate complete ed
 
 Do not rely on a moving main branch for an auditable adoption. Review the exact source commit, verify the selected complete template and record its full 40-character commit SHA; Section 3 enforces that pin.
 
-The v1.3.0 tag is historical and points to the earlier NA-1.2 generation. Do not use it as a pinned reference for the current NA-1.3 templates. The repository VERSION file currently states 1.3.4; this is a project documentation/maintenance version, not proof that a v1.3.4 Git tag or GitHub Release exists.
+The v1.3.0 tag is historical and points to the earlier NA-1.2 generation. Do not use it as a pinned reference for the current NA-1.3 templates. The repository VERSION file currently states 1.4.0; this is a project documentation/maintenance version, not proof that a v1.4.0 Git tag or GitHub Release exists.
 
 Do not download directly to `LICENSE` with `curl -o LICENSE`: that can truncate or replace an existing file. Use the fail-safe installer in Section 3 instead. In that installer, select exactly one filename from the [standard matrix](../README.md#3-license-matrix) or the [strict matrix](../README.md#3-license-matrix), and set the matching exact custom `LicenseRef-` shown beside it. The installer refuses existing destinations, pins a reviewed full commit SHA, validates the downloaded file and edition marker, and creates the destination only after validation.
 
@@ -176,6 +176,8 @@ Replace placeholders only where the original license text requires them.
 
 - MIT, BSD-2-Clause and BSD-3-Clause: replace the applicable year and copyright-holder placeholders.
 - Apache-2.0: replace the appendix placeholders for the year and copyright owner.
+- ISC: replace the `<year>` and `<owner>` placeholders in the original license section.
+- zlib: the pinned official text has no copyright placeholder; preserve it exactly as published.
 - GPL, AGPL, LGPL, EPL, MPL, BSL, CC0 and Unlicense: follow the specific file's instructions; if no placeholder is present, add your own copyright notice only where you have the rights to do so.
 
 For UTF-8-safe editing with Python:
@@ -186,11 +188,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("Expected placeholder was not found; inspect the selected license.")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("No recognized placeholder was found; no replacement was necessary.")
 
 path.write_text(text, encoding="utf-8")
 ~~~
@@ -330,11 +342,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("Expected placeholder was not found; inspect the selected license.")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("No recognized placeholder was found; no replacement was necessary.")
 
 path.write_text(text, encoding="utf-8")
 ~~~
@@ -483,11 +505,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("Expected placeholder was not found; inspect the selected license.")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("No recognized placeholder was found; no replacement was necessary.")
 
 path.write_text(text, encoding="utf-8")
 ~~~
@@ -623,11 +655,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("Expected placeholder was not found; inspect the selected license.")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("No recognized placeholder was found; no replacement was necessary.")
 
 path.write_text(text, encoding="utf-8")
 ~~~

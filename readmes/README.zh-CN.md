@@ -2,14 +2,14 @@
 
 # all_license_na
 
-**提供 13 种官方许可证家族的 26 份完整可选改编模板：13 份 NA-1.3，以及 13 份更严格的 NA-STRICT-1.0。每份模板均保留对应官方许可证原文，并追加本项目统一维护的限制条款。**
+**提供 15 种官方许可证家族的 30 份完整可选改编模板：15 份 NA-1.3，以及 15 份更严格的 NA-STRICT-1.0。每份模板均保留对应官方许可证原文，并追加本项目统一维护的限制条款。**
 
 [![仓库许可证：GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![示例模板：MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![版本](https://img.shields.io/badge/version-1.3.4-informational.svg)](../docs/VERSION)
+[![版本](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**项目版本：** 1.3.4 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
+**项目版本：** 1.4.0 · **标准改编版本：** NA-1.3 · **可选严格版本：** NA-STRICT-1.0 · **历史可选变体：** NA-1.2 + CS-1.0 · **NA 改编作者：** Qxw · [变更记录](../docs/CHANGELOG.md)
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -21,9 +21,9 @@
 
 ## 1. 项目是什么？
 
-all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为两套由采用者自行选择的多模板版本。13 份 NA-1.3 模板和 13 份 NA-STRICT-1.0 模板，均逐字保留对应的原始许可证正文，并分别追加本版本统一维护的共同附加条款。NA-1.3 规范母本为 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md)，严格版规范母本为 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
+all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的 NO CLAUDE / NO ANTHROPIC 许可思路扩展为两套由采用者自行选择的多模板版本。15 份 NA-1.3 模板和 15 份 NA-STRICT-1.0 模板，均逐字保留对应的原始许可证正文，并分别追加本版本统一维护的共同附加条款。NA-1.3 规范母本为 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md)，严格版规范母本为 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
 
-当前 13 个标准 NA-1.3 模板覆盖：
+当前 15 个标准 NA-1.3 模板覆盖：
 
 - **宽松许可证：** MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause 和 BSL-1.0。
 - **公有领域奉献 / 权利放弃类文本：** CC0-1.0 和 Unlicense。
@@ -69,7 +69,7 @@ NA-1.3 还涉及：
 
 ## 2. 为什么选择本项目，而不是上游 MITNC 或其他分支？
 
-本项目不宣称所有 Fork 都不如自己，不宣称拥有数量最多的许可证目录，也不保证其条款在所有司法辖区均可执行。它的定位是：**13 种常见官方许可证家族，每种均提供由采用者自行选择的 NA-1.3 和更严格的 NA-STRICT-1.0 两个改编版本；官方基础许可证原文保持逐字不变，每个版本各自使用完全统一的项目附加条款。**
+本项目不宣称所有 Fork 都不如自己，不宣称拥有数量最多的许可证目录，也不保证其条款在所有司法辖区均可执行。它的定位是：**15 种常见官方许可证家族，每种均提供由采用者自行选择的 NA-1.3 和更严格的 NA-STRICT-1.0 两个改编版本；官方基础许可证原文保持逐字不变，每个版本各自使用完全统一的项目附加条款。**
 
 ### 思路来源
 
@@ -83,12 +83,12 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 
 | 比较维度 | 上游 the-shop/mitnc | 代表性社区分支 / 相邻项目 | all_license_na |
 |---|---|---|---|
-| 基础许可证选择 | MITNC-1.0 以 MIT 风格授权为核心 | 部分 Fork 延续 MITNC；部分独立项目提供更广泛的许可证配置目录 | 13 种基础许可证体系，每种均提供标准 NA-1.3 和可选严格 NA-STRICT-1.0 完整模板 |
+| 基础许可证选择 | MITNC-1.0 以 MIT 风格授权为核心 | 部分 Fork 延续 MITNC；部分独立项目提供更广泛的许可证配置目录 | 15 种基础许可证体系，每种均提供标准 NA-1.3 和可选严格 NA-STRICT-1.0 完整模板 |
 | Anthropic 相关实体 | 定义 Anthropic、指定关联方、代表及代 Anthropic 行事的系统 | 部分分支进一步讨论阈值、控制定义和额外的使用行为触发条件 | NA-1.3 定义 Anthropic 集团、所有权/经济权益阈值、控制关系和特定定向活动 |
 | 独立用户使用 Claude 处理作品 | MITNC-1.0 保留明确的独立用户路径：被许可人可为自己的非 Anthropic 目的，使用自己选择的工具处理作品 | Priestru 分支增加使用行为触发的排除，并将其界定为针对该次使用，而非永久针对个人；CipherLaw 分支提出 MITNC-1.1 文案 | NA-1.3 限制明知地通过 Anthropic 产品处理本作品；与本作品无关的 Claude 使用不会导致永久身份排除 |
 | 可选严格版本 | 上游 MITNC-1.0 是基础许可；独立 Strict 提案尚未成为合并后的上游规则 | LeonardoKidd 和 DeepSpaceGo 探索更严格的项目/产品全生命周期条件 | NA-STRICT-1.0 是独立选择加入的完整替代模板，进一步禁止在被许可项目全生命周期使用 Anthropic 产品/服务，并使用独立统一附加条款和 LicenseRef 标识 |
 | 定向活动与中介 | 按上游原文覆盖 Anthropic 定向活动及定义中的相关主体 | 部分分支进一步明确委托、结果交付和中介活动 | NA-1.3 定义定向资助、委托、代理及中介活动，同时明确普通合作伙伴、供应商或客户身份本身不会自动触发排除 |
-| 源码共享扩展 | CS-1.0 源码共享不是 MITNC-1.0 的核心条件 | 部分提案探索更严格的选择加入义务 | 保留独立命名的历史 NA-1.2 + CS-1.0 材料，不将其悄悄加入当前 13 个 NA-1.3 模板 |
+| 源码共享扩展 | CS-1.0 源码共享不是 MITNC-1.0 的核心条件 | 部分提案探索更严格的选择加入义务 | 保留独立命名的历史 NA-1.2 + CS-1.0 材料，不将其悄悄加入当前 15 个 NA-1.3 模板 |
 | 安装与包元数据 | 上游 README 提供采用说明；PR #57 提出 Hub 元数据，PR #62 改进安全安装 | Fork 增加可选追踪端点、采用量统计，以及 license-switch 等工具 | 为整套模板提供 POSIX/PowerShell 防覆盖安装说明、可复现 SHA 指引、UTF-8 占位符处理、生态元数据和 Hugging Face 自定义许可证字段，并配套验证流程 |
 | 维护机制 | 由上游仓库维护 | 各 Fork 和独立项目差异较大 | 版本化模板、验证脚本、GitHub Actions、贡献指南和独立的上游研究记录 |
 
@@ -125,14 +125,14 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 ### 何时选择上游、本项目或技术控制？
 
 - **选择上游 MITNC：** 只需要 MIT 风格授权，并且上游现有政策边界符合你的使用需求。
-- **选择 all_license_na：** 希望从 13 种原始许可证家族中选择，并在标准 NA-1.3 作品处理限制与更严格的 NA-STRICT-1.0 项目全生命周期限制之间自行选择。
+- **选择 all_license_na：** 希望从 15 种原始许可证家族中选择，并在标准 NA-1.3 作品处理限制与更严格的 NA-STRICT-1.0 项目全生命周期限制之间自行选择。
 - **同时使用技术访问控制：** 如果目标是阻止本地 Agent、进程或服务读取文件，应另行设置技术控制。许可证无法从技术上阻止公开下载、爬取或模型处理。
 
 ---
 
 ## 3. 许可证矩阵
 
-本矩阵中的 13 份标准模板均采用 **NA-1.3**。其统一改编附加条款由 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 维护，并在全部 13 份完整模板中逐字一致。原始 SPDX 标识对应被复现的基础许可证文本；自定义 `LicenseRef-` 对应完整组合文本。不要只用原始标准 SPDX 标识来描述完整定制模板。
+本矩阵中的 15 份标准模板均采用 **NA-1.3**。其统一改编附加条款由 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 维护，并在全部 15 份完整模板中逐字一致。原始 SPDX 标识对应被复现的基础许可证文本；自定义 `LicenseRef-` 对应完整组合文本。不要只用原始标准 SPDX 标识来描述完整定制模板。
 
 | 文件 | 原始许可证 | 原始 SPDX 标识 | 自定义标识 |
 |---|---|---|---|
@@ -147,8 +147,10 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 | [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
 | [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
 | [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.3 |
 | [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
 | [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.3 |
 
 ### 文件命名规则
 
@@ -156,9 +158,9 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 
 ### 可自行选择的更严格版本：NA-STRICT-1.0
 
-本项目为相同的 13 种原始许可证家族提供第二套、由采用者自行选择的严格版本。CC0-1.0 和 Unlicense 严格版具有上述公有领域兼容性风险，不建议用于限制执行场景。请根据希望采用的政策**选择一份完整模板**：现有的 `*_NA.md`（NA-1.3），或对应的更严格版本 `*_NA_STRICT.md`（NA-STRICT-1.0）。不得在同一份作品副本上叠加这两个版本。
+本项目为相同的 15 种原始许可证家族提供第二套、由采用者自行选择的严格版本。CC0-1.0 和 Unlicense 严格版具有上述公有领域兼容性风险，不建议用于限制执行场景。请根据希望采用的政策**选择一份完整模板**：现有的 `*_NA.md`（NA-1.3），或对应的更严格版本 `*_NA_STRICT.md`（NA-STRICT-1.0）。不得在同一份作品副本上叠加这两个版本。
 
-13 份严格模板均逐字保留对应官方基础许可证正文，然后追加完全相同、由本项目统一维护的 [NA-STRICT-1.0 附加条款](../licenses/NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是唯一规范母本；真正供用户采用的是下列 13 份完整的 `*_NA_STRICT.md` 文件之一。CC0 和 Unlicense 严格版仅为保留原文和展示风险的参考组合，不建议作为可靠排除方案。
+15 份严格模板均逐字保留对应官方基础许可证正文，然后追加完全相同、由本项目统一维护的 [NA-STRICT-1.0 附加条款](../licenses/NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是唯一规范母本；真正供用户采用的是下列 15 份完整的 `*_NA_STRICT.md` 文件之一。CC0 和 Unlicense 严格版仅为保留原文和展示风险的参考组合，不建议作为可靠排除方案。
 
 | 原始许可证家族 | 完整严格版模板 | 自定义标识 |
 |---|---|---|
@@ -173,6 +175,8 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 | GPL-2.0 | [GPL-2.0_NA_STRICT.md](../licenses/GPL-2.0_NA_STRICT.md) | `LicenseRef-GPL-2.0NA-Strict-1.0` |
 | GPL-3.0 | [GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) | `LicenseRef-GPL-3.0NA-Strict-1.0` |
 | LGPL-2.1 | [LGPL-2.1_NA_STRICT.md](../licenses/LGPL-2.1_NA_STRICT.md) | `LicenseRef-LGPL-2.1NA-Strict-1.0` |
+| ISC | [ISC_NA_STRICT.md](../licenses/ISC_NA_STRICT.md) | `LicenseRef-ISCNA-Strict-1.0` |
+| Zlib | [Zlib_NA_STRICT.md](../licenses/Zlib_NA_STRICT.md) | `LicenseRef-ZlibNA-Strict-1.0` |
 | MPL-2.0 | [MPL-2.0_NA_STRICT.md](../licenses/MPL-2.0_NA_STRICT.md) | `LicenseRef-MPL-2.0NA-Strict-1.0` |
 | Unlicense | [Unlicense_NA_STRICT.md](../licenses/Unlicense_NA_STRICT.md) | `LicenseRef-Unlicense-NA-Strict-1.0` |
 
@@ -182,7 +186,7 @@ NA-STRICT-1.0 增加了独立的项目全生命周期限制：不得在被许可
 
 ### 独立的历史 CS-1.0（Claude 触发的源码共享）材料
 
-[MITna-cs.md](../licenses/MITna-cs.md) 与 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 是基于 **NA-1.2 + CS-1.0** 的独立历史材料，不属于当前 13 个 NA-1.3 基础模板。该附录仅为 NA-1.2 基础文本编写，不得追加到当前 NA-1.3 模板。旧版文件保留 LLM RESEARCH NOTICE；采用者使用旧版文本前必须核实其中的事实陈述是否真实。
+[MITna-cs.md](../licenses/MITna-cs.md) 与 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 是基于 **NA-1.2 + CS-1.0** 的独立历史材料，不属于当前 15 个 NA-1.3 基础模板。该附录仅为 NA-1.2 基础文本编写，不得追加到当前 NA-1.3 模板。旧版文件保留 LLM RESEARCH NOTICE；采用者使用旧版文本前必须核实其中的事实陈述是否真实。
 
 CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知地使用 Claude 或其他 Anthropic 产品/服务，生成了包含或改编本作品受保护部分的结果时，才会触发该义务。在将相关结果投入生产使用、内部部署或分发之前，被许可人必须按照同一个单独命名的 CS-1.0 变体，免费公开由此产生的 Covered Change（受覆盖修改）及其 Preferred Form for Modification（首选修改形式），并附带必要通知和署名，且公开形式必须允许后续修改。准备公开期间，临时草稿可以保持私有；但公司内部使用不构成例外。如果被许可人无法合法公开所要求的材料，就不得使用 Claude 处理该材料。该义务不适用于一般建议、独立撰写的材料、大型仓库中无关的部分，或不包含/改编作品受保护部分的结果。公开结果不会授权 Anthropic，也不会推翻底层 NA-1.2 的排除规则。请以 [MITna-cs.md](../licenses/MITna-cs.md) 和 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 全文为准。
 
@@ -194,13 +198,13 @@ CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知�
 
 不要使用一行式 `curl -o LICENSE` 命令：它可能截断或替换已有文件，也不会核验所选自定义标识。请遵循 [INSTALLATION.zh-CN.md](../docs/INSTALLATION.zh-CN.md) 中固定 commit、临时文件和拒绝覆盖的安全流程。每个作品只选择一份完整模板。
 
-如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.3.4**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
+如需可复现采用，请先审查具体源代码版本，再固定完整 commit SHA。仓库 VERSION 文件当前记录 **1.4.0**，但版本字符串并不代表对应的 Git Tag 一定存在。v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不得将它作为当前 NA-1.3 模板的固定引用。
 
 ---
 
 ## 5. 验证、维护与贡献
 
-仓库提供验证脚本、离线安装回归测试和 GitHub Actions 工作流。CI 会检查全部 13 份 NA-1.3 模板、全部 13 份 NA-STRICT-1.0 模板、规范附加条款母本、原始许可证正文逐字一致性、必要署名、历史 CS-1.0 文件、根目录 GPL-3.0-only 许可证、多语言项目介绍以及安全安装行为。
+仓库提供验证脚本、离线安装回归测试和 GitHub Actions 工作流。CI 会检查全部 15 份 NA-1.3 模板、全部 15 份 NA-STRICT-1.0 模板、规范附加条款母本、原始许可证正文逐字一致性、必要署名、历史 CS-1.0 文件、根目录 GPL-3.0-only 许可证、多语言项目介绍以及安全安装行为。
 
 欢迎通过标准 Fork 流程贡献：
 
@@ -237,7 +241,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 - **TDM opt-out 和爬虫偏好：** 对你自己控制的网站，[ADOPTION.zh-CN.md](../docs/ADOPTION.zh-CN.md) 提供 robots.txt、TDM Reservation Protocol 和 HTTP 响应头示例。robots.txt 不管理 GitHub 托管的仓库内容。
 - **自托管验证记录：** 项目默认不嵌入第三方验证 URL、追踪像素或遥测回调。权利人可以选择设置明确标注的自托管、非约束性记录。请求到达端点不能证明访问者身份、复制行为或训练行为。
 - **源码水印与完整性检查：** 注释、结构指纹和分发标识可辅助来源审查，但可能被删除或复制，不能阻止读取、爬取或模型处理，也不能证明训练已经发生。
-- **LLM PROCESSING NOTICE：** 当前 13 个 NA-1.3 基础模板在附加条款第 10 节使用如下通知："This license restricts the use of Anthropic/Claude systems to access or process the covered material." 该通知描述许可证限制，不要求采用者声称其项目从事 LLM 研究。
+- **LLM PROCESSING NOTICE：** 当前 15 个 NA-1.3 基础模板在附加条款第 10 节使用如下通知："This license restricts the use of Anthropic/Claude systems to access or process the covered material." 该通知描述许可证限制，不要求采用者声称其项目从事 LLM 研究。
 - **历史 CS-1.0 通知：** 独立的历史 NA-1.2 + CS-1.0 材料保留旧版 LLM RESEARCH NOTICE（"This project involves LLM research."）。只有当这一事实陈述确实适用于采用者的项目时，才能使用旧版文本。
 
 有关上游 Issue、Pull Request、代表性 Fork、采纳或拒绝的设计以及相邻项目的详细讨论，请阅读 [UPSTREAM.md](../docs/UPSTREAM.md)。 逐文件目录说明、项目差异化优势和贡献者致谢见 [PROJECT-OVERVIEW.zh-CN.md](../docs/PROJECT-OVERVIEW.zh-CN.md)。关于已发布的可选 NA-STRICT-1.0 版本及其适用边界，见 [STRICT-PROFILE.zh-CN.md](../docs/STRICT-PROFILE.zh-CN.md)。
@@ -256,7 +260,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 ### 当前 NA-1.3 与历史 CS-1.0 不能混为一谈
 
-- 本矩阵列出的 13 份基础模板均为标准 NA-1.3；更严格的可选版本见下方 NA-STRICT-1.0 矩阵。
+- 本矩阵列出的 15 份基础模板均为标准 NA-1.3；更严格的可选版本见下方 NA-STRICT-1.0 矩阵。
 - MITna-cs.md 和 NA-CS-1.0-addendum.md 是独立的历史 NA-1.2 + CS-1.0 材料。
 - 不得将旧版附录追加到当前 NA-1.3 模板。
 - 当前模板使用 LLM PROCESSING NOTICE；历史 CS-1.0 材料保留 LLM RESEARCH NOTICE。

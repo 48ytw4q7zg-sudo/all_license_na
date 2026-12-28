@@ -2,28 +2,28 @@
 
 # all_license_na
 
-**26 modelos personalizados completos para 13 famílias de licenças oficiais: 13 edições NA-1.3 e 13 edições opcionais mais rigorosas NA-STRICT-1.0.**
+**30 modelos personalizados completos para 15 famílias de licenças oficiais: 15 edições NA-1.3 e 15 edições opcionais mais rigorosas NA-STRICT-1.0.**
 
 [![Licença do repositório: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Modelo de exemplo: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Versão](https://img.shields.io/badge/version-1.3.4-informational.svg)](../docs/VERSION)
+[![Versão](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versão do projeto:** 1.3.4 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](../docs/CHANGELOG.md)
+**Versão do projeto:** 1.4.0 · **Modelos-base atuais:** NA-1.3 · **Variante opcional legada:** NA-1.2 + CS-1.0 · **Autor desta edição NA:** Qxw · [Registro de alterações](../docs/CHANGELOG.md)
 
 **Repositório:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > Este repositório fornece textos de licenças e documentação para sua adoção. Não é uma ferramenta de execução, bloqueador de crawlers ou sistema técnico de controle de acesso. Cada modelo NA é um texto de licença personalizado **source-available**; não é uma licença padrão sem modificações nem uma licença open source aprovada pela OSI. Leia o arquivo completo que pretende escolher e [LEGAL.md](../docs/LEGAL.md) antes de adotá-lo.
 
-**Edição estrita opcional:** agora há um modelo completo NA-STRICT-1.0 para cada uma das 13 famílias de licenças originais. Cada modelo preserva sem alterações o texto oficial da licença e os 13 compartilham o mesmo [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). Consulte a matriz completa no [README em inglês](../README.md#3-license-matrix) ou no [README em chinês simplificado](README.zh-CN.md#3-许可证矩阵). Para a mesma cópia, escolha apenas um modelo completo: NA-1.3 ou NA-STRICT-1.0.
+**Edição estrita opcional:** agora há um modelo completo NA-STRICT-1.0 para cada uma das 15 famílias de licenças originais. Cada modelo preserva sem alterações o texto oficial da licença e os 15 compartilham o mesmo [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md). Consulte a matriz completa no [README em inglês](../README.md#3-license-matrix) ou no [README em chinês simplificado](README.zh-CN.md#3-许可证矩阵). Para a mesma cópia, escolha apenas um modelo completo: NA-1.3 ou NA-STRICT-1.0.
 
 ---
 
 ## 1. O que é este projeto?
 
-all_license_na amplia a ideia de licenciamento NO CLAUDE / NO ANTHROPIC introduzida por [the-shop/mitnc](https://github.com/the-shop/mitnc), transformando-a em uma coleção de vários modelos. Cada um dos 13 modelos-base atuais reproduz literalmente o texto da licença original correspondente e acrescenta o adendo comum NA-1.3. A concessão original e as restrições adicionadas continuam identificáveis separadamente, permitindo que os adotantes examinem de forma independente a licença de origem, as condições personalizadas, o identificador e as informações de procedência.
+all_license_na amplia a ideia de licenciamento NO CLAUDE / NO ANTHROPIC introduzida por [the-shop/mitnc](https://github.com/the-shop/mitnc), transformando-a em uma coleção de vários modelos. Cada um dos 15 modelos-base atuais reproduz literalmente o texto da licença original correspondente e acrescenta o adendo comum NA-1.3. A concessão original e as restrições adicionadas continuam identificáveis separadamente, permitindo que os adotantes examinem de forma independente a licença de origem, as condições personalizadas, o identificador e as informações de procedência.
 
-Os 13 modelos atuais abrangem as seguintes famílias:
+Os 15 modelos atuais abrangem as seguintes famílias:
 
 - **Licenças permissivas e orientadas ao domínio público:** MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, BSL-1.0, CC0-1.0 e Unlicense.
 - **Copyleft forte:** GPL-2.0, GPL-3.0 e AGPL-3.0.
@@ -64,7 +64,7 @@ As definições, os limites, as exceções e as obrigações exatas estão no ar
 
 ## 2. Por que escolher este projeto em vez do MITNC upstream ou de outro fork?
 
-O projeto não afirma que todos os forks são inferiores, que possui o maior catálogo de licenças ou que suas condições são juridicamente executáveis em todos os lugares. Sua proposta prática é mais específica: **13 opções de licenças-base conhecidas, um adendo comum NA-1.3, uma restrição de processamento Claude específica para cada Obra e um conjunto comum de práticas de instalação, procedência e validação.**
+O projeto não afirma que todos os forks são inferiores, que possui o maior catálogo de licenças ou que suas condições são juridicamente executáveis em todos os lugares. Sua proposta prática é mais específica: **15 opções de licenças-base conhecidas, um adendo comum NA-1.3, uma restrição de processamento Claude específica para cada Obra e um conjunto comum de práticas de instalação, procedência e validação.**
 
 ### Origem da ideia
 
@@ -78,11 +78,11 @@ all_license_na mantém o objetivo upstream de reservar direitos contra a Anthrop
 
 | Dimensão | Upstream the-shop/mitnc | Branches comunitários representativos / projetos relacionados | all_license_na |
 |---|---|---|---|
-| Escolha da licença-base | MITNC-1.0 concentra-se em uma concessão no estilo MIT | Alguns forks permanecem próximos ao MITNC; alguns projetos independentes publicam catálogos mais amplos de perfis de licença | 13 famílias de licenças-base, cada uma com seu modelo NA-1.3 atual |
+| Escolha da licença-base | MITNC-1.0 concentra-se em uma concessão no estilo MIT | Alguns forks permanecem próximos ao MITNC; alguns projetos independentes publicam catálogos mais amplos de perfis de licença | 15 famílias de licenças-base, cada uma com seu modelo NA-1.3 atual |
 | Entidades relacionadas à Anthropic | Define Anthropic, determinadas afiliadas, representantes e sistemas que atuam em nome da Anthropic | Branches exploram diferentes limites, definições de controle e gatilhos adicionais baseados em uso | NA-1.3 define Anthropic Group, limites de propriedade/interesse econômico, controle e atividades direcionadas específicas |
 | Processamento Claude por usuários independentes | MITNC-1.0 preserva um caminho definido para um usuário independente usar a Obra com suas próprias ferramentas e para fins próprios não relacionados à Anthropic | O branch Priestru acrescenta uma exclusão acionada pelo uso, aplicável ao uso e não permanentemente à pessoa; o branch CipherLaw desenvolve a redação MITNC-1.1 | Provocar conscientemente o processamento da Obra coberta ou do Material Protegido por um Produto ou Serviço da Anthropic é restrito para aquela Obra; o uso de Claude em outro contexto não cria uma proibição permanente baseada em identidade |
 | Atividade direcionada e intermediários | Abrange atividades direcionadas pela Anthropic e atores definidos na redação upstream | Alguns branches tornam mais explícitas as regras sobre contratação, entrega de resultados ou intermediários | NA-1.3 define financiamento direcionado, contratação, agência e atividade de intermediários; ser parceiro/fornecedor/cliente comum não basta por si só |
-| Expansão de compartilhamento do código-fonte | O compartilhamento CS-1.0 não é a condição central do MITNC-1.0 | Algumas propostas exploram condições opt-in mais rigorosas | Os materiais legados NA-1.2 + CS-1.0 são mantidos separadamente; não foram adicionados silenciosamente aos 13 modelos NA-1.3 atuais |
+| Expansão de compartilhamento do código-fonte | O compartilhamento CS-1.0 não é a condição central do MITNC-1.0 | Algumas propostas exploram condições opt-in mais rigorosas | Os materiais legados NA-1.2 + CS-1.0 são mantidos separadamente; não foram adicionados silenciosamente aos 15 modelos NA-1.3 atuais |
 | Instalação e metadados de pacotes | O README upstream inclui instruções de adoção, exemplos e badge | Forks individuais acrescentam recursos específicos como registros de acesso opcionais, badges ou métricas de adoção | Guia de instalação comum, exemplos de metadados de ecossistema, orientações de procedência e workflow de validação para todo o conjunto |
 | Manutenção | Mantido no repositório upstream | Varia por fork ou projeto independente | Modelos versionados, script de validação, GitHub Actions, orientações de contribuição e registro separado de pesquisa upstream |
 
@@ -121,7 +121,7 @@ Esses são projetos independentes. São mencionados para comparação e agradeci
 
 ## 3. Matriz de licenças
 
-Os 13 modelos-base atuais usam **NA-1.3**. O identificador SPDX original descreve o texto-base reproduzido; o identificador LicenseRef descreve o modelo personalizado completo. Não identifique o modelo NA completo apenas pelo identificador SPDX padrão original.
+Os 15 modelos-base atuais usam **NA-1.3**. O identificador SPDX original descreve o texto-base reproduzido; o identificador LicenseRef descreve o modelo personalizado completo. Não identifique o modelo NA completo apenas pelo identificador SPDX padrão original.
 
 | Arquivo | Licença original | Identificador SPDX original | Identificador personalizado |
 |---|---|---|---|
@@ -136,8 +136,10 @@ Os 13 modelos-base atuais usam **NA-1.3**. O identificador SPDX original descrev
 | [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
 | [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
 | [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.3 |
 | [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
 | [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.3 |
 
 ### Convenção de nomenclatura
 
@@ -145,7 +147,7 @@ Os nomes dos arquivos usam o identificador curto SPDX original seguido de na e .
 
 ### Materiais legados CS-1.0 mantidos separadamente
 
-[MITna-cs.md](../licenses/MITna-cs.md) e [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) são materiais legados separados baseados em **NA-1.2 + CS-1.0**. Eles não fazem parte dos 13 modelos-base NA-1.3 atuais. O addendum foi escrito para o texto-base NA-1.2 e não deve ser acrescentado a um modelo NA-1.3 atual. Os arquivos antigos mantêm o LLM RESEARCH NOTICE; o adotante deve verificar se essa declaração factual é verdadeira antes de usar o texto antigo.
+[MITna-cs.md](../licenses/MITna-cs.md) e [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) são materiais legados separados baseados em **NA-1.2 + CS-1.0**. Eles não fazem parte dos 15 modelos-base NA-1.3 atuais. O addendum foi escrito para o texto-base NA-1.2 e não deve ser acrescentado a um modelo NA-1.3 atual. Os arquivos antigos mantêm o LLM RESEARCH NOTICE; o adotante deve verificar se essa declaração factual é verdadeira antes de usar o texto antigo.
 
 ---
 
@@ -162,7 +164,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Este exemplo usa a branch main, que é mutável, e serve apenas para ilustrar. Não é uma versão fixada. Não execute todos os comandos de download dos modelos em sequência: cada comando grava no mesmo destino, portanto escolha exatamente um modelo aplicável. Verifique se já existe um arquivo LICENSE antes da instalação; use o procedimento seguro de [INSTALLATION.md](../docs/INSTALLATION.md) em vez de sobrescrevê-lo silenciosamente.
 
-Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.3.4**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
+Para uma adoção reproduzível, examine a revisão exata do código-fonte e fixe o SHA completo do commit. O arquivo VERSION do repositório informa **1.4.0**, mas a string de versão não prova que exista uma tag Git correspondente. A tag v1.3.0 é histórica e aponta para a geração NA-1.2 anterior; não a use como referência fixada dos modelos NA-1.3 atuais.
 
 ---
 
@@ -205,7 +207,7 @@ Práticas técnicas opcionais podem complementar uma licença, mas não a modifi
 - **TDM opt-out e preferências de crawlers:** para sites sob seu controle, [ADOPTION.md](../docs/ADOPTION.md) inclui exemplos de robots.txt, TDM Reservation Protocol e cabeçalhos de resposta. robots.txt não controla o conteúdo dos repositórios hospedados no GitHub.
 - **Registros de verificação auto-hospedados:** o projeto não incorpora por padrão URL de verificação de terceiros, pixel de rastreamento ou callback de telemetria. Um Titular dos Direitos pode optar por um registro auto-hospedado, claramente identificado e não vinculante. O fato de uma solicitação chegar a um endpoint não prova identidade, cópia ou treinamento.
 - **Watermarking de código-fonte e verificações de integridade:** comentários, impressões digitais estruturais e identificadores de distribuição podem ajudar na análise de procedência, mas podem ser removidos ou copiados e não impedem leitura, scraping ou processamento por modelos. Tampouco provam que houve treinamento.
-- **Aviso de processamento LLM:** os 13 modelos-base NA-1.3 atuais usam o aviso da Seção 10 do Addendum: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." Ele descreve a restrição; não exige que o adotante afirme que seu projeto realiza pesquisa em LLM.
+- **Aviso de processamento LLM:** os 15 modelos-base NA-1.3 atuais usam o aviso da Seção 10 do Addendum: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." Ele descreve a restrição; não exige que o adotante afirme que seu projeto realiza pesquisa em LLM.
 - **Aviso legado CS-1.0:** os documentos legados separados NA-1.2 + CS-1.0 mantêm o antigo LLM RESEARCH NOTICE ("This project involves LLM research."). Não use essa declaração factual a menos que seja verdadeira para o projeto que adota o texto.
 
 Para uma discussão detalhada dos issues e pull requests upstream, forks representativos, decisões adotadas ou rejeitadas e projetos relacionados, consulte [UPSTREAM.en.md](../docs/UPSTREAM.en.md).
@@ -222,7 +224,7 @@ Para uma discussão detalhada dos issues e pull requests upstream, forks represe
 
 ### NA-1.3 atual e CS-1.0 legado não são intercambiáveis
 
-- Os 13 modelos-base são NA-1.3.
+- Os 15 modelos-base são NA-1.3.
 - MITna-cs.md e NA-CS-1.0-addendum.md são materiais separados e legados NA-1.2 + CS-1.0.
 - Não acrescente o addendum legado a um modelo NA-1.3 atual.
 - Os modelos atuais usam LLM PROCESSING NOTICE; os materiais CS-1.0 legados mantêm LLM RESEARCH NOTICE.

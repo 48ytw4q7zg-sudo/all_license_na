@@ -140,3 +140,11 @@ Preserve third-party and vendored license notices, and review hosting-platform T
 - **Reject defective or satirical patches.** [PR #195](https://github.com/the-shop/mitnc/pull/195) has a useful party-versus-product distinction but the inspected diff adds a conflicting second license block and a literal merge-conflict marker; it is not safe to reuse. [PR #217](https://github.com/the-shop/mitnc/pull/217) proposes satirical automatic appeal rejection, not a reviewable remedy mechanism. [PR #175](https://github.com/the-shop/mitnc/pull/175) remains a recorded dissent, not a legal finding or consensus.
 
 No current license wording, canonical addendum, LicenseRef, template body or project version changes as a result of this review.
+
+## Decision 7 — Add only verified official base-license texts
+
+**Trigger:** upstream PR #201, which suggests ISC, BSD-2, BSD-3, zlib, Boost and a custom Apache-style PatentNC text.
+
+**Decision:** add ISC and zlib because each has an identifiable official SPDX License List entry and a source text that can be pinned and validated. The catalog already contains BSD-2-Clause, BSD-3-Clause and BSL-1.0 (Boost), so these are not duplicated. The new ISC and zlib templates use the pinned SPDX v3.29.0 text and reuse the existing canonical addenda without edits. PatentNC is separately authored Apache-style text, not an official Apache license, and is excluded from this official-base-family catalog.
+
+The four new complete templates have distinct LicenseRef identifiers and are included in the validator, README matrices and adoption guidance. The ISC <year> / <owner> placeholders are documented; zlib has no such placeholder and its notice must remain intact. This decision expands catalog choice but does not change the Anthropic-specific policy scope.

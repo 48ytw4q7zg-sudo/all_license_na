@@ -5,7 +5,7 @@
 **最重要的两条规则：**
 
 1. 每份模板中的 **Original License Text 必须与对应官方/权威来源逐字一致**。不得改写、删节、重新格式化后造成文本变化，也不得擅自替换官方版权、专利、免责声明或条件。
-2. **项目改编条款按版本统一维护。** 13 份 NA-1.3 模板必须逐字使用 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 的完整内容；13 份 NA-STRICT-1.0 模板必须逐字使用 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) 的完整内容。不得按基础许可证家族私自增加、删除或改写共同条款。
+2. **项目改编条款按版本统一维护。** 15 份 NA-1.3 模板必须逐字使用 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 的完整内容；15 份 NA-STRICT-1.0 模板必须逐字使用 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) 的完整内容。不得按基础许可证家族私自增加、删除或改写共同条款。
 
 本项目由采用者自行选择完整许可证。NA-1.3 与 NA-STRICT-1.0 是两个不同的选择，不是同一副本上的累计条款。
 
@@ -15,7 +15,7 @@
 |---|---|---|
 | 修正许可证 Markdown 中的排版、链接或错字 | 接受 | 不得改变官方原文或改编条款的法律含义 |
 | 新增一种基础许可证家族的完整模板 | 接受 | 官方原文逐字核实，并追加所选版本的规范附加条款 |
-| 修订共同改编条款 | 接受审查 | 必须修改该版本的唯一规范母本，并在同一变更中同步全部 13 份模板 |
+| 修订共同改编条款 | 接受审查 | 必须修改该版本的唯一规范母本，并在同一变更中同步全部 15 份模板 |
 | README、法律边界、贡献说明、目录、致谢及研究记录 | 接受 | 必须准确、可核验，不得夸大法律效力或虚构背书 |
 | 本仓库自身的校验脚本、离线测试和 CI 工作流 | 接受审查 | 仅限验证许可证原文、统一附加条款、文档和安全安装示例；不得收集不必要的个人数据或访问内容 |
 | 面向采用者的运行时程序、自动安装器、爬虫拦截器、平台/服务部署集成 | **不在本项目范围内** | 本项目是许可证模板与文档库，不是执行工具或网络防火墙 |
@@ -54,11 +54,11 @@ Upstream concept: MIT + NO CLAUDE / NO ANTHROPIC licensing approach, The Shop �
 
 ### NA-1.3
 
-[NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 是 13 份 NA-1.3 模板的规范母本。任何对 NA-1.3 改编条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 13 份 NA-1.3 模板。
+[NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 是 15 份 NA-1.3 模板的规范母本。任何对 NA-1.3 改编条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 15 份 NA-1.3 模板。
 
 ### NA-STRICT-1.0
 
-[NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) 是 13 份 NA-STRICT-1.0 模板的规范母本。任何对严格版共同条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 13 份严格模板。
+[NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) 是 15 份 NA-STRICT-1.0 模板的规范母本。任何对严格版共同条款的修改，都必须先更新该母本，再将完全相同的完整文本同步到 15 份严格模板。
 
 不得只修改 MIT、GPL、Apache、BSD、CC0 或其他某一种基础家族的共同条款副本。若确实需要不同政策，应另行命名新版本、新的 `LicenseRef-` 和独立完整模板集，而不是在某一份模板中偷偷加入额外限制。
 
@@ -87,7 +87,7 @@ Pull Request 可以包含许可证/配套 Markdown 文档，以及为本仓库�
 **Two mandatory rules:**
 
 1. The **Original License Text in every template must remain verbatim-identical to its official/authoritative source**. Do not rewrite, abridge, or alter the source wording, copyright notices, patent terms, disclaimers or conditions.
-2. **Project-authored restrictions must be identical across all templates of the same edition.** All 13 NA-1.3 templates must reproduce the complete [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) text. All 13 NA-STRICT-1.0 templates must reproduce the complete [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) text. Do not customize the common addendum per base-license family.
+2. **Project-authored restrictions must be identical across all templates of the same edition.** All 15 NA-1.3 templates must reproduce the complete [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) text. All 15 NA-STRICT-1.0 templates must reproduce the complete [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) text. Do not customize the common addendum per base-license family.
 
 Adopters choose one complete license. NA-1.3 and NA-STRICT-1.0 are separate alternatives, not cumulative layers on the same copy.
 
@@ -97,7 +97,7 @@ Adopters choose one complete license. NA-1.3 and NA-STRICT-1.0 are separate alte
 |---|---|---|
 | Correct Markdown formatting, links or typos in license documents | Yes | Must not change the official source text or legal meaning |
 | Add a complete template for another base-license family | Yes | Verify official source text verbatim and append the selected canonical addendum |
-| Revise a shared addendum | Reviewable | Update its one canonical master and synchronize all 13 templates in the same change |
+| Revise a shared addendum | Reviewable | Update its one canonical master and synchronize all 15 templates in the same change |
 | README, legal-boundary notes, contribution guide, directory map, acknowledgements and research notes | Yes | Must be accurate and must not overstate enforceability or endorsement |
 | Repository validation scripts, offline tests and CI workflows | Reviewable | Must only verify license text, shared addenda, documentation and safe-install examples; must not collect unnecessary personal data or repository contents |
 | End-user runtime programs, automatic installers, crawler blockers, platform/deployment integrations | **Out of scope** | This is a license-template/documentation repository, not an enforcement or deployment tool |
@@ -127,9 +127,9 @@ Also preserve the complete original license text and its notices; the selected e
 
 ### 4. Rules for changing a shared addendum
 
-**NA-1.3:** [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 13 NA-1.3 templates.
+**NA-1.3:** [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 15 NA-1.3 templates.
 
-**NA-STRICT-1.0:** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 13 strict templates.
+**NA-STRICT-1.0:** [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md) is the canonical master. Change that file first, then synchronize the complete identical text across all 15 strict templates.
 
 Never modify only one family's copy of a shared addendum. A genuinely different policy requires a separately named edition, a new `LicenseRef-`, and a complete independent template set—not a hidden extra restriction in one file.
 

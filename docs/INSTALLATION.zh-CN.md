@@ -4,7 +4,7 @@
 
 ## 1. 选择一个模板
 
-根据项目权利结构和分发方式，选择合适的原始许可证家族。13 份标准 NA-1.3 模板和 13 份可选 NA-STRICT-1.0 模板见 [README.zh-CN.md](../readmes/README.zh-CN.md)。
+根据项目权利结构和分发方式，选择合适的原始许可证家族。15 份标准 NA-1.3 模板和 15 份可选 NA-STRICT-1.0 模板见 [README.zh-CN.md](../readmes/README.zh-CN.md)。
 
 不要把多个模板文件合并成一个 LICENSE。应为相应作品选择一种适用许可证；若项目包含分别授权的组件，应明确记录各组件的许可证边界。
 
@@ -14,7 +14,7 @@
 
 为确保采用过程可审计，不要依赖会变化的 main 分支。请先审查准确的源提交，核对所选完整模板，并记录其 40 位完整 commit SHA；第 3 节会强制校验该固定版本。
 
-v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不要将其作为当前 NA-1.3 模板的固定引用。仓库 VERSION 文件当前记录 1.3.4；这只是项目文档/维护版本，不代表已经存在 v1.3.4 Git Tag 或 GitHub Release。
+v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不要将其作为当前 NA-1.3 模板的固定引用。仓库 VERSION 文件当前记录 1.4.0；这只是项目文档/维护版本，不代表已经存在 v1.4.0 Git Tag 或 GitHub Release。
 
 不要使用 `curl -o LICENSE` 直接下载到 LICENSE：这种方式可能截断或替换已有文件。请改用第 3 节的故障安全安装脚本。在脚本中，从[标准版矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)或[严格版矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)中只选择一个文件名，并填写其对应的准确自定义 `LicenseRef-`。安装脚本会拒绝覆盖已有目标、固定经审查的完整 commit SHA、校验下载文件和版本标记，并且只有校验通过后才创建目标文件。
 
@@ -176,6 +176,8 @@ finally {
 
 - MIT、BSD-2-Clause 和 BSD-3-Clause：替换相应的年份及版权人占位符。
 - Apache-2.0：替换附录中表示年份和版权所有者的占位符。
+- ISC：替换原始许可证正文中的 `<year>` 和 `<owner>` 两个占位符。
+- zlib：固定版本的官方原文没有版权占位符；应按发布内容完整保留。
 - GPL、AGPL、LGPL、EPL、MPL、BSL、CC0 和 Unlicense：按照具体文件的说明处理；如果原文没有占位符，只能在你确实拥有相应权利的范围内添加自己的版权声明。
 
 Python UTF-8 安全编辑示例：
@@ -186,11 +188,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("未找到预期占位符；请检查实际下载的许可证文件。")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("未找到可识别的占位符；该模板无需替换占位符。")
 
 path.write_text(text, encoding="utf-8")
 ~~~
@@ -330,11 +342,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("未找到预期占位符；请检查实际下载的许可证文件。")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("未找到可识别的占位符；该模板无需替换占位符。")
 
 path.write_text(text, encoding="utf-8")
 ~~~
@@ -483,11 +505,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("未找到预期占位符；请检查实际下载的许可证文件。")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("未找到可识别的占位符；该模板无需替换占位符。")
 
 path.write_text(text, encoding="utf-8")
 ~~~
@@ -623,11 +655,21 @@ from pathlib import Path
 path = Path("LICENSE")
 text = path.read_text(encoding="utf-8")
 
-if "<year>" not in text:
-    raise SystemExit("未找到预期占位符；请检查实际下载的许可证文件。")
+replacements = {
+    "<year>": "2026",
+    "<owner>": "YOUR NAME OR ORGANIZATION",
+    "<copyright holders>": "YOUR NAME OR ORGANIZATION",
+    "[yyyy]": "2026",
+    "[name of copyright owner]": "YOUR NAME OR ORGANIZATION",
+}
+changed = False
+for placeholder, replacement in replacements.items():
+    if placeholder in text:
+        text = text.replace(placeholder, replacement)
+        changed = True
 
-text = text.replace("<year>", "2026")
-text = text.replace("<copyright holders>", "YOUR NAME OR ORGANIZATION")
+if not changed:
+    print("未找到可识别的占位符；该模板无需替换占位符。")
 
 path.write_text(text, encoding="utf-8")
 ~~~

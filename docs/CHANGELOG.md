@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0 — 2026-12-27
+
+- Expanded the catalog from 13 to 15 official SPDX base-license families by adding ISC and zlib; added four complete opt-in templates (standard NA-1.3 and strict NA-STRICT-1.0 for each).
+- Preserved the exact ISC and zlib source sections from SPDX License List v3.29.0. Both new template pairs reuse the existing canonical addenda byte-for-byte; all previous 26 template bodies and both canonical addenda remain unchanged.
+- Updated bilingual license matrices, directory map, legal/strict/contribution/installation guidance, scanner compatibility notes, policy decisions and upstream acknowledgements. ISC's <year>/<owner> placeholders are covered by adoption instructions; zlib has no such placeholder and is preserved as published.
+- Advanced VERSION and validator to 1.4.0; added ISC/zlib source and addendum checks to the same CI validation path as the existing families.
+- Kept NA-1.3 and NA-STRICT-1.0 Anthropic-specific. Upstream MITNC-1.1 / No Capture and model-weight/data reciprocity remain separate policy architectures.
+- No previous official base-license text, previous LicenseRef, canonical addendum, legacy CS-1.0 text or root GPL-3.0-only LICENSE was changed. No Git tag or GitHub Release is implied.
+
 ## 1.3.4 — 2026-12-27
 
 - Refreshed the upstream review snapshot to 181 Issues and 48 Pull Requests; documented MITNC-1.1 as the current upstream release and MITNC-1.0 as frozen historical text.

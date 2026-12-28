@@ -2,28 +2,28 @@
 
 # all_license_na
 
-**13 परिचित आधिकारिक लाइसेंस परिवारों के लिए 26 पूर्ण कस्टम टेम्पलेट: 13 NA-1.3 और 13 वैकल्पिक, अधिक सख्त NA-STRICT-1.0 संस्करण।**
+**15 परिचित आधिकारिक लाइसेंस परिवारों के लिए 30 पूर्ण कस्टम टेम्पलेट: 15 NA-1.3 और 15 वैकल्पिक, अधिक सख्त NA-STRICT-1.0 संस्करण।**
 
 [![रिपॉज़िटरी लाइसेंस: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![उदाहरण टेम्पलेट: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![संस्करण](https://img.shields.io/badge/version-1.3.4-informational.svg)](../docs/VERSION)
+[![संस्करण](https://img.shields.io/badge/version-1.4.0-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**परियोजना संस्करण:** 1.3.4 · **वर्तमान आधार टेम्पलेट:** NA-1.3 · **पुराना वैकल्पिक रूप:** NA-1.2 + CS-1.0 · **इस NA संस्करण के लेखक:** Qxw · [परिवर्तन इतिहास](../docs/CHANGELOG.md)
+**परियोजना संस्करण:** 1.4.0 · **वर्तमान आधार टेम्पलेट:** NA-1.3 · **पुराना वैकल्पिक रूप:** NA-1.2 + CS-1.0 · **इस NA संस्करण के लेखक:** Qxw · [परिवर्तन इतिहास](../docs/CHANGELOG.md)
 
 **रिपॉज़िटरी:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **अपस्ट्रीम:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 > यह रिपॉज़िटरी लाइसेंस-पाठ और उन्हें अपनाने के दस्तावेज़ उपलब्ध कराती है। यह रनटाइम टूल, crawler blocker या तकनीकी access-control प्रणाली नहीं है। प्रत्येक NA टेम्पलेट कस्टम **source-available** लाइसेंस-पाठ है; यह न तो अपरिवर्तित मानक लाइसेंस है और न OSI द्वारा अनुमोदित open-source लाइसेंस। अपनाने से पहले चुनी गई पूरी फ़ाइल और [LEGAL.md](../docs/LEGAL.md) पढ़ें।
 
-**अतिरिक्त वैकल्पिक संस्करण:** अब प्रत्येक मूल लाइसेंस परिवार के लिए NA-STRICT-1.0 का एक पूरा टेम्पलेट भी उपलब्ध है। इसमें मूल आधिकारिक लाइसेंस-पाठ अपरिवर्तित रहता है और सभी 13 टेम्पलेट एक ही [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md) का उपयोग करते हैं। पूरी सूची के लिए [English README](../README.md#3-license-matrix) या [简体中文 README](README.zh-CN.md#3-许可证矩阵) देखें। एक ही प्रति के लिए NA-1.3 या NA-STRICT-1.0 में से केवल एक पूरा टेम्पलेट चुनें।
+**अतिरिक्त वैकल्पिक संस्करण:** अब प्रत्येक मूल लाइसेंस परिवार के लिए NA-STRICT-1.0 का एक पूरा टेम्पलेट भी उपलब्ध है। इसमें मूल आधिकारिक लाइसेंस-पाठ अपरिवर्तित रहता है और सभी 15 टेम्पलेट एक ही [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md) का उपयोग करते हैं। पूरी सूची के लिए [English README](../README.md#3-license-matrix) या [简体中文 README](README.zh-CN.md#3-许可证矩阵) देखें। एक ही प्रति के लिए NA-1.3 या NA-STRICT-1.0 में से केवल एक पूरा टेम्पलेट चुनें।
 
 ---
 
 ## 1. यह परियोजना क्या है?
 
-all_license_na, [the-shop/mitnc](https://github.com/the-shop/mitnc) द्वारा प्रस्तुत NO CLAUDE / NO ANTHROPIC लाइसेंसिंग विचार को कई टेम्पलेटों के संग्रह में विस्तारित करती है। वर्तमान 13 आधार टेम्पलेटों में से प्रत्येक संबंधित मूल लाइसेंस का पाठ अक्षरशः सुरक्षित रखता है और उसमें सामान्य NA-1.3 परिशिष्ट जोड़ता है। मूल अनुमति और जोड़े गए प्रतिबंध अलग-अलग पहचाने जा सकते हैं, ताकि अपनाने वाले मूल लाइसेंस, कस्टम शर्तों, पहचानकर्ता और स्रोत-जानकारी की स्वतंत्र समीक्षा कर सकें।
+all_license_na, [the-shop/mitnc](https://github.com/the-shop/mitnc) द्वारा प्रस्तुत NO CLAUDE / NO ANTHROPIC लाइसेंसिंग विचार को कई टेम्पलेटों के संग्रह में विस्तारित करती है। वर्तमान 15 आधार टेम्पलेटों में से प्रत्येक संबंधित मूल लाइसेंस का पाठ अक्षरशः सुरक्षित रखता है और उसमें सामान्य NA-1.3 परिशिष्ट जोड़ता है। मूल अनुमति और जोड़े गए प्रतिबंध अलग-अलग पहचाने जा सकते हैं, ताकि अपनाने वाले मूल लाइसेंस, कस्टम शर्तों, पहचानकर्ता और स्रोत-जानकारी की स्वतंत्र समीक्षा कर सकें।
 
-वर्तमान 13 टेम्पलेट इन लाइसेंस परिवारों को कवर करते हैं:
+वर्तमान 15 टेम्पलेट इन लाइसेंस परिवारों को कवर करते हैं:
 
 - **अनुमतिपरक और public-domain उन्मुख लाइसेंस:** MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, BSL-1.0, CC0-1.0 और Unlicense।
 - **Strong copyleft:** GPL-2.0, GPL-3.0 और AGPL-3.0।
@@ -64,7 +64,7 @@ NA-1.3 आगे इन विषयों को भी संबोधित �
 
 ## 2. अपस्ट्रीम MITNC या किसी अन्य fork के बजाय यह परियोजना क्यों चुनें?
 
-यह परियोजना यह दावा नहीं करती कि हर fork कमतर है, इसका लाइसेंस catalog सबसे बड़ा है या इसकी शर्तें हर जगह कानूनी रूप से लागू होंगी। इसका व्यावहारिक प्रस्ताव सीमित और स्पष्ट है: **13 परिचित आधार-लाइसेंस विकल्प, एक साझा NA-1.3 परिशिष्ट, Work-specific Claude-processing प्रतिबंध तथा इंस्टॉलेशन, provenance और validation की साझा प्रक्रियाएँ।**
+यह परियोजना यह दावा नहीं करती कि हर fork कमतर है, इसका लाइसेंस catalog सबसे बड़ा है या इसकी शर्तें हर जगह कानूनी रूप से लागू होंगी। इसका व्यावहारिक प्रस्ताव सीमित और स्पष्ट है: **15 परिचित आधार-लाइसेंस विकल्प, एक साझा NA-1.3 परिशिष्ट, Work-specific Claude-processing प्रतिबंध तथा इंस्टॉलेशन, provenance और validation की साझा प्रक्रियाएँ।**
 
 ### इस विचार का स्रोत
 
@@ -78,11 +78,11 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 
 | पहलू | अपस्ट्रीम the-shop/mitnc | प्रतिनिधि community branches / संबंधित परियोजनाएँ | all_license_na |
 |---|---|---|---|
-| आधार लाइसेंस चयन | MITNC-1.0 का केंद्र MIT-शैली की अनुमति है | कुछ forks MITNC के करीब रहते हैं; कुछ स्वतंत्र परियोजनाएँ व्यापक license-profile catalog देती हैं | 13 आधार-लाइसेंस परिवार, प्रत्येक के लिए वर्तमान NA-1.3 टेम्पलेट |
+| आधार लाइसेंस चयन | MITNC-1.0 का केंद्र MIT-शैली की अनुमति है | कुछ forks MITNC के करीब रहते हैं; कुछ स्वतंत्र परियोजनाएँ व्यापक license-profile catalog देती हैं | 15 आधार-लाइसेंस परिवार, प्रत्येक के लिए वर्तमान NA-1.3 टेम्पलेट |
 | Anthropic-संबंधित संस्थाएँ | Anthropic, निर्दिष्ट affiliates, representatives और Anthropic की ओर से कार्य करने वाली प्रणालियाँ परिभाषित | branches अलग threshold, control definition और use-based triggers तलाशती हैं | NA-1.3 Anthropic Group, ownership/economic-interest thresholds, control और निर्दिष्ट targeted activities परिभाषित करता है |
 | स्वतंत्र उपयोगकर्ताओं द्वारा Claude processing | MITNC-1.0 स्वतंत्र उपयोगकर्ता को अपने गैर-Anthropic उद्देश्यों के लिए अपने चुने हुए tools से Work इस्तेमाल करने का परिभाषित मार्ग देता है | Priestru branch व्यक्ति पर स्थायी प्रतिबंध के बजाय उपयोग पर लागू use-triggered exclusion जोड़ती है; CipherLaw branch MITNC-1.1 भाषा विकसित करती है | Work या Protected Material को Anthropic Product या Service से प्रोसेस करवाना उस Work के लिए प्रतिबंधित है; असंबंधित Claude उपयोग स्थायी identity ban नहीं है |
 | Targeted activity और intermediaries | अपस्ट्रीम wording के अनुसार Anthropic-directed activity और परिभाषित actors शामिल | कुछ branches commissioning, result-delivery या intermediary भाषा अधिक स्पष्ट करती हैं | NA-1.3 targeted funding, commissioning, agency और intermediary activity परिभाषित करता है; केवल partner/vendor/customer होना अपने-आप पर्याप्त नहीं |
-| Source-sharing विस्तार | CS-1.0 source-sharing MITNC-1.0 की केंद्रीय शर्त नहीं | कुछ प्रस्ताव कड़े opt-in दायित्वों की पड़ताल करते हैं | अलग legacy NA-1.2 + CS-1.0 सामग्री रखी गई है; इसे 13 वर्तमान NA-1.3 टेम्पलेटों में चुपचाप नहीं जोड़ा गया |
+| Source-sharing विस्तार | CS-1.0 source-sharing MITNC-1.0 की केंद्रीय शर्त नहीं | कुछ प्रस्ताव कड़े opt-in दायित्वों की पड़ताल करते हैं | अलग legacy NA-1.2 + CS-1.0 सामग्री रखी गई है; इसे 15 वर्तमान NA-1.3 टेम्पलेटों में चुपचाप नहीं जोड़ा गया |
 | इंस्टॉलेशन और package metadata | अपस्ट्रीम README में adoption निर्देश, उदाहरण और badge हैं | अलग-अलग forks optional access records, badges या adoption metrics जोड़ते हैं | पूरे template set में साझा installation guide, ecosystem metadata उदाहरण, provenance guidance और validation workflow |
 | रखरखाव | अपस्ट्रीम repository में maintained | fork और स्वतंत्र परियोजना के अनुसार अलग | versioned templates, validation script, GitHub Actions, contribution guidance और अलग upstream-research record |
 
@@ -121,7 +121,7 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 
 ## 3. लाइसेंस मैट्रिक्स
 
-वर्तमान 13 आधार टेम्पलेट **NA-1.3** उपयोग करते हैं। मूल SPDX identifier पुनरुत्पादित आधार-पाठ को दर्शाता है; LicenseRef identifier संपूर्ण custom template को दर्शाता है। पूर्ण NA टेम्पलेट को केवल मूल मानक SPDX identifier से न दर्शाएँ।
+वर्तमान 15 आधार टेम्पलेट **NA-1.3** उपयोग करते हैं। मूल SPDX identifier पुनरुत्पादित आधार-पाठ को दर्शाता है; LicenseRef identifier संपूर्ण custom template को दर्शाता है। पूर्ण NA टेम्पलेट को केवल मूल मानक SPDX identifier से न दर्शाएँ।
 
 | फ़ाइल | मूल लाइसेंस | मूल SPDX पहचान | कस्टम पहचान |
 |---|---|---|---|
@@ -136,8 +136,10 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 | [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
 | [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
 | [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
+| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.3 |
 | [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
 | [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
+| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.3 |
 
 ### नामकरण परंपरा
 
@@ -145,7 +147,7 @@ all_license_na Anthropic के विरुद्ध अधिकार सु�
 
 ### अलग रखी गई पुरानी CS-1.0 सामग्री
 
-[MITna-cs.md](../licenses/MITna-cs.md) और [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md), **NA-1.2 + CS-1.0** पर आधारित अलग पुरानी सामग्री हैं। ये वर्तमान 13 NA-1.3 आधार टेम्पलेटों का हिस्सा नहीं हैं। यह addendum NA-1.2 आधार-पाठ के लिए लिखा गया था और इसे वर्तमान NA-1.3 टेम्पलेट के साथ नहीं जोड़ना चाहिए। पुरानी फ़ाइलों में LLM RESEARCH NOTICE है; पुराने पाठ का उपयोग करने से पहले अपनाने वाले को सत्यापित करना चाहिए कि यह तथ्यात्मक कथन सही है।
+[MITna-cs.md](../licenses/MITna-cs.md) और [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md), **NA-1.2 + CS-1.0** पर आधारित अलग पुरानी सामग्री हैं। ये वर्तमान 15 NA-1.3 आधार टेम्पलेटों का हिस्सा नहीं हैं। यह addendum NA-1.2 आधार-पाठ के लिए लिखा गया था और इसे वर्तमान NA-1.3 टेम्पलेट के साथ नहीं जोड़ना चाहिए। पुरानी फ़ाइलों में LLM RESEARCH NOTICE है; पुराने पाठ का उपयोग करने से पहले अपनाने वाले को सत्यापित करना चाहिए कि यह तथ्यात्मक कथन सही है।
 
 ---
 
@@ -162,7 +164,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 यह उदाहरण mutable main branch से फ़ाइल डाउनलोड करता है और केवल समझाने के लिए है। यह pinned release नहीं है। सभी template download commands को एक के बाद एक न चलाएँ: प्रत्येक command एक ही destination में लिखती है, इसलिए केवल एक लागू template चुनें। इंस्टॉल करने से पहले देखें कि LICENSE फ़ाइल पहले से मौजूद तो नहीं है; उसे चुपचाप overwrite करने के बजाय [INSTALLATION.md](../docs/INSTALLATION.md) की सुरक्षित प्रक्रिया अपनाएँ।
 
-पुनरुत्पादित अपनाने के लिए सटीक source revision की समीक्षा करें और पूरा commit SHA pin करें। repository की VERSION फ़ाइल **1.3.4** बताती है, लेकिन version string इस बात का प्रमाण नहीं है कि उससे संबंधित Git tag मौजूद है। v1.3.0 tag ऐतिहासिक है और पहले की NA-1.2 generation को दर्शाता है; इसे वर्तमान NA-1.3 templates के pinned reference के रूप में उपयोग न करें।
+पुनरुत्पादित अपनाने के लिए सटीक source revision की समीक्षा करें और पूरा commit SHA pin करें। repository की VERSION फ़ाइल **1.4.0** बताती है, लेकिन version string इस बात का प्रमाण नहीं है कि उससे संबंधित Git tag मौजूद है। v1.3.0 tag ऐतिहासिक है और पहले की NA-1.2 generation को दर्शाता है; इसे वर्तमान NA-1.3 templates के pinned reference के रूप में उपयोग न करें।
 
 ---
 
@@ -205,7 +207,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 - **TDM opt-out और crawler preferences:** जिन websites पर आपका नियंत्रण है, उनके लिए [ADOPTION.md](../docs/ADOPTION.md) में robots.txt, TDM Reservation Protocol और response-header उदाहरण हैं। robots.txt, GitHub-hosted repository contents को नियंत्रित नहीं करता।
 - **Self-hosted verification records:** परियोजना डिफ़ॉल्ट रूप से third-party verification URL, tracking pixel या telemetry callback embed नहीं करती। अधिकार-धारक स्पष्ट रूप से चिह्नित, self-hosted और non-binding record चुन सकता है। किसी endpoint तक request पहुँचना पहचान, copying या training का प्रमाण नहीं है।
 - **Source watermarking और integrity checks:** comments, structural fingerprints और distribution identifiers provenance review में मदद कर सकते हैं, लेकिन उन्हें हटाया या कॉपी किया जा सकता है और वे reading, scraping या model processing नहीं रोकते। वे यह भी सिद्ध नहीं करते कि training हुई थी।
-- **LLM processing notice:** वर्तमान 13 NA-1.3 आधार टेम्पलेट Addendum Section 10 में यह notice उपयोग करते हैं: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." यह प्रतिबंध का वर्णन करता है; यह अपनाने वाले से यह दावा नहीं करवाता कि उसका project LLM research करता है।
+- **LLM processing notice:** वर्तमान 15 NA-1.3 आधार टेम्पलेट Addendum Section 10 में यह notice उपयोग करते हैं: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." यह प्रतिबंध का वर्णन करता है; यह अपनाने वाले से यह दावा नहीं करवाता कि उसका project LLM research करता है।
 - **पुराना CS-1.0 notice:** अलग पुराने NA-1.2 + CS-1.0 documents में पुराना LLM RESEARCH NOTICE ("This project involves LLM research.") है। जब तक यह कथन अपनाने वाले project के बारे में सच न हो, इसका उपयोग न करें।
 
 Upstream issues, pull requests, प्रतिनिधि forks, अपनाए या अस्वीकार किए गए निर्णयों और संबंधित परियोजनाओं की विस्तृत चर्चा [UPSTREAM.en.md](../docs/UPSTREAM.en.md) में है।
@@ -222,7 +224,7 @@ Upstream issues, pull requests, प्रतिनिधि forks, अपना�
 
 ### वर्तमान NA-1.3 और पुराना CS-1.0 एक-दूसरे के स्थान पर उपयोग नहीं किए जा सकते
 
-- 13 आधार टेम्पलेट NA-1.3 हैं।
+- 15 आधार टेम्पलेट NA-1.3 हैं।
 - MITna-cs.md और NA-CS-1.0-addendum.md अलग पुराने NA-1.2 + CS-1.0 दस्तावेज़ हैं।
 - पुराने addendum को वर्तमान NA-1.3 टेम्पलेट में न जोड़ें।
 - वर्तमान templates में LLM PROCESSING NOTICE है; legacy CS-1.0 सामग्री में LLM RESEARCH NOTICE बना हुआ है।

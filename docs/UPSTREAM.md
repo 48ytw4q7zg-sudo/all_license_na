@@ -783,3 +783,13 @@ TDMRep 示例现在链接到 2026-09-03 发布的 TDM Reservation Protocol Commu
 本项目继续保持 NA-1.3 和 NA-STRICT-1.0 的 Anthropic 专项定位。严格版仍是本项目当前已发布版本中限制最强的选择，但不等于禁止所有 AI 或所有闭源权重模型。厂商中立的行为触发条件、模型权重公开义务、训练数据互惠义务或多厂商排除规则，都必须另设名称和版本，采用者明确选择加入，并配套规范附加条款、每个支持基础许可证的完整模板、原文保真检查和兼容性审查。
 
 本轮只更新研究和说明文档，不修改任何官方基础许可证原文、两个规范附加条款、26 份完整模板正文、任何 LicenseRef、历史 CS-1.0、根目录 GPL-3.0-only LICENSE 或项目版本。
+
+## 11. 2026-12-27 目录扩展：新增 ISC 与 zlib
+
+上游 PR #201 建议增加更多宽松基础许可证家族。本项目原有目录已经包含 BSD-2-Clause、BSD-3-Clause 和 Boost BSL-1.0；重复增加不会扩大实际覆盖。核验固定的 SPDX License List v3.29.0 后，本项目只新增 ISC 与 zlib 两个官方基础许可证家族。
+
+当前目录共包含 **15 种官方基础许可证家族和 30 份完整可选模板**：15 份标准 NA-1.3 和 15 份严格 NA-STRICT-1.0。新增四份模板为 ISC_NA.md、ISC_NA_STRICT.md、Zlib_NA.md 和 Zlib_NA_STRICT.md。ISC 与 zlib 的官方正文均逐字复现固定的 SPDX v3.29.0 文本；每份新模板继续逐字复用所属版本既有的规范附加条款。新增自定义标识符分别为 LicenseRef-ISCNA-1.3、LicenseRef-ISCNA-Strict-1.0、LicenseRef-ZlibNA-1.3 和 LicenseRef-ZlibNA-Strict-1.0。
+
+ISC 官方原文包含 <year> 与 <owner> 占位符，安装指南现已说明两者的替换方式。固定版本的 zlib 原文没有版权占位符，不得自行添加或编造。PR #201 提到的 PatentNC 是独立创作的 Apache 风格文本，并非官方 Apache License，不将其冒充官方基础许可证家族。
+
+本次仅扩展目录。NA-1.3 和 NA-STRICT-1.0 的政策范围继续保持 Anthropic 专项；上游 MITNC-1.1 / No Capture 架构以及模型权重/训练数据互惠要求，均不会被静默并入现有系列。

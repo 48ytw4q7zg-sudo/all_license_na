@@ -14,8 +14,8 @@ all_license_na/
 ├── README.md
 ├── .gitattributes
 ├── licenses/
-│   ├── 13 standard *_NA.md templates
-│   ├── 13 optional *_NA_STRICT.md templates
+│   ├── 15 standard *_NA.md templates
+│   ├── 15 optional *_NA_STRICT.md templates
 │   ├── NA-1.3-ADDENDUM.md
 │   ├── NA-STRICT-1.0-ADDENDUM.md
 │   └── legacy NA-1.2 + CS-1.0 files
@@ -43,11 +43,11 @@ The ten full-language README files are `README.md`, `README.zh-CN.md`, `README.h
 
 ## 2. What this project is designed to provide
 
-- **Choice across 13 base-license families and two distinct policy levels.** The repository offers 13 NA-1.3 templates and 13 opt-in NA-STRICT-1.0 templates. Both editions cover permissive, strong-copyleft, weak-copyleft and public-domain-dedication/waiver instruments; adopters are not forced to start from an MIT-style grant.
-- **One immutable source section plus one unified project-authored addendum per edition.** Every template preserves its corresponding official/original license section verbatim; the validator compares source texts against the pinned SPDX License List release `v3.29.0` rather than a moving branch. All 13 NA-1.3 files share one byte-identical addendum maintained in [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md); all 13 NA-STRICT-1.0 files share a second byte-identical addendum maintained in [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md). Each complete template has its own custom `LicenseRef-` identifier.
+- **Choice across 15 base-license families and two distinct policy levels.** The repository offers 15 NA-1.3 templates and 15 opt-in NA-STRICT-1.0 templates. Both editions cover permissive, strong-copyleft, weak-copyleft and public-domain-dedication/waiver instruments; adopters are not forced to start from an MIT-style grant.
+- **One immutable source section plus one unified project-authored addendum per edition.** Every template preserves its corresponding official/original license section verbatim; the validator compares source texts against the pinned SPDX License List release `v3.29.0` rather than a moving branch. All 15 NA-1.3 files share one byte-identical addendum maintained in [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md); all 15 NA-STRICT-1.0 files share a second byte-identical addendum maintained in [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md). Each complete template has its own custom `LicenseRef-` identifier.
 - **User-selectable strictness.** NA-1.3 restricts knowing Anthropic processing of the covered Work. NA-STRICT-1.0 goes further: it also prohibits Anthropic product/service use in the Licensed Project's development, build, test, deployment, runtime, maintenance and support lifecycle. Both remain Work/project-specific rather than a lifetime identity ban on unrelated works.
 - **More explicit entity and routing boundaries.** NA-1.3 addresses defined Anthropic-related entities, ownership/control, targeted activities, intermediaries, hidden routing, no owner self-attestation, no pass-through and anti-circumvention. The exact definitions and thresholds in the selected template control.
-- **Clear separation of licensing tracks.** Historical NA-1.2 + CS-1.0 materials remain separately named and are not silently combined with the current 13 NA-1.3 templates.
+- **Clear separation of licensing tracks.** Historical NA-1.2 + CS-1.0 materials remain separately named and are not silently combined with the current 15 NA-1.3 templates.
 - **Provenance and adoption support.** The repository includes installation instructions, package metadata examples, attribution/flow-down guidance, legal-boundary notes, a validator and GitHub Actions.
 - **Multilingual discovery.** Ten full project introductions make the project easier to assess before an adopter selects a license text.
 - **Reviewable research and governance.** Upstream discussions, sampled Fork branches, decisions to adopt/reject, and acknowledgements are documented instead of treating community proposals as official upstream rules.
@@ -60,21 +60,21 @@ These are design and maintenance strengths, not proof that every restriction is 
 
 ## 3. Licensing tracks that must not be confused
 
-- **NA-1.3:** choose one of the 13 `*_NA.md` complete templates for the standard Work-specific Anthropic processing restriction.
-- **NA-STRICT-1.0:** choose one of the 13 `*_NA_STRICT.md` complete templates for the stronger project-lifecycle prohibition. The common addendum is maintained in `NA-STRICT-1.0-ADDENDUM.md` and replicated identically across all 13 strict templates.
+- **NA-1.3:** choose one of the 15 `*_NA.md` complete templates for the standard Work-specific Anthropic processing restriction.
+- **NA-STRICT-1.0:** choose one of the 15 `*_NA_STRICT.md` complete templates for the stronger project-lifecycle prohibition. The common addendum is maintained in `NA-STRICT-1.0-ADDENDUM.md` and replicated identically across all 15 strict templates.
 - **No stacking:** select one full combined template only. Do not append the canonical addendum a second time, and do not combine NA-1.3 and NA-STRICT-1.0 on the same copy.
 
 1. **Repository license:** root `LICENSE` is standard `GPL-3.0-only`.
 2. **Custom template:** `GPL-3.0_NA.md` is a separate custom source-available text identified by `LicenseRef-GPL-3.0NA-1.3`. It is not the same license identifier as the root LICENSE.
-3. **Current template family:** the 13 `*_NA.md` files use NA-1.3.
+3. **Current template family:** the 15 `*_NA.md` files use NA-1.3.
 4. **Historical source-sharing variant:** `MITna-cs.md` and `NA-CS-1.0-addendum.md` are NA-1.2 + CS-1.0 legacy materials. Do not append them to NA-1.3 files.
 
 Do not describe root GPL-3.0-only and GPL-3.0_NA as cumulative, conflict-free conditions on the same copy. Review [LEGAL.md](LEGAL.md) and the complete selected template before adoption.
 
 ## 3.1 Current differentiators and boundaries (reviewed 2026-12-27)
 
-- **13 official-license families and 26 complete choices:** every family has a standard NA-1.3 template and a separately selectable NA-STRICT-1.0 template; adopters choose one complete file rather than stacking variants.
-- **Verifiable source-text integrity:** each official base-license section is checked against the pinned SPDX License List v3.29.0 source; the project-authored addendum is kept identical across all 13 templates in its edition, and every complete custom text uses its own LicenseRef identifier.
+- **15 official-license families and 30 complete choices:** every family has a standard NA-1.3 template and a separately selectable NA-STRICT-1.0 template; adopters choose one complete file rather than stacking variants.
+- **Verifiable source-text integrity:** each official base-license section is checked against the pinned SPDX License List v3.29.0 source; the project-authored addendum is kept identical across all 15 templates in its edition, and every complete custom text uses its own LicenseRef identifier.
 - **Two explicit restriction profiles:** NA-1.3 restricts knowing Anthropic processing of the covered Work; NA-STRICT-1.0 adds a project-wide lifecycle condition against Anthropic products/services. They are not general bans on every closed-model provider and must not be combined on one copy.
 - **Practical adoption controls:** the guides use immutable 40-character commit pinning, refuse silent overwrite, cover package metadata and self-hosted TDM signals, and warn adopters to preserve third-party LICENSE/SPDX notices and contributor rights.
 - **Auditable maintenance:** the repository includes a validator and CI, bilingual legal/policy/evidence documentation, compatibility warnings, an exclusion register, contributor guidance and dated upstream/Fork research.
@@ -142,7 +142,7 @@ The project maintains [POLICY-DECISIONS.md](POLICY-DECISIONS.md) and [EXCLUSION-
 
 - [LICENSE-SCANNER-COMPATIBILITY.md](LICENSE-SCANNER-COMPATIBILITY.md) explains custom LicenseRef metadata, SBOM handling, scanner false-positive risks and manual review.
 - [PURPOSE-TEMPLATE.md](PURPOSE-TEMPLATE.md) is an optional blank worksheet for adopters to state beneficiaries, costs, failure evidence, narrower alternatives and review/retirement triggers. It is not a license clause or certification.
-- The project's core advantages are breadth (13 original license families, each with standard and stricter options), consistency (one canonical addendum per edition), provenance (official source text checked against pinned SPDX release `v3.29.0`), safety (pinned installation examples and offline regression tests), transparency (policy decisions, exclusion register and network indicator limitations), and reuse (complete templates that rights holders can adapt for their own projects).
+- The project's core advantages are breadth (15 original license families, each with standard and stricter options), consistency (one canonical addendum per edition), provenance (official source text checked against pinned SPDX release `v3.29.0`), safety (pinned installation examples and offline regression tests), transparency (policy decisions, exclusion register and network indicator limitations), and reuse (complete templates that rights holders can adapt for their own projects).
 - The strict profile is intentionally more restrictive than the standard NA edition but remains Anthropic-specific. The separate all-AI-training proposal in upstream PR #156 is not silently merged into it; that would be a different license scope and requires its own name, version and compatibility review.
 
 
@@ -150,7 +150,7 @@ The project maintains [POLICY-DECISIONS.md](POLICY-DECISIONS.md) and [EXCLUSION-
 
 Thanks to [LEXUGE/robotic](https://github.com/LEXUGE/robotic) for the original project and [geri4/robotic](https://github.com/geri4/robotic) for preserving its historical data and deployment examples. The preserved `main` snapshot supplies 19 IP/CIDR entries, ASN/routing observations, nftables and Cloudflare exports, plus a data updater. It does **not** supply an exhaustive crawler-domain list. This repository records the dated network indicators in the optional strict addendum's Schedule A and in [NETWORK-INDICATORS.md](NETWORK-INDICATORS.md), separating crawler source ranges, service ranges, API destination ranges, hostnames, user-agent tokens and ASN observations. Each indicator is a dated corroborating clue, not conclusive proof of actor identity. Do not block shared cloud/CDN infrastructure indiscriminately; deploy technical controls only on systems you administer and retain a rollback path.
 
-The project remains a license-template and documentation repository, not a live IP feed, crawler-blocking service or firewall manager. Its comparative strengths are the 13-family / 26-template catalog, byte-identical canonical addenda per edition, verbatim preservation checks for original license sections, opt-in strict profile, reproducible no-overwrite installation guidance, offline tests, multilingual documentation, provenance records and explicit legal/technical limitations.
+The project remains a license-template and documentation repository, not a live IP feed, crawler-blocking service or firewall manager. Its comparative strengths are the 15-family / 30-template catalog, byte-identical canonical addenda per edition, verbatim preservation checks for original license sections, opt-in strict profile, reproducible no-overwrite installation guidance, offline tests, multilingual documentation, provenance records and explicit legal/technical limitations.
 
 
 ## 10. 2026-12-22 upstream follow-up and contributor acknowledgements
@@ -187,7 +187,7 @@ The upstream search snapshot returned 141 Issues and 34 Pull Requests; the offic
 - **notnorelock** — [PR #175](https://github.com/the-shop/mitnc/pull/175), for articulating dissent against targeted licensing restrictions. The proposal is recorded as criticism; its actual patch removes the LICENSE without supplying replacement MIT text, so it is not adopted as an installation or license change.
 - **[Issue #162 participants](https://github.com/the-shop/mitnc/issues/162)** — for prompting a review of installer simplicity. The unsafe direct-to-`LICENSE` pipeline is not adopted; reproducible SHA pinning, checked substitutions, no-clobber behavior and recovery remain mandatory in our guidance.
 
-This project keeps its differentiators explicit: 13 base-license families and 26 selectable templates; one canonical and identical addendum per edition; pinned-source checks for the original license sections; a separately opt-in strict profile; reproducible no-overwrite installation examples and regression tests; multilingual entry pages; and documented legal, compatibility and technical limits. These are repository-maintenance and documentation properties, not a claim of universal enforceability or legal certification. No contributor fork was edited.
+This project keeps its differentiators explicit: 15 base-license families and 30 selectable templates; one canonical and identical addendum per edition; pinned-source checks for the original license sections; a separately opt-in strict profile; reproducible no-overwrite installation examples and regression tests; multilingual entry pages; and documented legal, compatibility and technical limits. These are repository-maintenance and documentation properties, not a claim of universal enforceability or legal certification. No contributor fork was edited.
 
 
 ## 13. 2026-12-27 latest policy discussion and project boundaries
@@ -201,4 +201,11 @@ The upstream search snapshot returned 181 Issues and 48 Pull Requests. The offic
 - **PR #195** highlights the party/product distinction already present in the NA definitions, but its inspected patch contains a second conflicting license block and a literal merge-conflict separator, so it is unsafe to reuse. **PR #175** remains recorded dissent, not a legal finding or consensus.
 - The local maintenance branch retained after merged PR #14 has the same tree as `main`, but a divergent history caused by squash merging. The protected `main` remains authoritative; the branch is not wholesale merged again.
 
-The project's strengths remain the documented 13 base-license families / 26 selectable complete templates, one canonical addendum per edition, pinned official-source checks, strict opt-in separation, no-overwrite installation and regression tests, multilingual adoption guidance, and explicit legal/technical limits. No official license text or operative template was changed by this review.
+The project's strengths remain the documented 15 base-license families / 30 selectable complete templates, one canonical addendum per edition, pinned official-source checks, strict opt-in separation, no-overwrite installation and regression tests, multilingual adoption guidance, and explicit legal/technical limits. No official license text or operative template was changed by this review.
+
+
+## 14. 2026-12-27 official-base expansion and contributor acknowledgement
+
+Following upstream PR #201, the catalog now adds ISC and zlib from the pinned SPDX License List v3.29.0. The existing BSD-2-Clause, BSD-3-Clause and Boost BSL-1.0 families were already covered; they were not duplicated. Thanks to suiren0219 for raising the additional-family comparison. The proposed PatentNC text is not represented as an official Apache license and is not included.
+
+The catalog contains 15 official base-license families and 30 complete opt-in templates. The four new ISC/zlib templates reuse the existing two canonical addenda exactly. This expands the catalog, not the Anthropic-specific policy scope.

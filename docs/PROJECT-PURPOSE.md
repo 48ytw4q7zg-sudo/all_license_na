@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-all_license_na exists to provide rights holders with a reviewable set of **optional, custom source-available license templates** for works they own or are authorized to license. Each template is built by preserving the corresponding official/original base-license text and appending a separately identifiable, project-maintained addendum. The repository provides a standard NA-1.3 choice and a separately named, opt-in NA-STRICT-1.0 choice across 13 base-license families.
+all_license_na exists to provide rights holders with a reviewable set of **optional, custom source-available license templates** for works they own or are authorized to license. Each template is built by preserving the corresponding official/original base-license text and appending a separately identifiable, project-maintained addendum. The repository provides a standard NA-1.3 choice and a separately named, opt-in NA-STRICT-1.0 choice across 15 base-license families.
 
 The project is intended to make the added terms visible, consistent, versioned, attributable and easier to assess before adoption. It is not intended to represent these combined texts as unchanged MIT, Apache, BSD, GPL, CC0, Unlicense or other standard licenses; nor to represent them as OSI-approved open-source licenses.
 
@@ -60,7 +60,7 @@ Retirement may mean stopping new releases, recommending a different license arch
 - A policy declaration is not an external finding, a court ruling, a regulator's decision, or an independent certification.
 - This repository is not a crawler blocker, firewall, telemetry system, training detector or technical access-control mechanism.
 - The rights holder adopting a template remains responsible for verifying rights ownership, third-party contributions, prior grants, compatibility and local law.
-- All 26 published template bodies are controlled by their respective official-text and canonical-addendum integrity checks. This purpose note is explanatory only and must not be inserted into or treated as part of a license.
+- All 30 published template bodies are controlled by their respective official-text and canonical-addendum integrity checks. This purpose note is explanatory only and must not be inserted into or treated as part of a license.
 
 ## 8. Related documents
 

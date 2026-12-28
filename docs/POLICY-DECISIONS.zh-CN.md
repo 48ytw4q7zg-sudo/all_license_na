@@ -140,3 +140,11 @@ NA-1.3 保留其定义的超过 1% 受益所有权/经济权益测试，并将�
 - **不采纳有缺陷或讽刺性补丁。** [PR #195](https://github.com/the-shop/mitnc/pull/195) 中区分主体与产品的思路有价值，但实际检查的 diff 增加了相互冲突的第二段许可证正文和字面量合并冲突标记，不宜复用。[PR #217](https://github.com/the-shop/mitnc/pull/217) 提出的自动拒绝申诉条款具有讽刺性质，不是可审查的补救机制。[PR #175](https://github.com/the-shop/mitnc/pull/175) 继续作为不同意见记录，而非法律结论或共识。
 
 本次复核不修改任何现行许可措辞、规范附加条款、LicenseRef、模板正文或项目版本。
+
+## 决策七：只增加能够核验官方原文的基础许可证家族
+
+**触发事项：** 上游 PR #201 建议增加 ISC、BSD-2、BSD-3、zlib、Boost 和 Apache 风格的 PatentNC 文本。
+
+**决定：** 只增加具有明确 SPDX License List 条目、且可以固定来源并校验原文的 ISC 与 zlib。本项目已经包含 BSD-2-Clause、BSD-3-Clause 和 BSL-1.0（Boost），不重复增加。新的 ISC/zlib 模板使用固定的 SPDX v3.29.0 原文，并继续复用既有规范附加条款，不修改母本。PatentNC 是另行创作的 Apache 风格文本，并非官方 Apache 许可证，因此不纳入本项目的官方基础许可证目录。
+
+四份新增完整模板具有独立 LicenseRef，并已纳入验证器、README 矩阵和采用指南。ISC 的 <year> / <owner> 占位符已有替换说明；zlib 不含此类占位符，应保留其原始通知。该决策扩大了采用者的基础许可选择，但不改变 Anthropic 专项政策范围。

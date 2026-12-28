@@ -784,3 +784,13 @@ The current upstream release is **MITNC-1.1 / v1.1**, published 2026-12-24; **MI
 This project keeps NA-1.3 and NA-STRICT-1.0 Anthropic-specific. The strict profile remains the strongest currently published option within this project family, not a universal ban on all AI or closed-weight systems. A provider-neutral behavioral trigger, model-weight release duty, training-data reciprocity, or broader multi-provider exclusion would require a separately named and versioned opt-in profile, a canonical addendum, complete templates for each supported base family, source-fidelity checks and compatibility review.
 
 The present update is research and documentation only. No official base-license text, either canonical addendum, any of the 26 complete template bodies, any LicenseRef, legacy CS-1.0 text, root GPL-3.0-only LICENSE or project version was changed.
+
+## 11. 2026-12-27 catalog expansion: ISC and zlib
+
+Upstream PR #201 suggests additional permissive base families. This repository already includes BSD-2-Clause, BSD-3-Clause and Boost BSL-1.0; duplicating those would not increase coverage. Following verification against the pinned SPDX License List v3.29.0, this project adds only ISC and zlib as additional official base-license families.
+
+The catalog now contains **15 official base-license families and 30 complete opt-in templates**: 15 standard NA-1.3 and 15 strict NA-STRICT-1.0. The four new templates are ISC_NA.md, ISC_NA_STRICT.md, Zlib_NA.md and Zlib_NA_STRICT.md. The ISC and zlib original sections are reproduced verbatim from the pinned SPDX v3.29.0 text. Each new template reuses the existing canonical addendum for its edition byte-for-byte. Their custom identifiers are LicenseRef-ISCNA-1.3, LicenseRef-ISCNA-Strict-1.0, LicenseRef-ZlibNA-1.3 and LicenseRef-ZlibNA-Strict-1.0.
+
+The ISC source includes <year> and <owner> placeholders; the installation guide now documents both. The pinned zlib source has no copyright placeholder, so no placeholder is added or invented. PatentNC mentioned in PR #201 is an independently authored Apache-style text, not an official Apache License, and is not represented as an official base family here.
+
+This is a catalog expansion only. The policy scope of NA-1.3 and NA-STRICT-1.0 remains Anthropic-specific. Neither the upstream MITNC-1.1 / No Capture architecture nor model-weight/data reciprocity requirements are silently incorporated.
