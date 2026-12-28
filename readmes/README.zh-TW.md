@@ -44,6 +44,6 @@ CC0-1.0 和 Unlicense 原文包含公有領域奉獻或權利放棄內容。後�
 
 本倉庫為公開儲存庫，任何人都可 Fork、提交 Issue 或提出 Pull Request。請從自己的 Fork 建立修改並提交 PR；`main` 是正式基準，需由專案維護者審查。請勿直接修改或要求外部使用者取得主分支寫入權限。
 
-**專案版本：** 1.3.1 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
+**專案版本：** 1.3.4 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 本文件為繁體中文導覽摘要；各範本的實際條款以所選完整授權檔案為準，不構成法律意見。
