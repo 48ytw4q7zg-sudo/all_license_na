@@ -109,6 +109,8 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 
 本次对比于 **2026-12-27** 更新。上游仓库官方分支列表仍只有 `main`；近期开发提案位于贡献者 Fork，而不是上游官方分支。GitHub 搜索在本次复核时返回 181 个上游 Issue 和 48 个 Pull Request（包含开放与已关闭结果）。最新讨论、Fork 分支来源和采纳/拒绝决定见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态只是带日期的快照，不代表实时采用量或任何项目背书。
 
+**最新复核（2026-12-28 UTC / 洛杉矶时间 2026-12-27）：** 上游 `main` 仍指向 [`8dea197`](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198)，即已发布的 [`v1.1`](https://github.com/the-shop/mitnc/releases/tag/v1.1)；官方分支列表仍只有 `main`，搜索统计仍为 181 个 Issue / 48 个 Pull Request。新增讨论包括 Issue #233（仅提出扩展到其他 AI 公司）、Issue #227/#228/#231（仍未解决的范围与起草争议），以及开放 PR #230（部署文档提案，不修改 LICENSE）。详细审查和 Fork 分支抽样见 [UPSTREAM.md](../docs/UPSTREAM.md)。
+
 ### 其他值得比较的项目
 
 - [jiwangyihao/no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) 提供 22 种许可证配置和兼容性分析，优势在于覆盖面和按许可证家族分类。
