@@ -188,3 +188,17 @@ The upstream search snapshot returned 141 Issues and 34 Pull Requests; the offic
 - **[Issue #162 participants](https://github.com/the-shop/mitnc/issues/162)** — for prompting a review of installer simplicity. The unsafe direct-to-`LICENSE` pipeline is not adopted; reproducible SHA pinning, checked substitutions, no-clobber behavior and recovery remain mandatory in our guidance.
 
 This project keeps its differentiators explicit: 13 base-license families and 26 selectable templates; one canonical and identical addendum per edition; pinned-source checks for the original license sections; a separately opt-in strict profile; reproducible no-overwrite installation examples and regression tests; multilingual entry pages; and documented legal, compatibility and technical limits. These are repository-maintenance and documentation properties, not a claim of universal enforceability or legal certification. No contributor fork was edited.
+
+
+## 13. 2026-12-27 latest policy discussion and project boundaries
+
+The upstream search snapshot returned 181 Issues and 48 Pull Requests. The official upstream branch list still contains only `main`; its current release is MITNC-1.1 / v1.1, while MITNC-1.0 / v1.0 is frozen historical text. The current upstream change is conduct-based and platform-agnostic, with safe harbors and a 30-day cure; it is not a direct continuation of the named Anthropic-only rule. Issue #227 records unresolved drafting questions, so this repository does not mirror that text.
+
+- **Issues #233 and #212** ask whether a broader, behavior-based restriction should replace a named-company scope and criticize the removal of entity names. These are competing policy views. Existing NA identifiers remain Anthropic-specific; any broader design requires objective criteria, definitions, evidence rules, safe harbors and a separately named opt-in profile.
+- **Issue #208** proposes a Claude-GPL/model-weight release obligation. **Issues #182 and #211** explore training authorization and reciprocity models. They concern separate disclosure and downstream duties, not the current Work-specific exclusion; they are not added to NA-1.3 or NA-STRICT-1.0.
+- **Issue #163** includes a paid Japanese README translation offer to upstream. This is not a contribution to this repository or a reuse license. Future translations must reflect the 13-family / 26-template catalog and its legal/adoption guides.
+- **PR #180** motivates maintainer-confirmed adoption records pinned to an exact license revision; no unverified metrics or adoption badges are added. **PR #217** proposes satirical automatic appeal rejection and is not adopted.
+- **PR #195** highlights the party/product distinction already present in the NA definitions, but its inspected patch contains a second conflicting license block and a literal merge-conflict separator, so it is unsafe to reuse. **PR #175** remains recorded dissent, not a legal finding or consensus.
+- The local maintenance branch retained after merged PR #14 has the same tree as `main`, but a divergent history caused by squash merging. The protected `main` remains authoritative; the branch is not wholesale merged again.
+
+The project's strengths remain the documented 13 base-license families / 26 selectable complete templates, one canonical addendum per edition, pinned official-source checks, strict opt-in separation, no-overwrite installation and regression tests, multilingual adoption guidance, and explicit legal/technical limits. No official license text or operative template was changed by this review.

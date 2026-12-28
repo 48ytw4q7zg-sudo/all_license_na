@@ -72,6 +72,8 @@ La licencia upstream [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/th
 
 all_license_na conserva el objetivo upstream de reservar derechos frente a Anthropic, pero adapta el enfoque a un conjunto de plantillas con varias licencias y utiliza la regla actual de procesamiento NA-1.3 específica para cada Obra. No presenta una propuesta upstream no fusionada ni un fork comunitario como política oficial del upstream.
 
+**Estado actual del upstream (27 de diciembre de 2026):** el proyecto upstream publicó MITNC-1.1 / v1.1 el 24 de diciembre de 2026 y congeló MITNC-1.0 / v1.0 como versión histórica. MITNC-1.1 es una licencia “No Capture” basada en conductas y neutral respecto de las plataformas; no es simplemente un nuevo nombre para “No Claude”. Vincula la exclusión con entrenamiento sobre obras públicas de terceros y restricciones asimétricas a la investigación pública o acceso VIP a capacidades; incluye salvaguardas y un plazo de subsanación pública de 30 días. Algunas definiciones y la excepción de inferencia temporal siguen planteando dudas de redacción en el [Issue #227](https://github.com/the-shop/mitnc/issues/227). Las licencias NA de este repositorio siguen siendo independientes y específicas para Anthropic.
+
 ### Diferencias principales
 
 | Dimensión | Upstream the-shop/mitnc | Branches comunitarias representativas / proyectos relacionados | all_license_na |
@@ -98,7 +100,7 @@ Los siguientes son ejemplos representativos. Los cambios de cada branch se compa
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Invierte el público objetivo previsto en un texto satírico MITOC-1.0 | No es una alternativa general para titulares de derechos que quieran excluir a Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Añade un archivo Claude-README.md no relacionado con la licencia, con instrucciones de prompt injection que intentan inducir a un agente a iniciar una transacción financiera | No es una innovación de licencia; se trata como un ejemplo inseguro de inyección de instrucciones y no se adopta |
 
-La fecha de revisión, los archivos modificados, la revisión de issues / PRs upstream y las notas sobre proyectos relacionados están registradas en [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **La comparación se actualizó el 22 de diciembre de 2026:** en esa consulta, el repositorio upstream solo mostraba la rama `main`; las ramas de desarrollo enumeradas abajo pertenecen a forks. La búsqueda de GitHub devolvió 141 Issues y 34 Pull Requests. La revisión no implica respaldo ni validación legal de ningún proyecto citado.
+La fecha de revisión, los archivos modificados, la revisión de issues / PRs upstream y las notas sobre proyectos relacionados están registradas en [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **La comparación se actualizó el 27 de diciembre de 2026:** en esa consulta, el repositorio upstream solo mostraba la rama `main`; las ramas de desarrollo enumeradas abajo pertenecen a forks. La búsqueda de GitHub devolvió 181 Issues y 48 Pull Requests. La revisión no implica respaldo ni validación legal de ningún proyecto citado.
 
 ### Otros proyectos que conviene comparar
 

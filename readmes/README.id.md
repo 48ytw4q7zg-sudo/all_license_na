@@ -72,6 +72,8 @@ Lisensi upstream [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-sh
 
 all_license_na mempertahankan tujuan upstream untuk melindungi hak terhadap Anthropic, tetapi mengadaptasi pendekatan tersebut ke koleksi templat multi-lisensi dan menggunakan aturan pemrosesan NA-1.3 yang saat ini bersifat Work-specific. Proyek ini tidak menyajikan proposal upstream yang belum digabungkan atau fork komunitas sebagai kebijakan resmi upstream.
 
+**Status upstream saat ini (27 Desember 2026):** proyek upstream merilis MITNC-1.1 / v1.1 pada 24 Desember 2026 dan membekukan MITNC-1.0 / v1.0 sebagai versi historis. MITNC-1.1 adalah lisensi “No Capture” yang berbasis perilaku dan tidak bergantung pada platform; ini bukan sekadar penggantian nama “No Claude”. Pengecualian dipicu oleh pelatihan atas karya publik pihak ketiga yang disertai pembatasan riset publik yang asimetris atau VIP-gating kapabilitas; teksnya juga memuat safe harbor dan masa pemulihan publik 30 hari. Beberapa definisi dan pengecualian inferensi sementara masih dipertanyakan dalam [Issue #227](https://github.com/the-shop/mitnc/issues/227). Lisensi NA di repositori ini tetap terpisah dan khusus Anthropic.
+
 ### Perbedaan utama
 
 | Dimensi | Upstream the-shop/mitnc | Branch komunitas representatif / proyek terkait | all_license_na |
@@ -98,7 +100,7 @@ Contoh berikut bersifat representatif. Perubahan tiap branch dibandingkan dengan
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Membalik sasaran audiens yang dimaksud dalam teks satiris MITOC-1.0 | Bukan alternatif umum bagi pemegang hak yang ingin mengecualikan Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Menambahkan Claude-README.md yang tidak terkait lisensi, berisi instruksi prompt injection untuk mendorong agen memulai transaksi keuangan | Bukan inovasi lisensi; diperlakukan sebagai contoh injeksi instruksi yang tidak aman dan tidak diadopsi |
 
-Tanggal tinjauan, detail berkas yang diubah, tinjauan issue / PR upstream, dan catatan proyek terkait dicatat dalam [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **Perbandingan diperbarui pada 22 Desember 2026:** pada pemeriksaan tersebut, repositori upstream hanya mencantumkan branch `main`; branch pengembangan di bawah berasal dari fork. Snapshot pencarian GitHub menemukan 141 Issue dan 34 Pull Request. Tinjauan ini tidak menyiratkan dukungan atau validasi hukum atas proyek yang dirujuk.
+Tanggal tinjauan, detail berkas yang diubah, tinjauan issue / PR upstream, dan catatan proyek terkait dicatat dalam [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **Perbandingan diperbarui pada 27 Desember 2026:** pada pemeriksaan tersebut, repositori upstream hanya mencantumkan branch `main`; branch pengembangan di bawah berasal dari fork. Snapshot pencarian GitHub menemukan 181 Issue dan 48 Pull Request. Tinjauan ini tidak menyiratkan dukungan atau validasi hukum atas proyek yang dirujuk.
 
 ### Proyek lain untuk dibandingkan
 

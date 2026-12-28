@@ -75,7 +75,9 @@ NA-1.3 还涉及：
 
 上游 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc) 以 MIT 风格授权为基础，同时保留对 Anthropic, PBC、定义中的关联实体、代表 Anthropic 行事的人员，以及代 Anthropic 运营的系统的权利。其第 2(c) 节还明确保留了独立被许可人的一项权利：被许可人可以为了自己的非 Anthropic 目的，使用自己选择的工具或服务处理作品；这种独立使用不会向 Anthropic 授予作品权利。
 
-all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，并扩展为两套可选择的多基础许可证模板：NA-1.3 和更严格的 NA-STRICT-1.0。本项目不会把尚未合并的上游提案或社区 Fork 描述成上游正式政策。
+all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路，并将其扩展为两套可选择的多基础许可证模板：NA-1.3 和更严格的 NA-STRICT-1.0。本项目不会把尚未合并的上游提案或社区 Fork 描述成上游正式政策。
+
+**上游当前状态（2026-12-27）：** 上游于 2026-12-24 发布 **MITNC-1.1 / v1.1**，并将 **MITNC-1.0 / v1.0** 冻结为历史版本。MITNC-1.1 是行为触发、平台无关的“No Capture”许可，并非简单将“No Claude”改名：其排除条件与特定训练行为及不对称研究限制或 VIP 准入有关，并设有安全港和 30 天公开补救机制。其有限的临时推理例外及部分核心定义，仍在 [Issue #227](https://github.com/the-shop/mitnc/issues/227) 中接受起草审查。下方比较表中的 MITNC-1.0 内容仅描述历史版本；当前 v1.1 的区别和未解决的起草问题详见 [UPSTREAM.md](../docs/UPSTREAM.md)。
 
 ### 主要差异
 
@@ -105,7 +107,7 @@ all_license_na 保留了上游针对 Anthropic 保留权利的总体目标，并
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-本次对比于 **2026-12-22** 更新。上游仓库官方分支列表仍只有 `main`；近期开发提案位于贡献者 Fork，而不是上游官方分支。GitHub 搜索在本次复核时返回 141 个上游 Issue 和 34 个 Pull Request（包含开放与已关闭结果）。最新讨论、Fork 分支来源和采纳/拒绝决定见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态只是带日期的快照，不代表实时采用量或任何项目背书。
+本次对比于 **2026-12-27** 更新。上游仓库官方分支列表仍只有 `main`；近期开发提案位于贡献者 Fork，而不是上游官方分支。GitHub 搜索在本次复核时返回 181 个上游 Issue 和 48 个 Pull Request（包含开放与已关闭结果）。最新讨论、Fork 分支来源和采纳/拒绝决定见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态只是带日期的快照，不代表实时采用量或任何项目背书。
 
 ### 其他值得比较的项目
 

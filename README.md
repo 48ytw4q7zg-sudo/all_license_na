@@ -77,7 +77,9 @@ The project does not claim that every fork is inferior, that it has the largest 
 
 The upstream [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) uses an MIT-style grant while reserving rights against Anthropic, PBC, defined affiliates, people acting on Anthropic's behalf, and systems operated for Anthropic. Its Section 2(c) expressly preserves an independent licensee's ability to use the Work with independently chosen tools or services for the licensee's own non-Anthropic purposes; that use does not grant Anthropic rights in the Work.
 
-all_license_na retains the upstream goal of reserving rights against Anthropic, but offers two selectable multi-license editions: NA-1.3 and the stricter NA-STRICT-1.0. It does not present an unmerged upstream proposal or a community fork as official upstream policy.
+all_license_na retains the historical upstream goal of reserving rights against Anthropic, but offers two selectable multi-license editions: NA-1.3 and the stricter NA-STRICT-1.0. It does not present an unmerged upstream proposal or a community fork as official upstream policy.
+
+**Current upstream status (2026-12-27):** the upstream repository released **MITNC-1.1 / v1.1** on 2026-12-24 and froze **MITNC-1.0 / v1.0** as a historical release. MITNC-1.1 is a behavior-based, platform-agnostic “No Capture” license, not a simple renaming of “No Claude”: it ties exclusion to specified training plus asymmetric research restrictions or VIP gating, and includes safe harbors and a 30-day public-cure mechanism. Its limited ephemeral-inference route and several core definitions are under active clarification in [Issue #227](https://github.com/the-shop/mitnc/issues/227). The comparison table below describes MITNC-1.0 historically; the current v1.1 distinction and its unresolved drafting questions are documented in [UPSTREAM.en.md](docs/UPSTREAM.en.md).
 
 ### Main differences
 
@@ -107,7 +109,7 @@ The following are representative examples. The branch changes were checked again
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Reverses the intended audience in a satirical MITOC-1.0 text | Not a general-purpose alternative for rights holders who want to exclude Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Adds an unrelated Claude-README.md file containing prompt-injection instructions that attempt to induce an agent to initiate a financial transaction | Not a license innovation; treated as an unsafe instruction-injection example and not adopted |
 
-The comparison was refreshed on **2026-12-22**. The upstream repository's official branch list still contains only `main`; recent development proposals are in contributor forks, not official upstream branches. GitHub search returned 141 upstream Issues and 34 Pull Requests (open and closed results at the time of review). Detailed findings, fork-branch provenance, comment-level recommendations and limitations are recorded in [UPSTREAM.en.md](docs/UPSTREAM.en.md). Counts and branch states are a dated snapshot, not a live adoption or endorsement metric.
+The comparison was refreshed on **2026-12-27**. The upstream repository's official branch list still contains only `main`; recent development proposals are in contributor forks, not official upstream branches. GitHub search returned 181 upstream Issues and 48 Pull Requests (open and closed results at the time of review). Detailed findings, fork-branch provenance, comment-level recommendations and limitations are recorded in [UPSTREAM.en.md](docs/UPSTREAM.en.md). Counts and branch states are a dated snapshot, not a live adoption or endorsement metric.
 
 ### Other projects worth comparing
 

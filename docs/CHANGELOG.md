@@ -2,6 +2,13 @@
 
 ## 1.3.4 — 2026-12-27
 
+- Refreshed the upstream review snapshot to 181 Issues and 48 Pull Requests; documented MITNC-1.1 as the current upstream release and MITNC-1.0 as frozen historical text.
+- Reviewed Issues #233, #227, #212, #208, #182, #211 and #163, plus PRs #180, #217 and #195; recorded why vendor expansion, weight-release reciprocity, unresolved draft clauses, unverified adoption badges, paid third-party translation text and defective/satirical patches were not imported.
+- Updated the English and Simplified Chinese primary READMEs to distinguish the current upstream No Capture model from historical MITNC-1.0 and the project's independent Anthropic-specific NA editions.
+- Updated the bilingual upstream research, policy decisions and project overview / acknowledgements; refreshed dated Issue/PR counts in all full-language README pages.
+- Kept the project at maintenance version 1.3.4; no Git tag or GitHub Release is implied by this documentation follow-up.
+- No official base-license text, either canonical addendum, any of the 26 template bodies, any LicenseRef, legacy CS-1.0 text or root GPL-3.0-only LICENSE was changed.
+
 - Re-audited upstream `the-shop/mitnc` after its 2026-12-24 MITNC-1.1 release; recorded that its behavior-based No Capture model differs from this project's Anthropic/Work-specific NA-1.3 and project-lifecycle NA-STRICT-1.0 profiles.
 - Reviewed newly active contributor-Fork proposals including PR #230 (TDMRep/deployment/provenance), PR #195 (grant and party/system drafting), PR #214 (PNAL scanner identity), PR #54 (adoption preflight), PR #201 (additional variants), PR #202 (immutable source pinning), and Issue #211 (behavior-based reciprocity). Documented adopted ideas and reasons for not importing incompatible or unmerged terms.
 - Updated bilingual TDMRep guidance with the 2026-09-03 Community Group Final Specification, a live deployment check and an explicit warning that preference signals are not universal technical blocking or evidence of crawler conduct.

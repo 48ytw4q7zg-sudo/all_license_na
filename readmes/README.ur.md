@@ -72,6 +72,8 @@ NA-1.3 مزید ان امور کا احاطہ کرتا ہے:
 
 all_license_na Anthropic کے خلاف حقوق محفوظ رکھنے کا اپ اسٹریم مقصد برقرار رکھتا ہے، لیکن اس طریقے کو متعدد لائسنسوں کے ٹیمپلیٹس کے مجموعے میں ڈھالتا ہے اور موجودہ Work-specific NA-1.3 processing rule استعمال کرتا ہے۔ یہ کسی غیر ضم شدہ upstream proposal یا community fork کو اپ اسٹریم کی سرکاری پالیسی کے طور پر پیش نہیں کرتا۔
 
+**اپ اسٹریم کی موجودہ حیثیت (27 دسمبر 2026):** اپ اسٹریم منصوبے نے 24 دسمبر 2026 کو MITNC-1.1 / v1.1 جاری کیا اور MITNC-1.0 / v1.0 کو تاریخی ورژن کے طور پر freeze کر دیا۔ MITNC-1.1 رویّے پر مبنی اور platform-agnostic “No Capture” لائسنس ہے؛ یہ صرف “No Claude” کا نیا نام نہیں۔ اس میں عوامی third-party works پر training کے ساتھ غیر متناسب public-research restrictions یا VIP capability gating ہونے پر exclusion trigger ہوتا ہے؛ متن میں safe harbors اور 30 دن کی public cure مدت بھی ہے۔ اس کی بعض تعریفوں اور عارضی inference exception پر [Issue #227](https://github.com/the-shop/mitnc/issues/227) میں ابھی drafting سوالات موجود ہیں۔ اس ریپوزٹری کے NA لائسنس الگ اور Anthropic-specific رہیں گے۔
+
 ### بنیادی فرق
 
 | پہلو | اپ اسٹریم the-shop/mitnc | نمائندہ community branches / متعلقہ منصوبے | all_license_na |
@@ -98,7 +100,7 @@ all_license_na Anthropic کے خلاف حقوق محفوظ رکھنے کا اپ 
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | طنزیہ MITOC-1.0 متن میں مطلوبہ audience کو الٹ دیتا ہے | Anthropic کو خارج کرنے کے خواہش مند Rights Holders کے لیے عمومی متبادل نہیں |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | license سے غیر متعلق Claude-README.md شامل کرتا ہے جس میں agent کو مالی لین دین شروع کرنے پر اکسانے والی prompt-injection ہدایات ہیں | لائسنس کی جدت نہیں؛ اسے غیر محفوظ instruction-injection مثال سمجھ کر اختیار نہیں کیا گیا |
 
-جائزے کی تاریخ، تبدیل شدہ فائلوں کی تفصیل، upstream issues / PRs کا جائزہ اور متعلقہ منصوبوں کے نوٹس [UPSTREAM.en.md](../docs/UPSTREAM.en.md) میں درج ہیں۔ **موازنہ 22 دسمبر 2026 کو اپ ڈیٹ کیا گیا:** اس وقت upstream repository کی شاخوں کی فہرست میں صرف `main` تھا؛ ذیل کی development branches forks کی ہیں۔ GitHub search snapshot میں 141 Issues اور 34 Pull Requests ملے۔ یہ جائزہ کسی حوالہ شدہ منصوبے کی توثیق یا قانونی حیثیت کی ضمانت نہیں۔
+جائزے کی تاریخ، تبدیل شدہ فائلوں کی تفصیل، upstream issues / PRs کا جائزہ اور متعلقہ منصوبوں کے نوٹس [UPSTREAM.en.md](../docs/UPSTREAM.en.md) میں درج ہیں۔ **موازنہ 27 دسمبر 2026 کو اپ ڈیٹ کیا گیا:** اس وقت upstream repository کی شاخوں کی فہرست میں صرف `main` تھا؛ ذیل کی development branches forks کی ہیں۔ GitHub search snapshot میں 181 Issues اور 48 Pull Requests ملے۔ یہ جائزہ کسی حوالہ شدہ منصوبے کی توثیق یا قانونی حیثیت کی ضمانت نہیں۔
 
 ### موازنہ کے لیے دوسرے منصوبے
 

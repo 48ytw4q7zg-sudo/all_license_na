@@ -72,6 +72,8 @@ NA-1.3 আরও যেসব বিষয় নিয়ন্ত্রণ ক
 
 all_license_na Anthropic-এর বিরুদ্ধে অধিকার সংরক্ষণের আপস্ট্রিম উদ্দেশ্য বজায় রাখে, কিন্তু একাধিক লাইসেন্সের টেমপ্লেট-সংগ্রহে পদ্ধতিটি মানিয়ে নেয় এবং বর্তমান Work-specific NA-1.3 processing rule ব্যবহার করে। কোনো unmerged upstream proposal বা community fork-কে এটি আপস্ট্রিমের আনুষ্ঠানিক নীতি বলে উপস্থাপন করে না।
 
+**আপস্ট্রিমের বর্তমান অবস্থা (২৭ ডিসেম্বর ২০২৬):** আপস্ট্রিম প্রকল্প ২৪ ডিসেম্বর ২০২৬-এ MITNC-1.1 / v1.1 প্রকাশ করেছে এবং MITNC-1.0 / v1.0-কে ঐতিহাসিক সংস্করণ হিসেবে freeze করেছে। MITNC-1.1 হলো আচরণভিত্তিক, platform-agnostic “No Capture” লাইসেন্স; এটি “No Claude”-এর কেবল নতুন নাম নয়। এতে নির্দিষ্ট public third-party work-এ training-এর সঙ্গে অসামঞ্জস্যপূর্ণ public-research restriction বা VIP capability gating যুক্ত হলে exclusion trigger হয়; পাশাপাশি safe harbor ও ৩০ দিনের public cure period রয়েছে। এর কিছু সংজ্ঞা এবং অস্থায়ী inference ব্যতিক্রম নিয়ে [Issue #227](https://github.com/the-shop/mitnc/issues/227)-এ এখনও drafting প্রশ্ন রয়েছে। এই repository-র NA লাইসেন্সগুলো Anthropic-নির্দিষ্ট এবং আলাদা থাকবে।
+
 ### প্রধান পার্থক্য
 
 | দিক | আপস্ট্রিম the-shop/mitnc | প্রতিনিধিত্বমূলক community branch / সংশ্লিষ্ট প্রকল্প | all_license_na |
@@ -98,7 +100,7 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | ব্যঙ্গাত্মক MITOC-1.0 পাঠে অভিপ্রেত লক্ষ্যগোষ্ঠী উল্টে দেয় | Anthropic বাদ দিতে চাওয়া Rights Holder-এর জন্য সাধারণ বিকল্প নয় |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | লাইসেন্সের সঙ্গে সম্পর্কহীন Claude-README.md ফাইল যোগ করে, যাতে agent-কে আর্থিক লেনদেন শুরু করতে প্ররোচিত করার prompt-injection নির্দেশনা আছে | লাইসেন্স উদ্ভাবন নয়; অনিরাপদ instruction-injection উদাহরণ হিসেবে চিহ্নিত, গ্রহণ করা হয়নি |
 
-পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২২ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ১৪১টি Issue এবং ৩৪টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
+পর্যালোচনার তারিখ, পরিবর্তিত ফাইলের বিবরণ, upstream issue / PR পর্যালোচনা এবং সংশ্লিষ্ট প্রকল্পের নোট [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ আছে। **তুলনাটি ২৭ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে:** ওই সময় upstream repository-র branch তালিকায় শুধু `main` ছিল; নিচের development branch-গুলো fork-এর। GitHub search snapshot-এ ১৮১টি Issue এবং ৪৮টি Pull Request পাওয়া গেছে। এই পর্যালোচনা কোনো উল্লেখিত প্রকল্পের endorsement বা আইনগত বৈধতা নিশ্চিত করে না।
 
 ### তুলনার জন্য আরও কিছু প্রকল্প
 

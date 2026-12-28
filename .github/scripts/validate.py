@@ -210,6 +210,16 @@ def check_readme(path: Path) -> None:
             fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
         if "VERSION 文件当前记录 **1.3.4**" not in text:
             fail("README.zh-CN.md: current VERSION 1.3.4 claim is missing")
+    if "MITNC-1.1" not in text:
+        fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
+    if path.name == "README.md":
+        for marker in ("2026-12-27", "181 upstream Issues", "48 Pull Requests"):
+            if marker not in text:
+                fail(f"README.md: missing current upstream snapshot marker {marker!r}")
+    if path.name == "README.zh-CN.md":
+        for marker in ("2026-12-27", "181 个上游 Issue", "48 个 Pull Request"):
+            if marker not in text:
+                fail(f"README.zh-CN.md: missing current upstream snapshot marker {marker!r}")
     if "GPL-3.0-only" not in text:
         fail(f"{path.name}: missing project GPL-3.0-only statement")
     if "LicenseRef-GPL-3.0NA-1.3" not in text:
@@ -643,6 +653,8 @@ def main() -> int:
                 "#143", "#145", "#144", "#140", "#134", "#15", "#16",
                 "gcore-exports", "PURPOSE-TEMPLATE", "LICENSE-SCANNER-COMPATIBILITY",
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
+                "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
+                "#211", "#163", "#180", "#217", "#195", "#175", "#220",
             ):
                 if marker not in upstream_text:
                     fail(f"{name}: missing upstream review item {marker}")

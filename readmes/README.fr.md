@@ -72,6 +72,8 @@ La licence amont [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-sh
 
 all_license_na conserve l’objectif amont de réserver les droits face à Anthropic, mais adapte l’approche en un ensemble de modèles couvrant plusieurs licences et utilise la règle actuelle NA-1.3 de traitement propre à chaque Œuvre. Il ne présente pas une proposition amont non fusionnée ni un fork communautaire comme une politique officielle du projet amont.
 
+**État actuel du projet amont (27 décembre 2026) :** le projet amont a publié MITNC-1.1 / v1.1 le 24 décembre 2026 et a figé MITNC-1.0 / v1.0 comme version historique. MITNC-1.1 est une licence « No Capture » fondée sur les comportements et indépendante des plateformes ; ce n’est pas un simple nouveau nom pour « No Claude ». L’exclusion est liée à l’entraînement sur des œuvres publiques de tiers ainsi qu’à des restrictions asymétriques de la recherche publique ou à un accès VIP à certaines capacités ; le texte prévoit des refuges et un délai de remédiation publique de 30 jours. Certaines définitions et l’exception d’inférence temporaire font encore l’objet de questions rédactionnelles dans l’[Issue #227](https://github.com/the-shop/mitnc/issues/227). Les licences NA de ce dépôt restent distinctes et spécifiques à Anthropic.
+
 ### Principales différences
 
 | Dimension | Projet amont the-shop/mitnc | Branches communautaires représentatives / projets connexes | all_license_na |
@@ -98,7 +100,7 @@ Les exemples ci-dessous sont représentatifs. Les modifications de chaque branch
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Inverse le public visé dans un texte satirique MITOC-1.0 | Pas une alternative générale pour les titulaires de droits souhaitant exclure Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Ajoute un fichier Claude-README.md sans rapport avec la licence, contenant des instructions de prompt injection visant à inciter un agent à lancer une transaction financière | Pas une innovation de licence ; traité comme un exemple dangereux d’injection d’instructions et non adopté |
 
-La date de revue, les fichiers modifiés, l’examen des issues / PRs amont et les notes sur les projets connexes figurent dans [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **La comparaison a été mise à jour le 22 décembre 2026 :** lors de cette consultation, le dépôt upstream ne listait que la branche `main` ; les branches de développement citées ci-dessous appartiennent à des forks. La recherche GitHub a renvoyé 141 Issues et 34 Pull Requests. Cette revue n’implique ni approbation ni validation juridique des projets référencés.
+La date de revue, les fichiers modifiés, l’examen des issues / PRs amont et les notes sur les projets connexes figurent dans [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **La comparaison a été mise à jour le 27 décembre 2026 :** lors de cette consultation, le dépôt upstream ne listait que la branche `main` ; les branches de développement citées ci-dessous appartiennent à des forks. La recherche GitHub a renvoyé 181 Issues et 48 Pull Requests. Cette revue n’implique ni approbation ni validation juridique des projets référencés.
 
 ### Autres projets à comparer
 

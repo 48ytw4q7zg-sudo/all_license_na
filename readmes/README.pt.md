@@ -72,6 +72,8 @@ A licença upstream [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the
 
 all_license_na mantém o objetivo upstream de reservar direitos contra a Anthropic, mas adapta a abordagem para uma coleção de modelos com várias licenças e utiliza a regra atual de processamento NA-1.3 específica para cada Obra. Não apresenta uma proposta upstream ainda não incorporada ou um fork comunitário como política oficial do upstream.
 
+**Estado atual do upstream (27 de dezembro de 2026):** o projeto upstream publicou MITNC-1.1 / v1.1 em 24 de dezembro de 2026 e congelou MITNC-1.0 / v1.0 como versão histórica. MITNC-1.1 é uma licença “No Capture” baseada em conduta e independente de plataforma; não é apenas uma nova denominação para “No Claude”. A exclusão depende de treinamento com obras públicas de terceiros combinado com restrições assimétricas à pesquisa pública ou acesso VIP a capacidades; o texto inclui salvaguardas e um prazo de correção pública de 30 dias. Algumas definições e a exceção de inferência temporária ainda levantam questões de redação na [Issue #227](https://github.com/the-shop/mitnc/issues/227). As licenças NA deste repositório continuam separadas e específicas para Anthropic.
+
 ### Diferenças principais
 
 | Dimensão | Upstream the-shop/mitnc | Branches comunitários representativos / projetos relacionados | all_license_na |
@@ -98,7 +100,7 @@ Os exemplos abaixo são representativos. As alterações de cada branch foram co
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | Inverte o público-alvo pretendido em um texto satírico MITOC-1.0 | Não é uma alternativa geral para titulares de direitos que queiram excluir a Anthropic |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | Acrescenta um Claude-README.md não relacionado à licença, com instruções de prompt injection que tentam induzir um agente a iniciar uma transação financeira | Não é inovação de licença; é tratado como exemplo inseguro de injeção de instruções e não foi adotado |
 
-A data da revisão, os arquivos alterados, a análise de issues / PRs upstream e as notas sobre projetos relacionados estão registradas em [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **A comparação foi atualizada em 22 de dezembro de 2026:** nessa consulta, o repositório upstream listava apenas a branch `main`; as branches de desenvolvimento abaixo pertencem a forks. A busca do GitHub retornou 141 Issues e 34 Pull Requests. A revisão não implica endosso nem validação jurídica de qualquer projeto citado.
+A data da revisão, os arquivos alterados, a análise de issues / PRs upstream e as notas sobre projetos relacionados estão registradas em [UPSTREAM.en.md](../docs/UPSTREAM.en.md). **A comparação foi atualizada em 27 de dezembro de 2026:** nessa consulta, o repositório upstream listava apenas a branch `main`; as branches de desenvolvimento abaixo pertencem a forks. A busca do GitHub retornou 181 Issues e 48 Pull Requests. A revisão não implica endosso nem validação jurídica de qualquer projeto citado.
 
 ### Outros projetos para comparação
 
