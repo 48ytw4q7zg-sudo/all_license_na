@@ -285,7 +285,7 @@ def check_readme(path: Path) -> None:
         if marker not in text:
             fail(f"{path.name}: missing version or optional AI scope marker {marker!r}")
     if path.name == "README.md":
-        for marker in ("2026-12-28", "ae1b101", "181 upstream Issues", "48 Pull Requests", "templates/tdmrep.json"):
+        for marker in ("2026-12-29", "2026-12-28", "ae1b101", "181 upstream Issues", "48 Pull Requests", "templates/tdmrep.json", "Issue #234", "837d17e"):
             if marker not in text:
                 fail(f"README.md: missing current upstream snapshot marker {marker!r}")
     if path.name == "README.zh-CN.md":
@@ -754,7 +754,7 @@ def main() -> int:
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
                 "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
                 "#211", "#234", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
-                "ae1b101", "2026-12-28", "TDMRep", "templates/tdmrep.json", "#234", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.",
+                "ae1b101", "2026-12-28", "2026-12-29", "TDMRep", "templates/tdmrep.json", "#234", "#235", "837d17e", "ajowens001", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.", "## 19.",
                 "CTanNH/mit-minus", "wwxxzz666/open-knowledge-mitnc",
                 "manuelpaulo/awesome-mitnc", "no-claude/guard",
                 "nagisanzenin/mitnc-pulse", "alesha-pro/mitnc-radar",
