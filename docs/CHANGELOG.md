@@ -21,7 +21,15 @@
 - Preserved the 30 complete base templates, original official license sections, both existing NA canonical addenda, all existing LicenseRef identifiers, legacy CS-1.0 material and root GPL-3.0-only LICENSE.
 
 
-## Unreleased — upstream review and adoption documentation follow-up (2026-12-28)
+## Unreleased — upstream review and adoption documentation follow-up (2026-12-29)
+
+- Refreshed the English and Chinese upstream comparison through 2026-12-29: upstream remains at main commit `ae1b101`, with no additional official upstream branch found; added the current PR #54 Fork head and the latest Issue #234 opinion.
+- Recorded the latest `no-claude/guard` history-rewrite safety work (dry-run default, shallow/dirty-worktree refusal, ref backups, atomic updates, tree-hash and signature checks, rollback and no automatic push) as external guidance only; no external CLI or history-rewrite code is integrated.
+- Reclassified current PR #195, #201, #214, #217 and Issue #211/#233 as proposals or distinct policy directions, with explicit reasons not to copy incomplete or structurally incompatible clauses into NA-1.3 / NA-STRICT-1.0.
+- Updated root English README, Simplified Chinese README and Traditional Chinese landing page to explain the behavior-based MITNC-1.1 vs. the project's explicit Anthropic-targeted profiles and optional investment/personnel network modules.
+- Clarified in both adoption guides that TDMRep `tdm-policy` should reference an HTML policy page or ODRL JSON/JSON-LD, not raw `text/plain`; documented history-rewrite safeguards and the limits of crawler/CIDR controls for third-party cloud model APIs.
+- Updated project maps and acknowledgements for aya71404, ajowens001 and suiren0219; preserved the distinction between review/credit and formal adoption.
+- No license text, official base-license source section, canonical NA addendum, optional Anthropic network module, complete template body or LicenseRef identifier was changed. Project version remains 1.1.461.
 
 - Refreshed the bilingual upstream review after upstream PR #230 merged into `main` at `ae1b101`; corrected the previous open/unmerged status and recorded the two documentation-only files it added, with no upstream LICENSE change.
 - Recorded the upstream maintainer's closing response on Issue #227, including the intentionally behavior-based MITNC-1.1 scope, the narrow §2(d) ephemeral-inference exception, status-by-conduct without a registry, and the 30-day publicly verifiable cure mechanism.
