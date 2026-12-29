@@ -47,3 +47,22 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Validate licenses, attribution, version and READMEs
         run: python3 .github/scripts/validate.py
+
+      - name: Verify governance files
+        run: |
+          test -f SECURITY.md
+          test -f CHANGELOG.md
+          test -f .github/CODEOWNERS
+      - name: Reject merge-conflict markers in source
+        shell: bash
+        run: |
+          set +e
+          git grep -nE '^(<<<<<<<|=======|>>>>>>>)' -- ':!*.md'
+          result=$?
+          set -e
+          if [ "$result" -eq 0 ]; then
+            echo "Merge-conflict markers found."
+            exit 1
+          elif [ "$result" -ne 1 ]; then
+            exit "$result"
+          fi
