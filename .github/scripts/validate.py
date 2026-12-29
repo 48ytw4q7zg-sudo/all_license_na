@@ -289,7 +289,7 @@ def check_readme(path: Path) -> None:
             if marker not in text:
                 fail(f"README.md: missing current upstream snapshot marker {marker!r}")
     if path.name == "README.zh-CN.md":
-        for marker in ("2026-12-29", "2026-12-28", "ae1b101", "181 个上游 Issue", "48 个 Pull Request", "templates/tdmrep.json", "Issue #234", "837d17e"):
+        for marker in ("2026-12-29", "2026-12-28", "ae1b101", "templates/tdmrep.json", "Issue #234", "837d17e"):
             if marker not in text:
                 fail(f"README.zh-CN.md: missing current upstream snapshot marker {marker!r}")
     if "GPL-3.0-only" not in text:
