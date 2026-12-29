@@ -1,20 +1,20 @@
 # 许可证范围、兼容性与法律边界
 
-**审查状态：2026-12-27 · 项目版本：1.4.0**
+**审查状态：2026-12-29 · 项目版本：1.1.465**
 
 本文总结本仓库的授权区分，不构成法律意见，也不能替代许可证正文。
 
 ## 1. NA 模板是定制的 source-available 条款
 
-当前 15 份 NA-1.3 模板分别复现对应的原始许可证文本，并追加统一的 NA-1.3 附加条款；其规范母本为 [NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md)。另有 15 份 NA-STRICT-1.0 模板，分别复现相同的 15 种原始许可证文本，并追加统一的严格版附加条款；其规范母本为 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。每份组合文本均属于定制的源码可见（source-available）许可证，而不是未经修改的原始许可证，也不是 OSI 认可的开源许可证。
+当前 15 份 NA-1.1.465 模板分别复现对应的原始许可证文本，并追加统一的 NA-1.1.465 附加条款；其规范母本为 [NA-1.1.465-ADDENDUM.md](../licenses/NA-1.1.465-ADDENDUM.md)。另有 15 份 NA-STRICT-1.1.465 模板，分别复现相同的 15 种原始许可证文本，并追加统一的严格版附加条款；其规范母本为 [NA-STRICT-1.1.465-ADDENDUM.md](../licenses/NA-STRICT-1.1.465-ADDENDUM.md)。每份组合文本均属于定制的源码可见（source-available）许可证，而不是未经修改的原始许可证，也不是 OSI 认可的开源许可证。
 
 不要只使用原始许可证标识来描述完整的 NA 模板。应使用所选文件中印出的自定义 LicenseRef 标识，并随项目提供完整许可证文本。
 
 原始许可证文本仍应归属于各自权利人。NA 改编作者仅仅复现第三方原始许可证文本，并不会因此取得这些文本的所有权。
 
-## 2. 当前 NA-1.3 政策摘要
+## 2. 当前 NA-1.1.465 政策摘要
 
-当前 15 个基础模板均采用 NA-1.3。附加条款定义的事项包括但不限于：
+当前 15 个基础模板均采用 NA-1.1.465。附加条款定义的事项包括但不限于：
 
 - 受许可的作品（Work）和受保护材料（Protected Material）；
 - Anthropic 集团和其他被排除方（Excluded Party）的定义；
@@ -36,8 +36,8 @@
 这里存在两条不同的授权轨道：
 
 - **仓库自身：** 根目录 LICENSE 对相关权利人拥有或控制的仓库材料适用标准 GNU GPL-3.0-only。
-- **标准可选模板：** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) 复现 GPL-3.0 文本并附加 NA-1.3 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-1.3`。
-- **严格可选模板：** [GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) 复现相同的 GPL-3.0 原文并附加 NA-STRICT-1.0 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-Strict-1.0`。两个版本均须由有权利的权利人对其有权许可的作品单独选择使用。
+- **标准可选模板：** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) 复现 GPL-3.0 文本并附加 NA-1.1.465 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-1.1.465`。
+- **严格可选模板：** [GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) 复现相同的 GPL-3.0 原文并附加 NA-STRICT-1.1.465 条款，使用自定义标识 `LicenseRef-GPL-3.0NA-Strict-1.1.465`。两个版本均须由有权利的权利人对其有权许可的作品单独选择使用。
 
 不得声称根目录 GPL-3.0-only 与 GPL-3.0NA 可以毫无冲突地作为累计条件叠加到同一副本上。GPLv3 第 7 节和第 10 节包含关于附加条件和进一步限制的规定。自定义 LicenseRef 不应被描述成标准 GPL-3.0 标识。
 
@@ -45,13 +45,13 @@
 
 ## 4. 历史 CS-1.0 材料
 
-MITna-cs.md 和 NA-CS-1.0-addendum.md 是历史 NA-1.2 + CS-1.0 材料，与当前 15 个 NA-1.3 基础模板相互独立。
+MITna-cs.md 和 NA-CS-1.0-addendum.md 是历史 NA-1.2 + CS-1.0 材料，与当前 15 个 NA-1.1.465 基础模板相互独立。
 
-不得将 NA-CS-1.0-addendum.md 追加到当前 NA-1.3 模板。旧版材料保留较早的 LLM RESEARCH NOTICE。采用者在使用旧版文本前，必须核实通知中的事实陈述是否真实。
+不得将 NA-CS-1.0-addendum.md 追加到当前 NA-1.1.465 模板。旧版材料保留较早的 LLM RESEARCH NOTICE。采用者在使用旧版文本前，必须核实通知中的事实陈述是否真实。
 
 CS-1.0 是单独选择加入的源码共享义务。只有当被许可人明知地使用 Claude 或其他 Anthropic 产品/服务，生成了包含或改编本作品受保护部分的结果时，才会触发该义务。在将相关结果投入生产使用、内部部署或分发之前，被许可人必须按照同一个 CS-1.0 变体，免费公开由此产生的 Covered Change（受覆盖修改）及其 Preferred Form for Modification（首选修改形式），附带必要通知和署名，且公开形式必须允许后续修改。准备公开期间，临时草稿可以保持私有；但公司内部使用不构成例外。如果无法合法公开所要求的材料，就不得使用 Claude 处理该材料。该义务不适用于一般建议、独立撰写的材料、仓库中无关的部分，或不包含/改编作品受保护部分的结果。公开结果不会授权 Anthropic，也不会推翻底层 NA-1.2 的排除规则。完整条件以 [MITna-cs.md](../licenses/MITna-cs.md) 和 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) 为准。
 
-当前 15 个 NA-1.3 基础模板使用以下 LLM PROCESSING NOTICE：
+当前 15 个 NA-1.1.465 基础模板使用以下 LLM PROCESSING NOTICE：
 
 ~~~text
 This license restricts the use of Anthropic/Claude systems to access or process the covered material.
@@ -94,17 +94,17 @@ This license restricts the use of Anthropic/Claude systems to access or process 
 
 可选技术实践及其局限见 [ADOPTION.zh-CN.md](ADOPTION.zh-CN.md)。
 
-## 9. NA-STRICT-1.0：独立选择加入的更严格项目全周期限制
+## 9. NA-STRICT-1.1.465：独立选择加入的更严格项目全周期限制
 
-本仓库现在另外提供 15 份完整的 `*_NA_STRICT.md` 模板，分别对应 15 种原始许可证家族。每份严格版均保留对应原始许可证正文，不改变其原文措辞，并追加完全相同的 [NA-STRICT-1.0 附加条款](../licenses/NA-STRICT-1.0-ADDENDUM.md)。单独的附加条款文件是规范母本；采用者必须选择一份完整严格版模板，不能只采用附加条款文件。
+本仓库现在另外提供 15 份完整的 `*_NA_STRICT.md` 模板，分别对应 15 种原始许可证家族。每份严格版均保留对应原始许可证正文，不改变其原文措辞，并追加完全相同的 [NA-STRICT-1.1.465 附加条款](../licenses/NA-STRICT-1.1.465-ADDENDUM.md)。单独的附加条款文件是规范母本；采用者必须选择一份完整严格版模板，不能只采用附加条款文件。
 
-NA-STRICT-1.0 是 NA-1.3 的独立可选替代版本，不是叠加层。同一作品副本只能选择一份完整模板。不得将 NA-STRICT-1.0 追加到 NA-1.3 模板，也不得声称两个版本同时累计适用于同一副本。
+NA-STRICT-1.1.465 是 NA-1.1.465 的独立可选替代版本，不是叠加层。同一作品副本只能选择一份完整模板。不得将 NA-STRICT-1.1.465 追加到 NA-1.1.465 模板，也不得声称两个版本同时累计适用于同一副本。
 
 严格版在两个方向上扩大限制：
 - **作品处理：** 不得明知地通过 Anthropic 系统访问或处理作品/受保护材料；无论提交是否由用户主动发起、是否为私人、商业、学术、研究、安全或其他目的。
 - **被许可项目全生命周期：** 不得在被许可项目的规划、开发、代码审查、构建、测试、部署、运行、托管、维护或支持过程中使用 Anthropic 产品或服务；包括作为依赖、API、SDK、插件、连接器、编码助手或托管组件。
 
-严格版不再使用 NA-1.3 的“超过 1%”股权门槛，而是覆盖任何比例的直接/间接受益所有权或表决/经济权益；但真正通过多元化集合基金被动持有、且持有人没有特定受益权、投资指示权或治理权的情形，不会仅凭该被动敞口自动触发。最终以所选严格模板中的完整定义和有限例外为准。
+严格版不再使用 NA-1.1.465 的“超过 1%”股权门槛，而是覆盖任何比例的直接/间接受益所有权或表决/经济权益；但真正通过多元化集合基金被动持有、且持有人没有特定受益权、投资指示权或治理权的情形，不会仅凭该被动敞口自动触发。最终以所选严格模板中的完整定义和有限例外为准。
 
 ZDR、关闭训练、短期数据留存、私有工作区、企业套餐或第三方云合同均不构成自动例外。个人仍可在与被许可项目无关、且不访问、处理、贡献于或构成该项目的工作中使用 Anthropic 产品。
 
@@ -113,11 +113,11 @@ ZDR、关闭训练、短期数据留存、私有工作区、企业套餐或第�
 ## 10. 项目参考
 
 - 仓库许可证：[LICENSE](../LICENSE) —— 标准 GPL-3.0-only。
-- GPL-3.0NA 标准模板：[GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) —— 自定义 LicenseRef-GPL-3.0NA-1.3。
-- GPL-3.0NA 严格模板：[GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) —— 自定义 LicenseRef-GPL-3.0NA-Strict-1.0。
-- 两个版本的附加条款母本：[NA-1.3-ADDENDUM.md](../licenses/NA-1.3-ADDENDUM.md) 和 [NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
-- 当前 NA-1.3 与 NA-STRICT-1.0 模板集合：见 [许可证矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)。
-- 严格版附加条款规范母本：[NA-STRICT-1.0-ADDENDUM.md](../licenses/NA-STRICT-1.0-ADDENDUM.md)。
+- GPL-3.0NA 标准模板：[GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) —— 自定义 LicenseRef-GPL-3.0NA-1.1.465。
+- GPL-3.0NA 严格模板：[GPL-3.0_NA_STRICT.md](../licenses/GPL-3.0_NA_STRICT.md) —— 自定义 LicenseRef-GPL-3.0NA-Strict-1.1.465。
+- 两个版本的附加条款母本：[NA-1.1.465-ADDENDUM.md](../licenses/NA-1.1.465-ADDENDUM.md) 和 [NA-STRICT-1.1.465-ADDENDUM.md](../licenses/NA-STRICT-1.1.465-ADDENDUM.md)。
+- 当前 NA-1.1.465 与 NA-STRICT-1.1.465 模板集合：见 [许可证矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)。
+- 严格版附加条款规范母本：[NA-STRICT-1.1.465-ADDENDUM.md](../licenses/NA-STRICT-1.1.465-ADDENDUM.md)。
 - 历史 CS 材料：[MITna-cs.md](../licenses/MITna-cs.md) 和 [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md)。
 
 **作者：** Qxw。本文仅供信息参考，不构成法律意见。
@@ -125,9 +125,9 @@ ZDR、关闭训练、短期数据留存、私有工作区、企业套餐或第�
 
 ## 6. 最新政策决策与 CC0 / Unlicense 风险
 
-最新两项仓库讨论的处理决定见 [POLICY-DECISIONS.zh-CN.md](POLICY-DECISIONS.zh-CN.md)。NA-1.3 有意保留针对具体作品的明知处理限制，即使操作者是独立用户也如此；NA-STRICT-1.0 另行增加项目全生命周期限制。这是本项目自身的政策选择，不是上游共识，也不是独立机构作出的事实认定。本项目没有能够证明每一次作品处理行为的遥测系统。
+最新两项仓库讨论的处理决定见 [POLICY-DECISIONS.zh-CN.md](POLICY-DECISIONS.zh-CN.md)。NA-1.1.465 有意保留针对具体作品的明知处理限制，即使操作者是独立用户也如此；NA-STRICT-1.1.465 另行增加项目全生命周期限制。这是本项目自身的政策选择，不是上游共识，也不是独立机构作出的事实认定。本项目没有能够证明每一次作品处理行为的遥测系统。
 
-NA-1.3 的超过 1% 受益所有权/经济权益门槛，与实际控制、项目专项代理关系是不同判断。比例门槛本身不等于实际控制。真正仅作为集合投资工具托管人或行政管理人的角色，不会仅因托管资产就自动成为受益所有人；但对于实际拥有超过规定比例受益权益的人，条款没有设置普遍的“被动投资者”豁免。这些测试可能造成困难、侵入隐私或显失比例的事实调查成本；本项目不声称它们容易核验。
+NA-1.1.465 的超过 1% 受益所有权/经济权益门槛，与实际控制、项目专项代理关系是不同判断。比例门槛本身不等于实际控制。真正仅作为集合投资工具托管人或行政管理人的角色，不会仅因托管资产就自动成为受益所有人；但对于实际拥有超过规定比例受益权益的人，条款没有设置普遍的“被动投资者”豁免。这些测试可能造成困难、侵入隐私或显失比例的事实调查成本；本项目不声称它们容易核验。
 
 **CC0-1.0 与 Unlicense 风险提示：** CC0-1.0_NA.md、CC0-1.0_NA_STRICT.md、Unlicense_NA.md 和 Unlicense_NA_STRICT.md 四份组合文本均保留原始公有领域奉献/权利放弃内容。不能假定后加限制能够恢复已经放弃的权利，或缩减不可撤销的既有授权。官方原文有意保持逐字不变。这四份组合文本为透明和对照而保留，但**不建议用于追求可执行 Anthropic 排除限制的场景**。不得一边删除或改写官方奉献条款，一边声称官方原文保持不变。
 
@@ -141,11 +141,14 @@ NA-1.3 的超过 1% 受益所有权/经济权益门槛，与实际控制、项�
 
 上游仓库于 **2026-12-24** 发布 **MITNC-1.1**，并将 MITNC-1.0 保留为冻结的历史版本。MITNC-1.1 采用行为触发的 “No Capture” 模型：其 Excluded Party 定义主要针对这样一种 Controlled Group——在公开第三方作品上训练或委托训练模型，并进一步实施条款列出的不对称研究限制或能力准入门槛；同时设置了明确的安全港。该版本还允许独立用户在限定范围内将材料提交给第三方服务进行短时会话推理，但不授权该服务超范围保留或用于其他排除用途。
 
-这与本项目 NA-1.3 的“针对特定作品的 Anthropic 知情处理限制”以及 NA-STRICT-1.0 的“被许可项目全生命周期内不得使用 Anthropic 产品/服务”存在实质差异。它不是本项目模板的自动升级版、镜像或等价版本。现有 30 份模板继续使用本项目各自统一的附加条款；不得将两套规则混拼，也不得把上游提案或社区讨论写成已达成的法律共识。若未来增加行为触发式选项，应另行命名、建立独立规范附加条款、同步全部模板和验证器，并进行单独的兼容性审查。详见 [UPSTREAM.md](UPSTREAM.md) 的 2026-12-27 对比记录。
+这与本项目 NA-1.1.465 的“针对特定作品的 Anthropic 知情处理限制”以及 NA-STRICT-1.1.465 的“被许可项目全生命周期内不得使用 Anthropic 产品/服务”存在实质差异。它不是本项目模板的自动升级版、镜像或等价版本。现有 30 份模板继续使用本项目各自统一的附加条款；不得将两套规则混拼，也不得把上游提案或社区讨论写成已达成的法律共识。若未来增加行为触发式选项，应另行命名、建立独立规范附加条款、同步全部模板和验证器，并进行单独的兼容性审查。详见 [UPSTREAM.md](UPSTREAM.md) 的 2026-12-27 对比记录。
 
 
 ## 可选的 Anthropic 投资网络附加条款
 
-本项目新增两份仅针对 Anthropic 关系网络的可选模块：[NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) 追加到完整 NA-1.3 模板；[NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) 追加到完整 NA-STRICT-1.0 模板。它们将排除范围扩展到 Anthropic 投资者、这些投资者的其他投资组合公司，以及相关网络的现任/前任人员。投资不设最低比例，也没有一般性的多元化基金或被动持有例外，因此小额公开市场持股也可能将某家投资组合公司纳入范围。
+本项目新增两份仅针对 Anthropic 关系网络的可选模块：[NA-ANTHROPIC-NETWORK-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md) 追加到完整 NA-1.1.465 模板；[NA-ANTHROPIC-NETWORK-STRICT-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md) 追加到完整 NA-STRICT-1.1.465 模板。它们将排除范围扩展到 Anthropic 投资者、这些投资者的其他投资组合公司，以及相关网络的现任/前任人员。投资不设最低比例，也没有一般性的多元化基金或被动持有例外，因此小额公开市场持股也可能将某家投资组合公司纳入范围。
 
 这不是对所有闭源 AI 或所有 AI 服务商的普遍禁令。无关 AI 服务商不会仅因闭源而被排除，只有其自身符合 Anthropic 网络定义或明知将受许可作品路由给 Anthropic 时才被覆盖。亲属或社交关系本身不构成排除依据；必须有明确的投资、所有权、控制、治理、任职、代理或代表关系，并由合法可核验的证据支持。采用前请阅读[适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)，核实权利归属和兼容性，并取得适用于具体法域的法律审查。
+
+
+按基础许可证家族的详细风险，请参阅[兼容性矩阵](LICENSE-COMPATIBILITY-MATRIX.zh-CN.md)。该矩阵不是法律意见或兼容性认证。

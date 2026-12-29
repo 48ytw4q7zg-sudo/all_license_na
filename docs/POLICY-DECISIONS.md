@@ -1,7 +1,7 @@
 # Policy Decisions and Open Compatibility Risks
 
 **Review date:** 2026-12-27  
-**Scope:** all_license_na NA-1.3 / NA-STRICT-1.0 policy design  
+**Scope:** all_license_na NA-1.1.465 / NA-STRICT-1.1.465 current policy design  
 **Status:** maintainer policy record; not legal advice and not an operative license.
 
 This record turns current repository and upstream discussions into explicit, auditable decisions. It does not claim that an issue comment establishes law or community consensus.
@@ -10,7 +10,7 @@ This record turns current repository and upstream discussions into explicit, aud
 
 **Trigger:** repository Issue #10, which compares an entity-based exclusion with a tool-use-based exclusion and proposes a three-track register.
 
-**Decision:** retain the current NA-1.3 and NA-STRICT-1.0 operative wording for this release. Do not silently replace the Work-specific processing rule with an entity-only rule. The strict edition remains a separately selected, more restrictive option.
+**Decision:** retain the current NA-1.1.465 and NA-STRICT-1.1.465 operative wording for this release. Do not silently replace the Work-specific processing rule with an entity-only rule. The strict edition remains a separately selected, more restrictive option.
 
 The concern is valid: without telemetry or reliable access to a provider's internal routing, the project cannot independently prove every instance of knowing processing. A license clause is not a detection system. Accordingly:
 
@@ -18,13 +18,13 @@ The concern is valid: without telemetry or reliable access to a provider's inter
 - The current Anthropic-specific exclusion is a **rights-holder policy choice**, not a finding by a court, regulator, sanctions authority or independent certifier.
 - Effective date and review state must be explicit. For the current policy, no automatic sunset is represented; the next review is **TBD**, and this does not mean a fabricated expiry date or an automatic extension of an existing grant.
 - A later policy reversal by a company does not automatically rewrite an already issued license. A future revision may change terms only prospectively and only for rights the adopting Rights Holder can license. Existing irrevocable grants remain subject to their own terms and applicable law.
-- A licensee's use of Claude on this Work is not equivalent to Anthropic itself being the user. NA-1.3 deliberately treats knowing submission of this Work as a Work-specific restriction even for an independent user; NA-STRICT-1.0 additionally prohibits Anthropic product/service use in the Licensed Project lifecycle. This broad choice is explicit, not hidden, and is not presented as upstream consensus.
+- A licensee's use of Claude on this Work is not equivalent to Anthropic itself being the user. NA-1.1.465 deliberately treats knowing submission of this Work as a Work-specific restriction even for an independent user; NA-STRICT-1.1.465 additionally prohibits Anthropic product/service use in the Licensed Project lifecycle. This broad choice is explicit, not hidden, and is not presented as upstream consensus.
 
 ### Ownership and the 1% threshold
 
-NA-1.3 retains its defined greater-than-1% beneficial ownership/economic-interest tests and its separate actual-control and project-specific agency tests. The threshold is not proof of control, and control can exist without crossing the percentage threshold. A genuinely passive custodian or fund administrator is not automatically a beneficial owner merely because it holds assets for a pooled vehicle; however, the current text does not create a blanket exemption for every beneficial owner who describes themselves as passive. A person who actually beneficially owns more than the defined threshold remains within the text unless an express exception applies.
+NA-1.1.465 retains its defined greater-than-1% beneficial ownership/economic-interest tests and its separate actual-control and project-specific agency tests. The threshold is not proof of control, and control can exist without crossing the percentage threshold. A genuinely passive custodian or fund administrator is not automatically a beneficial owner merely because it holds assets for a pooled vehicle; however, the current text does not create a blanket exemption for every beneficial owner who describes themselves as passive. A person who actually beneficially owns more than the defined threshold remains within the text unless an express exception applies.
 
-This is a deliberate bright-line policy choice with real costs: tracing indirect interests can be difficult, intrusive and disproportionate in some contexts. It should not be described as objectively verified, easy to enforce or legally necessary. The strict edition uses its own separately stated ownership definition and does not import NA-1.3's 1% floor.
+This is a deliberate bright-line policy choice with real costs: tracing indirect interests can be difficult, intrusive and disproportionate in some contexts. It should not be described as objectively verified, easy to enforce or legally necessary. The strict edition uses its own separately stated ownership definition and does not import NA-1.1.465's 1% floor.
 
 ## Decision 2 — CC0 and Unlicense combinations require a prominent compatibility warning
 
@@ -47,7 +47,7 @@ The warnings are deliberately outside the reproduced official text. The official
 
 1. Identify the actual rights holders and the exact files/versions covered.
 2. Check prior public-domain dedications, waivers, third-party contributions and irrevocable grants before applying any NA template.
-3. Select one complete template only; do not stack NA-1.3 and NA-STRICT-1.0.
+3. Select one complete template only; do not stack NA-1.1.465 and NA-STRICT-1.1.465.
 4. Treat CC0/Unlicense combinations as high-risk reference options, not the recommended path for exclusion enforcement.
 5. Keep legal terms, machine-readable notices and technical access controls separate. None proves that a crawler or model has or has not processed a work.
 
@@ -64,7 +64,7 @@ The warnings are deliberately outside the reproduced official text. The official
 
 **Trigger:** upstream Issue #90 (updated 2026-12-22) and the related open/closed discussions around Issues #155–#156 and #171.
 
-**Decision:** keep NA-1.3 and NA-STRICT-1.0 Anthropic-specific. The discussion includes materially different positions: a narrower focus on Anthropic; restrictions on development of proprietary AI models offered to others; a vendor-neutral rule for all closed-weight or all AI systems; and reciprocal approaches that require sharing weights or training data. These are not the same policy.
+**Decision:** keep NA-1.1.465 and NA-STRICT-1.1.465 Anthropic-specific. The discussion includes materially different positions: a narrower focus on Anthropic; restrictions on development of proprietary AI models offered to others; a vendor-neutral rule for all closed-weight or all AI systems; and reciprocal approaches that require sharing weights or training data. These are not the same policy.
 
 The independent MIT-NPAI-1.0 project (CodingLikeCoking) focuses on proprietary AI model development while retaining ordinary independent tool use. Andy7yan's experimental AICL draft proposes stage-based reciprocity (publish usable weights or the relevant training data). Issue #90 comments also caution against banning general research or every closed-model provider. These are useful comparisons, not adopted upstream policy or community consensus.
 
@@ -82,7 +82,7 @@ Do not invent a supposed official “Apache 2.0 NC” or “BSDNC” text, and d
 
 **Trigger:** repository Issue #12 feedback on whether submitting a fork, derivative, summary or excerpt counts as processing the Work; upstream PR #59 and #43 also discuss derivatives, outputs and provenance.
 
-**Decision:** keep the existing definitions and add an explanatory boundary note in the exclusion register only. Under NA-1.3, a copy, extract, adaptation or modification is within Protected Material only to the extent it contains, reproduces, adapts or materially embodies protectable expression or other rights in the Work. NA-STRICT-1.0 expressly lists further representations such as summaries, prompts, embeddings and indexes, but does not claim rights over unprotected facts, ideas, methods, functionality or independently created material merely because it was exposed to or influenced by the Work.
+**Decision:** keep the existing definitions and add an explanatory boundary note in the exclusion register only. Under NA-1.1.465, a copy, extract, adaptation or modification is within Protected Material only to the extent it contains, reproduces, adapts or materially embodies protectable expression or other rights in the Work. NA-STRICT-1.1.465 expressly lists further representations such as summaries, prompts, embeddings and indexes, but does not claim rights over unprotected facts, ideas, methods, functionality or independently created material merely because it was exposed to or influenced by the Work.
 
 No numeric “short excerpt” safe harbor is created by this note. A small extract may still contain protectable expression, depending on the material and applicable law; conversely, mere exposure, conceptual influence, facts or independently created additions do not automatically become Protected Material. The selected template's definitions and applicable law control. This explanatory note does not amend the operative text or decide an individual case.
 
@@ -117,7 +117,7 @@ No operative license wording, canonical addendum, LicenseRef or project version 
 
 **Trigger:** the upstream `the-shop/mitnc` repository published MITNC-1.1 on 2026-12-24, replacing its current root license while preserving MITNC-1.0 as a frozen historical version; see the dated comparison in [UPSTREAM.en.md](UPSTREAM.en.md).
 
-**Decision:** do not replace the NA-1.3 or NA-STRICT-1.0 addenda with MITNC-1.1 text, and do not combine their rules. MITNC-1.1 uses a behavior-based Controlled Group trigger with defined safe harbors and a limited independent-user service path. NA-1.3 deliberately targets knowing Anthropic processing of the covered Work, while NA-STRICT-1.0 additionally imposes a project-lifecycle condition. These are different policy models, not sequential patch versions of one text.
+**Decision:** do not replace the NA-1.1.465 or NA-STRICT-1.1.465 addenda with MITNC-1.1 text, and do not combine their rules. MITNC-1.1 uses a behavior-based Controlled Group trigger with defined safe harbors and a limited independent-user service path. NA-1.1.465 deliberately targets knowing Anthropic processing of the covered Work, while NA-STRICT-1.1.465 additionally imposes a project-lifecycle condition. These are different policy models, not sequential patch versions of one text.
 
 A future behavior-based edition would require a separate name, LicenseRef, canonical addendum, full set of base-family templates, validator rules, compatibility review and adopter-facing migration notes. It must not silently change rights in the existing versions.
 
@@ -132,7 +132,7 @@ Preserve third-party and vendored license notices, and review hosting-platform T
 
 ## Review update — 2026-12-27
 
-- **Keep current NA scope explicit.** [Issue #233](https://github.com/the-shop/mitnc/issues/233) asks to extend the policy to other companies, naming OpenAI but offering no operative criteria. Do not append a provider name or broaden NA-1.3 / NA-STRICT-1.0 without precise entity, control, product, knowledge and evidence definitions. The current identifiers remain Anthropic-specific.
+- **Keep current NA scope explicit.** [Issue #233](https://github.com/the-shop/mitnc/issues/233) asks to extend the policy to other companies, naming OpenAI but offering no operative criteria. Do not append a provider name or broaden NA-1.1.465 / NA-STRICT-1.1.465 without precise entity, control, product, knowledge and evidence definitions. The current identifiers remain Anthropic-specific.
 - **Do not adopt unresolved MITNC-1.1 drafting as operative text.** [Issue #227](https://github.com/the-shop/mitnc/issues/227) identifies undefined central terms, a possible collision between §2(d)'s ephemeral inference route and the no-grant provisions, TDM ambiguity, status/notice questions and uncertainty over model weights as derivatives. These concerns should be resolved in the upstream text before it is used as a template. This project does not silently copy that draft.
 - **Keep reciprocal model duties separate.** [Issue #208](https://github.com/the-shop/mitnc/issues/208) proposes release of affected model weights after use of licensed material; [Issues #182 and #211](https://github.com/the-shop/mitnc/issues/182) discuss broader training authorization / reciprocity architectures. They concern disclosure and downstream obligations for separate model-training permissions, not the existing Anthropic Work-specific exclusion. Any such option needs an independent license family and legal/rights review.
 - **Do not treat adoption indexes or agent prompts as compliance proof.** [PR #180](https://github.com/the-shop/mitnc/pull/180) motivates maintainer-confirmed, revision-pinned adoption records. [PR #220](https://github.com/the-shop/mitnc/pull/220) proposes an agent-facing AGENTS.md refusal prompt; self-identification instructions neither authenticate a model provider nor amend the license grant. No live metrics or prompt-only enforcement claim is added.
@@ -157,8 +157,8 @@ The four new complete templates have distinct LicenseRef identifiers and are inc
 **Decision:** withdraw the provider-neutral AI modules that were temporarily introduced in project version 1.1.461. Do not ban every closed-weight AI provider or every AI system. Keep the project specifically Anthropic-targeted and extend only the defined Anthropic corporate, capital-investment, portfolio and personnel network.
 
 Two optional append-only modules are maintained:
-- NA-ANTHROPIC-NETWORK-1.0 supplements one complete NA-1.3 template. It includes direct/indirect investors in Anthropic or an investment vehicle holding Anthropic, those investors' other portfolio companies, and the current/former personnel of those network entities.
-- NA-ANTHROPIC-NETWORK-STRICT-1.0 supplements one complete NA-STRICT-1.0 template. It applies the same network exclusion while retaining the strict Anthropic-only project-lifecycle restriction.
+- NA-ANTHROPIC-NETWORK-1.1.465 supplements one complete NA-1.1.465 template. It includes direct/indirect investors in Anthropic or an investment vehicle holding Anthropic, those investors' other portfolio companies, and the current/former personnel of those network entities.
+- NA-ANTHROPIC-NETWORK-STRICT-1.1.465 supplements one complete NA-STRICT-1.1.465 template. It applies the same network exclusion while retaining the strict Anthropic-only project-lifecycle restriction.
 
 There is no minimum investment percentage or generic diversified-fund/passive-holding exception. A covered investor's small public-market position may bring that portfolio company into the network. Relationships persist after divestment or departure. This is intentionally broad and may include large publicly traded portfolio companies; adopters must consider that consequence before use. Kinship, friendship, politics, nationality, common education or social association alone is not enough; the network connection must meet a defined investment, ownership, control, governance, employment, agency or representative test and be supported by verifiable evidence.
 
@@ -167,3 +167,18 @@ A provider is not excluded merely because its models are closed-weight, commerci
 The complete base text and existing canonical addenda remain unchanged. Each appended module requires a new composite LicenseRef, preservation of all original notices, and adoption only by the actual Rights Holder for rights it owns or controls. This remains custom source-available licensing and may conflict with base license conditions, copyleft additional-restriction rules, contributor permissions, public-domain dedications or mandatory law. CC0/Unlicense and multi-contributor projects remain high-risk.
 
 This decision supersedes the earlier Decision 3 text below only to the extent it described cross-provider modules as current project options. The earlier discussion remains part of the historical policy record. See [AI scope and investment-network guide](AI-SCOPE-AND-RECIPROCITY.md) and [中文说明](AI-SCOPE-AND-RECIPROCITY.zh-CN.md).
+
+
+## 12. 2026-12-29 version-sync decision: all addenda follow the full project version
+
+**Decision:** this repository will no longer maintain separate version counters for the standard base addendum, strict base addendum, or Anthropic network extensions. Every current project-authored addendum uses the exact complete project version in `docs/VERSION`.
+
+The current version is **1.1.465**, corresponding to:
+- Standard canonical master: `NA-1.1.465-ADDENDUM.md`
+- Strict canonical master: `NA-STRICT-1.1.465-ADDENDUM.md`
+- Standard network extension: `NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md`
+- Strict network extension: `NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md`
+
+All 15 standard templates and all 15 strict templates have been synchronized with their one canonical master, and their custom LicenseRef suffixes have been updated. Every future project commit must synchronize `docs/VERSION`, both canonical base masters, network extensions, all 30 templates, LicenseRefs, installer examples, all current READMEs, project/legal/adoption guides, validator and changelog. Updating only one license file is an incomplete change and CI must reject it.
+
+The old NA-1.1.465 / NA-STRICT-1.1.465 canonical base masters and 1.0 network extensions remain historical versions. Earlier complete template contents are retained in Git history; do not rewrite earlier commits or claim that the newer project version retroactively changes existing grants.

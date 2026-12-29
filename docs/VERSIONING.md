@@ -1,8 +1,8 @@
-# Project versioning policy
+# Project versioning and unified addendum policy
 
-This document defines the authoritative version-numbering and commit workflow for `all_license_na`.
+This is the authoritative versioning policy for `all_license_na`.
 
-## Version format
+## 1. Project version format
 
 The project version has exactly three numeric components:
 
@@ -10,40 +10,82 @@ The project version has exactly three numeric components:
 X.Y.N
 ```
 
-- **`X.Y` — upstream baseline:** the major/minor series of the current official upstream MITNC license baseline. The current upstream baseline is MITNC **1.1**, so this project's prefix is `1.1`.
-- **`N` — project repository commit count:** the total number of commits reachable from the versioned repository `HEAD`, calculated by `git rev-list --count HEAD`. It counts the complete Git history reachable from this repository, including commits inherited from the fork's upstream ancestry. It is not a release number, date, tag number or manually chosen maintenance counter.
+- **`X.Y` is the current official upstream major.minor baseline.** It follows the official MITNC license baseline maintained by `the-shop/mitnc`. The currently reviewed upstream baseline is `1.1`.
+- **`N` is this repository's complete reachable Git commit count.** It is calculated by `git rev-list --count HEAD`. It counts the full history reachable from the versioned commit, including inherited upstream ancestry. It is not an independently maintained counter, date, tag, release number or count of only local changes.
 
-For example, when the versioned commit is the 464th commit reachable from this repository, the project version is `1.1.464`.
+The current main branch baseline before this change is `1.1.464`. This change is exactly one commit after it, so the project version for this change is **`1.1.465`**.
 
-The third component is monotonic across upstream baseline changes. If the upstream baseline later moves from `1.1` to `1.2`, the project version becomes `1.2.N`; the commit counter is not reset.
+When upstream moves from `1.1` to `1.2`, the first two components become `1.2`; the third component continues to be the full reachable commit count and is never reset.
 
-## One commit, one version increment
+## 2. Every commit increments the project version
 
-Every commit that enters `main` must carry the version corresponding to that commit's own history count. Documentation-only, code, test, configuration, metadata and license-catalog maintenance commits all count. No category of project commit is exempt.
+Every commit that enters `main` must update `docs/VERSION` in that same commit. If the parent commit has `N` reachable commits, the new commit must write `X.Y.(N+1)`.
 
-To keep the counter unambiguous:
+This applies to every kind of change: license text, documentation, translations, tests, scripts, metadata, workflows, configuration and repository maintenance. No commit category is exempt.
 
-1. **One pull request contains exactly one commit.** Put all files for that change into that single commit; do not stack multiple commits in one PR.
-2. **Merge pull requests with squash.** One merged PR must create exactly one new commit on `main`. Do not use merge-commit or rebase merge for this repository's normal contribution path.
-3. **Update `docs/VERSION` in the same commit.** If the current base has `C` reachable commits, the one commit in the PR must set `N = C + 1`.
-4. **Do not merge a stale or multi-commit PR.** Rebase/update it to the latest `main`, retain one commit, and recalculate the version before merging.
-5. **Direct pushes to `main` are also one commit at a time** and must include the corresponding `docs/VERSION` update.
+To make the rule deterministic:
 
-The CI workflow fetches full history, verifies the exact commit count, and rejects a pull request or push that contains anything other than one new commit. The validator compares `docs/VERSION` to `X.Y.(git rev-list --count HEAD)`. The version must not be guessed or incremented independently of Git history.
+1. Each pull request contains exactly one commit.
+2. Each pull request is merged with **squash**. Do not use merge commits or rebase merge for the normal contribution path.
+3. The pull request must be based on the latest `main`; stale or multi-commit pull requests must be refreshed and reduced to one commit.
+4. Direct pushes to `main`, if permitted by repository settings, must also be one commit at a time and must include the version update.
+5. CI fetches the full Git history, checks the one-commit rule and rejects any `docs/VERSION` value that differs from `UPSTREAM_VERSION + git rev-list --count HEAD`.
 
-## Updating the upstream baseline
+A project version does not imply a Git tag, GitHub Release or matching upstream release.
 
-The `UPSTREAM_VERSION` constant in `.github/scripts/validate.py` records the current official upstream major/minor baseline. When the official upstream license baseline changes, update that constant, this document, current project-version references and `docs/VERSION` together in one single-commit change. Keep `N` equal to the new commit's repository-wide reachable commit count.
+## 3. Unified addendum versioning
 
-A new project version does not claim that upstream has released the same version, and does not by itself create a Git tag or GitHub Release.
+The complete project version is also the version of **every current project-authored addendum**. The version suffix is always the complete project version, with no independent per-addendum counter. Addenda must not have independent minor or patch counters.
 
-## Canonical files
+For project version `X.Y.N`, the current editions are named:
 
-- `docs/VERSION` is the single authoritative current project-version value.
-- `docs/CHANGELOG.md` records the reason for each versioned change.
-- The root README, localized README pages and project overview pages display the current value.
-- `.github/scripts/validate.py` and `.github/workflows/validate.yml` enforce the format and one-commit workflow.
+- Standard profile: `NA-X.Y.N`
+- Strict profile: `NA-STRICT-X.Y.N`
+- Optional standard Anthropic network extension: `NA-ANTHROPIC-NETWORK-X.Y.N`
+- Optional strict Anthropic network extension: `NA-ANTHROPIC-NETWORK-STRICT-X.Y.N`
 
-## Initial alignment
+For this release, the four canonical files are:
 
-Before this policy commit, the main branch had 463 reachable commits while `docs/VERSION` still contained the legacy local counter `1.1.461`. This policy change is the next single commit and therefore uses `1.1.464`. Earlier changelog entries are retained as historical records.
+- `licenses/NA-1.1.465-ADDENDUM.md`
+- `licenses/NA-STRICT-1.1.465-ADDENDUM.md`
+- `licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md`
+- `licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md`
+
+The standard and strict profiles remain separate opt-in alternatives. They use the same project version, but they are not stacked on one copy of a Work. The optional network extension is a separate additional module and must be paired only with its corresponding current base profile.
+
+## 4. Mandatory atomic synchronization on every commit
+
+Every project commit must update all affected version references in one commit. In particular, a release-version change must synchronize:
+
+- `docs/VERSION` and the changelog;
+- both canonical base addendum files and their versioned filenames;
+- both optional Anthropic network addenda and their versioned filenames;
+- all 15 standard and all 15 strict complete template files;
+- every affected `SPDX-License-Identifier: LicenseRef-...` value;
+- README files in every supported language, project overview, legal/adoption/strict-profile/scope documentation and installation instructions;
+- shell and PowerShell installer examples, expected identifiers and addendum-heading checks;
+- validator code and tests.
+
+All 15 standard templates must contain the standard canonical addendum byte-for-byte. All 15 strict templates must contain the strict canonical addendum byte-for-byte. The validator must reject a missing template, a mixed version, a mismatched LicenseRef, or a template whose original official license section differs from the pinned SPDX source.
+
+Do not update only the MIT template or one language README. A release is incomplete until the whole 30-template matrix and all references are synchronized.
+
+## 5. Official source text versus project-authored text
+
+The upstream/original license section in each complete template must remain verbatim. Only the project-authored addendum may be changed when the project version advances. Keep the two layers visibly separated and attribute the original license to its respective steward.
+
+Versioned canonical addendum master files are retained in the repository. Older complete template contents remain recoverable from Git history; do not rewrite old commits or claim that a newer version retroactively changes an earlier grant.
+
+## 6. Updating the upstream baseline
+
+`.github/scripts/validate.py` contains `UPSTREAM_VERSION`, which records the official upstream `X.Y` baseline. Change it only after checking the official upstream license source and current release status. When it changes, update this policy and every current project-version reference in the same one-commit change; keep `N` equal to the reachable repository commit count.
+
+## 7. Authoritative files and enforcement
+
+- `docs/VERSION`: the one authoritative current project version.
+- `docs/VERSIONING.md` and `docs/VERSIONING.zh-CN.md`: this policy in English and Simplified Chinese.
+- `licenses/NA-X.Y.N-ADDENDUM.md` and `licenses/NA-STRICT-X.Y.N-ADDENDUM.md`: canonical standard and strict addenda for the current version.
+- `.github/scripts/validate.py`: validates commit-count versioning, all 30 templates, exact canonical addendum copies, LicenseRefs, upstream source text and documentation.
+- `.github/workflows/validate.yml`: fetches full history and enforces one commit per change.
+
+This policy is binding on the repository's maintenance process. It is not itself a license grant or a legal opinion.

@@ -1,12 +1,12 @@
-# GNU Affero General Public License v3.0 + NO ANTHROPIC License (AGPL-3.0NA-1.3)
+# GNU Affero General Public License v3.0 + NO ANTHROPIC License (AGPL-3.0NA-1.1.465)
 
-SPDX-License-Identifier: LicenseRef-AGPL-3.0NA-1.3
+SPDX-License-Identifier: LicenseRef-AGPL-3.0NA-1.1.465
 
 Author of this NA edition: Qxw
 
 > **Notice:** This is **not** the original license named above. It is a custom,
 > source-available license text that reproduces the original text below and
-> adds NA-1.3 restrictions. It is not OSI-approved open source and must not be
+> adds NA-1.1.465 restrictions. It is not OSI-approved open source and must not be
 > identified by the original license's standard name or SPDX identifier.
 > Additional restrictions may conflict with the original license's
 > permissions or compatibility rules. Apply it only to rights you own or
@@ -254,15 +254,15 @@ You should also get your employer (if you work as a programmer) or school, if an
 
 ---
 
-## NA-1.3 Addendum — STRICT NO ANTHROPIC / NO CLAUDE; OWNERSHIP, CONTROL, PROCESSING AND RIGHTS RESERVATION
+## NA-1.1.465 Addendum — STRICT NO ANTHROPIC / NO CLAUDE; KNOWLEDGE, OWNERSHIP, ROUTING AND RIGHTS RESERVATION
 
-This NA-1.3 Addendum ("Addendum") supplements the original license text
+This NA-1.1.465 Addendum ("Addendum") supplements the original license text
 reproduced above ("Original License"). The Original License is available
 only to recipients who are not Excluded Parties and who comply with this
 Addendum. If a term of the Original License conflicts with this Addendum,
 this Addendum limits the grant to the extent permitted by applicable law.
 The Original License text above is reproduced without alteration. "NA"
-means "Not Anthropic". NA-1.3 applies a strict, Work-specific No Anthropic /
+means "Not Anthropic". NA-1.1.465 applies a strict, Work-specific No Anthropic /
 No Claude restriction: no permission is granted to Anthropic or its
 Excluded Parties, and no licensee may knowingly submit or cause the Work
 or Protected Material to be processed by an Anthropic Product or Service.
@@ -312,12 +312,20 @@ this Work or Protected Material, does not by itself exclude that person.
    they identify an Anthropic model, product, service, or system; those
    names do not, by themselves, identify separate corporate affiliates.
 
-   "Knowingly" means with actual knowledge, or after receiving clear and
-   specific notice of the relevant routing or processing and deliberately
-   continuing to submit, direct, authorize, or facilitate it. It does not
-   include genuinely undisclosed routing by a third-party provider where
-   the person neither knew nor reasonably could have known of that routing
-   and did not direct or authorize it.
+   "Knowingly" means with actual knowledge, or after receiving
+   clear and specific notice of the relevant routing, provider identity,
+   product identity, or processing and deliberately continuing to submit,
+   direct, authorize, configure, enable, or facilitate it. A person who
+   deliberately selects, invokes, enables, or configures a model, product,
+   endpoint, integration, fallback, or agent that is identified in the
+   interface, configuration, API documentation, or service description as
+   Claude, Anthropic, or an Anthropic Product or Service is deemed to know
+   that the selected route may process the Work or Protected Material.
+   Deliberately disabling or bypassing a provider-identification warning
+   after receiving it does not remove that knowledge. It does not include
+   genuinely undisclosed routing by a third-party provider where the
+   person neither knew, directed, authorized, selected, nor configured
+   that routing and had no clear and specific notice of it.
 
    "Excluded Party" means:
    (i)    Anthropic, PBC, the Anthropic Group, and their respective
@@ -434,6 +442,20 @@ this Work or Protected Material, does not by itself exclude that person.
        Section 2.3 and applicable law; payment, a terms-of-service
        setting, a zero-retention setting, or a user's self-attestation
        does not itself create permission under this Addendum.
+
+   2.7 No retention, plan, or session-mode exception. A zero-data-
+       retention (ZDR) commitment, no-training setting, disabled model
+       improvement, ephemeral or session-scoped inference mode, private
+       deployment, enterprise or team plan, confidentiality undertaking,
+       encryption promise, or short retention period does not authorize
+       knowingly submitting or causing the Work or Protected Material to
+       be processed through an Anthropic Product or Service. Processing
+       is prohibited by Section 2.2 whether or not the provider claims to
+       retain, log, train on, or reuse the submitted material. Those
+       controls address separate data-handling questions and do not grant
+       copyright or other permission. Only the separate, specific written
+       authorization described in Section 2.3 can grant permission, and
+       only for the rights and operations it expressly identifies.
 
 3. OWNERSHIP, CONTROL, INDIRECT ACTIVITIES AND ANTI-CIRCUMVENTION.
 
@@ -636,7 +658,7 @@ this Work or Protected Material, does not by itself exclude that person.
 **Provenance**
 
 - Original license text: the corresponding upstream license text is reproduced verbatim from the SPDX License List and remains subject to its original copyright and terms.
-- NA-1.3 Addendum: adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc; revised by Qxw using public upstream Issues, Pull Requests, review comments, and legal/technical feasibility analysis.
+- NA-1.1.465 Addendum: adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc; revised by Qxw using public upstream Issues, Pull Requests, review comments, and legal/technical feasibility analysis.
 - Author of this NA edition: Qxw.
-- NA-1.3 revision: clarifies Work-specific No Claude processing, entity and beneficial-ownership exclusions, project-specific agency/funding, no owner self-attestation, every-hop notice flow-down, non-retroactivity, hidden-routing treatment, and limits on TDM/CMI/anti-circumvention claims.
+- NA-1.1.465 revision: clarifies Work-specific No Claude processing, entity and beneficial-ownership exclusions, project-specific agency/funding, no owner self-attestation, every-hop notice flow-down, non-retroactivity, hidden-routing treatment, and limits on TDM/CMI/anti-circumvention claims.
 - This modified source-available license is not the original license, is not OSI-approved open source, and is not endorsed by the original license steward or upstream MITNC project.

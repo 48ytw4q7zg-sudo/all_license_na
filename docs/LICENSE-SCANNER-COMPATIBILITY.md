@@ -48,4 +48,7 @@ Thanks to the contributors discussing custom-license detection in [the-shop/mitn
 
 Upstream PR #214 discusses PNAL-1.0 and the risk that scanner heuristics may match “MIT” in a custom title and misidentify the entire custom text as ordinary MIT. Treat this as a known heuristic risk. The complete file's exact custom LicenseRef remains authoritative; never map a custom LicenseRef to an unmodified base license just because its title or original-text section contains a familiar license name. PNAL is independently authored custom text, not an official base-license source, and is not copied into this catalog.
 
-The official base-family catalog now also includes ISC and zlib from the pinned SPDX License List v3.29.0. Their new standard and strict identifiers are LicenseRef-ISCNA-1.3, LicenseRef-ISCNA-Strict-1.0, LicenseRef-ZlibNA-1.3 and LicenseRef-ZlibNA-Strict-1.0.
+The official base-family catalog now also includes ISC and zlib from the pinned SPDX License List v3.29.0. Their new standard and strict identifiers are LicenseRef-ISCNA-1.1.465, LicenseRef-ISCNA-Strict-1.1, LicenseRef-ZlibNA-1.1.465 and LicenseRef-ZlibNA-Strict-1.1.
+
+
+The current editions are NA-1.1.465 / NA-STRICT-1.1.465. A scanner must identify each complete template by its own `LicenseRef-`; it must not normalize the complete custom license to the base SPDX identifier. See the [license-family compatibility matrix](LICENSE-COMPATIBILITY-MATRIX.md).

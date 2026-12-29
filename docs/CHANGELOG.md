@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.465 — 2026-12-29 (full license-matrix synchronization)
+
+- Upgraded all 15 standard complete templates to the unified project-versioned NA-1.1.465 addendum and all 15 strict templates to NA-STRICT-1.1.465. Every one of the 30 templates carries the matching canonical addendum byte-for-byte; all custom LicenseRef identifiers carry the same project version.
+- Preserved every official base-license section verbatim against the pinned SPDX License List v3.29.0 source. No upstream SPDX text, copyright notice, patent grant, copyleft clause or public-domain dedication was rewritten.
+- NA-1.1.465 makes deliberate selection/configuration of an Anthropic-identified model, endpoint, product, integration or fallback count as knowledge that the route may process the Work. It expressly clarifies that ZDR, no-training, ephemeral-session, enterprise-plan and confidentiality settings do not grant permission to submit the Work.
+- NA-STRICT-1.1.465 expressly includes issues, discussions, pull requests, reviews, approvals, merge planning, commits, changelogs, release notes, contributor coordination and governance in the Licensed Project lifecycle, while retaining the unrelated-work carve-out.
+- Versioned the optional investment/personnel network addenda to the same project version: NA-ANTHROPIC-NETWORK-1.1.465 and NA-ANTHROPIC-NETWORK-STRICT-1.1.465. Earlier 1.0 modules and NA-1.3 / NA-STRICT-1.0 addenda remain historical snapshots.
+- Added the family-by-family compatibility matrix, highlighting additional-restriction risks for GPL/LGPL/MPL/EPL and public-domain dedication limits for CC0/Unlicense. Added the version rule that every project commit synchronizes docs/VERSION, all canonical addenda, all 30 templates, LicenseRefs, README references and validator expectations.
+- Reviewed the new upstream Issue #199 No-Claude variant/compatibility request, Issue #210 Anyone But Anthropic deployment skill, PR #220 agent notice, open PR #237 and the latest no-claude/guard and anyone-but-anthropic/skills branches. Adopted only complete and compatible improvements; external deployment tools remain optional and unintegrated.
+- This is one project commit, corresponding to 465 commits reachable from HEAD. It is not an upstream release, Git tag or GitHub Release.
+
 ## 1.1.464 — 2026-12-29 (commit-count versioning)
 
 - Adopted the permanent project version format `X.Y.N`: `X.Y` follows the current official upstream MITNC major/minor baseline, while `N` is the total number of commits reachable from this repository's `HEAD`.

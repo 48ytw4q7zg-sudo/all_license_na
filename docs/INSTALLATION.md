@@ -4,17 +4,17 @@ This guide explains how to adopt one all_license_na template. It does not replac
 
 ## 1. Choose one template
 
-Choose the original license family that matches the rights and distribution model of your project. The 15 standard NA-1.3 templates and 15 optional NA-STRICT-1.0 alternatives are listed in [README.md](../README.md).
+Choose the original license family that matches the rights and distribution model of your project. Before adoption, review the [license-family compatibility matrix](LICENSE-COMPATIBILITY-MATRIX.md), especially the high-risk GPL/LGPL/MPL/EPL and CC0/Unlicense boundaries. The 15 standard NA-1.1.465 templates and 15 optional NA-STRICT-1.1.465 alternatives are listed in [README.md](../README.md).
 
 Do not combine multiple template files into one LICENSE. Choose one applicable license for the work or clearly document separately licensed components.
 
-For each original license family, the repository offers two separate complete editions: standard NA-1.3 (`*_NA.md`) and optional stricter NA-STRICT-1.0 (`*_NA_STRICT.md`). Choose exactly one edition and one base-license family for a given copy. The download and safe-install examples below demonstrate the standard NA-1.3 files only. To adopt the strict edition, copy the matching complete `*_NA_STRICT.md` template listed in the [README matrix](../README.md#3-license-matrix) as your `LICENSE`; do not append the standalone addendum a second time.
+For each original license family, the repository offers two separate complete editions: standard NA-1.1.465 (`*_NA.md`) and optional stricter NA-STRICT-1.1.465 (`*_NA_STRICT.md`). Choose exactly one edition and one base-license family for a given copy. The download and safe-install examples below demonstrate the standard NA-1.1.465 files only. To adopt the strict edition, copy the matching complete `*_NA_STRICT.md` template listed in the [README matrix](../README.md#3-license-matrix) as your `LICENSE`; do not append the standalone addendum a second time.
 
 ## 2. Download the selected file
 
 Do not rely on a moving main branch for an auditable adoption. Review the exact source commit, verify the selected complete template and record its full 40-character commit SHA; Section 3 enforces that pin.
 
-The v1.3.0 tag is historical and points to the earlier NA-1.2 generation. Do not use it as a pinned reference for the current NA-1.3 templates. The repository VERSION file currently states 1.4.0; this is a project documentation/maintenance version, not proof that a v1.4.0 Git tag or GitHub Release exists.
+The v1.3.0 tag is historical and points to the earlier NA-1.2 generation. Do not use it as a pinned reference for the current NA-1.1.465 templates. The repository VERSION file currently states 1.1.465; this is a project documentation/maintenance version, not proof that a v1.1.465 Git tag or GitHub Release exists.
 
 Do not download directly to `LICENSE` with `curl -o LICENSE`: that can truncate or replace an existing file. Use the fail-safe installer in Section 3 instead. In that installer, select exactly one filename from the [standard matrix](../README.md#3-license-matrix) or the [strict matrix](../README.md#3-license-matrix), and set the matching exact custom `LicenseRef-` shown beside it. The installer refuses existing destinations, pins a reviewed full commit SHA, validates the downloaded file and edition marker, and creates the destination only after validation.
 
@@ -38,11 +38,11 @@ fi
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 # Choose exactly one pair. Standard edition:
 FILE="MIT_NA.md"
-EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"
+EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.1.465"
 
 # Or choose the stricter edition instead (do not stack both):
 # FILE="MIT_NA_STRICT.md"
-# EXPECTED_LICENSE_REF="LicenseRef-MITNA-Strict-1.0"
+# EXPECTED_LICENSE_REF="LicenseRef-MITNA-Strict-1.1.465"
 case "$FILE" in
   ""|*/*|*\\*|*..*)
     echo "FILE must be a plain template filename, not a path." >&2
@@ -91,9 +91,9 @@ if identifiers != [expected]:
         f"Expected exactly one SPDX identifier {expected!r}; found {identifiers!r}."
     )
 edition_marker = (
-    "NA-STRICT-1.0 Addendum"
-    if expected.endswith("Strict-1.0")
-    else "NA-1.3 Addendum"
+    "NA-STRICT-1.1.465 Addendum"
+    if expected.endswith("Strict-1.1.465")
+    else "NA-1.1.465 Addendum"
 )
 for marker in ("Author of this NA edition: Qxw", edition_marker):
     if marker not in text:
@@ -122,10 +122,10 @@ if ($REVISION -notmatch '^[0-9a-f]{40}$') {
 }
 $Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 $File = "MIT_NA.md"
-$ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
+$ExpectedLicenseRef = "LicenseRef-MITNA-1.1.465"
 # For the strict edition, change BOTH values:
 # $File = "MIT_NA_STRICT.md"
-# $ExpectedLicenseRef = "LicenseRef-MITNA-Strict-1.0"
+# $ExpectedLicenseRef = "LicenseRef-MITNA-Strict-1.1.465"
 $Destination = "LICENSE"
 
 if ($File -notmatch '^[A-Za-z0-9.-]+_NA(_STRICT)?\.md$') {
@@ -154,7 +154,7 @@ try {
     if ($Ids.Count -ne 1 -or $Ids[0].Groups[1].Value -ne $ExpectedLicenseRef) {
         throw "Downloaded file does not contain the expected single SPDX LicenseRef."
     }
-    $ExpectedAddendum = if ($ExpectedLicenseRef -match 'Strict-1\.0$') { "NA-STRICT-1.0 Addendum" } else { "NA-1.3 Addendum" }
+    $ExpectedAddendum = if ($ExpectedLicenseRef -match 'Strict-1\.1\.465$') { "NA-STRICT-1.1.465 Addendum" } else { "NA-1.1.465 Addendum" }
     if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*$ExpectedAddendum*") {
         throw "Downloaded file is missing the expected NA edition markers."
     }
@@ -218,19 +218,19 @@ Adopting a template is an explicit license-selection and replacement decision, n
 Do not remove or rewrite:
 
 - the complete original license text;
-- the complete addendum for the selected edition (NA-1.3 or NA-STRICT-1.0);
+- the complete addendum for the selected edition (NA-1.1.465 or NA-STRICT-1.1.465);
 - the exact custom LicenseRef identifier printed in that complete template;
 - the LLM PROCESSING NOTICE;
 - author and upstream attribution;
 - provenance and flow-down notices.
 
-If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.3 base template.
+If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.1.465 base template.
 
 Use the template only for work whose rights you own or are authorized to license. Do not remove or replace notices attached to third-party dependencies.
 
 ## 6. Package metadata
 
-These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.3 identifier. For NA-STRICT-1.0, use the exact `LicenseRef-...Strict-1.0` printed at the top of the selected strict template; do not reuse the NA-1.3 identifier.
+These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.1.465 identifier. For NA-STRICT-1.1.465, use the exact `LicenseRef-...Strict-1.1.465` printed at the top of the selected strict template; do not reuse the NA-1.1.465 identifier.
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -251,7 +251,7 @@ Remove the license field if you use license-file; Cargo treats these as mutually
 ### Python — pyproject.toml (PEP 639)
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -262,7 +262,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -277,12 +277,12 @@ Hugging Face model cards support custom license metadata. Use `other` for a cust
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-Replace `LicenseRef-MITNA-1.3` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
+Replace `LicenseRef-MITNA-1.1.465` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
 
 ### Go and other ecosystems
 
@@ -290,10 +290,10 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 
 ## 7. Optional badge
 
-Example for MITNA-1.3:
+Example for MITNA-1.1.465:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -310,7 +310,7 @@ Before publishing:
 6. Have qualified counsel review important or commercial deployments.
 
 For optional self-hosted TDM notices and other technical practices, see [ADOPTION.md](ADOPTION.md). For scope and compatibility boundaries, see [LEGAL.md](LEGAL.md).
-) { "NA-STRICT-1.0 Addendum" } else { "NA-1.3 Addendum" }
+) { "NA-STRICT-1.1.465 Addendum" } else { "NA-1.1.465 Addendum" }
     if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*$ExpectedAddendum*") {
         throw "Downloaded file is missing the expected NA edition markers."
     }
@@ -368,19 +368,19 @@ Placeholder names differ by license. Inspect the selected file before using a re
 Do not remove or rewrite:
 
 - the complete original license text;
-- the complete addendum for the selected edition (NA-1.3 or NA-STRICT-1.0);
+- the complete addendum for the selected edition (NA-1.1.465 or NA-STRICT-1.1.465);
 - the exact custom LicenseRef identifier printed in that complete template;
 - the LLM PROCESSING NOTICE;
 - author and upstream attribution;
 - provenance and flow-down notices.
 
-If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.3 base template.
+If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.1.465 base template.
 
 Use the template only for work whose rights you own or are authorized to license. Do not remove or replace notices attached to third-party dependencies.
 
 ## 6. Package metadata
 
-These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.3 identifier. For NA-STRICT-1.0, use the exact `LicenseRef-...Strict-1.0` printed at the top of the selected strict template; do not reuse the NA-1.3 identifier.
+These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.1.465 identifier. For NA-STRICT-1.1.465, use the exact `LicenseRef-...Strict-1.1.465` printed at the top of the selected strict template; do not reuse the NA-1.1.465 identifier.
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -401,7 +401,7 @@ Remove the license field if you use license-file; Cargo treats these as mutually
 ### Python — pyproject.toml (PEP 639)
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -412,7 +412,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -427,12 +427,12 @@ Hugging Face model cards support custom license metadata. Use `other` for a cust
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-Replace `LicenseRef-MITNA-1.3` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
+Replace `LicenseRef-MITNA-1.1.465` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
 
 ### Go and other ecosystems
 
@@ -440,10 +440,10 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 
 ## 7. Optional badge
 
-Example for MITNA-1.3:
+Example for MITNA-1.1.465:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -531,19 +531,19 @@ Placeholder names differ by license. Inspect the selected file before using a re
 Do not remove or rewrite:
 
 - the complete original license text;
-- the complete addendum for the selected edition (NA-1.3 or NA-STRICT-1.0);
+- the complete addendum for the selected edition (NA-1.1.465 or NA-STRICT-1.1.465);
 - the exact custom LicenseRef identifier printed in that complete template;
 - the LLM PROCESSING NOTICE;
 - author and upstream attribution;
 - provenance and flow-down notices.
 
-If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.3 base template.
+If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.1.465 base template.
 
 Use the template only for work whose rights you own or are authorized to license. Do not remove or replace notices attached to third-party dependencies.
 
 ## 6. Package metadata
 
-These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.3 identifier. For NA-STRICT-1.0, use the exact `LicenseRef-...Strict-1.0` printed at the top of the selected strict template; do not reuse the NA-1.3 identifier.
+These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.1.465 identifier. For NA-STRICT-1.1.465, use the exact `LicenseRef-...Strict-1.1.465` printed at the top of the selected strict template; do not reuse the NA-1.1.465 identifier.
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -564,7 +564,7 @@ Remove the license field if you use license-file; Cargo treats these as mutually
 ### Python — pyproject.toml (PEP 639)
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -575,7 +575,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -590,12 +590,12 @@ Hugging Face model cards support custom license metadata. Use `other` for a cust
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-Replace `LicenseRef-MITNA-1.3` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
+Replace `LicenseRef-MITNA-1.1.465` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
 
 ### Go and other ecosystems
 
@@ -603,10 +603,10 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 
 ## 7. Optional badge
 
-Example for MITNA-1.3:
+Example for MITNA-1.1.465:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -623,7 +623,7 @@ Before publishing:
 6. Have qualified counsel review important or commercial deployments.
 
 For optional self-hosted TDM notices and other technical practices, see [ADOPTION.md](ADOPTION.md). For scope and compatibility boundaries, see [LEGAL.md](LEGAL.md).
-) { "NA-STRICT-1.0 Addendum" } else { "NA-1.3 Addendum" }
+) { "NA-STRICT-1.1.465 Addendum" } else { "NA-1.1.465 Addendum" }
     if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*$ExpectedAddendum*") {
         throw "Downloaded file is missing the expected NA edition markers."
     }
@@ -681,19 +681,19 @@ Placeholder names differ by license. Inspect the selected file before using a re
 Do not remove or rewrite:
 
 - the complete original license text;
-- the complete addendum for the selected edition (NA-1.3 or NA-STRICT-1.0);
+- the complete addendum for the selected edition (NA-1.1.465 or NA-STRICT-1.1.465);
 - the exact custom LicenseRef identifier printed in that complete template;
 - the LLM PROCESSING NOTICE;
 - author and upstream attribution;
 - provenance and flow-down notices.
 
-If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.3 base template.
+If you use the legacy CS-1.0 variant, preserve its entire separate text and notice. Do not append the legacy NA-CS-1.0 addendum to a current NA-1.1.465 base template.
 
 Use the template only for work whose rights you own or are authorized to license. Do not remove or replace notices attached to third-party dependencies.
 
 ## 6. Package metadata
 
-These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.3 identifier. For NA-STRICT-1.0, use the exact `LicenseRef-...Strict-1.0` printed at the top of the selected strict template; do not reuse the NA-1.3 identifier.
+These templates are custom licenses. Do not put a standard SPDX identifier such as MIT or GPL-3.0-only into metadata as though the complete custom template were that standard license. The examples in this section show the standard MIT NA-1.1.465 identifier. For NA-STRICT-1.1.465, use the exact `LicenseRef-...Strict-1.1.465` printed at the top of the selected strict template; do not reuse the NA-1.1.465 identifier.
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -714,7 +714,7 @@ Remove the license field if you use license-file; Cargo treats these as mutually
 ### Python — pyproject.toml (PEP 639)
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -725,7 +725,7 @@ Replace the identifier with the selected template's exact LicenseRef value.
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -740,12 +740,12 @@ Hugging Face model cards support custom license metadata. Use `other` for a cust
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-Replace `LicenseRef-MITNA-1.3` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
+Replace `LicenseRef-MITNA-1.1.465` with the exact identifier and name of the selected template, and make sure `LICENSE` in that Hub repository contains the complete selected custom license. Do not label the full NA template as plain `mit`, `apache-2.0`, or another upstream SPDX license: the custom NA terms are part of the complete license. See the [Hugging Face model-card license metadata guide](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license).
 
 ### Go and other ecosystems
 
@@ -753,10 +753,10 @@ Keep the complete LICENSE file in the source distribution and state the full cus
 
 ## 7. Optional badge
 
-Example for MITNA-1.3:
+Example for MITNA-1.1.465:
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 A badge is a navigation aid, not a substitute for the actual license file or accurate package metadata.
@@ -779,8 +779,8 @@ For optional self-hosted TDM notices and other technical practices, see [ADOPTIO
 
 The existing 30 complete base templates remain unchanged. Rights Holders may optionally append one Anthropic-network extension to its matching base edition:
 
-- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) must be appended to one complete NA-1.3 template.
-- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) must be appended to one complete NA-STRICT-1.0 template.
+- [NA-ANTHROPIC-NETWORK-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md) must be appended to one complete NA-1.1.465 template.
+- [NA-ANTHROPIC-NETWORK-STRICT-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md) must be appended to one complete NA-STRICT-1.1.465 template.
 
 The modules target Anthropic, its direct/indirect investors, those investors' other portfolio companies, and defined current/former personnel. There is no minimum investment percentage or general passive-fund exception. They do not prohibit unrelated AI providers merely because they are closed-weight.
 
@@ -788,8 +788,8 @@ Adoption procedure:
 
 1. Download and review one complete compatible base template at a pinned commit SHA.
 2. Download the full matching Anthropic Network Addendum from the same reviewed commit. Append it after the entire base template; do not edit the official Original License text or existing canonical NA addendum.
-3. Replace the base template's single SPDX-License-Identifier value with a distinct composite LicenseRef. For example: LicenseRef-MITNA-1.3-ANTHROPIC-NETWORK-1.0 or LicenseRef-MITNA-Strict-1.0-ANTHROPIC-NETWORK-STRICT-1.0. Use the same identifier in package metadata and notices.
+3. Replace the base template's single SPDX-License-Identifier value with a distinct composite LicenseRef. For example: LicenseRef-MITNA-1.1.465-ANTHROPIC-NETWORK-1.1.465 or LicenseRef-MITNA-Strict-1.1.465-ANTHROPIC-NETWORK-STRICT-1.1.465. Use the same identifier in package metadata and notices.
 4. Retain all copyright notices, third-party license notices, provenance and flow-down information. Apply the combined terms only to rights you own or are authorized to license.
 5. Review the no-minimum investment test carefully: a small interest in a public portfolio company can cause it to be included. Check contributor authority, copyleft additional-restriction rules, CC0/Unlicense conflicts, and downstream terms. Obtain qualified jurisdiction-specific legal review.
 
-Do not stack both network modules. The standard module supplements NA-1.3; the strict module supplements NA-STRICT-1.0. Neither is a stand-alone license or a ban on all closed AI. Read the [scope and investment-network guide](AI-SCOPE-AND-RECIPROCITY.md) before adoption.
+Do not stack both network modules. The standard module supplements NA-1.1.465; the strict module supplements NA-STRICT-1.1.465. Neither is a stand-alone license or a ban on all closed AI. Read the [scope and investment-network guide](AI-SCOPE-AND-RECIPROCITY.md) before adoption.

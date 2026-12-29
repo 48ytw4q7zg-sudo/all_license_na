@@ -981,3 +981,29 @@ Fork and tooling review remains representative, not exhaustive. Acknowledgements
 Thanks to [lotar](https://github.com/lotar) for clarifying the published MITNC-1.1 text and for merging PR #230's documentation contribution; [yun1091724578](https://github.com/yun1091724578) for the TDMRep deployment proposal; [aya71404](https://github.com/aya71404) for the community adoption/history tool work; [ajowens001](https://github.com/ajowens001) for the shallow-clone, ref-backup, tree-hash and rollback review; [HezyyyCode](https://github.com/HezyyyCode) and [LoopyBrainie](https://github.com/LoopyBrainie) for alternative drafting/PNAL proposals; and [suiren0219](https://github.com/suiren0219) for the base-license family comparison. Acknowledgement means the contribution was reviewed, not that an open PR was merged, endorsed or adopted as license text.
 
 This remains a representative review, not an exhaustive audit of every fork, branch or comment. Open proposals may change; current status was checked on 2026-12-29.
+
+## 20. Incremental review — 2026-12-29: catalog variants, deployment skills and agent notices
+
+**Snapshot date:** 2026-12-29. Upstream official branches still contain only `main`, at [`ae1b101db4b537710ae8634c95a265a903932d22`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22). Contributor PR branches and independent Forks are not official upstream branches.
+
+### 20.1 New upstream issues
+
+- [Issue #199](https://github.com/the-shop/mitnc/issues/199) remains open. It asks to track opt-in No-Claude variants against the wider OSI catalog, give each custom variant a distinct name/LicenseRef, label it source-available, and flag license families where added restrictions may conflict (the issue specifically names GPLv3 as an example). This repository implements those structural practices for its existing 15 SPDX base families. It does **not** claim to cover the entire OSI catalog or all 126 entries mentioned in the issue. The new bilingual [family compatibility matrix](LICENSE-COMPATIBILITY-MATRIX.md) distinguishes lower-friction families, copyleft/additional-restriction risks and public-domain dedication/waiver conflicts.
+- [Issue #210](https://github.com/the-shop/mitnc/issues/210) remains open and introduces the independent [Anyone But Anthropic skills project](https://github.com/anyone-but-anthropic/skills). Its dry-run robots audit, conflict-aware path-rule merge, preservation of unrelated search/user-requested browsing paths and self-hosted 403/deployment checks are useful external adoption tools. This repository documents the option but does not integrate it as a dependency, run its commands or claim that host-side controls can undo past processing or control GitHub infrastructure.
+
+### 20.2 Open pull requests and agent-notice proposals
+
+- [PR #220](https://github.com/the-shop/mitnc/pull/220), from `ClauBloom:main`, proposes an `AGENTS.md` instruction asking Claude agents to refuse tasks involving the repository. It is open and unmerged. Such a file is a non-binding instruction for compatible agents; it is not a license term, technical access control or proof that an agent will comply. It is not inserted into any NA license body.
+- [PR #237](https://github.com/the-shop/mitnc/pull/237) is this repository's upstream-facing community contribution and remains open/unmerged at this snapshot. It must not be described as an upstream-accepted change.
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) remains open/unmerged. The latest `no-claude/guard` main commit reviewed is [`837d17e80648c0b82d036217bc9fd61583e9ad84`](https://github.com/no-claude/guard/commit/837d17e80648c0b82d036217bc9fd61583e9ad84), release v1.2.1. Its dry-run default, refusal of shallow clones and dirty worktrees, ref backups, preservation/checking of tree hashes and signatures, atomic `--all-refs`, rollback and no-auto-push safeguards are useful. This project does not perform history rewriting or identity scrubbing on adopter repositories.
+- Open proposals #195, #201, #214, #217 and #175 remain unmerged. Their legal architectures differ or lack complete operative criteria; they are not promoted into this project's standard clauses. PR #201's ISC and zlib suggestions are already covered by the pinned SPDX templates here; its independently drafted PatentNC is not an official SPDX base license.
+
+### 20.3 Fork and tool sampling
+
+- [no-claude/guard](https://github.com/no-claude/guard), latest reviewed head `837d17e`: safe history-migration workflow and optional deployment tooling.
+- [anyone-but-anthropic/skills](https://github.com/anyone-but-anthropic/skills), latest reviewed main commit [`442f6d7`](https://github.com/anyone-but-anthropic/skills/commit/442f6d7fbadbae4dbe6cb98bf631113cc9ec3160), with the skill/CLI introduced in commit `34952e4`: robots auditing, rule merging and own-host deployment checks.
+- [1-dcjiang/for-human](https://github.com/1-dcjiang/for-human), v0.6.2 evidence-label framework: external fact, rights-holder policy choice and unverified claim remain distinct axes. This project's bilingual policy and exclusion records already use that distinction; the new release retains it.
+
+The present project release is **1.1.465**. Its 15 standard templates share the canonical `NA-1.1.465` addendum; its 15 strict templates share `NA-STRICT-1.1.465`. Both carry the exact complete project version, and all 30 current templates plus their LicenseRef identifiers are updated in the same one-commit change. The official base sections remain unchanged. See [VERSIONING.md](VERSIONING.md), [CHANGELOG.md](CHANGELOG.md) and the compatibility matrix. The prior NA-1.3 / NA-STRICT-1.0 set remains historical rather than silently rewritten.
+
+This is a representative snapshot, not an exhaustive review of every public Fork, branch, commit, comment or OSI catalog entry. Upstream status can change after the snapshot date.

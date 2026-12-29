@@ -2,9 +2,9 @@
 
 # all_license_na
 
-**提供 15 個原始授權家族、共 30 份可選的完整改編範本：15 份 NA-1.3，以及 15 份更嚴格的 NA-STRICT-1.0。每份範本保留相應原始授權正文，並附加本專案統一維護的條款。**
+**提供 15 個原始授權家族、共 30 份可選的完整改編範本：15 份 NA-1.1.465，以及 15 份更嚴格的 NA-STRICT-1.1.465。每份範本保留相應原始授權正文，並附加本專案統一維護的條款。**
 
-**專案版本：** 1.1.464（前兩段跟隨上游基線 1.1，第三段 464 為本專案截至該提交的完整 Git 提交總數）。既有 30 份完整基礎範本與其 LicenseRef 不變。新增的可選[Anthropic 投資網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md)將範圍擴展至 Anthropic 投資者、這些投資者的其他投資組合公司，以及相關實體的現任/前任人員；另有[嚴格網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)供 NA-STRICT-1.0 基礎版本選用。投資不設最低比例，一些上市投資組合公司可能因此納入；純粹親屬或社交關係不單獨觸發。其他與 Anthropic 無關的閉源 AI 廠商不會只因閉源而被禁止。採用前請閱讀[適用範圍與投資網絡決策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)，保留完整基礎正文並使用新的複合 LicenseRef。
+**專案版本：** 1.1.465（前兩段跟隨上游基線 1.1，第三段 464 為本專案截至該提交的完整 Git 提交總數）。既有 30 份完整基礎範本與其 LicenseRef 不變。新增的可選[Anthropic 投資網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md)將範圍擴展至 Anthropic 投資者、這些投資者的其他投資組合公司，以及相關實體的現任/前任人員；另有[嚴格網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md)供 NA-STRICT-1.1.465 基礎版本選用。投資不設最低比例，一些上市投資組合公司可能因此納入；純粹親屬或社交關係不單獨觸發。其他與 Anthropic 無關的閉源 AI 廠商不會只因閉源而被禁止。採用前請閱讀[適用範圍與投資網絡決策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)，保留完整基礎正文並使用新的複合 LicenseRef。
 
 **投資網絡邊界：** 不設最低投資比例，也沒有一般性的被動基金例外；小額合格持股可能使投資組合公司（包括上市公司）納入。相關網絡的現任/前任人員亦可能被涵蓋，但只有親屬或社交關係並不足以觸發。
 
@@ -16,18 +16,18 @@
 
 ## 選擇授權版本
 
-每個作品只選擇一份完整範本，不要把 NA-1.3 和 NA-STRICT-1.0 疊加在同一份作品副本上。
+每個作品只選擇一份完整範本，不要把 NA-1.1.465 和 NA-STRICT-1.1.465 疊加在同一份作品副本上。
 
-- **NA-1.3（標準改編版）：** 限制明知地透過 Anthropic / Claude 產品或服務存取或處理受授權作品；不設獨立使用者自行提交本作品的例外。限制針對該作品，不會因與作品無關的 Claude 使用而永久排除某個人。
-- **NA-STRICT-1.0（可選嚴格版）：** 除上述作品處理限制外，還禁止在被授權專案的規劃、設計、開發、程式碼審查、建置、測試、部署、執行、託管、維護和支援生命週期中使用 Anthropic 產品或服務。其受益所有權定義不採用 NA-1.3 的 1% 最低門檻。
+- **NA-1.1.465（標準改編版）：** 限制明知地透過 Anthropic / Claude 產品或服務存取或處理受授權作品；不設獨立使用者自行提交本作品的例外。限制針對該作品，不會因與作品無關的 Claude 使用而永久排除某個人。
+- **NA-STRICT-1.1.465（可選嚴格版）：** 除上述作品處理限制外，還禁止在被授權專案的規劃、設計、開發、程式碼審查、建置、測試、部署、執行、託管、維護和支援生命週期中使用 Anthropic 產品或服務。其受益所有權定義不採用 NA-1.1.465 的 1% 最低門檻。
 
 ## 15 個原始授權家族
 
 涵蓋 MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause、BSL-1.0、CC0-1.0、EPL-2.0、AGPL-3.0、GPL-2.0、GPL-3.0、LGPL-2.1、MPL-2.0、Unlicense、ISC 和 zlib。
 
 - [完整 30 份授權範本與 LicenseRef 對照表（簡體中文）](README.zh-CN.md)
-- [NA-1.3 統一附加條款](../licenses/NA-1.3-ADDENDUM.md)
-- [NA-STRICT-1.0 統一附加條款](../licenses/NA-STRICT-1.0-ADDENDUM.md)
+- [NA-1.1.465 統一附加條款](../licenses/NA-1.1.465-ADDENDUM.md)
+- [NA-STRICT-1.1.465 統一附加條款](../licenses/NA-STRICT-1.1.465-ADDENDUM.md)
 - [安裝與替換指南（簡體中文）](../docs/INSTALLATION.zh-CN.md)
 
 ## 特別相容性警告：CC0 與 Unlicense
@@ -50,6 +50,9 @@ CC0-1.0 和 Unlicense 原文包含公有領域奉獻或權利放棄內容。後�
 
 本倉庫為公開儲存庫，任何人都可 Fork、提交 Issue 或提出 Pull Request。請從自己的 Fork 建立修改並提交 PR；`main` 是正式基準，需由專案維護者審查。請勿直接修改或要求外部使用者取得主分支寫入權限。
 
-**專案版本：** 1.1.464 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
+**專案版本：** 1.1.465 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 本文件為繁體中文導覽摘要；各範本的實際條款以所選完整授權檔案為準，不構成法律意見。
+
+
+現行規範附加條款使用完整專案版本號 1.1.465；每次提交都必須同步更新兩份規範母本、30 份完整模板及 LicenseRef。請先閱讀[基礎授權相容性矩陣](../docs/LICENSE-COMPATIBILITY-MATRIX.zh-CN.md)。

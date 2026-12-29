@@ -4,17 +4,17 @@
 
 ## 1. 选择一个模板
 
-根据项目权利结构和分发方式，选择合适的原始许可证家族。15 份标准 NA-1.3 模板和 15 份可选 NA-STRICT-1.0 模板见 [README.zh-CN.md](../readmes/README.zh-CN.md)。
+根据项目权利结构和分发方式，选择合适的原始许可证家族。采用前请先阅读[许可证家族兼容性矩阵](LICENSE-COMPATIBILITY-MATRIX.zh-CN.md)，尤其注意 GPL/LGPL/MPL/EPL 及 CC0/Unlicense 的高风险边界。15 份标准 NA-1.1.465 模板和 15 份可选 NA-STRICT-1.1.465 模板见 [README.zh-CN.md](../readmes/README.zh-CN.md)。
 
 不要把多个模板文件合并成一个 LICENSE。应为相应作品选择一种适用许可证；若项目包含分别授权的组件，应明确记录各组件的许可证边界。
 
-每种原始许可证家族均提供两个独立的完整版本：标准 NA-1.3（`*_NA.md`）和可选的更严格 NA-STRICT-1.0（`*_NA_STRICT.md`）。同一份作品副本只能选择一个版本和一种基础许可证。下面的下载及安全安装示例仅展示标准 NA-1.3 文件。若采用严格版，请从 [README 许可证矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)复制对应的完整 `*_NA_STRICT.md` 文件作为项目的 `LICENSE`；不要再单独追加一次附加条款母本。
+每种原始许可证家族均提供两个独立的完整版本：标准 NA-1.1.465（`*_NA.md`）和可选的更严格 NA-STRICT-1.1.465（`*_NA_STRICT.md`）。同一份作品副本只能选择一个版本和一种基础许可证。下面的下载及安全安装示例仅展示标准 NA-1.1.465 文件。若采用严格版，请从 [README 许可证矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)复制对应的完整 `*_NA_STRICT.md` 文件作为项目的 `LICENSE`；不要再单独追加一次附加条款母本。
 
 ## 2. 下载所选文件
 
 为确保采用过程可审计，不要依赖会变化的 main 分支。请先审查准确的源提交，核对所选完整模板，并记录其 40 位完整 commit SHA；第 3 节会强制校验该固定版本。
 
-v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不要将其作为当前 NA-1.3 模板的固定引用。仓库 VERSION 文件当前记录 1.4.0；这只是项目文档/维护版本，不代表已经存在 v1.4.0 Git Tag 或 GitHub Release。
+v1.3.0 Tag 属于历史版本，对应较早的 NA-1.2 代际，不要将其作为当前 NA-1.1.465 模板的固定引用。仓库 VERSION 文件当前记录 1.1.465；这只是项目文档/维护版本，不代表已经存在 v1.1.465 Git Tag 或 GitHub Release。
 
 不要使用 `curl -o LICENSE` 直接下载到 LICENSE：这种方式可能截断或替换已有文件。请改用第 3 节的故障安全安装脚本。在脚本中，从[标准版矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)或[严格版矩阵](../readmes/README.zh-CN.md#3-许可证矩阵)中只选择一个文件名，并填写其对应的准确自定义 `LicenseRef-`。安装脚本会拒绝覆盖已有目标、固定经审查的完整 commit SHA、校验下载文件和版本标记，并且只有校验通过后才创建目标文件。
 
@@ -38,11 +38,11 @@ fi
 BASE="https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 # 只选择以下一组。标准版：
 FILE="MIT_NA.md"
-EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.3"
+EXPECTED_LICENSE_REF="LicenseRef-MITNA-1.1.465"
 
 # 或者改为更严格的版本（二者不能叠加）：
 # FILE="MIT_NA_STRICT.md"
-# EXPECTED_LICENSE_REF="LicenseRef-MITNA-Strict-1.0"
+# EXPECTED_LICENSE_REF="LicenseRef-MITNA-Strict-1.1.465"
 case "$FILE" in
   ""|*/*|*\\*|*..*)
     echo "FILE 必须是模板文件名，不能是路径。" >&2
@@ -91,9 +91,9 @@ if identifiers != [expected]:
         f"预期恰好一个 SPDX 标识 {expected!r}；实际发现 {identifiers!r}。"
     )
 edition_marker = (
-    "NA-STRICT-1.0 Addendum"
-    if expected.endswith("Strict-1.0")
-    else "NA-1.3 Addendum"
+    "NA-STRICT-1.1.465 Addendum"
+    if expected.endswith("Strict-1.1.465")
+    else "NA-1.1.465 Addendum"
 )
 for marker in ("Author of this NA edition: Qxw", edition_marker):
     if marker not in text:
@@ -122,10 +122,10 @@ if ($REVISION -notmatch '^[0-9a-f]{40}$') {
 }
 $Base = "https://raw.githubusercontent.com/48ytw4q7zg-sudo/all_license_na/$REVISION/licenses"
 $File = "MIT_NA.md"
-$ExpectedLicenseRef = "LicenseRef-MITNA-1.3"
+$ExpectedLicenseRef = "LicenseRef-MITNA-1.1.465"
 # 若采用严格版，必须同时修改这两个值：
 # $File = "MIT_NA_STRICT.md"
-# $ExpectedLicenseRef = "LicenseRef-MITNA-Strict-1.0"
+# $ExpectedLicenseRef = "LicenseRef-MITNA-Strict-1.1.465"
 $Destination = "LICENSE"
 
 if ($File -notmatch '^[A-Za-z0-9.-]+_NA(_STRICT)?\.md$') {
@@ -154,7 +154,7 @@ try {
     if ($Ids.Count -ne 1 -or $Ids[0].Groups[1].Value -ne $ExpectedLicenseRef) {
         throw "下载文件没有包含预期的唯一 SPDX LicenseRef。"
     }
-    $ExpectedAddendum = if ($ExpectedLicenseRef -match 'Strict-1\.0$') { "NA-STRICT-1.0 Addendum" } else { "NA-1.3 Addendum" }
+    $ExpectedAddendum = if ($ExpectedLicenseRef -match 'Strict-1\.1\.465$') { "NA-STRICT-1.1.465 Addendum" } else { "NA-1.1.465 Addendum" }
     if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*$ExpectedAddendum*") {
         throw "下载文件缺少预期的 NA 版本标记。"
     }
@@ -218,19 +218,19 @@ path.write_text(text, encoding="utf-8")
 不得删除或改写：
 
 - 完整的原始许可证文本；
-- 所选版本的完整附加条款（NA-1.3 或 NA-STRICT-1.0）；
+- 所选版本的完整附加条款（NA-1.1.465 或 NA-STRICT-1.1.465）；
 - 完整模板中准确的自定义 LicenseRef 标识；
 - LLM PROCESSING NOTICE；
 - 作者和上游署名；
 - 来源信息与逐级传递通知。
 
-如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.3 基础模板。
+如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.1.465 基础模板。
 
 仅对你拥有相关权利或获得授权许可的作品使用模板。不要删除或替换第三方依赖项附带的许可证声明。
 
 ## 6. 包管理器元数据
 
-这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.3 标识。采用 NA-STRICT-1.0 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.0`，不得沿用 NA-1.3 标识。
+这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.1.465 标识。采用 NA-STRICT-1.1.465 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.1.465`，不得沿用 NA-1.1.465 标识。
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -251,7 +251,7 @@ license-file = "LICENSE"
 ### Python — pyproject.toml（PEP 639）
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -262,7 +262,7 @@ license-files = ["LICENSE"]
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -277,12 +277,12 @@ Hugging Face 模型卡支持声明自定义许可证元数据。自定义许可�
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-请将 `LicenseRef-MITNA-1.3` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
+请将 `LicenseRef-MITNA-1.1.465` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
 
 ### Go 及其他生态
 
@@ -290,10 +290,10 @@ license_link: LICENSE
 
 ## 7. 可选徽章
 
-MITNA-1.3 示例：
+MITNA-1.1.465 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -310,7 +310,7 @@ MITNA-1.3 示例：
 6. 对重要或商业用途已请合格法律专业人士审阅。
 
 可选的自托管 TDM 通知及其他技术实践见 [ADOPTION.zh-CN.md](ADOPTION.zh-CN.md)。授权范围和兼容性边界见 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
-) { "NA-STRICT-1.0 Addendum" } else { "NA-1.3 Addendum" }
+) { "NA-STRICT-1.1.465 Addendum" } else { "NA-1.1.465 Addendum" }
     if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*$ExpectedAddendum*") {
         throw "下载文件缺少预期的 NA 版本标记。"
     }
@@ -368,19 +368,19 @@ path.write_text(text, encoding="utf-8")
 不得删除或改写：
 
 - 完整的原始许可证文本；
-- 所选版本的完整附加条款（NA-1.3 或 NA-STRICT-1.0）；
+- 所选版本的完整附加条款（NA-1.1.465 或 NA-STRICT-1.1.465）；
 - 完整模板中准确的自定义 LicenseRef 标识；
 - LLM PROCESSING NOTICE；
 - 作者和上游署名；
 - 来源信息与逐级传递通知。
 
-如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.3 基础模板。
+如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.1.465 基础模板。
 
 仅对你拥有相关权利或获得授权许可的作品使用模板。不要删除或替换第三方依赖项附带的许可证声明。
 
 ## 6. 包管理器元数据
 
-这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.3 标识。采用 NA-STRICT-1.0 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.0`，不得沿用 NA-1.3 标识。
+这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.1.465 标识。采用 NA-STRICT-1.1.465 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.1.465`，不得沿用 NA-1.1.465 标识。
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -401,7 +401,7 @@ license-file = "LICENSE"
 ### Python — pyproject.toml（PEP 639）
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -412,7 +412,7 @@ license-files = ["LICENSE"]
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -427,12 +427,12 @@ Hugging Face 模型卡支持声明自定义许可证元数据。自定义许可�
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-请将 `LicenseRef-MITNA-1.3` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
+请将 `LicenseRef-MITNA-1.1.465` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
 
 ### Go 及其他生态
 
@@ -440,10 +440,10 @@ license_link: LICENSE
 
 ## 7. 可选徽章
 
-MITNA-1.3 示例：
+MITNA-1.1.465 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -531,19 +531,19 @@ path.write_text(text, encoding="utf-8")
 不得删除或改写：
 
 - 完整的原始许可证文本；
-- 所选版本的完整附加条款（NA-1.3 或 NA-STRICT-1.0）；
+- 所选版本的完整附加条款（NA-1.1.465 或 NA-STRICT-1.1.465）；
 - 完整模板中准确的自定义 LicenseRef 标识；
 - LLM PROCESSING NOTICE；
 - 作者和上游署名；
 - 来源信息与逐级传递通知。
 
-如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.3 基础模板。
+如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.1.465 基础模板。
 
 仅对你拥有相关权利或获得授权许可的作品使用模板。不要删除或替换第三方依赖项附带的许可证声明。
 
 ## 6. 包管理器元数据
 
-这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.3 标识。采用 NA-STRICT-1.0 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.0`，不得沿用 NA-1.3 标识。
+这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.1.465 标识。采用 NA-STRICT-1.1.465 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.1.465`，不得沿用 NA-1.1.465 标识。
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -564,7 +564,7 @@ license-file = "LICENSE"
 ### Python — pyproject.toml（PEP 639）
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -575,7 +575,7 @@ license-files = ["LICENSE"]
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -590,12 +590,12 @@ Hugging Face 模型卡支持声明自定义许可证元数据。自定义许可�
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-请将 `LicenseRef-MITNA-1.3` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
+请将 `LicenseRef-MITNA-1.1.465` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
 
 ### Go 及其他生态
 
@@ -603,10 +603,10 @@ license_link: LICENSE
 
 ## 7. 可选徽章
 
-MITNA-1.3 示例：
+MITNA-1.1.465 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -623,7 +623,7 @@ MITNA-1.3 示例：
 6. 对重要或商业用途已请合格法律专业人士审阅。
 
 可选的自托管 TDM 通知及其他技术实践见 [ADOPTION.zh-CN.md](ADOPTION.zh-CN.md)。授权范围和兼容性边界见 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)。
-) { "NA-STRICT-1.0 Addendum" } else { "NA-1.3 Addendum" }
+) { "NA-STRICT-1.1.465 Addendum" } else { "NA-1.1.465 Addendum" }
     if ($TemplateText -notlike "*Author of this NA edition: Qxw*" -or $TemplateText -notlike "*$ExpectedAddendum*") {
         throw "下载文件缺少预期的 NA 版本标记。"
     }
@@ -681,19 +681,19 @@ path.write_text(text, encoding="utf-8")
 不得删除或改写：
 
 - 完整的原始许可证文本；
-- 所选版本的完整附加条款（NA-1.3 或 NA-STRICT-1.0）；
+- 所选版本的完整附加条款（NA-1.1.465 或 NA-STRICT-1.1.465）；
 - 完整模板中准确的自定义 LicenseRef 标识；
 - LLM PROCESSING NOTICE；
 - 作者和上游署名；
 - 来源信息与逐级传递通知。
 
-如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.3 基础模板。
+如果使用历史 CS-1.0 变体，必须保留其完整且独立的文本和通知。不得将历史 NA-CS-1.0 附录追加到当前 NA-1.1.465 基础模板。
 
 仅对你拥有相关权利或获得授权许可的作品使用模板。不要删除或替换第三方依赖项附带的许可证声明。
 
 ## 6. 包管理器元数据
 
-这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.3 标识。采用 NA-STRICT-1.0 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.0`，不得沿用 NA-1.3 标识。
+这些模板属于定制许可证。不要在元数据中填写 MIT 或 GPL-3.0-only 等标准 SPDX 标识，并把完整的定制模板伪装成对应的标准许可证。 本节示例使用标准 MIT NA-1.1.465 标识。采用 NA-STRICT-1.1.465 时，必须填写所选严格模板文件头中印出的准确 `LicenseRef-...Strict-1.1.465`，不得沿用 NA-1.1.465 标识。
 
 ### npm / Node.js / TypeScript — package.json
 
@@ -714,7 +714,7 @@ license-file = "LICENSE"
 ### Python — pyproject.toml（PEP 639）
 
 ~~~toml
-license = "LicenseRef-MITNA-1.3"
+license = "LicenseRef-MITNA-1.1.465"
 license-files = ["LICENSE"]
 ~~~
 
@@ -725,7 +725,7 @@ license-files = ["LICENSE"]
 ~~~xml
 <licenses>
   <license>
-    <name>MITNA-1.3</name>
+    <name>MITNA-1.1.465</name>
     <url>https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md</url>
   </license>
 </licenses>
@@ -740,12 +740,12 @@ Hugging Face 模型卡支持声明自定义许可证元数据。自定义许可�
 ~~~yaml
 ---
 license: other
-license_name: LicenseRef-MITNA-1.3
+license_name: LicenseRef-MITNA-1.1.465
 license_link: LICENSE
 ---
 ~~~
 
-请将 `LicenseRef-MITNA-1.3` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
+请将 `LicenseRef-MITNA-1.1.465` 替换为所选模板的准确标识和名称，并确保该 Hub 仓库中的 `LICENSE` 文件包含完整的定制许可证文本。不要把完整 NA 模板标记成普通的 `mit`、`apache-2.0` 或其他上游 SPDX 许可证，因为自定义 NA 条款也是完整许可证的一部分。请参阅 [Hugging Face 模型卡许可证元数据指南](https://huggingface.co/docs/hub/en/model-cards#specifying-a-license)。
 
 ### Go 及其他生态
 
@@ -753,10 +753,10 @@ license_link: LICENSE
 
 ## 7. 可选徽章
 
-MITNA-1.3 示例：
+MITNA-1.1.465 示例：
 
 ~~~markdown
-[![License: MITNA-1.3](https://img.shields.io/badge/License-MITNA--1.3-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
+[![License: MITNA-1.1.465](https://img.shields.io/badge/License-MITNA--1.1.465-red.svg)](https://github.com/48ytw4q7zg-sudo/all_license_na/blob/main/licenses/MIT_NA.md)
 ~~~
 
 徽章仅用于导航，不能替代实际许可证文件或准确的包元数据。
@@ -779,8 +779,8 @@ MITNA-1.3 示例：
 
 现有 30 份完整基础模板保持不变。权利人可以选择将一份 Anthropic 网络扩展追加到匹配的基础版本：
 
-- [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) 必须追加到一份完整 NA-1.3 模板。
-- [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) 必须追加到一份完整 NA-STRICT-1.0 模板。
+- [NA-ANTHROPIC-NETWORK-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md) 必须追加到一份完整 NA-1.1.465 模板。
+- [NA-ANTHROPIC-NETWORK-STRICT-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md) 必须追加到一份完整 NA-STRICT-1.1.465 模板。
 
 两个模块针对 Anthropic、其直接/间接投资者、这些投资者的其他投资组合公司，以及定义中的现任/前任网络人员。投资不设最低比例，也没有一般性的被动基金例外。它们不会仅因其他 AI 服务商使用闭源权重而禁止该服务商。
 
@@ -788,8 +788,8 @@ MITNA-1.3 示例：
 
 1. 在固定且经过审查的 commit SHA 上下载一份完整兼容的基础模板。
 2. 从同一审查版本下载匹配的 Anthropic Network Addendum 全文，并追加在整个基础模板之后；不得改动官方 Original License 正文或现有规范 NA 附加条款。
-3. 将基础模板原有的单个 SPDX-License-Identifier 替换为独立的复合 LicenseRef。例如：LicenseRef-MITNA-1.3-ANTHROPIC-NETWORK-1.0 或 LicenseRef-MITNA-Strict-1.0-ANTHROPIC-NETWORK-STRICT-1.0。包元数据和通知中也必须使用同一个标识。
+3. 将基础模板原有的单个 SPDX-License-Identifier 替换为独立的复合 LicenseRef。例如：LicenseRef-MITNA-1.1.465-ANTHROPIC-NETWORK-1.1.465 或 LicenseRef-MITNA-Strict-1.1.465-ANTHROPIC-NETWORK-STRICT-1.1.465。包元数据和通知中也必须使用同一个标识。
 4. 保留所有版权声明、第三方许可证通知、来源信息及逐级传递条款。组合条款仅适用于你拥有或获得授权许可的权利。
 5. 仔细审查无最低比例的投资规则：投资者持有上市公司的一小部分权益，也可能使该公司被纳入。检查贡献者授权、Copyleft 附加限制、公有领域 CC0/Unlicense 冲突及下游义务；重要项目应取得适用于具体法域的专业法律意见。
 
-不要同时堆叠两个网络模块。标准模块追加到 NA-1.3；严格模块追加到 NA-STRICT-1.0。两者都不是独立许可证，也不是禁止所有闭源 AI 的规则。采用前请阅读[适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
+不要同时堆叠两个网络模块。标准模块追加到 NA-1.1.465；严格模块追加到 NA-STRICT-1.1.465。两者都不是独立许可证，也不是禁止所有闭源 AI 的规则。采用前请阅读[适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
