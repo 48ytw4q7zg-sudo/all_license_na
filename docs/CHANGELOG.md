@@ -9,8 +9,6 @@
 - Updated every language README, bilingual installation instructions, scope/reciprocity decisions, legal guidance, strict-profile guide, exclusion register, project maps, upstream comparison and repository validator.
 - Preserved all 30 complete base templates, official source-license text, existing canonical NA addenda, existing LicenseRef identifiers, legacy CS-1.0 materials and root GPL-3.0-only LICENSE.
 
-# Changelog
-
 ## 1.1.458 — 2026-12-28 (historical project maintenance revision; superseded)
 
 - Set the project maintenance version to 1.1.458: the first two components follow the upstream baseline series (MITNC 1.1); the third component is the local maintenance revision counter. This is not an upstream release, Git tag, or commit hash.
@@ -30,6 +28,8 @@
 - Clarified in both adoption guides that TDMRep `tdm-policy` should reference an HTML policy page or ODRL JSON/JSON-LD, not raw `text/plain`; documented history-rewrite safeguards and the limits of crawler/CIDR controls for third-party cloud model APIs.
 - Updated project maps and acknowledgements for aya71404, ajowens001 and suiren0219; preserved the distinction between review/credit and formal adoption.
 - No license text, official base-license source section, canonical NA addendum, optional Anthropic network module, complete template body or LicenseRef identifier was changed. Project version remains 1.1.461.
+
+## Documentation follow-up — upstream status through 2026-12-28
 
 - Refreshed the bilingual upstream review after upstream PR #230 merged into `main` at `ae1b101`; corrected the previous open/unmerged status and recorded the two documentation-only files it added, with no upstream LICENSE change.
 - Recorded the upstream maintainer's closing response on Issue #227, including the intentionally behavior-based MITNC-1.1 scope, the narrow §2(d) ephemeral-inference exception, status-by-conduct without a registry, and the 30-day publicly verifiable cure mechanism.
