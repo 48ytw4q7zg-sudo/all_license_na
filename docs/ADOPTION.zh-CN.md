@@ -92,7 +92,7 @@ X-Robots-Tag: noai, noimageai
 
 ## 5. 可选的自托管验证记录
 
-当前 NA-1.1.465 许可证不会要求第三方验证 URL、追踪像素、遥测回调或网络请求。
+当前 NA-1.1.466 许可证不会要求第三方验证 URL、追踪像素、遥测回调或网络请求。
 
 权利人可以选择运营自托管端点，并在项目文档中放置明确标注的非约束性通知：
 
@@ -131,7 +131,7 @@ X-Robots-Tag: noai, noimageai
 
 ## 7. Anthropic 路由预检
 
-当前 NA-1.1.465 针对明知地通过 Anthropic/Claude 产品或服务处理受覆盖作品的行为，也包括通过其他服务商选择或配置的 Anthropic 路由。私聊、IDE 插件、仓库机器人、MCP 工具、云网关、API 路由器、CI 任务或后台索引，都可能把材料发送给 Anthropic 系统。
+当前 NA-1.1.466 针对明知地通过 Anthropic/Claude 产品或服务处理受覆盖作品的行为，也包括通过其他服务商选择或配置的 Anthropic 路由。私聊、IDE 插件、仓库机器人、MCP 工具、云网关、API 路由器、CI 任务或后台索引，都可能把材料发送给 Anthropic 系统。
 
 不得仅凭付费版/企业版套餐、关闭训练、零数据留存（ZDR）、较短保留期限或私有工作区，就认定自己获得了提交材料的许可。数据留存与材料处理是两个不同问题。在打开或提交受覆盖材料前，应检查实际服务商路由、自动回退、工作区集成和后台索引。如果无法确认路由，应暂停提交并先核实。
 
@@ -146,7 +146,7 @@ X-Robots-Tag: noai, noimageai
 
 ## 8. 网络指标与爬虫控制
 
-Anthropic 的日期化 IP 前缀、ASN 参考、服务主机名、爬虫名称、来源优先级和误报警告见 [NETWORK-INDICATORS.zh-CN.md](NETWORK-INDICATORS.zh-CN.md)。法律附表 A 已写入可选 NA-STRICT-1.1.465 附加条款。不得对自己无权管理的基础设施应用网络规则，也不得把 IP/ASN 命中视为身份确证。GitHub 托管仓库不能在 GitHub 基础设施上安装主机防火墙或 Cloudflare 规则。
+Anthropic 的日期化 IP 前缀、ASN 参考、服务主机名、爬虫名称、来源优先级和误报警告见 [NETWORK-INDICATORS.zh-CN.md](NETWORK-INDICATORS.zh-CN.md)。法律附表 A 已写入可选 NA-STRICT-1.1.466 附加条款。不得对自己无权管理的基础设施应用网络规则，也不得把 IP/ASN 命中视为身份确证。GitHub 托管仓库不能在 GitHub 基础设施上安装主机防火墙或 Cloudflare 规则。
 
 ## 9. 实际采用检查清单
 
@@ -169,7 +169,7 @@ Anthropic 的日期化 IP 前缀、ASN 参考、服务主机名、爬虫名称�
 
 ## 可选的 Anthropic 投资网络模块
 
-如采用者希望把现有 Anthropic 专项排除扩展到其资本和人员网络，本项目提供 [NA-ANTHROPIC-NETWORK-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md)，用于完整 NA-1.1.465 基础模板；以及 [NA-ANTHROPIC-NETWORK-STRICT-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md)，用于完整 NA-STRICT-1.1.465 基础模板。只能选择一个匹配模块，完整追加到完整基础模板之后；必须保留官方原文和现有 NA 规范附加条款，并使用新的复合 LicenseRef。
+如采用者希望把现有 Anthropic 专项排除扩展到其资本和人员网络，本项目提供 [NA-ANTHROPIC-NETWORK-1.1.466](../licenses/NA-ANTHROPIC-NETWORK-1.1.466-ADDENDUM.md)，用于完整 NA-1.1.466 基础模板；以及 [NA-ANTHROPIC-NETWORK-STRICT-1.1.466](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.466-ADDENDUM.md)，用于完整 NA-STRICT-1.1.466 基础模板。只能选择一个匹配模块，完整追加到完整基础模板之后；必须保留官方原文和现有 NA 规范附加条款，并使用新的复合 LicenseRef。
 
 扩展网络包括 Anthropic 直接/间接投资者、这些投资者曾持有符合定义权益的其他投资组合公司，以及相关网络中的现任/前任人员。投资不设最低比例，也没有一般性的被动基金例外；小额公开市场持股也可能使投资组合公司进入范围。无关 AI 服务商不会仅因其模型闭源而被排除。采用前请阅读[适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)和[法律指南](LEGAL.zh-CN.md)。
 
@@ -180,3 +180,8 @@ Anthropic 的日期化 IP 前缀、ASN 参考、服务主机名、爬虫名称�
 本仓库不会替采用者执行身份删除、批量重新许可或 Git 历史重写。重写历史可能导致提交 ID、签名提交/标签、分支保护和下游克隆失效。不得仅因自动贡献者扫描器提示某个身份或 trailer 就直接运行破坏性模式；应先检查具体提交，并取得受影响仓库所需的授权/同意。执行前备份仓库和所有相关 refs，验证恢复流程，并审阅差异后再考虑推送。
 
 robots 规则和服务商公布的 IP/CIDR 列表，只适用于其明确识别的爬虫和网络端点。它们不能阻断经由云转售商或其他服务平台调用的模型 API，也不能证明 API 提示是否被保留或用于训练。应单独核对模型服务商当前的数据留存与处理条款。
+
+
+## 12. 衍生产物、指标与仅交付结果的安排
+
+1.1.466 附加条款明确处理明知地围绕 Work / Protected Material 安排的委托、代理或仅交付结果行为。示例包括合成语料、嵌入、检索索引、tokenizer 文件、适配器、模型权重、偏好/奖励信号、强化学习轨迹、评测记录、基准分数、错误分析、红队报告、补丁和训练配方。若被许可人明知地为被排除方或被禁止处理而安排该活动，即使最终只保留汇总结果或指标，也不因此出现安全港。但这不代表每种输出都受版权保护或由权利人控制；独立事实、思想、方法和独立创作不会自动纳入。不要将服务商公开条款、ZDR 承诺、不训练设置或短期留存模式视为所选模板下的授权。

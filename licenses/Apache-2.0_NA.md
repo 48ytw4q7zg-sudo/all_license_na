@@ -1,12 +1,12 @@
-# Apache License 2.0 + NO ANTHROPIC License (Apache-2.0NA-1.1.465)
+# Apache License 2.0 + NO ANTHROPIC License (Apache-2.0NA-1.1.466)
 
-SPDX-License-Identifier: LicenseRef-Apache-2.0NA-1.1.465
+SPDX-License-Identifier: LicenseRef-Apache-2.0NA-1.1.466
 
 Author of this NA edition: Qxw
 
 > **Notice:** This is **not** the original license named above. It is a custom,
 > source-available license text that reproduces the original text below and
-> adds NA-1.1.465 restrictions. It is not OSI-approved open source and must not be
+> adds NA-1.1.466 restrictions. It is not OSI-approved open source and must not be
 > identified by the original license's standard name or SPDX identifier.
 > Additional restrictions may conflict with the original license's
 > permissions or compatibility rules. Apply it only to rights you own or
@@ -92,15 +92,15 @@ limitations under the License.
 
 ---
 
-## NA-1.1.465 Addendum — STRICT NO ANTHROPIC / NO CLAUDE; KNOWLEDGE, OWNERSHIP, ROUTING AND RIGHTS RESERVATION
+## NA-1.1.466 Addendum — STRICT NO ANTHROPIC / NO CLAUDE; KNOWLEDGE, OWNERSHIP, ROUTING AND RIGHTS RESERVATION
 
-This NA-1.1.465 Addendum ("Addendum") supplements the original license text
+This NA-1.1.466 Addendum ("Addendum") supplements the original license text
 reproduced above ("Original License"). The Original License is available
 only to recipients who are not Excluded Parties and who comply with this
 Addendum. If a term of the Original License conflicts with this Addendum,
 this Addendum limits the grant to the extent permitted by applicable law.
 The Original License text above is reproduced without alteration. "NA"
-means "Not Anthropic". NA-1.1.465 applies a strict, Work-specific No Anthropic /
+means "Not Anthropic". NA-1.1.466 applies a strict, Work-specific No Anthropic /
 No Claude restriction: no permission is granted to Anthropic or its
 Excluded Parties, and no licensee may knowingly submit or cause the Work
 or Protected Material to be processed by an Anthropic Product or Service.
@@ -335,6 +335,35 @@ this Work or Protected Material, does not by itself exclude that person.
        does not grant rights to reproduce Protected Material or permit
        an Excluded Use.
 
+   3.6 Derived materials, evaluation signals and results-only arrangements.
+       To the extent the Rights Holder owns or controls the relevant rights
+       and applicable law permits, a licensee must not knowingly use,
+       commission, arrange, fund, transform, or supply the Work or Protected
+       Material to create or provide material for an Excluded Party or an
+       Excluded Use through an indirect or output-only route. Examples include
+       synthetic training corpora, prompt/response pairs, embeddings, vector
+       stores, retrieval or code indexes, RAG corpora, tokenizer files or
+       vocabularies, adapters, fine-tuned, distilled or quantized weights,
+       reinforcement-learning trajectories, preference or reward signals,
+       evaluation traces, benchmark questions or results, scores, rankings,
+       error analyses, ablation results, red-team reports, generated patches,
+       summaries, metadata, and training recipes. The restriction applies
+       where the Excluded Party receives only an output, score, metric,
+       evaluation, recipe, or other downstream result and never receives the
+       source Work, if the licensee knowingly arranged that result for the
+       Excluded Party or an Excluded Use. Splitting work across vendors,
+       subcontractors, joint ventures, data brokers, clean-room services,
+       cloud platforms, or multiple tiers does not create an exception.
+
+       This is a condition on the licensee's knowing conduct involving the
+       Work or Protected Material; it does not declare that every listed item
+       is a copyright derivative, that copyright subsists in every output,
+       or that the Rights Holder owns unprotected facts, ideas, methods,
+       functionality, independent research, or independently created
+       material. No restriction applies merely because an independently
+       created output is similar or because an unrelated third party may
+       incidentally benefit.
+
 4. REPRESENTATIONS, VERIFICATION AND PRIVACY.
 
    4.1 To exercise rights under this license, each licensee represents
@@ -496,7 +525,7 @@ this Work or Protected Material, does not by itself exclude that person.
 **Provenance**
 
 - Original license text: the corresponding upstream license text is reproduced verbatim from the SPDX License List and remains subject to its original copyright and terms.
-- NA-1.1.465 Addendum: adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc; revised by Qxw using public upstream Issues, Pull Requests, review comments, and legal/technical feasibility analysis.
+- NA-1.1.466 Addendum: adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc; revised by Qxw using public upstream Issues, Pull Requests, review comments, and legal/technical feasibility analysis.
 - Author of this NA edition: Qxw.
-- NA-1.1.465 revision: clarifies Work-specific No Claude processing, entity and beneficial-ownership exclusions, project-specific agency/funding, no owner self-attestation, every-hop notice flow-down, non-retroactivity, hidden-routing treatment, and limits on TDM/CMI/anti-circumvention claims.
+- NA-1.1.466 revision: clarifies Work-specific No Claude processing, entity and beneficial-ownership exclusions, project-specific agency/funding, no owner self-attestation, every-hop notice flow-down, non-retroactivity, hidden-routing treatment, and adds an explicit, rights-limited prohibition on knowing output-only, evaluation-signal and derived-material laundering.
 - This modified source-available license is not the original license, is not OSI-approved open source, and is not endorsed by the original license steward or upstream MITNC project.

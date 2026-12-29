@@ -16,13 +16,13 @@ all_license_na/
 ├── licenses/
 │   ├── 15 standard *_NA.md templates
 │   ├── 15 optional *_NA_STRICT.md templates
-│   ├── NA-1.1.465-ADDENDUM.md
+│   ├── NA-1.1.466-ADDENDUM.md
 │   ├── NA-1.3-ADDENDUM.md (historical master)
-│   ├── NA-STRICT-1.1.465-ADDENDUM.md
+│   ├── NA-STRICT-1.1.466-ADDENDUM.md
 │   ├── NA-STRICT-1.0-ADDENDUM.md (historical master)
-│   ├── NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md
+│   ├── NA-ANTHROPIC-NETWORK-1.1.466-ADDENDUM.md
 │   ├── NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md (historical module)
-│   ├── NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md
+│   ├── NA-ANTHROPIC-NETWORK-STRICT-1.1.466-ADDENDUM.md
 │   ├── NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md (historical module)
 │   └── legacy NA-1.2 + CS-1.0 files
 ├── templates/
@@ -281,3 +281,14 @@ The cross-provider AI addenda previously introduced during version 1.1.461 have 
 The network definition deliberately has no minimum investment percentage or passive diversified-fund exception. It can therefore reach publicly traded portfolio companies where a covered investor holds a qualifying interest. Mere family, social or political association is not enough; the claimed connection must meet a defined legal/financial/role test and have verifiable evidence. See the bilingual [AI scope and reciprocity decision](AI-SCOPE-AND-RECIPROCITY.md).
 
 Latest upstream snapshot (2026-12-29): upstream main remains the only official branch at ae1b101. PR #230 merged documentation/TDMRep changes only; Issue #227 closed after maintainer interpretation. Issue #234 contains a renewed community preference for explicit No-Claude naming; Issues #90 and #211 remain contested, Issue #233 remains under-defined, and PR #54 remains an open community-tool proposal. PRs #195, #201, #214, #217 and #229 remain unmerged. None of these discussions makes a blanket closed-AI ban an upstream rule. Representative Fork and tool acknowledgements are recorded in [UPSTREAM.en.md](UPSTREAM.en.md); the sample is not exhaustive.
+
+
+## Current release review — 1.1.466 (2026-12-29)
+
+The current catalog contains 30 complete, selectable templates: 15 standard and 15 strict. Each template retains its corresponding original license section byte-for-byte and ends with the exact canonical addendum for its edition. The 1.1.466 standard addendum adds an explicit, rights-limited rule for knowing output-only and derived-signal laundering; the strict addendum itemizes synthetic corpora, embeddings/indexes, tokenizer artifacts, model adapters/weights, reinforcement-learning trajectories, preference/reward signals, evaluation traces, scores, error analyses, red-team reports, patches, summaries, metadata and training recipes. The rule addresses intentional commission, funding, procurement or routing for an Excluded Party even where only results reach it, without asserting that every output is copyrightable or owned by the Rights Holder.
+
+**Project advantages:** (1) one source-of-truth addendum per edition, mirrored exactly in all 15 family templates; (2) the official base license is kept separate from the project-authored restriction text and validated against pinned SPDX List v3.29.0; (3) the same 15 families are available at two opt-in strictness levels; (4) full bilingual adoption, compatibility, legal and installation guidance; (5) reproducible versioning and CI checks for all 30 templates and their LicenseRefs; and (6) explicit boundaries for CC0/Unlicense, copyleft, contribution authority, hidden routing, ZDR and third-party intermediaries. None of these features guarantees enforceability or technical prevention.
+
+**Acknowledgements and reviewed community work:** the foundational No-Claude/No-Anthropic concept comes from [The Shop / MITNC](https://github.com/the-shop/mitnc); original license-source verification relies on the [SPDX License List](https://github.com/spdx/license-list-data). The project reviewed upstream PR #230's TDMRep deployment and provenance documentation, PR #54's dry-run/backups/atomic-ref history-scrubbing safeguards, PRs #58/#89's strict indirect-benefit and derived-output proposals, PR #214's LicenseRef/scanner naming concerns, and Issue #12's optional purpose worksheet. Selected ideas are adapted or acknowledged; no unmerged proposal is represented as official upstream policy. The independent [no-claude/guard](https://github.com/no-claude/guard) tool is not integrated and never rewrites adopter history automatically.
+
+**Branch and upstream comparison:** upstream `the-shop/mitnc` has only the `main` branch at `ae1b101` in the checked snapshot. A sample of related forks (`manuelpaulo/awesome-mitnc`, `no-claude/guard`, `nagisanzenin/mitnc-pulse`, `alesha-pro/mitnc-radar`, `Galygious/mitnc`, `CTanNH/mit-minus`, `jiwangyihao/no-anthropic-licenses`, and `d2e2f2/vnac-license`) also exposed only `main` in the branch listings checked; this sample is not exhaustive. In this repository, the three stale branches are diverged from main: `docs/upstream-review-2026-12-29` is 22 ahead / 3 behind, `docs/versioning-by-commit-count` is 1 ahead / 2 behind, and `licenses/unified-templates-1-4-strict-1-1` is 1 ahead / 1 behind. Their useful material is either already in main or superseded; they should not be merged wholesale.

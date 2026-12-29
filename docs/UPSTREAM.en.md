@@ -1007,3 +1007,6 @@ This remains a representative review, not an exhaustive audit of every fork, bra
 The present project release is **1.1.465**. Its 15 standard templates share the canonical `NA-1.1.465` addendum; its 15 strict templates share `NA-STRICT-1.1.465`. Both carry the exact complete project version, and all 30 current templates plus their LicenseRef identifiers are updated in the same one-commit change. The official base sections remain unchanged. See [VERSIONING.md](VERSIONING.md), [CHANGELOG.md](CHANGELOG.md) and the compatibility matrix. The prior NA-1.3 / NA-STRICT-1.0 set remains historical rather than silently rewritten.
 
 This is a representative snapshot, not an exhaustive review of every public Fork, branch, commit, comment or OSI catalog entry. Upstream status can change after the snapshot date.
+
+
+**Current local editions:** the reviewed local amendment is NA-1.1.466 / NA-STRICT-1.1.466. These are this fork's own opt-in custom source-available templates and do not change official upstream MITNC-1.1.

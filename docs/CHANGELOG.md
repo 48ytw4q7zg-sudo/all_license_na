@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.466 — 2026-12-29 (unified all-template derived-output clarification)
+
+- Published new canonical standard and strict addenda, plus matching Anthropic network modules, all versioned 1.1.466. The standard addendum adds a rights-limited clause for knowing output-only and derived-signal laundering; the strict addendum expands Protected Material / Prohibited Processing examples and expressly prohibits results-only proxy arrangements.
+- Rebuilt all 15 standard and all 15 strict templates from their corresponding previous canonical addenda, keeping each original official-license section unchanged and byte-identical to its prior template. Updated every current custom LicenseRef to 1.1.466.
+- Kept the scope Anthropic-specific. Did not adopt Issue #211's general behavioral reciprocity, Issue #233's vendor expansion, or any unmerged PR text as upstream policy. Selected concepts from closed PRs #58/#89 were independently adapted with explicit limits on unprotected facts, independent material and output ownership.
+- Refreshed English and Chinese upstream research, branch/fork comparison, project overview, purposes, policy decisions, legal/adoption/installation guides, strict-profile documents, compatibility matrix and full-language README version markers. Added explicit instructions for safely replacing an existing project LICENSE without overwriting third-party or mixed-license material.
+- Strengthened CI validation so all standard templates must contain the current results-only clause and all strict templates must contain the strict clause, in addition to byte-identical canonical addendum and official SPDX-source checks.
+- This is a single project commit after 1.1.465, so the project version is 1.1.466. It is not an upstream MITNC release, a Git tag or a GitHub Release.
+
+
 ## 1.1.465 — 2026-12-29 (full license-matrix synchronization)
 
 - Upgraded all 15 standard complete templates to the unified project-versioned NA-1.1.465 addendum and all 15 strict templates to NA-STRICT-1.1.465. Every one of the 30 templates carries the matching canonical addendum byte-for-byte; all custom LicenseRef identifiers carry the same project version.

@@ -464,11 +464,11 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing versioning-policy marker {marker!r}")
         elif name == "LICENSE-COMPATIBILITY-MATRIX.md":
-            for marker in ("NA-1.1.465", "GPL-3.0-only", "LGPL-2.1-only", "MPL-2.0", "EPL-2.0", "CC0-1.0", "Unlicense", "not recommended"):
+            for marker in ("NA-1.1.466", "GPL-3.0-only", "LGPL-2.1-only", "MPL-2.0", "EPL-2.0", "CC0-1.0", "Unlicense", "not recommended"):
                 if marker not in text:
                     fail(f"{name}: missing family compatibility marker {marker!r}")
         elif name == "LICENSE-COMPATIBILITY-MATRIX.zh-CN.md":
-            for marker in ("NA-1.1.465", "GPL-3.0-only", "LGPL-2.1-only", "MPL-2.0", "EPL-2.0", "CC0-1.0", "Unlicense", "不建议"):
+            for marker in ("NA-1.1.466", "GPL-3.0-only", "LGPL-2.1-only", "MPL-2.0", "EPL-2.0", "CC0-1.0", "Unlicense", "不建议"):
                 if marker not in text:
                     fail(f"{name}: missing family compatibility marker {marker!r}")
         elif name == "PROJECT-PURPOSE.md":
@@ -855,7 +855,7 @@ def main() -> int:
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
                 "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
                 "#211", "#234", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
-                "ae1b101", "2026-12-28", "2026-12-29", "TDMRep", "templates/tdmrep.json", "#234", "#235", "837d17e", "ajowens001", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.", "## 19.", "## 20.", "#199", "#210", "#220", "#237", "anyone-but-anthropic/skills", "NA-1.1.465", "NA-STRICT-1.1.465", "LICENSE-COMPATIBILITY-MATRIX.md",
+                "ae1b101", "2026-12-28", "2026-12-29", "TDMRep", "templates/tdmrep.json", "#234", "#235", "837d17e", "ajowens001", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.", "## 19.", "## 20.", "#199", "#210", "#220", "#237", "anyone-but-anthropic/skills", "NA-1.1.466", "NA-STRICT-1.1.466", "LICENSE-COMPATIBILITY-MATRIX.md",
                 "CTanNH/mit-minus", "wwxxzz666/open-knowledge-mitnc",
                 "manuelpaulo/awesome-mitnc", "no-claude/guard",
                 "nagisanzenin/mitnc-pulse", "alesha-pro/mitnc-radar",

@@ -16,13 +16,13 @@ all_license_na/
 ├── licenses/
 │   ├── 15 份标准 *_NA.md 模板
 │   ├── 15 份可选 *_NA_STRICT.md 模板
-│   ├── NA-1.1.465-ADDENDUM.md
+│   ├── NA-1.1.466-ADDENDUM.md
 │   ├── NA-1.3-ADDENDUM.md（历史规范母本）
-│   ├── NA-STRICT-1.1.465-ADDENDUM.md
+│   ├── NA-STRICT-1.1.466-ADDENDUM.md
 │   ├── NA-STRICT-1.0-ADDENDUM.md（历史规范母本）
-│   ├── NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md
+│   ├── NA-ANTHROPIC-NETWORK-1.1.466-ADDENDUM.md
 │   ├── NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md（历史模块）
-│   ├── NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md
+│   ├── NA-ANTHROPIC-NETWORK-STRICT-1.1.466-ADDENDUM.md
 │   ├── NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md（历史模块）
 │   └── NA-1.2 + CS-1.0 历史文件
 ├── templates/
@@ -281,3 +281,14 @@ all_license_na/
 投资网络定义不设最低投资比例，也没有一般性的多元化基金/被动持有例外。因此，相关投资者持有符合定义的权益时，公开上市的投资组合公司也可能被覆盖。仅有亲属、社交或政治关系不足以触发；必须符合明确的法律/金融/任职关系标准并有可核验证据。详见双语[适用范围与互惠决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
 
 上游最新快照（2026-12-29）：上游 main 仍是唯一官方分支，指向 ae1b101。PR #230 已于 2026-12-28 合并且仅更新部署文档/TDMRep；Issue #227 在维护者解释后关闭。Issue #234 仍有社区意见主张明确点名 No-Claude，Issue #90 与 #211 仍有争议，Issue #233 仍缺少可执行定义，PR #54 仍是开放的社区工具提案。PR #195、#201、#214、#217、#229 均未合并。上述内容不构成上游已采纳的“禁止所有闭源 AI”规则或新的许可证正文。代表性 Fork 和工具致谢见 [UPSTREAM.md](UPSTREAM.md)，样本并非穷尽。
+
+
+## 当前版本复核——1.1.466（2026-12-29）
+
+当前目录包含 30 份可独立选择的完整模板：15 份标准版和 15 份严格版。每份模板都逐字保留对应的原始许可证正文，并以其版本对应的规范附加条款全文结尾。1.1.466 标准附加条款新增了更明确、受权利范围限制的“仅交付结果”和衍生信号洗白条款；严格版进一步列举合成语料、嵌入/索引、tokenizer 产物、模型适配器/权重、强化学习轨迹、偏好/奖励信号、评测记录、分数、错误分析、红队报告、补丁、摘要、元数据和训练配方。即使只向被排除方交付结果，只要被许可人明知地委托、资助、采购或安排该处理，也可能触发限制；但不会推定所有输出都受版权保护或归权利人所有。
+
+**项目优势：**（1）每个版本只有一份规范母本，并逐字同步到对应 15 个家族模板；（2）官方基础许可证与项目自编限制条款分离，原文按照固定的 SPDX License List v3.29.0 来源核验；（3）同一 15 个许可证家族提供两种由采用者自行选择的严格程度；（4）提供双语采用、兼容性、法律和安装说明；（5）版本规则和 CI 检查覆盖全部 30 份模板及 LicenseRef；（6）明确说明 CC0/Unlicense、Copyleft、贡献者授权、隐藏路由、ZDR 和第三方中介的边界。这些优势都不等于保证条款可执行或技术上阻止访问。
+
+**致谢与社区研究：**本项目的 No-Claude / No-Anthropic 思路源自 [The Shop / MITNC](https://github.com/the-shop/mitnc)；原始许可证文本核验使用 [SPDX License List](https://github.com/spdx/license-list-data)。本项目复核了上游 PR #230 的 TDMRep 部署和来源证明文档、PR #54 的默认 dry-run/备份/原子 ref 更新等历史重写安全措施、PR #58/#89 的严格间接受益与衍生产物建议、PR #214 的 LicenseRef/扫描器识别问题，以及本仓库 Issue #12 的可选目的自查表。只采纳或记录了适合本项目的思路，未合并提案不会被描述为上游正式政策。独立工具 [no-claude/guard](https://github.com/no-claude/guard) 未集成进本仓库，也不会被本仓库自动用来重写采用者历史。
+
+**分支与上游比较：**本次核查的上游 `the-shop/mitnc` 只有 `main` 分支，提交为 `ae1b101`。抽样检查的相关 Fork（`manuelpaulo/awesome-mitnc`、`no-claude/guard`、`nagisanzenin/mitnc-pulse`、`alesha-pro/mitnc-radar`、`Galygious/mitnc`、`CTanNH/mit-minus`、`jiwangyihao/no-anthropic-licenses`、`d2e2f2/vnac-license`）的分支列表也仅显示 `main`；该抽样不代表穷尽所有 Fork。本仓库三个旧分支均与 main 分叉：`docs/upstream-review-2026-12-29` 超前 22 / 落后 3，`docs/versioning-by-commit-count` 超前 1 / 落后 2，`licenses/unified-templates-1-4-strict-1-1` 超前 1 / 落后 1。它们的有用内容已在 main 中或已过时，不应整体合并。
