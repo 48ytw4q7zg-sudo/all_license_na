@@ -67,6 +67,8 @@ Disallow: /
 
 上例表示全站保留声明。若需要按路径区分，应遵循规范中的匹配和优先级规则，不能假设根路径声明会自动覆盖所有路径。应检查实际部署响应，而不仅是 Git 中的文件：
 
+若使用可选的 `tdm-policy` 字段，应指向人类可读的 HTML 政策页面（例如许可证页面），或机器可读的 ODRL JSON/JSON-LD 政策。依照 TDMRep §5.2，原始 `text/plain` URL 不属于有效的政策表示。清单格式应与当前社区组规范保持一致。
+
 ~~~bash
 curl -fsSI https://<your-domain>/ | grep -i '^TDM-Reservation:'
 curl -fsS https://<your-domain>/.well-known/tdmrep.json | python -m json.tool
@@ -170,3 +172,11 @@ Anthropic 的日期化 IP 前缀、ASN 参考、服务主机名、爬虫名称�
 如采用者希望把现有 Anthropic 专项排除扩展到其资本和人员网络，本项目提供 [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md)，用于完整 NA-1.3 基础模板；以及 [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)，用于完整 NA-STRICT-1.0 基础模板。只能选择一个匹配模块，完整追加到完整基础模板之后；必须保留官方原文和现有 NA 规范附加条款，并使用新的复合 LicenseRef。
 
 扩展网络包括 Anthropic 直接/间接投资者、这些投资者曾持有符合定义权益的其他投资组合公司，以及相关网络中的现任/前任人员。投资不设最低比例，也没有一般性的被动基金例外；小额公开市场持股也可能使投资组合公司进入范围。无关 AI 服务商不会仅因其模型闭源而被排除。采用前请阅读[适用范围与投资网络决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)和[法律指南](LEGAL.zh-CN.md)。
+
+## 11. 外部采用工具与 Git 历史重写
+
+社区项目 [no-claude/guard](https://github.com/no-claude/guard) 是可选的独立工具，不是本仓库依赖，也不是上游官方许可证组件。它的 `scrub-history` 设计展示了值得借鉴的安全措施：默认预览/dry-run、拒绝浅克隆和工作区脏状态、备份全部 refs、尽可能保留未受影响提交的身份信息、核验重写后的 tree hash、报告被丢弃的提交/标签签名、原子更新 refs，并只打印回滚和 `--force-with-lease` 指令而不自动推送。这些原则适用于采用者自行决定重写仓库历史的场景。
+
+本仓库不会替采用者执行身份删除、批量重新许可或 Git 历史重写。重写历史可能导致提交 ID、签名提交/标签、分支保护和下游克隆失效。不得仅因自动贡献者扫描器提示某个身份或 trailer 就直接运行破坏性模式；应先检查具体提交，并取得受影响仓库所需的授权/同意。执行前备份仓库和所有相关 refs，验证恢复流程，并审阅差异后再考虑推送。
+
+robots 规则和服务商公布的 IP/CIDR 列表，只适用于其明确识别的爬虫和网络端点。它们不能阻断经由云转售商或其他服务平台调用的模型 API，也不能证明 API 提示是否被保留或用于训练。应单独核对模型服务商当前的数据留存与处理条款。
