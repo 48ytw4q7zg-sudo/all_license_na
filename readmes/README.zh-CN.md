@@ -15,7 +15,7 @@
 
 **范围边界：** 投资不设最低比例，也没有一般性的被动基金例外；符合定义的小额持股也可能使其他投资组合公司（包括上市公司）进入范围。相关实体的现任和前任人员也会被覆盖。仅有亲属、朋友或社交关系不足以触发排除，必须满足明确的投资、所有权、控制、治理、任职或代理关系，并有证据支持。
 
-**上游讨论更新（2026-12-28）：** PR #230 已合并，但仅更新部署文档；Issue #227 已在维护者解释现行 v1.1 后关闭。PR #54 仍是未合并的社区工具提案，其新增历史重写安全措施仅作为参考，本项目不会自动改写采用者历史。Issue #90 的“一概禁止闭源模型”及 Issue #211 的行为互惠方案仍有争议/定义不充分，均未被当作上游正式规则。详见[上游研究记录](../docs/UPSTREAM.md)。
+**上游讨论更新（2026-12-29）：** 上游官方分支仍只有 `main`，位于 `ae1b101`；PR #230 只合并了部署/TDMRep 文档，没有修改许可证正文。Issue #227 已在维护者解释 MITNC-1.1 后关闭。PR #54 仍开放，其 Fork 分支和 `no-claude/guard` 已加入 dry-run、备份、原子更新、回滚及树/签名校验等历史改写安全措施，但本项目不集成该工具，也不会替采用者改写 Git 历史。Issue #234 有社区意见主张继续明确 No-Claude；本项目仍保持 Anthropic 专项。Issue #90、#211 及 PR #195、#201、#214、#217 均未形成可直接并入现有许可证的统一正式条款。详见[上游研究记录](../docs/UPSTREAM.md)。
 
 **本仓库：** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na) · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -79,20 +79,22 @@ NA-1.3 还涉及：
 
 ### 思路来源
 
-上游 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc) 以 MIT 风格授权为基础，同时保留对 Anthropic, PBC、定义中的关联实体、代表 Anthropic 行事的人员，以及代 Anthropic 运营的系统的权利。其第 2(c) 节还明确保留了独立被许可人的一项权利：被许可人可以为了自己的非 Anthropic 目的，使用自己选择的工具或服务处理作品；这种独立使用不会向 Anthropic 授予作品权利。
+当前上游许可证是 [MIT + No Capture License（MITNC-1.1）](https://github.com/the-shop/mitnc)，而不是 MITNC-1.0。MITNC-1.1 采用**行为触发、平台中立**的排除机制：受排除主体所属 Controlled Group 必须存在公开作品训练/委托训练行为，并对相关通用/基础模型实施条款列明的不对称研究限制或 VIP 能力准入，同时受明确安全港约束。它不再只点名 Anthropic。第 2(d) 节还允许独立非排除用户将材料发送给第三方 AI 服务进行有限的临时会话推理，但不授予服务商保留或训练权。旧版 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE) 已冻结为历史 No-Claude 文本，不应再称作上游当前政策。
 
-all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路，并将其扩展为两套可选择的多基础许可证模板：NA-1.3 和更严格的 NA-STRICT-1.0。本项目不会把尚未合并的上游提案或社区 Fork 描述成上游正式政策。
+all_license_na 刻意采取不同的、明确针对 Anthropic 的路径：覆盖 15 种基础许可证家族，分别提供 NA-1.3 和 NA-STRICT-1.0，并额外提供独立可选的 Anthropic 网络附加条款，将排除范围扩展到定义中的投资者、其投资组合公司和相关现任/前任人员。网络模块不设最低投资比例，也没有一般性的被动基金例外；小额投资也可能使上市投资组合公司进入范围，因此属于有意保持宽泛的可选方案。它们是附加模块，不是独立许可证，必须使用匹配的复合 LicenseRef。本项目不宣称这种政策是上游共识，也不保证每种组合都可执行。
 
-**上游当前状态（2026-12-28）：** **MITNC-1.1 / v1.1** 仍是上游当前许可证；**MITNC-1.0 / v1.0** 仍冻结为历史文本。上游 `main` 现指向 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，该提交合并了 [PR #230](https://github.com/the-shop/mitnc/pull/230)，仅新增 TDMRep 部署文档和可复用清单模板；没有修改当前 `LICENSE` 或冻结的 1.0 原文。[Issue #227](https://github.com/the-shop/mitnc/issues/227) 已在维护者答复后关闭：维护者确认从 No Claude 转为 No Capture 是有意的，§2(d) 是独立用户临时会话推理的明确窄例外，排除状态由许可证规定的行为决定而非登记册，并设有 30 天公开补救期。这些答复解释现行 v1.1，并不构成新版本。PR #54 仍是开放的社区工具提案；[Issue #233](https://github.com/the-shop/mitnc/issues/233) 仍只有一句扩展至其他公司的建议。历史文本与最新对比见 [UPSTREAM.md](../docs/UPSTREAM.md)。
+**上游当前状态（2026-12-29）：** 上游 `main` 仍是唯一官方分支，位于 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。[PR #230](https://github.com/the-shop/mitnc/pull/230) 于 2026-12-28 合并，仅更新部署文档/TDMRep 示例；没有修改当前 LICENSE 或冻结的 1.0 原文。[Issue #227](https://github.com/the-shop/mitnc/issues/227) 已关闭，维护者解释了有意的 No Capture 转向、狭义第 2(d) 会话推理例外及 30 天公开补救机制。[Issue #234](https://github.com/the-shop/mitnc/issues/234) 最新评论仍表达希望明确保留 No-Claude 名称的社区意见；这不是上游许可证修订。[PR #54](https://github.com/the-shop/mitnc/pull/54) 仍开放；其 Fork 分支加入了 dry-run、备份、原子更新、回滚及树/签名校验等历史改写安全措施，本项目没有集成该工具。详见 [UPSTREAM.md](../docs/UPSTREAM.md) 的最新抽样复核。
 
 ### 主要差异
 
 | 比较维度 | 上游 the-shop/mitnc | 代表性社区分支 / 相邻项目 | all_license_na |
 |---|---|---|---|
-| 基础许可证选择 | MITNC-1.0 以 MIT 风格授权为核心 | 部分 Fork 延续 MITNC；部分独立项目提供更广泛的许可证配置目录 | 15 种基础许可证体系，每种均提供标准 NA-1.3 和可选严格 NA-STRICT-1.0 完整模板 |
-| Anthropic 相关实体 | 定义 Anthropic、指定关联方、代表及代 Anthropic 行事的系统 | 部分分支进一步讨论阈值、控制定义和额外的使用行为触发条件 | NA-1.3 定义 Anthropic 集团、所有权/经济权益阈值、控制关系和特定定向活动 |
-| 独立用户使用 Claude 处理作品 | MITNC-1.0 保留明确的独立用户路径：被许可人可为自己的非 Anthropic 目的，使用自己选择的工具处理作品 | Priestru 分支增加使用行为触发的排除，并将其界定为针对该次使用，而非永久针对个人；CipherLaw 分支提出 MITNC-1.1 文案 | NA-1.3 限制明知地通过 Anthropic 产品处理本作品；与本作品无关的 Claude 使用不会导致永久身份排除 |
-| 可选严格版本 | 上游 MITNC-1.0 是基础许可；独立 Strict 提案尚未成为合并后的上游规则 | LeonardoKidd 和 DeepSpaceGo 探索更严格的项目/产品全生命周期条件 | NA-STRICT-1.0 是独立选择加入的完整替代模板，进一步禁止在被许可项目全生命周期使用 Anthropic 产品/服务，并使用独立统一附加条款和 LicenseRef 标识 |
+| 基础许可证选择 | 当前上游 MITNC-1.1 是一份 MIT 风格的定制许可证；MITNC-1.0 已冻结为历史文本 | PR #201 提议增加基础许可证家族；其中部分已存在于 SPDX 或本项目，PatentNC 则是独立草拟文本 | 15 种官方 SPDX 基础许可证家族，每种均提供标准 NA-1.3 与可选 NA-STRICT-1.0 完整模板 |
+| 排除触发条件 | MITNC-1.1 采用行为触发的 Controlled Group 测试：模型训练/委托训练，加上不对称研究限制或 VIP 能力准入，并设有安全港 | 社区讨论既有明确点名 No-Claude 的意见，也有更广泛 No-Capture/互惠提案 | NA 仍明确针对 Anthropic；可选网络模块额外覆盖定义中的投资者、投资组合实体和现任/前任人员 |
+| 独立用户推理 | MITNC-1.1 第 2(d) 节允许独立用户对第三方 AI 服务进行狭义临时会话推理，不额外授予保留/训练权；MITNC-1.0 曾允许更宽的独立工具选择 | PNAL 提出不同的宽松许可架构和 ZDR 路径，不是上游标准修订 | NA-1.3 不允许独立用户明知地将本作品提交给 Anthropic 处理；与作品无关的 Claude 使用不会永久排除个人 |
+| 可选严格版本 | 当前 MITNC-1.1 没有同等的完整项目生命周期严格版；Strict 方案仍是独立提案 | LeonardoKidd / DeepSpaceGo Strict 提案及 PR #214 PNAL 采用不同结构，均非上游已合并规则 | NA-STRICT-1.0 是单独选择的完整模板，禁止在被许可项目全生命周期使用 Anthropic 产品/服务；NETWORK-STRICT 是独立可选附加模块 |
+| 投资/人员网络 | MITNC-1.1 不使用仅针对 Anthropic 的命名投资网络黑名单 | Issue #52 和新网络提案讨论对任何持股者的排除及其举证问题 | 可选 NA 网络模块不设最低投资比例，也无一般被动基金例外；具体证据要求和上市公司被覆盖的影响均已披露 |
+
 | 定向活动与中介 | 按上游原文覆盖 Anthropic 定向活动及定义中的相关主体 | 部分分支进一步明确委托、结果交付和中介活动 | NA-1.3 定义定向资助、委托、代理及中介活动，同时明确普通合作伙伴、供应商或客户身份本身不会自动触发排除 |
 | 源码共享扩展 | CS-1.0 源码共享不是 MITNC-1.0 的核心条件 | 部分提案探索更严格的选择加入义务 | 保留独立命名的历史 NA-1.2 + CS-1.0 材料，不将其悄悄加入当前 15 个 NA-1.3 模板 |
 | 安装与包元数据 | 上游 README 提供采用说明；PR #57 提出 Hub 元数据，PR #62 改进安全安装 | Fork 增加可选追踪端点、采用量统计，以及 license-switch 等工具 | 为整套模板提供 POSIX/PowerShell 防覆盖安装说明、可复现 SHA 指引、UTF-8 占位符处理、生态元数据和 Hugging Face 自定义许可证字段，并配套验证流程 |
@@ -113,7 +115,7 @@ all_license_na 保留的是上游历史上针对 Anthropic 保留权利的思路
 | [welcome-to-the-sunny-side/mitnc — only-claude](https://github.com/welcome-to-the-sunny-side/mitnc/tree/only-claude) | 在讽刺性的 MITOC-1.0 文本中反转授权对象 | 不属于面向希望排除 Anthropic 的权利人的通用替代方案 |
 | [S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection](https://github.com/S-O-U-L-S-E-E-K-E-R/mitnc-with-prompt-injection) | 添加与许可证无关的 Claude-README.md 文件，其中包含试图诱导 Agent 发起金融交易的提示注入指令 | 不是许可证创新；作为不安全的指令注入案例处理，不予采用 |
 
-本次对比于 **2026-12-28** 更新。上游官方分支列表仍只有 `main`；最新提交为 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)，即 PR #230 的纯文档合并。GitHub 搜索本次返回 181 个上游 Issue 和 48 个 Pull Request（包含开放与已关闭结果）。新增 Fork 样本、社区工具、维护者答复和采纳边界见 [UPSTREAM.md](../docs/UPSTREAM.md)。数量和分支状态均为带日期的快照，不代表实时采用量或任何背书。
+本次对比于 **2026-12-29** 更新。上游官方分支列表仍只有 `main`，位于 [`ae1b101`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)；本轮未发现更新的官方分支。最新审阅的贡献者分支是开放 PR #54 的 [`aya71404/mitnc:patch-1`](https://github.com/aya71404/mitnc/tree/patch-1)，其 `no-claude/guard` 工具更新见提交 [`837d17e`](https://github.com/no-claude/guard/commit/837d17e)。其他抽样开放提案包括 PR #195、#201、#214、#217，以及 Issue #211、#233、#234。2026-12-28 的历史搜索快照返回 181 个 Issue 和 48 个 PR；这不是 2026-12-29 的新统计。详细分支来源、维护者回复与采用/证据边界见 [UPSTREAM.md](../docs/UPSTREAM.md)。
 
 ### 其他值得比较的项目
 
