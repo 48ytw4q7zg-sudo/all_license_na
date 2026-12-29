@@ -763,8 +763,8 @@ def main() -> int:
                     fail(f"{name}: missing upstream review item {marker}")
 
     for name, markers in {
-        "ADOPTION.md": ("TDMRep", "ODRL JSON/JSON-LD", "text/plain", "no-claude/guard", "scrub-history", "third-party cloud API"),
-        "ADOPTION.zh-CN.md": ("TDMRep", "ODRL JSON/JSON-LD", "text/plain", "no-claude/guard", "scrub-history", "第三方云 API"),
+        "ADOPTION.md": ("TDMRep", "ODRL JSON/JSON-LD", "text/plain", "no-claude/guard", "scrub-history", "cloud reseller"),
+        "ADOPTION.zh-CN.md": ("TDMRep", "ODRL JSON/JSON-LD", "text/plain", "no-claude/guard", "scrub-history", "云转售商"),
         "LICENSE-SCANNER-COMPATIBILITY.md": (
             "exact", "LicenseRef", "Issue #154", "scanner", "SBOM", "PNAL", "ISC", "zlib",
         ),
