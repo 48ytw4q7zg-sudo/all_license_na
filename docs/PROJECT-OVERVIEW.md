@@ -33,7 +33,8 @@ all_license_na/
 │   ├── project overview, purpose and adopter worksheet
 │   ├── network indicators, strict profile and governance
 │   ├── AI scope and reciprocity decisions (EN / zh-CN)
-│   └── CHANGELOG.md / VERSION
+│   ├── CHANGELOG.md / VERSION
+│   └── VERSIONING.md / VERSIONING.zh-CN.md
 ├── tests/
 │   └── test_installation_examples.py
 └── .github/
@@ -251,7 +252,7 @@ The project's differentiators remain 15 official base-license families, 30 compl
 
 ## 7. Anthropic investment-network extension and latest policy
 
-The project maintenance version is **1.1.461**: upstream baseline series 1.1 plus local maintenance revision 461. It is not an upstream release, Git tag or commit hash.
+The current project version is **1.1.464**: the upstream baseline is 1.1 and the third component is the total number of commits reachable from this repository's HEAD (464 at this commit). Each subsequent main-branch commit increments that component by one. See [VERSIONING.md](VERSIONING.md). It is not an upstream release, Git tag or commit hash.
 
 The cross-provider AI addenda previously introduced during version 1.1.461 have been withdrawn and removed. Current optional extensions are [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) for one complete NA-1.3 base template, and [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) for one complete NA-STRICT-1.0 base template. Both preserve the specific Anthropic target while extending the Excluded Party network to Anthropic investors, those investors' other portfolio companies, and current/former network personnel. No general closed-model ban is added.
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.464 — 2026-12-29 (commit-count versioning)
+
+- Adopted the permanent project version format `X.Y.N`: `X.Y` follows the current official upstream MITNC major/minor baseline, while `N` is the total number of commits reachable from this repository's `HEAD`.
+- Aligned `docs/VERSION` to `1.1.464`, matching the 464 commits reachable from the versioned commit. The previous `1.1.461` value was a legacy local maintenance counter and did not match the repository's current commit count.
+- Added bilingual versioning policy documents and updated version references across the project entry points and overview pages.
+- Updated CI to fetch full Git history, require one commit per pull request/push to `main`, verify the commit-count version, and use squash merging as the one-change/one-main-commit path.
+- No license text, official SPDX base-license text, template, addendum, LicenseRef identifier or legal term was changed. This project version is not an upstream release or a Git tag.
+
 ## 1.1.461 — 2026-12-28 (project maintenance revision)
 
 - Set project version to 1.1.461: upstream baseline series 1.1 plus local maintenance revision 461. This is not an upstream release, Git tag or commit hash.

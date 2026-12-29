@@ -6,10 +6,10 @@
 
 [![Licence du dépôt : GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Modèle d’exemple : MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Version](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
+[![Version](https://img.shields.io/badge/version-1.1.464-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Version du projet :** 1.1.461 · **Modèles de base actuels :** NA-1.3 · **Variante héritée facultative :** NA-1.2 + CS-1.0 · **Auteur de cette édition NA :** Qxw · [Journal des modifications](../docs/CHANGELOG.md)
+**Version du projet :** 1.1.464 · **Modèles de base actuels :** NA-1.3 · **Variante héritée facultative :** NA-1.2 + CS-1.0 · **Auteur de cette édition NA :** Qxw · [Journal des modifications](../docs/CHANGELOG.md)
 
 **Nouveauté 1.1.461 — exclusion du réseau d’investissement d’Anthropic :** Le projet reste spécifiquement ciblé sur Anthropic / Claude. L’addendum [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) étend le réseau des Parties exclues aux investisseurs d’Anthropic, à leurs autres sociétés en portefeuille et au personnel actuel ou ancien de ces entités ; l’addendum plus strict [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) s’utilise avec le modèle de base strict. Aucun seuil minimal d’investissement ni exception générale pour les fonds passifs n’est prévu : une petite participation répondant à la définition peut inclure une autre société en portefeuille, y compris cotée. La parenté, l’amitié ou les relations sociales ne suffisent pas à elles seules ; un lien défini d’investissement, de propriété, de contrôle, de gouvernance, d’emploi ou de mandat doit être établi. Il n’existe pas d’interdiction générale de l’IA fermée : les fournisseurs sans lien avec le réseau Anthropic ne sont pas exclus du seul fait de poids fermés ; le texte ne s’applique que s’ils répondent aux définitions du réseau ou acheminent sciemment l’Œuvre vers Anthropic. Ce sont des addenda à ajouter au texte, pas des licences autonomes ; conservez intégralement la base et utilisez un nouveau LicenseRef composite. Voir le [guide sur le périmètre Anthropic et le réseau d’investissement](../docs/AI-SCOPE-AND-RECIPROCITY.md).
 
@@ -170,7 +170,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Cet exemple utilise la branche main, qui est modifiable, et ne sert qu’à illustrer la procédure. Il ne s’agit pas d’une version figée. N’exécutez pas tous les téléchargements de modèles à la suite : chaque commande écrit dans la même destination et vous devez choisir exactement un modèle applicable. Vérifiez si un fichier LICENSE existe déjà avant l’installation ; utilisez la procédure sécurisée de [INSTALLATION.md](../docs/INSTALLATION.md) au lieu de l’écraser silencieusement.
 
-Pour une adoption reproductible, examinez la révision source exacte et épinglez le SHA complet du commit. Le fichier VERSION du dépôt indique **1.1.461**, mais une chaîne de version ne prouve pas qu’un tag Git correspondant existe. Le tag v1.3.0 est historique et désigne la génération NA-1.2 précédente ; ne l’utilisez pas comme référence épinglée des modèles NA-1.3 actuels.
+Pour une adoption reproductible, examinez la révision source exacte et épinglez le SHA complet du commit. Le fichier VERSION du dépôt indique **1.1.464**, mais une chaîne de version ne prouve pas qu’un tag Git correspondant existe. Le tag v1.3.0 est historique et désigne la génération NA-1.2 précédente ; ne l’utilisez pas comme référence épinglée des modèles NA-1.3 actuels.
 
 ---
 

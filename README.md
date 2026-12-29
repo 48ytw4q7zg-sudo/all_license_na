@@ -6,10 +6,10 @@
 
 [![Repository license: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](LICENSE)
 [![Example template: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](licenses/MIT_NA.md)
-[![Version](https://img.shields.io/badge/version-1.1.461-informational.svg)](docs/VERSION)
+[![Version](https://img.shields.io/badge/version-1.1.464-informational.svg)](docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Project version:** 1.1.461 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](docs/CHANGELOG.md)
+**Project version:** 1.1.464 · **Standard custom edition:** NA-1.3 · **Optional strict edition:** NA-STRICT-1.0 · **Legacy opt-in variant:** NA-1.2 + CS-1.0 · **NA-edition author:** Qxw · [Changelog](docs/CHANGELOG.md)
 
 **Anthropic network scope update (1.1.461):** This project remains specifically No Anthropic / No Claude. The new [NA-ANTHROPIC-NETWORK-1.0 addendum](licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) extends the Excluded Party network to Anthropic investors, their other portfolio companies, and current/former personnel in those entities. The stricter [NA-ANTHROPIC-NETWORK-STRICT-1.0 addendum](licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) applies the same network exclusion to the strict base edition. The investment test has no minimum investment percentage or general passive-fund exception: a qualifying small holding can bring another portfolio company, including a public company, into scope. Family, friendship or social contact alone is not enough; a defined investment, ownership, control, governance, employment or agency link must be evidenced. No blanket closed-AI ban is introduced: unrelated AI providers remain outside the restriction unless they independently meet the Anthropic-network definitions or knowingly route the Work to Anthropic. These are append-only modules, not stand-alone licenses; use a composite LicenseRef and preserve the complete base text. See the [scope and investment-network decision](docs/AI-SCOPE-AND-RECIPROCITY.md).
 
@@ -20,7 +20,7 @@
 
 > This repository provides license texts and adoption documentation. It is not a runtime tool, crawler blocker or technical access-control system. Each NA template is a custom **source-available** license text, not an unmodified standard license or an OSI-approved open-source license. Read the complete selected file and [LEGAL.md](docs/LEGAL.md) before adopting it.
 
-**Project map and credits:** [Repository structure, project strengths and acknowledgements](docs/PROJECT-OVERVIEW.md) · [Optional TDMRep deployment manifest](templates/tdmrep.json) · [License scanner and SBOM compatibility](docs/LICENSE-SCANNER-COMPATIBILITY.md) · [Project purpose and review criteria](docs/PROJECT-PURPOSE.md) · [Optional adopter purpose worksheet](docs/PURPOSE-TEMPLATE.md) · [NA-STRICT-1.0 edition guide](docs/STRICT-PROFILE.md) · [Upstream/Fork research](docs/UPSTREAM.en.md) · [Policy decisions and compatibility risks](docs/POLICY-DECISIONS.md) · [Exclusion register and scope record](docs/EXCLUSION-REGISTER.md) · [Contribution governance](docs/GOVERNANCE.md) · [Robotic-derived network indicators and deployment limits](docs/NETWORK-INDICATORS.md).
+**Project map and credits:** [Repository structure, project strengths and acknowledgements](docs/PROJECT-OVERVIEW.md) · [Optional TDMRep deployment manifest](templates/tdmrep.json) · [License scanner and SBOM compatibility](docs/LICENSE-SCANNER-COMPATIBILITY.md) · [Project purpose and review criteria](docs/PROJECT-PURPOSE.md) · [Versioning policy](docs/VERSIONING.md) · [Optional adopter purpose worksheet](docs/PURPOSE-TEMPLATE.md) · [NA-STRICT-1.0 edition guide](docs/STRICT-PROFILE.md) · [Upstream/Fork research](docs/UPSTREAM.en.md) · [Policy decisions and compatibility risks](docs/POLICY-DECISIONS.md) · [Exclusion register and scope record](docs/EXCLUSION-REGISTER.md) · [Contribution governance](docs/GOVERNANCE.md) · [Robotic-derived network indicators and deployment limits](docs/NETWORK-INDICATORS.md).
 
 ---
 
@@ -206,7 +206,7 @@ Start with [INSTALLATION.md](docs/INSTALLATION.md) for the complete instructions
 
 Do not use a one-line `curl -o LICENSE` command: it can truncate or replace an existing file and does not validate the selected custom identifier. Follow the pinned, temporary-file, no-overwrite procedure in [INSTALLATION.md](docs/INSTALLATION.md). Choose exactly one complete template.
 
-For reproducible adoption, review the exact source revision and pin its full commit SHA. The repository's VERSION file states **1.1.461**, but a version string is not proof that a corresponding Git tag exists. The v1.3.0 tag is historical and points to the earlier NA-1.2 generation; do not use it as a pinned reference for current NA-1.3 templates.
+For reproducible adoption, review the exact source revision and pin its full commit SHA. The repository's VERSION file states **1.1.464**, but a version string is not proof that a corresponding Git tag exists. The v1.3.0 tag is historical and points to the earlier NA-1.2 generation; do not use it as a pinned reference for current NA-1.3 templates.
 
 ---
 

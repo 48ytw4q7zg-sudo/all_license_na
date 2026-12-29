@@ -1,6 +1,6 @@
 # Anthropic 适用范围、投资网络连带排除与政策决策
 
-**项目版本：** 1.1.461  
+**项目版本：** 1.1.464  
 **审查快照：** 2026-12-28  
 **上游基线：** the-shop/mitnc 的 MITNC-1.1；上游 main 指向 [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。
 

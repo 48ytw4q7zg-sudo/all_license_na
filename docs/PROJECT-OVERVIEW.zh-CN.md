@@ -33,7 +33,8 @@ all_license_na/
 │   ├── 项目总览、项目目的和采用者自查表
 │   ├── 网络指标、严格版说明和治理文档
 │   ├── AI 适用范围与互惠决策（英文/简体中文）
-│   └── CHANGELOG.md / VERSION
+│   ├── CHANGELOG.md / VERSION
+│   └── VERSIONING.md / VERSIONING.zh-CN.md
 ├── tests/
 │   └── test_installation_examples.py
 └── .github/
@@ -251,7 +252,7 @@ all_license_na/
 
 ## 7. Anthropic 投资网络扩展与最新政策
 
-项目维护版本现为 **1.1.461**：前两段跟随上游 1.1 基线系列，第三段 461 是本项目本地维护修订计数。这不是上游发布版本、Git Tag 或提交 SHA。
+当前项目版本为 **1.1.464**：前两段跟随上游 1.1 基线，第三段是本仓库 HEAD 可到达的全部 Git 提交总数（本次提交为 464）。此后每次进入 main 的提交都必须将第三段加一。详见[VERSIONING.zh-CN.md](VERSIONING.zh-CN.md)。这不是上游发布版本、Git Tag 或提交 SHA。
 
 此前在 1.1.461 中引入的跨供应商 AI 附加模块现已撤回并移除。当前可选扩展为 [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md)，用于一份完整 NA-1.3 基础模板；以及 [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)，用于一份完整 NA-STRICT-1.0 基础模板。两者均明确针对 Anthropic，并将 Excluded Party 网络扩展至 Anthropic 投资者、这些投资者的其他投资组合公司及相关现任/前任人员；不加入一概禁止闭源模型的规则。
 

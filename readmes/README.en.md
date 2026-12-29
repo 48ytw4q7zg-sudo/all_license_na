@@ -1,6 +1,6 @@
 # English README
 
-**Project version:** 1.1.461 (upstream baseline 1.1; local maintenance revision 461).
+**Project version:** 1.1.464 (upstream baseline 1.1; local commit count 464).
 
 The canonical English project overview is the repository's default [README.md](../README.md).
 
