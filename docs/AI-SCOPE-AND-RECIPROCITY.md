@@ -1,6 +1,6 @@
 # Anthropic Scope, Investment-Network Exclusion and Policy Decisions
 
-**Project version:** 1.1.468  
+**Project version:** 1.1.471  
 **Review snapshot:** 2026-12-28  
 **Upstream baseline:** the-shop/mitnc MITNC-1.1; upstream main at [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22).
 
@@ -10,13 +10,13 @@ This project is explicitly and exclusively targeted at **Anthropic, PBC and the 
 
 The 1.1.461 update replaces the provider-neutral AI modules previously drafted in project version 1.1.458. Those cross-provider modules are withdrawn from this repository and are not operative project options. Their files have been removed. The current optional modules are:
 
-- [NA-ANTHROPIC-NETWORK-1.1.468](../licenses/NA-ANTHROPIC-NETWORK-1.1.468-ADDENDUM.md): appends to one complete NA-1.1.468 template. It expands the existing Anthropic-specific Excluded Party definition to include Anthropic investors, those investors' other portfolio companies, and current/former personnel in the defined network.
-- [NA-ANTHROPIC-NETWORK-STRICT-1.1.468](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.468-ADDENDUM.md): appends to one complete NA-STRICT-1.1.468 template. It applies the same extended capital/personnel network and retains the strict prohibition on using Anthropic products/services in the Licensed Project lifecycle.
+- [NA-ANTHROPIC-NETWORK-1.1.471](../licenses/NA-ANTHROPIC-NETWORK-1.1.471-ADDENDUM.md): appends to one complete NA-1.1.471 template. It expands the existing Anthropic-specific Excluded Party definition to include Anthropic investors, those investors' other portfolio companies, and current/former personnel in the defined network.
+- [NA-ANTHROPIC-NETWORK-STRICT-1.1.471](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.471-ADDENDUM.md): appends to one complete NA-STRICT-1.1.471 template. It applies the same extended capital/personnel network and retains the strict prohibition on using Anthropic products/services in the Licensed Project lifecycle.
 
 Neither module is a stand-alone license. Append exactly one applicable module after the complete compatible base template; retain the complete Original License and existing NA addendum unchanged; replace the single base SPDX-License-Identifier value with a distinct composite LicenseRef; and use the same identifier in package metadata. Example identifiers are:
 
-- LicenseRef-MITNA-1.1.468-ANTHROPIC-NETWORK-1.1.468
-- LicenseRef-MITNA-Strict-1.1.468-ANTHROPIC-NETWORK-STRICT-1.1.468
+- LicenseRef-MITNA-1.1.471-ANTHROPIC-NETWORK-1.1.471
+- LicenseRef-MITNA-Strict-1.1.471-ANTHROPIC-NETWORK-STRICT-1.1.471
 
 The composite is a custom, source-available license text, not the unmodified base license and not an OSI-approved open-source license. Only the actual Rights Holder, or an authorized representative, may adopt it for rights they own or control.
 
@@ -43,7 +43,7 @@ Examples:
 - A portfolio company in which an Anthropic Investor holds any qualifying investment interest is excluded even if it is not an AI company and has no product integration with Anthropic.
 - A third-party model router is covered only when it knowingly routes the Work to Anthropic or acts for a Network Excluded Party.
 
-Unrelated AI use, independent criticism, public-interest research, security auditing, benchmarking or commentary about Anthropic is not prohibited merely because it concerns AI or Anthropic, provided it does not involve an Excluded Use of the Work or project-specific work for a Network Excluded Party. The existing NA-1.1.468 rule against knowingly processing the covered Work through an Anthropic Product or Service remains in force.
+Unrelated AI use, independent criticism, public-interest research, security auditing, benchmarking or commentary about Anthropic is not prohibited merely because it concerns AI or Anthropic, provided it does not involve an Excluded Use of the Work or project-specific work for a Network Excluded Party. The existing NA-1.1.471 rule against knowingly processing the covered Work through an Anthropic Product or Service remains in force.
 
 ## 4. Upstream discussion and project decision
 
@@ -68,7 +68,7 @@ The latest upstream discussion does not establish a community consensus for bann
 
 ## 6. Adoption instructions
 
-1. Choose one complete NA-1.1.468 base template for the standard network extension, or one complete NA-STRICT-1.1.468 template for the strict extension.
+1. Choose one complete NA-1.1.471 base template for the standard network extension, or one complete NA-STRICT-1.1.471 template for the strict extension.
 2. Append the full matching Anthropic Network Addendum after the complete base template. Do not remove or rewrite the official source license text or the existing canonical NA addendum.
 3. Replace the base template's single SPDX-License-Identifier with the correct composite LicenseRef and use it consistently in the package metadata, notices and repository documentation.
 4. Retain all original notices, third-party license notices, provenance and downstream flow-down terms.
@@ -80,9 +80,9 @@ The latest upstream discussion does not establish a community consensus for bann
 **Maintained by:** all_license_na · **NA-edition author:** Qxw · **Upstream concept:** The Shop / MITNC.
 
 
-## Current project-version alignment — 1.1.468
+## Current project-version alignment — 1.1.471
 
-The two Anthropic network extensions now carry the same project version: `NA-ANTHROPIC-NETWORK-1.1.468` and `NA-ANTHROPIC-NETWORK-STRICT-1.1.468`. Append them only to one complete `NA-1.1.468` or `NA-STRICT-1.1.468` base template respectively. Every project commit must update the canonical masters, network modules, all 30 templates, LicenseRefs and `docs/VERSION` together. Earlier 1.0 network modules and old base editions remain historical snapshots.
+The two Anthropic network extensions now carry the same project version: `NA-ANTHROPIC-NETWORK-1.1.471` and `NA-ANTHROPIC-NETWORK-STRICT-1.1.471`. Append them only to one complete `NA-1.1.471` or `NA-STRICT-1.1.471` base template respectively. Every project commit must update the canonical masters, network modules, all 30 templates, LicenseRefs and `docs/VERSION` together. Earlier 1.0 network modules and old base editions remain historical snapshots.
 
 
 ## 2026-12-29 community proposal review — result-only routes and reciprocity

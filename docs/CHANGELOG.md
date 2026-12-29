@@ -1,8 +1,16 @@
 # Changelog
 
-## 1.1.468 — 2026-12-29 (installer fixture alignment and version synchronization)
+## 1.1.471 — 2026-12-29 (commit-count reconciliation and installer validation)
 
-- Advanced the project version to 1.1.468, matching the 468 commits reachable from the versioned main-branch HEAD.
+- Reconciled `docs/VERSION` with the repository's full Git history: this commit will be the 471st reachable commit on `main`. The prior maintenance notes are retained as history; intermediate commit-count values that were never a complete synchronized template set are not presented as releases.
+- Aligned the offline installer test fixture with the active standard/strict custom LicenseRef identifiers and canonical addendum markers.
+- Reissued the standard, strict and optional Anthropic-network canonical addenda using project version 1.1.471 only. No operative licensing clause, restriction, permission or legal obligation was changed.
+- Synchronized all 30 complete templates, LicenseRefs, current multilingual README entries, installation/adoption/legal/profile/scope/compatibility/project-map references, and the validation fixture. Original SPDX base-license sections remain untouched.
+- This is a repository maintenance version, not an upstream MITNC release, Git tag or GitHub Release.
+
+## 1.1.471 — 2026-12-29 (installer fixture alignment and version synchronization)
+
+- Advanced the project version to 1.1.471, matching the 468 commits reachable from the versioned main-branch HEAD.
 - Updated the offline installer regression fixtures to validate the current standard and strict template identifiers and addendum markers; this fixes a stale 1.1.466 test fixture discovered by CI.
 - Reissued the standard, strict, and optional Anthropic-network canonical addenda with the new project version identifier only. No operative clause wording or legal obligations were added or removed.
 - Synchronized all 30 complete templates, custom LicenseRefs, full-language READMEs, and current installation, adoption, legal, strict-profile, scope, compatibility and project-map references. Official SPDX base-license sections remain unchanged.

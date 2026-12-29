@@ -92,7 +92,7 @@ These are optional signals for compatible systems. They are not a substitute for
 
 ## 5. Optional self-hosted verification record
 
-The project does not require a third-party verification URL, tracking pixel, telemetry callback or network request as a condition of the current NA-1.1.468 license.
+The project does not require a third-party verification URL, tracking pixel, telemetry callback or network request as a condition of the current NA-1.1.471 license.
 
 A rights holder may choose to operate a self-hosted endpoint and place a clearly labelled, non-binding notice in project documentation:
 
@@ -131,7 +131,7 @@ The independent project [SevenKing9015/no-claude-watermark](https://github.com/S
 
 ## 7. Preflight checks for Anthropic routing
 
-The current NA-1.1.468 policy is directed at knowing processing of the covered Work through Anthropic/Claude products or services, including a route selected through another provider. A private chat, IDE extension, repository bot, MCP tool, cloud gateway, API router, CI task or background indexer can still send material to an Anthropic system.
+The current NA-1.1.471 policy is directed at knowing processing of the covered Work through Anthropic/Claude products or services, including a route selected through another provider. A private chat, IDE extension, repository bot, MCP tool, cloud gateway, API router, CI task or background indexer can still send material to an Anthropic system.
 
 Do not treat a paid or enterprise plan, disabled training, zero-data-retention (ZDR), short retention or private workspace as permission by itself. Retention and processing are different questions. Check the actual provider route, fallback behavior, workspace integrations and background indexing before opening or submitting covered material. If the route is not clear, pause submission and confirm it first.
 
@@ -146,7 +146,7 @@ These measures are adopter-side precautions, not new terms added by this guide. 
 
 ## 8. Network indicators and crawler controls
 
-For the dated Anthropic IP prefixes, ASN references, service hostnames, crawler names, source hierarchy and false-positive warnings, see [NETWORK-INDICATORS.md](NETWORK-INDICATORS.md). The legal Schedule A is reproduced in the optional NA-STRICT-1.1.468 addendum. Do not apply network rules to infrastructure you do not control, and do not treat IP/ASN matches as conclusive proof of identity. GitHub-hosted repositories cannot install host firewalls or Cloudflare rules on GitHub's infrastructure.
+For the dated Anthropic IP prefixes, ASN references, service hostnames, crawler names, source hierarchy and false-positive warnings, see [NETWORK-INDICATORS.md](NETWORK-INDICATORS.md). The legal Schedule A is reproduced in the optional NA-STRICT-1.1.471 addendum. Do not apply network rules to infrastructure you do not control, and do not treat IP/ASN matches as conclusive proof of identity. GitHub-hosted repositories cannot install host firewalls or Cloudflare rules on GitHub's infrastructure.
 
 ## 9. Practical adoption checklist
 
@@ -169,7 +169,7 @@ For releases that need stronger provenance, consider signing the actual archive 
 
 ## Optional Anthropic investment-network modules
 
-For adopters who want the existing Anthropic-specific exclusion to reach Anthropic's capital and personnel network, the project offers [NA-ANTHROPIC-NETWORK-1.1.468](../licenses/NA-ANTHROPIC-NETWORK-1.1.468-ADDENDUM.md) for a complete NA-1.1.468 base template and [NA-ANTHROPIC-NETWORK-STRICT-1.1.468](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.468-ADDENDUM.md) for a complete NA-STRICT-1.1.468 base template. Append one full matching module to one full base template, preserve both official source text and the existing NA addendum, and use a new composite LicenseRef.
+For adopters who want the existing Anthropic-specific exclusion to reach Anthropic's capital and personnel network, the project offers [NA-ANTHROPIC-NETWORK-1.1.471](../licenses/NA-ANTHROPIC-NETWORK-1.1.471-ADDENDUM.md) for a complete NA-1.1.471 base template and [NA-ANTHROPIC-NETWORK-STRICT-1.1.471](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.471-ADDENDUM.md) for a complete NA-STRICT-1.1.471 base template. Append one full matching module to one full base template, preserve both official source text and the existing NA addendum, and use a new composite LicenseRef.
 
 The extended network includes direct/indirect Anthropic investors, other portfolio companies in which those investors have held a qualifying interest, and current/former personnel in the defined network. There is no minimum investment percentage or general passive-fund exception; a small public-market interest may bring a portfolio company into scope. An unrelated AI provider is not excluded merely because its model is closed-weight. See [AI scope and investment-network decision](AI-SCOPE-AND-RECIPROCITY.md) and the [legal guide](LEGAL.md) before adoption.
 

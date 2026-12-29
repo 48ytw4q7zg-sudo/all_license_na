@@ -1009,4 +1009,4 @@ The present project release is **1.1.465**. Its 15 standard templates share the 
 This is a representative snapshot, not an exhaustive review of every public Fork, branch, commit, comment or OSI catalog entry. Upstream status can change after the snapshot date.
 
 
-**Current local editions:** the reviewed local amendment is NA-1.1.468 / NA-STRICT-1.1.468. These are this fork's own opt-in custom source-available templates and do not change official upstream MITNC-1.1.
+**Current local editions:** the reviewed local amendment is NA-1.1.471 / NA-STRICT-1.1.471. Historical NA-1.1.466 and NA-STRICT-1.1.466 editions remain archived snapshots. These are this fork's own opt-in custom source-available templates and do not change official upstream MITNC-1.1.
