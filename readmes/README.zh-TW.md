@@ -4,7 +4,7 @@
 
 **提供 15 個原始授權家族、共 30 份可選的完整改編範本：15 份 NA-1.3，以及 15 份更嚴格的 NA-STRICT-1.0。每份範本保留相應原始授權正文，並附加本專案統一維護的條款。**
 
-**專案版本：** 1.1.461（前兩段跟隨上游基線 1.1，第三段 461 為本專案維護修訂計數）。既有 30 份完整基礎範本與其 LicenseRef 不變。新增的可選[Anthropic 投資網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md)將範圍擴展至 Anthropic 投資者、這些投資者的其他投資組合公司，以及相關實體的現任/前任人員；另有[嚴格網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)供 NA-STRICT-1.0 基礎版本選用。投資不設最低比例，一些上市投資組合公司可能因此納入；純粹親屬或社交關係不單獨觸發。其他與 Anthropic 無關的閉源 AI 廠商不會只因閉源而被禁止。採用前請閱讀[適用範圍與投資網絡決策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)，保留完整基礎正文並使用新的複合 LicenseRef。
+**專案版本：** 1.1.464（前兩段跟隨上游基線 1.1，第三段 464 為本專案截至該提交的完整 Git 提交總數）。既有 30 份完整基礎範本與其 LicenseRef 不變。新增的可選[Anthropic 投資網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md)將範圍擴展至 Anthropic 投資者、這些投資者的其他投資組合公司，以及相關實體的現任/前任人員；另有[嚴格網絡附加條款](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md)供 NA-STRICT-1.0 基礎版本選用。投資不設最低比例，一些上市投資組合公司可能因此納入；純粹親屬或社交關係不單獨觸發。其他與 Anthropic 無關的閉源 AI 廠商不會只因閉源而被禁止。採用前請閱讀[適用範圍與投資網絡決策](../docs/AI-SCOPE-AND-RECIPROCITY.zh-CN.md)，保留完整基礎正文並使用新的複合 LicenseRef。
 
 **投資網絡邊界：** 不設最低投資比例，也沒有一般性的被動基金例外；小額合格持股可能使投資組合公司（包括上市公司）納入。相關網絡的現任/前任人員亦可能被涵蓋，但只有親屬或社交關係並不足以觸發。
 
@@ -50,6 +50,6 @@ CC0-1.0 和 Unlicense 原文包含公有領域奉獻或權利放棄內容。後�
 
 本倉庫為公開儲存庫，任何人都可 Fork、提交 Issue 或提出 Pull Request。請從自己的 Fork 建立修改並提交 PR；`main` 是正式基準，需由專案維護者審查。請勿直接修改或要求外部使用者取得主分支寫入權限。
 
-**專案版本：** 1.1.461 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
+**專案版本：** 1.1.464 · **NA 改編作者：** Qxw · **上游：** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 本文件為繁體中文導覽摘要；各範本的實際條款以所選完整授權檔案為準，不構成法律意見。

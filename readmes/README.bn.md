@@ -6,10 +6,10 @@
 
 [![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![উদাহরণ টেমপ্লেট: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![সংস্করণ](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
+[![সংস্করণ](https://img.shields.io/badge/version-1.1.464-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**প্রকল্পের সংস্করণ:** 1.1.461 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
+**প্রকল্পের সংস্করণ:** 1.1.464 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.3 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
 
 **১.১.৪৬১ আপডেট — Anthropic বিনিয়োগ-নেটওয়ার্ক বর্জন:** প্রকল্পটি নির্দিষ্টভাবে Anthropic / Claude-কেন্দ্রিকই রয়েছে। [NA-ANTHROPIC-NETWORK-1.0 অ্যাডেন্ডাম](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) Excluded Party নেটওয়ার্কে Anthropic-এর বিনিয়োগকারী, তাদের অন্যান্য portfolio company এবং সংশ্লিষ্ট প্রতিষ্ঠানের বর্তমান/সাবেক কর্মী ও কর্মকর্তাদের অন্তর্ভুক্ত করে; আরও কঠোর [NA-ANTHROPIC-NETWORK-STRICT-1.0 অ্যাডেন্ডাম](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) কঠোর base edition-এর সঙ্গে ব্যবহার করা হয়। বিনিয়োগের কোনো ন্যূনতম শতাংশ বা সাধারণ passive-fund ব্যতিক্রম নেই: সংজ্ঞা পূরণকারী ছোট শেয়ারও অন্য portfolio company—এমনকি public company—কে অন্তর্ভুক্ত করতে পারে। কেবল আত্মীয়তা, বন্ধুত্ব বা সামাজিক যোগাযোগ যথেষ্ট নয়; নির্দিষ্ট বিনিয়োগ, মালিকানা, নিয়ন্ত্রণ, governance, চাকরি বা agency সম্পর্ক প্রমাণ করতে হবে। সব closed-AI মডেলের ওপর blanket ban নেই: Anthropic network-এর সঙ্গে সম্পর্কহীন অন্য AI provider কেবল closed-weight হওয়ার কারণে বাদ পড়ে না; কেবল সংজ্ঞায়িত network সম্পর্ক থাকলে বা জেনেশুনে Work Anthropic-এ route করলে প্রযোজ্য। এগুলো append-only addendum, স্বতন্ত্র license নয়; সম্পূর্ণ base text রাখুন এবং নতুন composite LicenseRef ব্যবহার করুন। [Anthropic scope and investment-network guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) দেখুন।
 
@@ -170,7 +170,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](../docs/INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
 
-পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.1.461** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
+পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.1.464** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.3 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
 
 ---
 

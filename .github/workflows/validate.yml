@@ -13,10 +13,37 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Validate the actual PR head, not GitHub's synthetic merge commit.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          # The version counter is based on the complete repository history.
+          fetch-depth: 0
+      - name: Enforce one commit per change
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+            RANGE="$PR_BASE_SHA..HEAD"
+          else
+            if [[ -z "$PUSH_BEFORE_SHA" || "$PUSH_BEFORE_SHA" =~ ^0+$ ]]; then
+              echo "Cannot verify the previous main-branch commit."
+              exit 1
+            fi
+            RANGE="$PUSH_BEFORE_SHA..HEAD"
+          fi
+          NEW_COMMITS="$(git rev-list --count "$RANGE")"
+          if [[ "$NEW_COMMITS" != "1" ]]; then
+            echo "Each change must add exactly one commit; found $NEW_COMMITS."
+            exit 1
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
       - name: Offline installer regression tests
         run: python3 -m unittest discover -s tests -v
-      - name: Validate licenses, attribution and READMEs
+      - name: Validate licenses, attribution, version and READMEs
         run: python3 .github/scripts/validate.py

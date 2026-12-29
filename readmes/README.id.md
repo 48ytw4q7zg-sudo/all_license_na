@@ -6,10 +6,10 @@
 
 [![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Versi](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
+[![Versi](https://img.shields.io/badge/version-1.1.464-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versi proyek:** 1.1.461 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](../docs/CHANGELOG.md)
+**Versi proyek:** 1.1.464 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](../docs/CHANGELOG.md)
 
 **Pembaruan 1.1.461 — pengecualian jaringan investasi Anthropic:** Proyek ini tetap secara khusus menargetkan Anthropic / Claude. Adendum [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) memperluas jaringan Pihak yang Dikecualikan ke investor Anthropic, perusahaan portofolio lain milik investor tersebut, serta personel aktif maupun mantan personel entitas jaringan; adendum yang lebih ketat [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) dipasangkan dengan edisi dasar yang ketat. Tidak ada ambang minimum persentase investasi atau pengecualian umum untuk dana pasif: kepemilikan kecil yang memenuhi definisi dapat memasukkan perusahaan portofolio lain, termasuk perusahaan publik. Hubungan keluarga, pertemanan, atau sosial saja tidak cukup; harus ada hubungan investasi, kepemilikan, kontrol, tata kelola, pekerjaan, atau keagenan yang terdefinisi dan dapat dibuktikan. Tidak ada larangan menyeluruh terhadap semua AI tertutup: penyedia lain yang tidak terkait jaringan Anthropic tidak dikecualikan hanya karena bobot modelnya tertutup; aturan berlaku hanya jika penyedia itu memenuhi definisi jaringan atau dengan sadar merutekan Work ke Anthropic. Ini adalah adendum tambahan, bukan lisensi mandiri; pertahankan teks dasar sepenuhnya dan gunakan LicenseRef gabungan yang baru. Baca [panduan cakupan Anthropic dan jaringan investasi](../docs/AI-SCOPE-AND-RECIPROCITY.md).
 
@@ -170,7 +170,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](../docs/INSTALLATION.md), bukan menimpanya secara diam-diam.
 
-Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.1.461**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.3 saat ini.
+Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.1.464**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.3 saat ini.
 
 ---
 

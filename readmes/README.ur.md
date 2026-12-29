@@ -6,10 +6,10 @@
 
 [![ریپوزٹری لائسنس: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
 [![مثالی ٹیمپلیٹ: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![ورژن](https://img.shields.io/badge/version-1.1.461-informational.svg)](../docs/VERSION)
+[![ورژن](https://img.shields.io/badge/version-1.1.464-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**پروجیکٹ ورژن:** 1.1.461 · **موجودہ بنیادی ٹیمپلیٹس:** NA-1.3 · **پرانا اختیاری متبادل:** NA-1.2 + CS-1.0 · **اس NA ایڈیشن کے مصنف:** Qxw · [تبدیلیوں کی فہرست](../docs/CHANGELOG.md)
+**پروجیکٹ ورژن:** 1.1.464 · **موجودہ بنیادی ٹیمپلیٹس:** NA-1.3 · **پرانا اختیاری متبادل:** NA-1.2 + CS-1.0 · **اس NA ایڈیشن کے مصنف:** Qxw · [تبدیلیوں کی فہرست](../docs/CHANGELOG.md)
 
 **1.1.461 اپ ڈیٹ — Anthropic سرمایہ کاری نیٹ ورک کی پابندی:** یہ منصوبہ بدستور خاص طور پر Anthropic / Claude کو ہدف بناتا ہے۔ [NA-ANTHROPIC-NETWORK-1.0 ضمیمہ](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) مستثنیٰ فریقوں کے نیٹ ورک میں Anthropic کے سرمایہ کاروں، ان سرمایہ کاروں کی دوسری portfolio کمپنیوں، اور ان اداروں کے موجودہ/سابق اہلکاروں کو شامل کرتا ہے؛ زیادہ سخت [NA-ANTHROPIC-NETWORK-STRICT-1.0 ضمیمہ](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) سخت بنیادی ایڈیشن کے ساتھ استعمال ہوتا ہے۔ سرمایہ کاری کی کوئی کم از کم شرح یا passive fund کے لیے عمومی استثنا نہیں ہے: تعریف پر پورا اترنے والی معمولی حصے داری بھی کسی دوسری portfolio کمپنی، حتیٰ کہ public company، کو شامل کر سکتی ہے۔ صرف رشتہ داری، دوستی یا سماجی رابطہ کافی نہیں؛ سرمایہ کاری، ملکیت، کنٹرول، governance، ملازمت یا agency کا متعین اور قابلِ ثبوت تعلق ضروری ہے۔ تمام closed-AI ماڈلز پر عمومی پابندی نہیں ہے: Anthropic نیٹ ورک سے غیر متعلق AI فراہم کنندہ صرف closed weights کی وجہ سے مستثنیٰ نہیں ہوگا؛ پابندی صرف اس وقت لگے گی جب وہ نیٹ ورک کی تعریف میں آئے یا جان بوجھ کر Work کو Anthropic تک route کرے۔ یہ اضافی ضمیمے ہیں، خودمختار لائسنس نہیں؛ مکمل بنیادی متن برقرار رکھیں اور نیا composite LicenseRef استعمال کریں۔ [Anthropic scope and investment-network guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) دیکھیں۔
 
@@ -170,7 +170,7 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 یہ مثال mutable main branch سے فائل ڈاؤن لوڈ کرتی ہے اور صرف وضاحت کے لیے ہے۔ یہ pinned release نہیں۔ تمام template download commands ایک کے بعد ایک نہ چلائیں: ہر command ایک ہی destination میں لکھتی ہے، اس لیے صرف ایک قابلِ اطلاق template منتخب کریں۔ انسٹال کرنے سے پہلے دیکھیں کہ LICENSE فائل پہلے سے موجود ہے یا نہیں؛ خاموشی سے overwrite کرنے کے بجائے [INSTALLATION.md](../docs/INSTALLATION.md) کا محفوظ طریقہ اپنائیں۔
 
-قابلِ تکرار adoption کے لیے مخصوص source revision کا جائزہ لیں اور مکمل commit SHA pin کریں۔ repository کی VERSION فائل **1.1.461** بتاتی ہے، لیکن version string یہ ثابت نہیں کرتی کہ اسی نام کا Git tag موجود ہے۔ v1.3.0 tag تاریخی ہے اور سابقہ NA-1.2 generation کی طرف اشارہ کرتا ہے؛ اسے موجودہ NA-1.3 templates کے pinned reference کے طور پر استعمال نہ کریں۔
+قابلِ تکرار adoption کے لیے مخصوص source revision کا جائزہ لیں اور مکمل commit SHA pin کریں۔ repository کی VERSION فائل **1.1.464** بتاتی ہے، لیکن version string یہ ثابت نہیں کرتی کہ اسی نام کا Git tag موجود ہے۔ v1.3.0 tag تاریخی ہے اور سابقہ NA-1.2 generation کی طرف اشارہ کرتا ہے؛ اسے موجودہ NA-1.3 templates کے pinned reference کے طور پر استعمال نہ کریں۔
 
 ---
 

@@ -1,6 +1,6 @@
 # Anthropic Scope, Investment-Network Exclusion and Policy Decisions
 
-**Project version:** 1.1.461  
+**Project version:** 1.1.464  
 **Review snapshot:** 2026-12-28  
 **Upstream baseline:** the-shop/mitnc MITNC-1.1; upstream main at [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22).
 

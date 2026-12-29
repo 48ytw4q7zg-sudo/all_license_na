@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import subprocess
 import urllib.request
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -16,7 +17,8 @@ LICENSES = ROOT / "licenses"
 READMES = ROOT / "readmes"
 PROJECT_URL = "https://github.com/48ytw4q7zg-sudo/all_license_na"
 UPSTREAM_URL = "https://github.com/the-shop/mitnc"
-PROJECT_VERSION = "1.1.461"
+UPSTREAM_VERSION = "1.1"
+PROJECT_VERSION: str | None = None
 SPDX_LIST_VERSION = "v3.29.0"
 
 README_FILES = [
@@ -272,16 +274,19 @@ def check_readme(path: Path) -> None:
             f"{minimum_length} for a full README"
         )
 
-    if PROJECT_VERSION not in text:
-        fail(f"{path.name}: missing project version {PROJECT_VERSION}")
+    if PROJECT_VERSION is None or PROJECT_VERSION not in text:
+        fail(f"{path.name}: missing computed project version {PROJECT_VERSION or '(unavailable)'}")
     if path.name == "README.zh-CN.md":
         if "VERSION 文件当前记录 **1.3.1**" in text:
             fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
-        if "VERSION 文件当前记录 **1.1.461**" not in text:
-            fail("README.zh-CN.md: current VERSION 1.1.461 claim is missing")
+        if PROJECT_VERSION is not None and f"VERSION 文件当前记录 **{PROJECT_VERSION}**" not in text:
+            fail(f"README.zh-CN.md: current VERSION {PROJECT_VERSION} claim is missing")
     if "MITNC-1.1" not in text:
         fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
-    for marker in ("1.1.461", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0"):
+    readme_markers = ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0")
+    if PROJECT_VERSION is not None:
+        readme_markers = (PROJECT_VERSION, *readme_markers)
+    for marker in readme_markers:
         if marker not in text:
             fail(f"{path.name}: missing version or optional AI scope marker {marker!r}")
     if path.name == "README.md":
@@ -389,6 +394,8 @@ def check_project_support_docs() -> None:
         "CLAUDE.md",
         "AI-SCOPE-AND-RECIPROCITY.md",
         "AI-SCOPE-AND-RECIPROCITY.zh-CN.md",
+        "VERSIONING.md",
+        "VERSIONING.zh-CN.md",
     )
     for name in required_files:
         path = DOCS / name
@@ -411,13 +418,27 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.md":
-            for marker in ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211", "1.1.461"):
+            markers = ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211")
+            if PROJECT_VERSION is not None:
+                markers = (*markers, PROJECT_VERSION)
+            for marker in markers:
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.zh-CN.md":
-            for marker in ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211", "1.1.461"):
+            markers = ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211")
+            if PROJECT_VERSION is not None:
+                markers = (*markers, PROJECT_VERSION)
+            for marker in markers:
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
+        elif name == "VERSIONING.md":
+            for marker in ("X.Y.N", "git rev-list --count HEAD", "One pull request contains exactly one commit", "squash", "UPSTREAM_VERSION"):
+                if marker not in text:
+                    fail(f"{name}: missing versioning-policy marker {marker!r}")
+        elif name == "VERSIONING.zh-CN.md":
+            for marker in ("X.Y.N", "git rev-list --count HEAD", "每个 Pull Request 只能包含一个提交", "squash", "UPSTREAM_VERSION"):
+                if marker not in text:
+                    fail(f"{name}: missing versioning-policy marker {marker!r}")
         elif name == "PROJECT-PURPOSE.md":
             for marker in ("## 1. Purpose", "Who may benefit", "Next review date: TBD", "not a license", "does not amend any template"):
                 if marker not in text:
@@ -497,6 +518,25 @@ def check_markdown_local_links() -> None:
 
 
 def main() -> int:
+    global PROJECT_VERSION
+    try:
+        count_result = subprocess.run(
+            ["git", "rev-list", "--count", "HEAD"],
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        count_text = count_result.stdout.strip()
+        if not re.fullmatch(r"\d+", count_text):
+            raise ValueError(f"unexpected git commit count: {count_text!r}")
+        if not re.fullmatch(r"\d+\.\d+", UPSTREAM_VERSION):
+            raise ValueError(f"invalid UPSTREAM_VERSION: {UPSTREAM_VERSION!r}")
+        PROJECT_VERSION = f"{UPSTREAM_VERSION}.{int(count_text)}"
+    except (OSError, subprocess.CalledProcessError, ValueError) as exc:
+        fail(f"VERSION: cannot compute project version from full Git history: {exc}")
+        PROJECT_VERSION = None
+
     version_path = DOCS / "VERSION"
     if not version_path.is_file():
         fail("VERSION: missing")
@@ -504,8 +544,8 @@ def main() -> int:
         version = read_text(version_path).strip()
         if not re.fullmatch(r"\d+\.\d+\.\d+", version):
             fail("VERSION: expected exactly three dot-separated numeric components")
-        if version != PROJECT_VERSION:
-            fail(f"VERSION: expected exactly {PROJECT_VERSION}; got {version!r}")
+        if PROJECT_VERSION is not None and version != PROJECT_VERSION:
+            fail(f"VERSION: expected exactly {PROJECT_VERSION} from UPSTREAM_VERSION and git commit count; got {version!r}")
 
     for name, spdx_id in BASE_LICENSES.items():
         path = LICENSES / name
@@ -557,7 +597,7 @@ def main() -> int:
         zh_tw_text = read_text(zh_tw)
         for marker in ("# all_license_na", "README.zh-CN.md", "NA-1.3", "NA-STRICT-1.0",
                        "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md", "source-available",
-                       "1.1.461", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0",
+                       PROJECT_VERSION or "", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0",
                        "不設最低比例", "不會只因閉源而被禁止"):
             if marker not in zh_tw_text:
                 fail(f"README.zh-TW.md: missing landing-summary marker {marker!r}")
@@ -568,7 +608,7 @@ def main() -> int:
         fail("README.en.md: English compatibility entry point is missing")
     else:
         en_text = read_text(en_pointer)
-        for marker in ("1.1.461", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md", "NA-ANTHROPIC-NETWORK-1.0"):
+        for marker in (PROJECT_VERSION or "", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md", "NA-ANTHROPIC-NETWORK-1.0"):
             if marker not in en_text:
                 fail(f"README.en.md: missing compatibility-entry marker {marker!r}")
 
