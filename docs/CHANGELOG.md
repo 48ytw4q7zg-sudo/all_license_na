@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.467 — 2026-12-29 (version-only synchronization)
+
+- Bumped the project maintenance version from 1.1.466 to 1.1.467 because this is the 467th commit reachable from the versioned main-branch HEAD.
+- Reissued the standard, strict, and optional Anthropic-network canonical addenda with the new project version identifier only; no operative clause wording or legal obligations were added or removed.
+- Synchronized all 30 complete standard/strict templates and their custom LicenseRef identifiers. Every official SPDX base-license section remains byte-identical to its pinned SPDX source and to the corresponding prior template.
+- Updated current-version references across the full-language READMEs, installation/adoption guides, legal and strict-profile summaries, scope/compatibility documents, and project map. Historical notes describing when the 1.1.466 policy clarification was first introduced remain historical.
+- This is a project maintenance revision only. It is not an upstream MITNC release, Git tag, or GitHub Release.
+
 ## 1.1.466 — 2026-12-29 (unified all-template derived-output clarification)
 
 - Published new canonical standard and strict addenda, plus matching Anthropic network modules, all versioned 1.1.466. The standard addendum adds a rights-limited clause for knowing output-only and derived-signal laundering; the strict addendum expands Protected Material / Prohibited Processing examples and expressly prohibits results-only proxy arrangements.

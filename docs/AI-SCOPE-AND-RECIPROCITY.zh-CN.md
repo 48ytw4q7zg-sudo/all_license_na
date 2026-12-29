@@ -1,6 +1,6 @@
 # Anthropic 适用范围、投资网络连带排除与政策决策
 
-**项目版本：** 1.1.466  
+**项目版本：** 1.1.467  
 **审查快照：** 2026-12-28  
 **上游基线：** the-shop/mitnc 的 MITNC-1.1；上游 main 指向 [ae1b101db4b537710ae8634c95a265a903932d22](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。
 
@@ -10,13 +10,13 @@
 
 项目版本 1.1.461 撤回了此前在 1.1.458 草拟的供应商中立 AI 模块。那些跨供应商限制不再是本项目的有效选项，相关文件已移除。当前新增的可选模块为：
 
-- [NA-ANTHROPIC-NETWORK-1.1.466](../licenses/NA-ANTHROPIC-NETWORK-1.1.466-ADDENDUM.md)：追加到一份完整 NA-1.1.466 模板之后。它扩大现有 Anthropic 专项 Excluded Party 的定义，覆盖 Anthropic 投资者、这些投资者投资的其他投资组合公司，以及该网络中现任/前任人员。
-- [NA-ANTHROPIC-NETWORK-STRICT-1.1.466](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.466-ADDENDUM.md)：追加到一份完整 NA-STRICT-1.1.466 模板之后。它采用同一套资本/人员网络排除定义，并保留严格版对被许可项目生命周期使用 Anthropic 产品/服务的禁止规则。
+- [NA-ANTHROPIC-NETWORK-1.1.467](../licenses/NA-ANTHROPIC-NETWORK-1.1.467-ADDENDUM.md)：追加到一份完整 NA-1.1.467 模板之后。它扩大现有 Anthropic 专项 Excluded Party 的定义，覆盖 Anthropic 投资者、这些投资者投资的其他投资组合公司，以及该网络中现任/前任人员。
+- [NA-ANTHROPIC-NETWORK-STRICT-1.1.467](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.467-ADDENDUM.md)：追加到一份完整 NA-STRICT-1.1.467 模板之后。它采用同一套资本/人员网络排除定义，并保留严格版对被许可项目生命周期使用 Anthropic 产品/服务的禁止规则。
 
 两份模块都不是独立许可证。采用时只能选择一份适用模块，追加在完整基础模板之后；必须原样保留完整 Original License 和原有 NA 附加条款；将基础模板原来的单个 SPDX-License-Identifier 替换为独立的复合 LicenseRef；包元数据也必须使用同一个标识。示例：
 
-- LicenseRef-MITNA-1.1.466-ANTHROPIC-NETWORK-1.1.466
-- LicenseRef-MITNA-Strict-1.1.466-ANTHROPIC-NETWORK-STRICT-1.1.466
+- LicenseRef-MITNA-1.1.467-ANTHROPIC-NETWORK-1.1.467
+- LicenseRef-MITNA-Strict-1.1.467-ANTHROPIC-NETWORK-STRICT-1.1.467
 
 组合文本属于自定义 source-available 许可证，不是未修改的基础许可证，也不是 OSI 批准的开源许可证。只有实际权利人或获得明确授权的代表，才可以针对其拥有或控制的权利采用组合文本。
 
@@ -43,7 +43,7 @@
 - 如果某家非 AI 公司被 Anthropic 投资者持有任何符合定义的投资权益，即使它没有 AI 产品、没有与 Anthropic 合作，也可能被排除。
 - 第三方模型路由器只有在明知将作品路由到 Anthropic，或代表网络排除方行事时才被覆盖。
 
-与作品无关的 AI 使用、对 Anthropic 的独立批评、公共利益研究、安全审计、基准测试和评论，不会仅仅因为涉及 AI 或 Anthropic 就被禁止；但不得在此过程中对受许可作品进行排除用途处理，也不得为网络排除方执行特定项目工作。现有 NA-1.1.466 对明知通过 Anthropic 产品处理受许可作品的限制继续有效。
+与作品无关的 AI 使用、对 Anthropic 的独立批评、公共利益研究、安全审计、基准测试和评论，不会仅仅因为涉及 AI 或 Anthropic 就被禁止；但不得在此过程中对受许可作品进行排除用途处理，也不得为网络排除方执行特定项目工作。现有 NA-1.1.467 对明知通过 Anthropic 产品处理受许可作品的限制继续有效。
 
 ## 4. 上游讨论与本项目的选择
 
@@ -68,7 +68,7 @@
 
 ## 6. 采用步骤
 
-1. 标准网络扩展请选择一份完整 NA-1.1.466 基础模板；严格网络扩展请选择一份完整 NA-STRICT-1.1.466 基础模板。
+1. 标准网络扩展请选择一份完整 NA-1.1.467 基础模板；严格网络扩展请选择一份完整 NA-STRICT-1.1.467 基础模板。
 2. 将对应的 Anthropic Network Addendum 全文追加在完整基础模板之后。不得删除或改写官方原始许可证正文，也不得改写现有规范 NA 附加条款。
 3. 将基础模板原有 SPDX-License-Identifier 替换为正确的复合 LicenseRef，并在包元数据、通知和项目文档中保持一致。
 4. 保留全部原始声明、第三方许可证通知、来源信息和逐级传递条款。
@@ -80,14 +80,14 @@
 **维护项目：** all_license_na · **NA 改编作者：** Qxw · **上游许可证构想：** The Shop / MITNC。
 
 
-## 当前项目版本同步——1.1.466
+## 当前项目版本同步——1.1.467
 
-两份 Anthropic 网络扩展模块现在与项目版本保持同步，分别为 `NA-ANTHROPIC-NETWORK-1.1.466` 和 `NA-ANTHROPIC-NETWORK-STRICT-1.1.466`。它们分别追加到一份完整的 `NA-1.1.466` 或 `NA-STRICT-1.1.466` 基础模板之后。每次项目提交都必须同步更新规范母本、网络模块、全部 30 份模板、LicenseRef 和 `docs/VERSION`。此前 1.0 网络模块和旧版基础模板保留作历史快照。
+两份 Anthropic 网络扩展模块现在与项目版本保持同步，分别为 `NA-ANTHROPIC-NETWORK-1.1.467` 和 `NA-ANTHROPIC-NETWORK-STRICT-1.1.467`。它们分别追加到一份完整的 `NA-1.1.467` 或 `NA-STRICT-1.1.467` 基础模板之后。每次项目提交都必须同步更新规范母本、网络模块、全部 30 份模板、LicenseRef 和 `docs/VERSION`。此前 1.0 网络模块和旧版基础模板保留作历史快照。
 
 
 ## 2026-12-29 社区提案复核——仅交付结果路径与行为互惠
 
-1.1.466 基础附加条款进一步明确了明知地安排“仅交付结果”及衍生评测信号的限制。本项目吸收了上游 PR #58、#89 讨论中有价值的反洗白结构，包括合成语料、嵌入、tokenizer、强化学习轨迹、偏好/奖励信号、评测记录、分数、错误分析、训练配方、中介及仅交付结果的代理安排；同时将其明确限定为涉及 Work / Protected Material、权利人拥有或控制权利范围内的明知行为。不主张权利人拥有所有模型输出或不受保护的信息。
+1.1.467 基础附加条款进一步明确了明知地安排“仅交付结果”及衍生评测信号的限制。本项目吸收了上游 PR #58、#89 讨论中有价值的反洗白结构，包括合成语料、嵌入、tokenizer、强化学习轨迹、偏好/奖励信号、评测记录、分数、错误分析、训练配方、中介及仅交付结果的代理安排；同时将其明确限定为涉及 Work / Protected Material、权利人拥有或控制权利范围内的明知行为。不主张权利人拥有所有模型输出或不受保护的信息。
 
 上游 Issue #211 的行为互惠构想经过审查，但没有并入核心许可证。其触发条件还需要对实际模型使用、可比的外部访问限制、证据、通知、补救、例外及相关权利范围作出客观定义。若仅根据某个服务商是否限制外部访问来触发，可能意外地把本 Anthropic 专项项目变成针对其他服务商或无关公司政策的普遍黑名单。只有在精确定义并经过法律审查后，才考虑将其设计成单独命名的可选附加模块。Issue #233 将其他厂商纳入的建议也未采纳。Issue #234 要求明确写出 No-Claude，与本项目范围一致，但仍是社区讨论，不是上游正式政策。
 

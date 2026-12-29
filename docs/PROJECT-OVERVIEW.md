@@ -16,13 +16,13 @@ all_license_na/
 ├── licenses/
 │   ├── 15 standard *_NA.md templates
 │   ├── 15 optional *_NA_STRICT.md templates
-│   ├── NA-1.1.466-ADDENDUM.md
+│   ├── NA-1.1.467-ADDENDUM.md
 │   ├── NA-1.3-ADDENDUM.md (historical master)
-│   ├── NA-STRICT-1.1.466-ADDENDUM.md
+│   ├── NA-STRICT-1.1.467-ADDENDUM.md
 │   ├── NA-STRICT-1.0-ADDENDUM.md (historical master)
-│   ├── NA-ANTHROPIC-NETWORK-1.1.466-ADDENDUM.md
+│   ├── NA-ANTHROPIC-NETWORK-1.1.467-ADDENDUM.md
 │   ├── NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md (historical module)
-│   ├── NA-ANTHROPIC-NETWORK-STRICT-1.1.466-ADDENDUM.md
+│   ├── NA-ANTHROPIC-NETWORK-STRICT-1.1.467-ADDENDUM.md
 │   ├── NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md (historical module)
 │   └── legacy NA-1.2 + CS-1.0 files
 ├── templates/
@@ -54,12 +54,12 @@ The ten full-language README files are `README.md`, `README.zh-CN.md`, `README.h
 
 ## 2. What this project is designed to provide
 
-- **Choice across 15 base-license families and two distinct policy levels.** The repository offers 15 NA-1.1.465 templates and 15 opt-in NA-STRICT-1.1.465 templates. Both editions cover permissive, strong-copyleft, weak-copyleft and public-domain-dedication/waiver instruments; adopters are not forced to start from an MIT-style grant.
-- **One immutable source section plus one unified project-authored addendum per edition.** Every template preserves its corresponding official/original license section verbatim; the validator compares source texts against the pinned SPDX License List release `v3.29.0` rather than a moving branch. All 15 NA-1.1.465 files share one byte-identical addendum maintained in [NA-1.1.465-ADDENDUM.md](../licenses/NA-1.1.465-ADDENDUM.md); all 15 NA-STRICT-1.1.465 files share a second byte-identical addendum maintained in [NA-STRICT-1.1.465-ADDENDUM.md](../licenses/NA-STRICT-1.1.465-ADDENDUM.md). Each complete template has its own custom `LicenseRef-` identifier.
-- **Anthropic investment-network extension (project maintenance version 1.1.461).** Two optional addenda extend the Anthropic-specific exclusion to direct/indirect Anthropic investors, those investors' other portfolio companies, and current/former personnel of the defined network. The standard extension appends to NA-1.1.465; the strict extension appends to NA-STRICT-1.1.465. Neither bans unrelated AI providers merely for being closed-weight. Each has one canonical addendum file and a bilingual scope decision guide; adopters must use a new composite LicenseRef. 
-- **User-selectable strictness.** NA-1.1.465 restricts knowing Anthropic processing of the covered Work. NA-STRICT-1.1.465 goes further: it also prohibits Anthropic product/service use in the Licensed Project's development, build, test, deployment, runtime, maintenance and support lifecycle. Both remain Work/project-specific rather than a lifetime identity ban on unrelated works.
-- **More explicit entity and routing boundaries.** NA-1.1.465 addresses defined Anthropic-related entities, ownership/control, targeted activities, intermediaries, hidden routing, no owner self-attestation, no pass-through and anti-circumvention. The exact definitions and thresholds in the selected template control.
-- **Clear separation of licensing tracks.** Historical NA-1.2 + CS-1.0 materials remain separately named and are not silently combined with the current 15 NA-1.1.465 templates.
+- **Choice across 15 base-license families and two distinct policy levels.** The repository offers 15 NA-1.1.467 templates and 15 opt-in NA-STRICT-1.1.467 templates. Both editions cover permissive, strong-copyleft, weak-copyleft and public-domain-dedication/waiver instruments; adopters are not forced to start from an MIT-style grant.
+- **One immutable source section plus one unified project-authored addendum per edition.** Every template preserves its corresponding official/original license section verbatim; the validator compares source texts against the pinned SPDX License List release `v3.29.0` rather than a moving branch. All 15 NA-1.1.467 files share one byte-identical addendum maintained in [NA-1.1.467-ADDENDUM.md](../licenses/NA-1.1.467-ADDENDUM.md); all 15 NA-STRICT-1.1.467 files share a second byte-identical addendum maintained in [NA-STRICT-1.1.467-ADDENDUM.md](../licenses/NA-STRICT-1.1.467-ADDENDUM.md). Each complete template has its own custom `LicenseRef-` identifier.
+- **Anthropic investment-network extension (project maintenance version 1.1.461).** Two optional addenda extend the Anthropic-specific exclusion to direct/indirect Anthropic investors, those investors' other portfolio companies, and current/former personnel of the defined network. The standard extension appends to NA-1.1.467; the strict extension appends to NA-STRICT-1.1.467. Neither bans unrelated AI providers merely for being closed-weight. Each has one canonical addendum file and a bilingual scope decision guide; adopters must use a new composite LicenseRef. 
+- **User-selectable strictness.** NA-1.1.467 restricts knowing Anthropic processing of the covered Work. NA-STRICT-1.1.467 goes further: it also prohibits Anthropic product/service use in the Licensed Project's development, build, test, deployment, runtime, maintenance and support lifecycle. Both remain Work/project-specific rather than a lifetime identity ban on unrelated works.
+- **More explicit entity and routing boundaries.** NA-1.1.467 addresses defined Anthropic-related entities, ownership/control, targeted activities, intermediaries, hidden routing, no owner self-attestation, no pass-through and anti-circumvention. The exact definitions and thresholds in the selected template control.
+- **Clear separation of licensing tracks.** Historical NA-1.2 + CS-1.0 materials remain separately named and are not silently combined with the current 15 NA-1.1.467 templates.
 - **Provenance and adoption support.** The repository includes installation instructions, package metadata examples, attribution/flow-down guidance, legal-boundary notes, a validator and GitHub Actions.
 - **Optional TDM deployment resource.** `templates/tdmrep.json` provides a machine-readable TDM reservation example for self-hosted sites and is JSON-validated; it is not a license clause, access control or legal proof.
 - **Multilingual discovery.** Ten full project introductions make the project easier to assess before an adopter selects a license text.
@@ -73,35 +73,35 @@ These are design and maintenance strengths, not proof that every restriction is 
 
 ## 3. Licensing tracks that must not be confused
 
-- **NA-1.1.465:** choose one of the 15 `*_NA.md` complete templates for the standard Work-specific Anthropic processing restriction.
-- **NA-STRICT-1.1.465:** choose one of the 15 `*_NA_STRICT.md` complete templates for the stronger project-lifecycle prohibition. The common addendum is maintained in `NA-STRICT-1.1.465-ADDENDUM.md` and replicated identically across all 15 strict templates.
-- **No stacking:** select one full combined template only. Do not append the canonical addendum a second time, and do not combine NA-1.1.465 and NA-STRICT-1.1.465 on the same copy.
+- **NA-1.1.467:** choose one of the 15 `*_NA.md` complete templates for the standard Work-specific Anthropic processing restriction.
+- **NA-STRICT-1.1.467:** choose one of the 15 `*_NA_STRICT.md` complete templates for the stronger project-lifecycle prohibition. The common addendum is maintained in `NA-STRICT-1.1.467-ADDENDUM.md` and replicated identically across all 15 strict templates.
+- **No stacking:** select one full combined template only. Do not append the canonical addendum a second time, and do not combine NA-1.1.467 and NA-STRICT-1.1.467 on the same copy.
 
 1. **Repository license:** root `LICENSE` is standard `GPL-3.0-only`.
-2. **Custom template:** `GPL-3.0_NA.md` is a separate custom source-available text identified by `LicenseRef-GPL-3.0NA-1.1.465`. It is not the same license identifier as the root LICENSE.
-3. **Current template family:** the 15 `*_NA.md` files use NA-1.1.465.
-4. **Historical source-sharing variant:** `MITna-cs.md` and `NA-CS-1.0-addendum.md` are NA-1.2 + CS-1.0 legacy materials. Do not append them to NA-1.1.465 files.
+2. **Custom template:** `GPL-3.0_NA.md` is a separate custom source-available text identified by `LicenseRef-GPL-3.0NA-1.1.467`. It is not the same license identifier as the root LICENSE.
+3. **Current template family:** the 15 `*_NA.md` files use NA-1.1.467.
+4. **Historical source-sharing variant:** `MITna-cs.md` and `NA-CS-1.0-addendum.md` are NA-1.2 + CS-1.0 legacy materials. Do not append them to NA-1.1.467 files.
 
 Do not describe root GPL-3.0-only and GPL-3.0_NA as cumulative, conflict-free conditions on the same copy. Review [LEGAL.md](LEGAL.md) and the complete selected template before adoption.
 
 ## 3.1 Current differentiators and boundaries (reviewed 2026-12-29)
 
-- **15 official-license families and 30 complete choices:** every family has a standard NA-1.1.465 template and a separately selectable NA-STRICT-1.1.465 template; adopters choose one complete file rather than stacking variants.
+- **15 official-license families and 30 complete choices:** every family has a standard NA-1.1.467 template and a separately selectable NA-STRICT-1.1.467 template; adopters choose one complete file rather than stacking variants.
 - **Verifiable source-text integrity:** each official base-license section is checked against the pinned SPDX License List v3.29.0 source; the project-authored addendum is kept identical across all 15 templates in its edition, and every complete custom text uses its own LicenseRef identifier.
-- **Two explicit restriction profiles:** NA-1.1.465 restricts knowing Anthropic processing of the covered Work; NA-STRICT-1.1.465 adds a project-wide lifecycle condition against Anthropic products/services. They are not general bans on every closed-model provider and must not be combined on one copy.
+- **Two explicit restriction profiles:** NA-1.1.467 restricts knowing Anthropic processing of the covered Work; NA-STRICT-1.1.467 adds a project-wide lifecycle condition against Anthropic products/services. They are not general bans on every closed-model provider and must not be combined on one copy.
 - **Practical adoption controls:** the guides use immutable 40-character commit pinning, refuse silent overwrite, cover package metadata and self-hosted TDM signals, and warn adopters to preserve third-party LICENSE/SPDX notices and contributor rights.
 - **Auditable maintenance:** the repository includes a validator and CI, bilingual legal/policy/evidence documentation, compatibility warnings, an exclusion register, contributor guidance and dated upstream/Fork research.
 - **Accessible navigation:** ten full-language README introductions, a Traditional Chinese landing summary and a compatibility English entry point accompany the categorized licenses/, docs/ and readmes/ layout.
 
 These are repository-maintenance advantages, not claims that every custom clause is enforceable or compatible with every base license. CC0/Unlicense combinations remain explicitly high-risk; copyleft/additional-restriction compatibility requires independent legal review. The root GPL-3.0-only LICENSE applies to this repository material only to the extent its relevant rights holders have licensed it, and is not an NA template.
 
-## 3.2 Current release and commit-synchronized addenda (1.1.465)
+## 3.2 Current release and commit-synchronized addenda (1.1.467)
 
-- **All 30 current templates are synchronized.** Fifteen standard templates append `NA-1.1.465`; fifteen strict templates append `NA-STRICT-1.1.465`. Each profile has one canonical versioned master, byte-identical across its 15 complete templates.
+- **All 30 current templates are synchronized.** Fifteen standard templates append `NA-1.1.467`; fifteen strict templates append `NA-STRICT-1.1.467`. Each profile has one canonical versioned master, byte-identical across its 15 complete templates.
 - **Every project commit increments the project version.** The first two numbers follow the upstream MITNC baseline; the third is `git rev-list --count HEAD`. The same full version is embedded in both canonical addenda, both optional network modules, every current template's custom LicenseRef, the README/version files and validator.
 - **History remains inspectable.** NA-1.3 / NA-STRICT-1.0 and earlier network addenda are retained as historical snapshots; the current files are separately versioned. No previous irrevocable grant is retroactively rewritten.
 - **A new compatibility matrix guides selection.** It flags additional-restriction risks for GPL/LGPL/MPL/EPL and the public-domain dedication/waiver issue in CC0/Unlicense. It does not claim that a custom combination is OSI-approved, compatible or enforceable.
-- **The current standard and strict profiles remain separately selectable.** NA-1.1.465 defines the Work-specific Anthropic restriction and explicitly addresses selected ZDR/no-training/session modes. NA-STRICT-1.1.465 further names repository collaboration and governance activity within the Licensed Project lifecycle.
+- **The current standard and strict profiles remain separately selectable.** NA-1.1.467 defines the Work-specific Anthropic restriction and explicitly addresses selected ZDR/no-training/session modes. NA-STRICT-1.1.467 further names repository collaboration and governance activity within the Licensed Project lifecycle.
 
 ## 4. Acknowledgements and research influences
 
@@ -274,18 +274,18 @@ The project's differentiators remain 15 official base-license families, 30 compl
 
 ## 7. Anthropic investment-network extension and latest policy
 
-The current project version is **1.1.465**: the upstream baseline is 1.1 and the third component is the total number of commits reachable from this repository's HEAD (464 at this commit). Each subsequent main-branch commit increments that component by one. See [VERSIONING.md](VERSIONING.md). It is not an upstream release, Git tag or commit hash.
+The current project version is **1.1.467**: the upstream baseline is 1.1 and the third component is the total number of commits reachable from this repository's HEAD (464 at this commit). Each subsequent main-branch commit increments that component by one. See [VERSIONING.md](VERSIONING.md). It is not an upstream release, Git tag or commit hash.
 
-The cross-provider AI addenda previously introduced during version 1.1.461 have been withdrawn and removed. Current optional extensions are [NA-ANTHROPIC-NETWORK-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md) for one complete NA-1.1.465 base template, and [NA-ANTHROPIC-NETWORK-STRICT-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md) for one complete NA-STRICT-1.1.465 base template. Both preserve the specific Anthropic target while extending the Excluded Party network to Anthropic investors, those investors' other portfolio companies, and current/former network personnel. No general closed-model ban is added.
+The cross-provider AI addenda previously introduced during version 1.1.461 have been withdrawn and removed. Current optional extensions are [NA-ANTHROPIC-NETWORK-1.1.467](../licenses/NA-ANTHROPIC-NETWORK-1.1.467-ADDENDUM.md) for one complete NA-1.1.467 base template, and [NA-ANTHROPIC-NETWORK-STRICT-1.1.467](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.467-ADDENDUM.md) for one complete NA-STRICT-1.1.467 base template. Both preserve the specific Anthropic target while extending the Excluded Party network to Anthropic investors, those investors' other portfolio companies, and current/former network personnel. No general closed-model ban is added.
 
 The network definition deliberately has no minimum investment percentage or passive diversified-fund exception. It can therefore reach publicly traded portfolio companies where a covered investor holds a qualifying interest. Mere family, social or political association is not enough; the claimed connection must meet a defined legal/financial/role test and have verifiable evidence. See the bilingual [AI scope and reciprocity decision](AI-SCOPE-AND-RECIPROCITY.md).
 
 Latest upstream snapshot (2026-12-29): upstream main remains the only official branch at ae1b101. PR #230 merged documentation/TDMRep changes only; Issue #227 closed after maintainer interpretation. Issue #234 contains a renewed community preference for explicit No-Claude naming; Issues #90 and #211 remain contested, Issue #233 remains under-defined, and PR #54 remains an open community-tool proposal. PRs #195, #201, #214, #217 and #229 remain unmerged. None of these discussions makes a blanket closed-AI ban an upstream rule. Representative Fork and tool acknowledgements are recorded in [UPSTREAM.en.md](UPSTREAM.en.md); the sample is not exhaustive.
 
 
-## Current release review — 1.1.466 (2026-12-29)
+## Current release review — 1.1.467 (2026-12-29)
 
-The current catalog contains 30 complete, selectable templates: 15 standard and 15 strict. Each template retains its corresponding original license section byte-for-byte and ends with the exact canonical addendum for its edition. The 1.1.466 standard addendum adds an explicit, rights-limited rule for knowing output-only and derived-signal laundering; the strict addendum itemizes synthetic corpora, embeddings/indexes, tokenizer artifacts, model adapters/weights, reinforcement-learning trajectories, preference/reward signals, evaluation traces, scores, error analyses, red-team reports, patches, summaries, metadata and training recipes. The rule addresses intentional commission, funding, procurement or routing for an Excluded Party even where only results reach it, without asserting that every output is copyrightable or owned by the Rights Holder.
+The current catalog contains 30 complete, selectable templates: 15 standard and 15 strict. Each template retains its corresponding original license section byte-for-byte and ends with the exact canonical addendum for its edition. The 1.1.467 standard addendum adds an explicit, rights-limited rule for knowing output-only and derived-signal laundering; the strict addendum itemizes synthetic corpora, embeddings/indexes, tokenizer artifacts, model adapters/weights, reinforcement-learning trajectories, preference/reward signals, evaluation traces, scores, error analyses, red-team reports, patches, summaries, metadata and training recipes. The rule addresses intentional commission, funding, procurement or routing for an Excluded Party even where only results reach it, without asserting that every output is copyrightable or owned by the Rights Holder.
 
 **Project advantages:** (1) one source-of-truth addendum per edition, mirrored exactly in all 15 family templates; (2) the official base license is kept separate from the project-authored restriction text and validated against pinned SPDX List v3.29.0; (3) the same 15 families are available at two opt-in strictness levels; (4) full bilingual adoption, compatibility, legal and installation guidance; (5) reproducible versioning and CI checks for all 30 templates and their LicenseRefs; and (6) explicit boundaries for CC0/Unlicense, copyleft, contribution authority, hidden routing, ZDR and third-party intermediaries. None of these features guarantees enforceability or technical prevention.
 
