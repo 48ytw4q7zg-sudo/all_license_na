@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.468 — 2026-12-29 (installer fixture alignment and version synchronization)
+
+- Advanced the project version to 1.1.468, matching the 468 commits reachable from the versioned main-branch HEAD.
+- Updated the offline installer regression fixtures to validate the current standard and strict template identifiers and addendum markers; this fixes a stale 1.1.466 test fixture discovered by CI.
+- Reissued the standard, strict, and optional Anthropic-network canonical addenda with the new project version identifier only. No operative clause wording or legal obligations were added or removed.
+- Synchronized all 30 complete templates, custom LicenseRefs, full-language READMEs, and current installation, adoption, legal, strict-profile, scope, compatibility and project-map references. Official SPDX base-license sections remain unchanged.
+- The prior 1.1.467 maintenance snapshot is retained as history. This maintenance revision is not an upstream MITNC release, Git tag or GitHub Release.
+
 ## 1.1.467 — 2026-12-29 (version-only synchronization)
 
 - Bumped the project maintenance version from 1.1.466 to 1.1.467 because this is the 467th commit reachable from the versioned main-branch HEAD.

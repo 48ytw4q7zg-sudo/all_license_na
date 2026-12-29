@@ -34,6 +34,6 @@ The legacy `MITna-cs.md` and `NA-CS-1.0-addendum.md` files are preserved as hist
 See [LEGAL.md](LEGAL.md), [POLICY-DECISIONS.md](POLICY-DECISIONS.md), [STRICT-PROFILE.md](STRICT-PROFILE.md), and the selected complete template before adoption.
 
 
-## 1.1.466 additional restriction note
+## NA-1.1.466 additional restriction note
 
 The revised common addenda make the result-only / derived-signal anti-circumvention language more explicit across all 30 templates. This does not cure compatibility conflicts in copyleft or public-domain instruments. In particular, the CC0-1.0 and Unlicense source sections remain unchanged, including their dedication/waiver language; an appended custom restriction cannot restore rights already waived or irrevocably granted. Do not adopt those combinations where enforceable exclusion is essential.

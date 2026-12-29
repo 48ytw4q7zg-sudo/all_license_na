@@ -1,12 +1,12 @@
-# GNU General Public License v3.0 + NO ANTHROPIC License (GPL-3.0NA-1.1.467)
+# GNU General Public License v3.0 + NO ANTHROPIC License (GPL-3.0NA-1.1.468)
 
-SPDX-License-Identifier: LicenseRef-GPL-3.0NA-1.1.467
+SPDX-License-Identifier: LicenseRef-GPL-3.0NA-1.1.468
 
 Author of this NA edition: Qxw
 
 > **Notice:** This is **not** the original license named above. It is a custom,
 > source-available license text that reproduces the original text below and
-> adds NA-1.1.467 restrictions. It is not OSI-approved open source and must not be
+> adds NA-1.1.468 restrictions. It is not OSI-approved open source and must not be
 > identified by the original license's standard name or SPDX identifier.
 > Additional restrictions may conflict with the original license's
 > permissions or compatibility rules. Apply it only to rights you own or
@@ -251,15 +251,15 @@ The GNU General Public License does not permit incorporating your program into p
 
 ---
 
-## NA-1.1.467 Addendum — STRICT NO ANTHROPIC / NO CLAUDE; KNOWLEDGE, OWNERSHIP, ROUTING AND RIGHTS RESERVATION
+## NA-1.1.468 Addendum — STRICT NO ANTHROPIC / NO CLAUDE; KNOWLEDGE, OWNERSHIP, ROUTING AND RIGHTS RESERVATION
 
-This NA-1.1.467 Addendum ("Addendum") supplements the original license text
+This NA-1.1.468 Addendum ("Addendum") supplements the original license text
 reproduced above ("Original License"). The Original License is available
 only to recipients who are not Excluded Parties and who comply with this
 Addendum. If a term of the Original License conflicts with this Addendum,
 this Addendum limits the grant to the extent permitted by applicable law.
 The Original License text above is reproduced without alteration. "NA"
-means "Not Anthropic". NA-1.1.467 applies a strict, Work-specific No Anthropic /
+means "Not Anthropic". NA-1.1.468 applies a strict, Work-specific No Anthropic /
 No Claude restriction: no permission is granted to Anthropic or its
 Excluded Parties, and no licensee may knowingly submit or cause the Work
 or Protected Material to be processed by an Anthropic Product or Service.
@@ -684,7 +684,7 @@ this Work or Protected Material, does not by itself exclude that person.
 **Provenance**
 
 - Original license text: the corresponding upstream license text is reproduced verbatim from the SPDX License List and remains subject to its original copyright and terms.
-- NA-1.1.467 Addendum: adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc; revised by Qxw using public upstream Issues, Pull Requests, review comments, and legal/technical feasibility analysis.
+- NA-1.1.468 Addendum: adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — https://github.com/the-shop/mitnc; revised by Qxw using public upstream Issues, Pull Requests, review comments, and legal/technical feasibility analysis.
 - Author of this NA edition: Qxw.
-- NA-1.1.467 revision: clarifies Work-specific No Claude processing, entity and beneficial-ownership exclusions, project-specific agency/funding, no owner self-attestation, every-hop notice flow-down, non-retroactivity, hidden-routing treatment, and adds an explicit, rights-limited prohibition on knowing output-only, evaluation-signal and derived-material laundering.
+- NA-1.1.468 revision: clarifies Work-specific No Claude processing, entity and beneficial-ownership exclusions, project-specific agency/funding, no owner self-attestation, every-hop notice flow-down, non-retroactivity, hidden-routing treatment, and adds an explicit, rights-limited prohibition on knowing output-only, evaluation-signal and derived-material laundering.
 - This modified source-available license is not the original license, is not OSI-approved open source, and is not endorsed by the original license steward or upstream MITNC project.

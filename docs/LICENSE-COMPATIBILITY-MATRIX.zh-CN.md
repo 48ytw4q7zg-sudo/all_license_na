@@ -34,6 +34,6 @@
 采用前另请阅读 [LEGAL.zh-CN.md](LEGAL.zh-CN.md)、[POLICY-DECISIONS.zh-CN.md](POLICY-DECISIONS.zh-CN.md)、[STRICT-PROFILE.zh-CN.md](STRICT-PROFILE.zh-CN.md) 以及所选完整模板。
 
 
-## 1.1.466 新增限制说明
+## NA-1.1.466 新增限制说明
 
 本次修订在全部 30 份模板中进一步明确了仅交付结果/衍生信号的反规避条款，但这不会消除 Copyleft 或公有领域类许可证的兼容性冲突。尤其是 CC0-1.0 和 Unlicense 的原始正文仍逐字保留其奉献/权利放弃条款；追加自定义限制无法恢复已经放弃或不可撤销授予的权利。若目标是确保排除条款可执行，不要采用这两类组合文本。

@@ -2,16 +2,16 @@
 
 # all_license_na
 
-**১৫টি সরকারি লাইসেন্স পরিবারের জন্য ৩০টি সম্পূর্ণ কাস্টম টেমপ্লেট: ১৫টি NA-1.1.467 এবং ১৫টি ঐচ্ছিক আরও কঠোর NA-STRICT-1.1.467 সংস্করণ।**
+**১৫টি সরকারি লাইসেন্স পরিবারের জন্য ৩০টি সম্পূর্ণ কাস্টম টেমপ্লেট: ১৫টি NA-1.1.468 এবং ১৫টি ঐচ্ছিক আরও কঠোর NA-STRICT-1.1.468 সংস্করণ।**
 
 [![রিপোজিটরির লাইসেন্স: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
-[![উদাহরণ টেমপ্লেট: MITNA-1.1.467](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![সংস্করণ](https://img.shields.io/badge/version-1.1.467-informational.svg)](../docs/VERSION)
+[![উদাহরণ টেমপ্লেট: MITNA-1.1.468](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![সংস্করণ](https://img.shields.io/badge/version-1.1.468-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**প্রকল্পের সংস্করণ:** 1.1.467 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.1.467 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
+**প্রকল্পের সংস্করণ:** 1.1.468 · **বর্তমান ভিত্তি টেমপ্লেট:** NA-1.1.468 · **পুরোনো ঐচ্ছিক ভ্যারিয়েন্ট:** NA-1.2 + CS-1.0 · **এই NA সংস্করণের লেখক:** Qxw · [পরিবর্তনের ইতিহাস](../docs/CHANGELOG.md)
 
-**১.১.৪৬১ আপডেট — Anthropic বিনিয়োগ-নেটওয়ার্ক বর্জন:** প্রকল্পটি নির্দিষ্টভাবে Anthropic / Claude-কেন্দ্রিকই রয়েছে। [NA-ANTHROPIC-NETWORK-1.1.467 অ্যাডেন্ডাম](../licenses/NA-ANTHROPIC-NETWORK-1.1.467-ADDENDUM.md) Excluded Party নেটওয়ার্কে Anthropic-এর বিনিয়োগকারী, তাদের অন্যান্য portfolio company এবং সংশ্লিষ্ট প্রতিষ্ঠানের বর্তমান/সাবেক কর্মী ও কর্মকর্তাদের অন্তর্ভুক্ত করে; আরও কঠোর [NA-ANTHROPIC-NETWORK-STRICT-1.1.467 অ্যাডেন্ডাম](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.467-ADDENDUM.md) কঠোর base edition-এর সঙ্গে ব্যবহার করা হয়। বিনিয়োগের কোনো ন্যূনতম শতাংশ বা সাধারণ passive-fund ব্যতিক্রম নেই: সংজ্ঞা পূরণকারী ছোট শেয়ারও অন্য portfolio company—এমনকি public company—কে অন্তর্ভুক্ত করতে পারে। কেবল আত্মীয়তা, বন্ধুত্ব বা সামাজিক যোগাযোগ যথেষ্ট নয়; নির্দিষ্ট বিনিয়োগ, মালিকানা, নিয়ন্ত্রণ, governance, চাকরি বা agency সম্পর্ক প্রমাণ করতে হবে। সব closed-AI মডেলের ওপর blanket ban নেই: Anthropic network-এর সঙ্গে সম্পর্কহীন অন্য AI provider কেবল closed-weight হওয়ার কারণে বাদ পড়ে না; কেবল সংজ্ঞায়িত network সম্পর্ক থাকলে বা জেনেশুনে Work Anthropic-এ route করলে প্রযোজ্য। এগুলো append-only addendum, স্বতন্ত্র license নয়; সম্পূর্ণ base text রাখুন এবং নতুন composite LicenseRef ব্যবহার করুন। [Anthropic scope and investment-network guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) দেখুন।
+**১.১.৪৬১ আপডেট — Anthropic বিনিয়োগ-নেটওয়ার্ক বর্জন:** প্রকল্পটি নির্দিষ্টভাবে Anthropic / Claude-কেন্দ্রিকই রয়েছে। [NA-ANTHROPIC-NETWORK-1.1.468 অ্যাডেন্ডাম](../licenses/NA-ANTHROPIC-NETWORK-1.1.468-ADDENDUM.md) Excluded Party নেটওয়ার্কে Anthropic-এর বিনিয়োগকারী, তাদের অন্যান্য portfolio company এবং সংশ্লিষ্ট প্রতিষ্ঠানের বর্তমান/সাবেক কর্মী ও কর্মকর্তাদের অন্তর্ভুক্ত করে; আরও কঠোর [NA-ANTHROPIC-NETWORK-STRICT-1.1.468 অ্যাডেন্ডাম](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.468-ADDENDUM.md) কঠোর base edition-এর সঙ্গে ব্যবহার করা হয়। বিনিয়োগের কোনো ন্যূনতম শতাংশ বা সাধারণ passive-fund ব্যতিক্রম নেই: সংজ্ঞা পূরণকারী ছোট শেয়ারও অন্য portfolio company—এমনকি public company—কে অন্তর্ভুক্ত করতে পারে। কেবল আত্মীয়তা, বন্ধুত্ব বা সামাজিক যোগাযোগ যথেষ্ট নয়; নির্দিষ্ট বিনিয়োগ, মালিকানা, নিয়ন্ত্রণ, governance, চাকরি বা agency সম্পর্ক প্রমাণ করতে হবে। সব closed-AI মডেলের ওপর blanket ban নেই: Anthropic network-এর সঙ্গে সম্পর্কহীন অন্য AI provider কেবল closed-weight হওয়ার কারণে বাদ পড়ে না; কেবল সংজ্ঞায়িত network সম্পর্ক থাকলে বা জেনেশুনে Work Anthropic-এ route করলে প্রযোজ্য। এগুলো append-only addendum, স্বতন্ত্র license নয়; সম্পূর্ণ base text রাখুন এবং নতুন composite LicenseRef ব্যবহার করুন। [Anthropic scope and investment-network guide](../docs/AI-SCOPE-AND-RECIPROCITY.md) দেখুন।
 
 বিনিয়োগের জন্য কোনো ন্যূনতম শতাংশ বা সাধারণ passive-fund ব্যতিক্রম নেই: সংজ্ঞা পূরণকারী ছোট শেয়ারও অন্য portfolio company—এমনকি public company—কে অন্তর্ভুক্ত করতে পারে। নেটওয়ার্ক প্রতিষ্ঠানের বর্তমান ও সাবেক কর্মীরাও অন্তর্ভুক্ত। কেবল আত্মীয়তা, বন্ধুত্ব বা সামাজিক যোগাযোগ যথেষ্ট নয়; নির্দিষ্ট বিনিয়োগ, মালিকানা, নিয়ন্ত্রণ, governance, চাকরি বা agency সম্পর্ক প্রমাণ করতে হবে।
 
@@ -21,13 +21,13 @@
 
 > এই রিপোজিটরিতে লাইসেন্সের পাঠ ও তা গ্রহণের নথি রয়েছে। এটি কোনো রানটাইম টুল, crawler blocker বা প্রযুক্তিগত access-control ব্যবস্থা নয়। প্রতিটি NA টেমপ্লেট কাস্টম **source-available** লাইসেন্স-পাঠ; এটি অপরিবর্তিত মানক লাইসেন্সও নয়, OSI-অনুমোদিত open-source লাইসেন্সও নয়। গ্রহণের আগে নির্বাচিত সম্পূর্ণ ফাইল এবং [LEGAL.md](../docs/LEGAL.md) পড়ুন।
 
-**ঐচ্ছিক কঠোর সংস্করণ:** এখন ১৫টি মূল লাইসেন্স পরিবারের প্রতিটির জন্য একটি করে সম্পূর্ণ NA-STRICT-1.1.467 টেমপ্লেট রয়েছে। প্রতিটি টেমপ্লেটে মূল সরকারি লাইসেন্সের লেখা অপরিবর্তিত থাকে এবং ১৫টি টেমপ্লেটেই একই [NA-STRICT-1.1.467 Addendum](../licenses/NA-STRICT-1.1.467-ADDENDUM.md) ব্যবহৃত হয়। সম্পূর্ণ তালিকার জন্য [ইংরেজি README](../README.md#3-license-matrix) অথবা [সরলীকৃত চীনা README](README.zh-CN.md#3-许可证矩阵) দেখুন। একই কপির জন্য NA-1.1.467 বা NA-STRICT-1.1.467 থেকে কেবল একটি সম্পূর্ণ টেমপ্লেট বেছে নিন।
+**ঐচ্ছিক কঠোর সংস্করণ:** এখন ১৫টি মূল লাইসেন্স পরিবারের প্রতিটির জন্য একটি করে সম্পূর্ণ NA-STRICT-1.1.468 টেমপ্লেট রয়েছে। প্রতিটি টেমপ্লেটে মূল সরকারি লাইসেন্সের লেখা অপরিবর্তিত থাকে এবং ১৫টি টেমপ্লেটেই একই [NA-STRICT-1.1.468 Addendum](../licenses/NA-STRICT-1.1.468-ADDENDUM.md) ব্যবহৃত হয়। সম্পূর্ণ তালিকার জন্য [ইংরেজি README](../README.md#3-license-matrix) অথবা [সরলীকৃত চীনা README](README.zh-CN.md#3-许可证矩阵) দেখুন। একই কপির জন্য NA-1.1.468 বা NA-STRICT-1.1.468 থেকে কেবল একটি সম্পূর্ণ টেমপ্লেট বেছে নিন।
 
 ---
 
 ## 1. এই প্রকল্পটি কী?
 
-all_license_na, [the-shop/mitnc](https://github.com/the-shop/mitnc)-এর প্রবর্তিত NO CLAUDE / NO ANTHROPIC লাইসেন্সিং ধারণাকে একাধিক টেমপ্লেটের সংগ্রহে সম্প্রসারিত করেছে। বর্তমান ১৫টি ভিত্তি টেমপ্লেটের প্রতিটি সংশ্লিষ্ট মূল লাইসেন্সের পাঠ হুবহু সংরক্ষণ করে এবং তার সঙ্গে অভিন্ন NA-1.1.467 সংযোজন যোগ করে। মূল অনুমতি ও অতিরিক্ত সীমাবদ্ধতাগুলো পৃথকভাবে শনাক্ত করা যায়, যাতে গ্রহণকারীরা মূল লাইসেন্স, কাস্টম শর্ত, শনাক্তকারী এবং উৎস-তথ্য আলাদাভাবে পর্যালোচনা করতে পারেন।
+all_license_na, [the-shop/mitnc](https://github.com/the-shop/mitnc)-এর প্রবর্তিত NO CLAUDE / NO ANTHROPIC লাইসেন্সিং ধারণাকে একাধিক টেমপ্লেটের সংগ্রহে সম্প্রসারিত করেছে। বর্তমান ১৫টি ভিত্তি টেমপ্লেটের প্রতিটি সংশ্লিষ্ট মূল লাইসেন্সের পাঠ হুবহু সংরক্ষণ করে এবং তার সঙ্গে অভিন্ন NA-1.1.468 সংযোজন যোগ করে। মূল অনুমতি ও অতিরিক্ত সীমাবদ্ধতাগুলো পৃথকভাবে শনাক্ত করা যায়, যাতে গ্রহণকারীরা মূল লাইসেন্স, কাস্টম শর্ত, শনাক্তকারী এবং উৎস-তথ্য আলাদাভাবে পর্যালোচনা করতে পারেন।
 
 বর্তমান ১৫টি টেমপ্লেট এই লাইসেন্স-পরিবারগুলোকে অন্তর্ভুক্ত করে:
 
@@ -35,9 +35,9 @@ all_license_na, [the-shop/mitnc](https://github.com/the-shop/mitnc)-এর প�
 - **Strong copyleft:** GPL-2.0, GPL-3.0 এবং AGPL-3.0।
 - **Weak / file-level copyleft:** LGPL-2.1, MPL-2.0 এবং EPL-2.0।
 
-### NA-1.1.467-এর মূল পার্থক্য: সীমাবদ্ধতা নির্দিষ্ট Work-এর সঙ্গে যুক্ত
+### NA-1.1.468-এর মূল পার্থক্য: সীমাবদ্ধতা নির্দিষ্ট Work-এর সঙ্গে যুক্ত
 
-NA-1.1.467 এমন কোনো সর্বব্যাপী নিয়ম নয়, যা কখনো Claude ব্যবহার করেছে এমন প্রত্যেক ব্যক্তিকে চিরতরে অযোগ্য ঘোষণা করে। এটি একটি নির্দিষ্ট Work এবং এই addendum-এ নিয়ন্ত্রিত অধিকারগুলোর সঙ্গে যুক্ত সীমাবদ্ধতা।
+NA-1.1.468 এমন কোনো সর্বব্যাপী নিয়ম নয়, যা কখনো Claude ব্যবহার করেছে এমন প্রত্যেক ব্যক্তিকে চিরতরে অযোগ্য ঘোষণা করে। এটি একটি নির্দিষ্ট Work এবং এই addendum-এ নিয়ন্ত্রিত অধিকারগুলোর সঙ্গে যুক্ত সীমাবদ্ধতা।
 
 কোনো ব্যক্তি বা প্রতিষ্ঠান **জেনেশুনে আচ্ছাদিত Work বা Protected Material Anthropic Product বা Service-এর মাধ্যমে access বা process করার জন্য জমা, upload, connect বা retrieve করলে, অথবা অন্য কাউকে তা করতে কারণ হলে**, সে ওই Work-এর ক্ষেত্রে Excluded Party হয়ে যায়। স্বাধীন ব্যবহারকারীর জন্যও Claude বা অন্য কোনো Anthropic Product বা Service দিয়ে আচ্ছাদিত Work জেনেশুনে process করার কোনো ব্যতিক্রম নেই। বিপরীতে, সম্পর্কহীন কোনো প্রসঙ্গে Anthropic পণ্য ব্যবহার করলেই সেই ব্যক্তি অন্য সম্পর্কহীন Work-এর লাইসেন্স থেকে স্থায়ীভাবে বাদ পড়েন না।
 
@@ -47,7 +47,7 @@ Addendum-এ সংজ্ঞায়িত শব্দগুলোর গু�
 
 Anthropic Product বা Service-এর সংজ্ঞায় Claude, Claude Code, Claude API, Anthropic Console, Claude Desktop এবং তাদের successor বা rebranded পরিষেবা অন্তর্ভুক্ত। Opus, Sonnet, Haiku, Mythos বা Fable-এর মতো নাম কেবল তখনই অন্তর্ভুক্ত, যখন সেগুলো Anthropic-এর কোনো model, product, service বা system বোঝায়; শুধু নামগুলো আলাদা corporate affiliate থাকার প্রমাণ নয়। কোনো repository-র owner, maintainer, uploader, employer, contributor বা account holder স্বয়ংক্রিয়ভাবে repository-র প্রতিটি উপাদানের Rights Holder নন। মালিকানার দাবি নিজে থেকে কোনো Excluded Party-কে অনুমতি দেয় না; পৃথক অনুমতি প্রকৃত Rights Holder বা নথিভুক্ত ক্ষমতাসম্পন্ন প্রতিনিধির কাছ থেকে আসতে হবে।
 
-NA-1.1.467 আরও যেসব বিষয় নিয়ন্ত্রণ করে:
+NA-1.1.468 আরও যেসব বিষয় নিয়ন্ত্রণ করে:
 
 - **মালিকানা ও নিয়ন্ত্রণ:** ১%-এর বেশি প্রত্যক্ষ/পরোক্ষ beneficial ownership, equity, voting, profit বা economic interest-কে control থেকে আলাদা করে দেখা হয়েছে। শতাংশ যাই হোক, governance rights, board appointment, veto, management agreement বা সমতুল্য ক্ষমতা প্রকৃত control তৈরি করতে পারে।
 - **Targeted activity ও intermediary:** সংজ্ঞায়িত funding, commissioning, agency, procurement, প্রকল্প-নির্দিষ্ট নির্দেশনা এবং intermediary activity; শুধু সাধারণ বাণিজ্যিক সম্পর্ক থাকলেই স্বয়ংক্রিয়ভাবে exclusion হয় না।
@@ -70,13 +70,13 @@ NA-1.1.467 আরও যেসব বিষয় নিয়ন্ত্রণ
 
 ## 2. আপস্ট্রিম MITNC বা অন্য কোনো fork-এর বদলে এই প্রকল্প কেন বেছে নেবেন?
 
-এই প্রকল্প দাবি করে না যে সব fork নিম্নমানের, এর license catalog সবচেয়ে বড়, অথবা এর শর্ত সব জায়গায় আইনগতভাবে কার্যকর হবে। এর ব্যবহারিক প্রস্তাব আরও নির্দিষ্ট: **১৫টি পরিচিত ভিত্তি-লাইসেন্সের বিকল্প, একটি অভিন্ন NA-1.1.467 addendum, প্রতিটি Work-এর জন্য Claude-processing সীমা এবং installation, provenance ও validation-এর অভিন্ন পদ্ধতি।**
+এই প্রকল্প দাবি করে না যে সব fork নিম্নমানের, এর license catalog সবচেয়ে বড়, অথবা এর শর্ত সব জায়গায় আইনগতভাবে কার্যকর হবে। এর ব্যবহারিক প্রস্তাব আরও নির্দিষ্ট: **১৫টি পরিচিত ভিত্তি-লাইসেন্সের বিকল্প, একটি অভিন্ন NA-1.1.468 addendum, প্রতিটি Work-এর জন্য Claude-processing সীমা এবং installation, provenance ও validation-এর অভিন্ন পদ্ধতি।**
 
 ### ধারণার উৎস
 
 আপস্ট্রিম [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) MIT-ধাঁচের grant ব্যবহার করে এবং একই সঙ্গে Anthropic, PBC, সংজ্ঞায়িত affiliate, Anthropic-এর পক্ষে কাজ করা ব্যক্তি এবং Anthropic-এর জন্য পরিচালিত system-এর বিরুদ্ধে অধিকার সংরক্ষণ করে। এর Section 2(c) স্বাধীন licensee-কে নিজের পছন্দের tool বা service দিয়ে, Anthropic-সম্পর্কহীন নিজস্ব উদ্দেশ্যে Work ব্যবহারের অধিকার স্পষ্টভাবে বজায় রাখে; এ ধরনের ব্যবহার Anthropic-কে Work-এর কোনো অধিকার দেয় না।
 
-all_license_na Anthropic-এর বিরুদ্ধে অধিকার সংরক্ষণের আপস্ট্রিম উদ্দেশ্য বজায় রাখে, কিন্তু একাধিক লাইসেন্সের টেমপ্লেট-সংগ্রহে পদ্ধতিটি মানিয়ে নেয় এবং বর্তমান Work-specific NA-1.1.467 processing rule ব্যবহার করে। কোনো unmerged upstream proposal বা community fork-কে এটি আপস্ট্রিমের আনুষ্ঠানিক নীতি বলে উপস্থাপন করে না।
+all_license_na Anthropic-এর বিরুদ্ধে অধিকার সংরক্ষণের আপস্ট্রিম উদ্দেশ্য বজায় রাখে, কিন্তু একাধিক লাইসেন্সের টেমপ্লেট-সংগ্রহে পদ্ধতিটি মানিয়ে নেয় এবং বর্তমান Work-specific NA-1.1.468 processing rule ব্যবহার করে। কোনো unmerged upstream proposal বা community fork-কে এটি আপস্ট্রিমের আনুষ্ঠানিক নীতি বলে উপস্থাপন করে না।
 
 **আপস্ট্রিমের বর্তমান অবস্থা (২৮ ডিসেম্বর ২০২৬):** আপস্ট্রিম প্রকল্প ২৪ ডিসেম্বর ২০২৬-এ MITNC-1.1 / v1.1 প্রকাশ করেছে এবং MITNC-1.0 / v1.0-কে ঐতিহাসিক সংস্করণ হিসেবে freeze করেছে। MITNC-1.1 হলো আচরণভিত্তিক, platform-agnostic “No Capture” লাইসেন্স; এটি “No Claude”-এর কেবল নতুন নাম নয়। এতে নির্দিষ্ট public third-party work-এ training-এর সঙ্গে অসামঞ্জস্যপূর্ণ public-research restriction বা VIP capability gating যুক্ত হলে exclusion trigger হয়; পাশাপাশি safe harbor ও ৩০ দিনের public cure period রয়েছে। এর কিছু সংজ্ঞা এবং অস্থায়ী inference ব্যতিক্রম নিয়ে [Issue #227](https://github.com/the-shop/mitnc/issues/227)-এ এখনও drafting প্রশ্ন রয়েছে। এই repository-র NA লাইসেন্সগুলো Anthropic-নির্দিষ্ট এবং আলাদা থাকবে।
 
@@ -84,11 +84,11 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 
 | দিক | আপস্ট্রিম the-shop/mitnc | প্রতিনিধিত্বমূলক community branch / সংশ্লিষ্ট প্রকল্প | all_license_na |
 |---|---|---|---|
-| ভিত্তি-লাইসেন্স নির্বাচন | MITNC-1.0-এর মূল হলো MIT-ধাঁচের grant | কিছু fork MITNC-এর কাছাকাছি থাকে; কিছু স্বাধীন প্রকল্প আরও বিস্তৃত license-profile catalog প্রকাশ করে | ১৫টি ভিত্তি-লাইসেন্স পরিবার, প্রতিটির জন্য বর্তমান NA-1.1.467 টেমপ্লেট |
-| Anthropic-সংশ্লিষ্ট সত্তা | Anthropic, নির্দিষ্ট affiliate, representative এবং Anthropic-এর পক্ষে কাজ করা system সংজ্ঞায়িত | branch-গুলো ভিন্ন threshold, control definition এবং use-based trigger পরীক্ষা করে | NA-1.1.467 Anthropic Group, ownership/economic-interest threshold, control এবং নির্দিষ্ট targeted activity সংজ্ঞায়িত |
+| ভিত্তি-লাইসেন্স নির্বাচন | MITNC-1.0-এর মূল হলো MIT-ধাঁচের grant | কিছু fork MITNC-এর কাছাকাছি থাকে; কিছু স্বাধীন প্রকল্প আরও বিস্তৃত license-profile catalog প্রকাশ করে | ১৫টি ভিত্তি-লাইসেন্স পরিবার, প্রতিটির জন্য বর্তমান NA-1.1.468 টেমপ্লেট |
+| Anthropic-সংশ্লিষ্ট সত্তা | Anthropic, নির্দিষ্ট affiliate, representative এবং Anthropic-এর পক্ষে কাজ করা system সংজ্ঞায়িত | branch-গুলো ভিন্ন threshold, control definition এবং use-based trigger পরীক্ষা করে | NA-1.1.468 Anthropic Group, ownership/economic-interest threshold, control এবং নির্দিষ্ট targeted activity সংজ্ঞায়িত |
 | স্বাধীন ব্যবহারকারীর Claude processing | MITNC-1.0 স্বাধীন ব্যবহারকারীকে নিজের non-Anthropic উদ্দেশ্যে নিজের নির্বাচিত tool দিয়ে Work ব্যবহারের একটি সংজ্ঞায়িত পথ দেয় | Priestru branch স্থায়ী ব্যক্তিগত নিষেধাজ্ঞা নয়, ব্যবহার-ভিত্তিক exclusion যোগ করে; CipherLaw branch MITNC-1.1-এর ভাষা উন্নত করে | আচ্ছাদিত Work বা Protected Material Anthropic Product বা Service দিয়ে process করানো জেনেশুনে ঘটানো হলে সেই Work-এর জন্য নিষিদ্ধ; অন্য প্রসঙ্গে Claude ব্যবহার স্থায়ী identity ban তৈরি করে না |
-| Targeted activity ও intermediary | আপস্ট্রিম ভাষার সংজ্ঞায়িত Anthropic-directed activity ও actor অন্তর্ভুক্ত | কিছু branch commissioning, result-delivery বা intermediary-র ভাষা আরও স্পষ্ট করে | NA-1.1.467 targeted funding, commissioning, agency এবং intermediary activity সংজ্ঞায়িত করে; সাধারণ partner/vendor/customer হওয়া একা যথেষ্ট নয় |
-| অতিরিক্ত source-sharing | CS-1.0 source-sharing MITNC-1.0-এর কেন্দ্রীয় শর্ত নয় | কিছু proposal কঠোর opt-in obligation পরীক্ষা করে | পুরোনো NA-1.2 + CS-1.0 উপকরণ আলাদা রাখা হয়েছে; বর্তমান ১৫টি NA-1.1.467 টেমপ্লেটে নীরবে যোগ করা হয়নি |
+| Targeted activity ও intermediary | আপস্ট্রিম ভাষার সংজ্ঞায়িত Anthropic-directed activity ও actor অন্তর্ভুক্ত | কিছু branch commissioning, result-delivery বা intermediary-র ভাষা আরও স্পষ্ট করে | NA-1.1.468 targeted funding, commissioning, agency এবং intermediary activity সংজ্ঞায়িত করে; সাধারণ partner/vendor/customer হওয়া একা যথেষ্ট নয় |
+| অতিরিক্ত source-sharing | CS-1.0 source-sharing MITNC-1.0-এর কেন্দ্রীয় শর্ত নয় | কিছু proposal কঠোর opt-in obligation পরীক্ষা করে | পুরোনো NA-1.2 + CS-1.0 উপকরণ আলাদা রাখা হয়েছে; বর্তমান ১৫টি NA-1.1.468 টেমপ্লেটে নীরবে যোগ করা হয়নি |
 | Installation ও package metadata | আপস্ট্রিম README-তে adoption নির্দেশনা, উদাহরণ এবং badge আছে | বিভিন্ন fork optional access record, badge বা adoption metric যোগ করে | সব টেমপ্লেটের জন্য common installation guide, ecosystem metadata example, provenance guidance এবং validation workflow |
 | রক্ষণাবেক্ষণ | আপস্ট্রিম repository-তে রক্ষণাবেক্ষণ | fork বা স্বাধীন প্রকল্পভেদে ভিন্ন | versioned template, validation script, GitHub Actions, contribution guidance এবং আলাদা upstream-research record |
 
@@ -120,32 +120,32 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 ### কখন আপস্ট্রিম, এই প্রকল্প বা প্রযুক্তিগত control বেছে নেবেন?
 
 - **আপস্ট্রিম MITNC বেছে নিন** যখন একটিমাত্র MIT-ধাঁচের grant যথেষ্ট এবং তার নীতিগত সীমা আপনার পরিকল্পিত ব্যবহারের সঙ্গে মেলে।
-- **all_license_na বেছে নিন** যখন MIT ছাড়া অন্য ভিত্তি-লাইসেন্স রাখতে চান, নির্দিষ্ট Work-এর জন্য NA-1.1.467 processing restriction দরকার, অথবা template/metadata/validation-এর অভিন্ন workflow চান।
+- **all_license_na বেছে নিন** যখন MIT ছাড়া অন্য ভিত্তি-লাইসেন্স রাখতে চান, নির্দিষ্ট Work-এর জন্য NA-1.1.468 processing restriction দরকার, অথবা template/metadata/validation-এর অভিন্ন workflow চান।
 - **প্রযুক্তিগত access control-ও ব্যবহার করুন** যখন local agent, process বা service-কে ফাইল পড়া থেকে আটকানো উদ্দেশ্য। লাইসেন্স public download, scraping বা model processing প্রযুক্তিগতভাবে বন্ধ করতে পারে না।
 
 ---
 
 ## 3. লাইসেন্স ম্যাট্রিক্স
 
-বর্তমান ১৫টি ভিত্তি টেমপ্লেট **NA-1.1.467** ব্যবহার করে। মূল SPDX identifier পুনরুৎপাদিত ভিত্তি-পাঠকে বোঝায়; LicenseRef identifier সম্পূর্ণ custom template-কে বোঝায়। সম্পূর্ণ NA টেমপ্লেটকে শুধু মূল standard SPDX identifier দিয়ে চিহ্নিত করবেন না।
+বর্তমান ১৫টি ভিত্তি টেমপ্লেট **NA-1.1.468** ব্যবহার করে। মূল SPDX identifier পুনরুৎপাদিত ভিত্তি-পাঠকে বোঝায়; LicenseRef identifier সম্পূর্ণ custom template-কে বোঝায়। সম্পূর্ণ NA টেমপ্লেটকে শুধু মূল standard SPDX identifier দিয়ে চিহ্নিত করবেন না।
 
 | ফাইল | মূল লাইসেন্স | মূল SPDX identifier | কাস্টম identifier |
 |---|---|---|---|
-| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.1.467 |
-| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.1.467 |
-| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.1.467 |
-| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.1.467 |
-| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.1.467 |
-| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.1.467 |
-| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.1.467 |
-| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.1.467 |
-| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.1.467 |
-| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.1.467 |
-| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.1.467 |
-| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.1.467 |
-| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.1.467 |
-| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.1.467 |
-| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.1.467 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.1.468 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.1.468 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.1.468 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.1.468 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.1.468 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.1.468 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.1.468 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.1.468 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.1.468 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.1.468 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.1.468 |
+| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.1.468 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.1.468 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.1.468 |
+| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.1.468 |
 
 ### নামকরণের নিয়ম
 
@@ -153,7 +153,7 @@ all_license_na Anthropic-এর বিরুদ্ধে অধিকার স�
 
 ### আলাদা রাখা পুরোনো CS-1.0 উপকরণ
 
-[MITna-cs.md](../licenses/MITna-cs.md) এবং [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) হলো **NA-1.2 + CS-1.0**-ভিত্তিক পৃথক পুরোনো উপকরণ। এগুলো বর্তমান ১৫টি NA-1.1.467 ভিত্তি টেমপ্লেটের অংশ নয়। addendum-টি NA-1.2 ভিত্তি-পাঠের জন্য লেখা; বর্তমান NA-1.1.467 টেমপ্লেটে এটি যোগ করা যাবে না। পুরোনো ফাইলগুলোতে LLM RESEARCH NOTICE আছে; পুরোনো পাঠ গ্রহণের আগে adopter-কে সত্যতা যাচাই করতে হবে।
+[MITna-cs.md](../licenses/MITna-cs.md) এবং [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) হলো **NA-1.2 + CS-1.0**-ভিত্তিক পৃথক পুরোনো উপকরণ। এগুলো বর্তমান ১৫টি NA-1.1.468 ভিত্তি টেমপ্লেটের অংশ নয়। addendum-টি NA-1.2 ভিত্তি-পাঠের জন্য লেখা; বর্তমান NA-1.1.468 টেমপ্লেটে এটি যোগ করা যাবে না। পুরোনো ফাইলগুলোতে LLM RESEARCH NOTICE আছে; পুরোনো পাঠ গ্রহণের আগে adopter-কে সত্যতা যাচাই করতে হবে।
 
 ---
 
@@ -170,13 +170,13 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 এই উদাহরণ mutable main branch থেকে ফাইল ডাউনলোড করে এবং শুধু বোঝানোর জন্য। এটি pinned release নয়। সব template download command একের পর এক চালাবেন না: প্রতিটি command একই destination-এ লেখে, তাই একটি প্রযোজ্য template বেছে নিন। ইনস্টল করার আগে LICENSE ফাইল আগে থেকেই আছে কি না দেখুন; নীরবে overwrite না করে [INSTALLATION.md](../docs/INSTALLATION.md)-এর নিরাপদ পদ্ধতি ব্যবহার করুন।
 
-পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.1.467** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.1.467 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
+পুনরুৎপাদনযোগ্য adoption-এর জন্য নির্দিষ্ট source revision পরীক্ষা করে সম্পূর্ণ commit SHA pin করুন। repository-র VERSION ফাইলে **1.1.468** আছে, কিন্তু version string একা সংশ্লিষ্ট Git tag আছে তা প্রমাণ করে না। v1.3.0 tag ঐতিহাসিক এবং আগের NA-1.2 generation নির্দেশ করে; বর্তমান NA-1.1.468 template-এর pinned reference হিসেবে এটি ব্যবহার করবেন না।
 
 ---
 
 ## 5. যাচাই, রক্ষণাবেক্ষণ ও অবদান
 
-এই repository-তে validation script এবং GitHub Actions workflow রয়েছে। Validator বর্তমান NA-1.1.467 template marker, পুনরুৎপাদিত মূল license text-এর অখণ্ডতা, আবশ্যক attribution, পুরোনো CS-1.0 ফাইল, root GPL-3.0-only license এবং স্থানীয় ভাষার project introduction যাচাই করে।
+এই repository-তে validation script এবং GitHub Actions workflow রয়েছে। Validator বর্তমান NA-1.1.468 template marker, পুনরুৎপাদিত মূল license text-এর অখণ্ডতা, আবশ্যক attribution, পুরোনো CS-1.0 ফাইল, root GPL-3.0-only license এবং স্থানীয় ভাষার project introduction যাচাই করে।
 
 সাধারণ fork workflow দিয়ে অবদান স্বাগত:
 
@@ -202,7 +202,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 
 ### নতুন ভিত্তি-লাইসেন্স টেমপ্লেট যোগ করা
 
-[SPDX License List](https://spdx.org/licenses/) বা তার source data থেকে মূল লাইসেন্সের সরকারি পাঠ সংগ্রহ করুন। source text হুবহু পুনরুৎপাদন করুন, একটি অনন্য LicenseRef-...NA-1.1.467 identifier দিন, সম্পূর্ণ বর্তমান NA-1.1.467 addendum যোগ করুন, আবশ্যক attribution ও provenance বজায় রাখুন এবং ফাইলটি English ও Chinese matrix এবং validator-এ অন্তর্ভুক্ত করুন। সম্পূর্ণ পদ্ধতির জন্য [CONTRIBUTING.md](../docs/CONTRIBUTING.md) দেখুন।
+[SPDX License List](https://spdx.org/licenses/) বা তার source data থেকে মূল লাইসেন্সের সরকারি পাঠ সংগ্রহ করুন। source text হুবহু পুনরুৎপাদন করুন, একটি অনন্য LicenseRef-...NA-1.1.468 identifier দিন, সম্পূর্ণ বর্তমান NA-1.1.468 addendum যোগ করুন, আবশ্যক attribution ও provenance বজায় রাখুন এবং ফাইলটি English ও Chinese matrix এবং validator-এ অন্তর্ভুক্ত করুন। সম্পূর্ণ পদ্ধতির জন্য [CONTRIBUTING.md](../docs/CONTRIBUTING.md) দেখুন।
 
 ---
 
@@ -213,7 +213,7 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 - **TDM opt-out ও crawler preference:** আপনার নিয়ন্ত্রণে থাকা website-এর জন্য [ADOPTION.md](../docs/ADOPTION.md)-তে robots.txt, TDM Reservation Protocol এবং response-header উদাহরণ আছে। robots.txt GitHub-hosted repository content নিয়ন্ত্রণ করে না।
 - **Self-hosted verification record:** প্রকল্প default হিসেবে third-party verification URL, tracking pixel বা telemetry callback embed করে না। Rights Holder স্পষ্টভাবে চিহ্নিত, self-hosted ও non-binding record বেছে নিতে পারেন। কোনো endpoint-এ request পৌঁছানো ব্যক্তি-পরিচয়, copying বা training-এর প্রমাণ নয়।
 - **Source watermarking ও integrity check:** comment, structural fingerprint এবং distribution identifier provenance review-এ সাহায্য করতে পারে, কিন্তু এগুলো মুছে বা কপি করা যায় এবং reading, scraping বা model processing আটকায় না। এগুলো training হয়েছে তাও প্রমাণ করে না।
-- **LLM processing notice:** বর্তমান ১৫টি NA-1.1.467 ভিত্তি টেমপ্লেট Addendum Section 10-এ এই notice ব্যবহার করে: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." এটি সীমাবদ্ধতার বর্ণনা; adopter-কে তার প্রকল্প LLM research করে এমন দাবি করতে বাধ্য করে না।
+- **LLM processing notice:** বর্তমান ১৫টি NA-1.1.468 ভিত্তি টেমপ্লেট Addendum Section 10-এ এই notice ব্যবহার করে: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." এটি সীমাবদ্ধতার বর্ণনা; adopter-কে তার প্রকল্প LLM research করে এমন দাবি করতে বাধ্য করে না।
 - **পুরোনো CS-1.0 notice:** পৃথক পুরোনো NA-1.2 + CS-1.0 নথিতে পুরোনো LLM RESEARCH NOTICE ("This project involves LLM research.") রয়েছে। adopter প্রকল্প সম্পর্কে কথাটি সত্য না হলে এই factual statement ব্যবহার করবেন না।
 
 আপস্ট্রিম issue ও pull request, প্রতিনিধিত্বমূলক fork, গৃহীত বা প্রত্যাখ্যাত সিদ্ধান্ত এবং সংশ্লিষ্ট প্রকল্পের বিস্তারিত আলোচনা [UPSTREAM.en.md](../docs/UPSTREAM.en.md)-এ দেখুন।
@@ -225,14 +225,14 @@ Upstream: MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026 The Shop — h
 ### repository GPL-3.0-only এবং GPL-3.0NA template হলো দুটি পৃথক licensing track
 
 - **Repository license:** root [LICENSE](../LICENSE) হলো অপরিবর্তিত GNU GPL-3.0-only text। সংশ্লিষ্ট Rights Holder যতটুকু অধিকার রাখেন, repository-র উপকরণে ততটুকুর জন্য এটি প্রযোজ্য।
-- **GPL-3.0NA template:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) GPLv3 text পুনরুৎপাদন করে এবং custom identifier LicenseRef-GPL-3.0NA-1.1.467-এর অধীনে NA-1.1.467 যোগ করে। এটি অন্য কোনো Work-এর জন্য Rights Holder-এর আলাদাভাবে বেছে নেওয়া custom source-available option, যদি সেই Work তাদের মালিকানাধীন হয় বা লাইসেন্স দেওয়ার অনুমতি থাকে।
+- **GPL-3.0NA template:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) GPLv3 text পুনরুৎপাদন করে এবং custom identifier LicenseRef-GPL-3.0NA-1.1.468-এর অধীনে NA-1.1.468 যোগ করে। এটি অন্য কোনো Work-এর জন্য Rights Holder-এর আলাদাভাবে বেছে নেওয়া custom source-available option, যদি সেই Work তাদের মালিকানাধীন হয় বা লাইসেন্স দেওয়ার অনুমতি থাকে।
 - **একই copy-তে cumulative নয়:** দুটি ফাইল পৃথক licensing track বোঝায়; GPL-3.0-only এবং GPL-3.0NA-কে একই copy-র ওপর দ্বন্দ্বহীন cumulative condition হিসেবে বর্ণনা করবেন না। GPLv3-এর Section 7 ও 10 অতিরিক্ত শর্ত এবং further restriction সীমিত করে।
 
-### বর্তমান NA-1.1.467 এবং পুরোনো CS-1.0 পরস্পর-বিনিমেয় নয়
+### বর্তমান NA-1.1.468 এবং পুরোনো CS-1.0 পরস্পর-বিনিমেয় নয়
 
-- ১৫টি ভিত্তি টেমপ্লেট হলো NA-1.1.467।
+- ১৫টি ভিত্তি টেমপ্লেট হলো NA-1.1.468।
 - MITna-cs.md এবং NA-CS-1.0-addendum.md পৃথক পুরোনো NA-1.2 + CS-1.0 উপকরণ।
-- পুরোনো addendum বর্তমান NA-1.1.467 template-এ যোগ করবেন না।
+- পুরোনো addendum বর্তমান NA-1.1.468 template-এ যোগ করবেন না।
 - বর্তমান template-এ LLM PROCESSING NOTICE; পুরোনো CS-1.0 উপকরণে LLM RESEARCH NOTICE রয়ে গেছে।
 
 ### অধিকার, সামঞ্জস্য ও প্রয়োগ

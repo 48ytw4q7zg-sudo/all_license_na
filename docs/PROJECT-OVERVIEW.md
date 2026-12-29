@@ -4,7 +4,7 @@
 **Maintainer / author of this NA edition:** Qxw  
 **Upstream inspiration:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
-This guide explains the reorganized repository layout, the project's differentiators, and the upstream/community work that has informed the research. The root intentionally keeps the two principal entry files (`LICENSE` and `README.md`); license templates, non-license deployment examples, language pages and supporting documentation are grouped under `licenses/`, `templates/`, `readmes/` and `docs/` respectively. Resources under `templates/` are helper examples, not license text. It is descriptive documentation, not a license grant, legal opinion, endorsement, or claim that every referenced branch has been merged.
+This guide explains the reorganized repository layout, the project's differentiators, and the upstream/community work that has informed the research. Historical 1.1.465 template snapshots remain archived and are not the current editions. The root intentionally keeps the two principal entry files (`LICENSE` and `README.md`); license templates, non-license deployment examples, language pages and supporting documentation are grouped under `licenses/`, `templates/`, `readmes/` and `docs/` respectively. Resources under `templates/` are helper examples, not license text. It is descriptive documentation, not a license grant, legal opinion, endorsement, or claim that every referenced branch has been merged.
 
 ## 1. Repository map
 

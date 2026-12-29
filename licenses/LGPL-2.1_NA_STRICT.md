@@ -1,12 +1,12 @@
-# GNU Lesser General Public License v2.1 + NO ANTHROPIC License (LGPL-2.1NA-Strict-1.1.467)
+# GNU Lesser General Public License v2.1 + NO ANTHROPIC License (LGPL-2.1NA-Strict-1.1.468)
 
-SPDX-License-Identifier: LicenseRef-LGPL-2.1NA-Strict-1.1.467
+SPDX-License-Identifier: LicenseRef-LGPL-2.1NA-Strict-1.1.468
 
 Author of this NA edition: Qxw
 
 > **Notice:** This is **not** the original license named above. It is a custom,
 > source-available license text that reproduces the original text below and
-> adds NA-STRICT-1.1.467 restrictions. It is not OSI-approved open source and must not be
+> adds NA-STRICT-1.1.468 restrictions. It is not OSI-approved open source and must not be
 > identified by the original license's standard name or SPDX identifier.
 > Additional restrictions may conflict with the original license's
 > permissions or compatibility rules. Apply it only to rights you own or
@@ -195,13 +195,13 @@ That's all there is to it!
 
 ---
 
-## NA-STRICT-1.1.467 Addendum — NO ANTHROPIC ACCESS, NO CLAUDE PROCESSING AND NO ANTHROPIC-PRODUCT USE IN THE LICENSED PROJECT
+## NA-STRICT-1.1.468 Addendum — NO ANTHROPIC ACCESS, NO CLAUDE PROCESSING AND NO ANTHROPIC-PRODUCT USE IN THE LICENSED PROJECT
 
-This NA-STRICT-1.1.467 Addendum ("Addendum") supplements the unmodified original license text reproduced immediately above ("Original License"). The combined text is a custom, source-available license selected voluntarily by the relevant Rights Holder. It is not the standard Original License, is not an OSI-approved open-source license, and must be identified by the custom `LicenseRef-` shown at the beginning of the complete template.
+This NA-STRICT-1.1.468 Addendum ("Addendum") supplements the unmodified original license text reproduced immediately above ("Original License"). The combined text is a custom, source-available license selected voluntarily by the relevant Rights Holder. It is not the standard Original License, is not an OSI-approved open-source license, and must be identified by the custom `LicenseRef-` shown at the beginning of the complete template.
 
-The Original License text above must remain exactly as published by its authoritative source. This Addendum is the only project-authored restriction layer in this strict edition and is intended to be identical in every NA-STRICT-1.1.467 template in this repository. If the Original License and this Addendum conflict, this Addendum limits the grant only to the extent the relevant Rights Holder owns or controls the affected rights and applicable law permits the limitation. No text here creates rights that the Rights Holder does not own, restores rights already irrevocably granted, or guarantees enforceability in every jurisdiction.
+The Original License text above must remain exactly as published by its authoritative source. This Addendum is the only project-authored restriction layer in this strict edition and is intended to be identical in every NA-STRICT-1.1.468 template in this repository. If the Original License and this Addendum conflict, this Addendum limits the grant only to the extent the relevant Rights Holder owns or controls the affected rights and applicable law permits the limitation. No text here creates rights that the Rights Holder does not own, restores rights already irrevocably granted, or guarantees enforceability in every jurisdiction.
 
-NA-STRICT-1.1.467 is a deliberately stringent, Anthropic-specific option. It adds both (1) a prohibition on knowingly allowing Anthropic systems to access or process the Work and (2) a separate condition prohibiting the use of Anthropic products or services in the development, build, test, deployment, operation, maintenance or support of a Licensed Project. It does not impose a blanket ban on every closed-weight AI provider. Unrelated personal use of Claude on unrelated material is outside this Addendum.
+NA-STRICT-1.1.468 is a deliberately stringent, Anthropic-specific option. It adds both (1) a prohibition on knowingly allowing Anthropic systems to access or process the Work and (2) a separate condition prohibiting the use of Anthropic products or services in the development, build, test, deployment, operation, maintenance or support of a Licensed Project. It does not impose a blanket ban on every closed-weight AI provider. Unrelated personal use of Claude on unrelated material is outside this Addendum.
 
 ### 1. DEFINITIONS
 
@@ -313,7 +313,7 @@ and even when the user believes that no complete source file was included.
 
 6.4 A mere public repository, website or package-registry listing does not grant an Excluded Party permission or imply consent to Prohibited Processing. Publication alone does not authorize an Excluded Party to access or use the Work. A licensee must not deliberately direct, submit, or purport to license the Work to an Excluded Party.
 
-6.5 When redistributing, copying, adapting or creating a derivative of this NA-STRICT-1.1.467 template or its Addendum, the redistributor must retain prominent acknowledgement of the all_license_na project at https://github.com/48ytw4q7zg-sudo/all_license_na, its NA-edition author Qxw, and the upstream MIT + NO CLAUDE / NO ANTHROPIC licensing concept from The Shop at https://github.com/the-shop/mitnc. This template-attribution requirement concerns reuse of the NA license text; it does not require adding these credits to unrelated works that merely select the license without reproducing or adapting its text.
+6.5 When redistributing, copying, adapting or creating a derivative of this NA-STRICT-1.1.468 template or its Addendum, the redistributor must retain prominent acknowledgement of the all_license_na project at https://github.com/48ytw4q7zg-sudo/all_license_na, its NA-edition author Qxw, and the upstream MIT + NO CLAUDE / NO ANTHROPIC licensing concept from The Shop at https://github.com/the-shop/mitnc. This template-attribution requirement concerns reuse of the NA license text; it does not require adding these credits to unrelated works that merely select the license without reproducing or adapting its text.
 
 ### 7. STOP, TERMINATION AND REMEDIATION
 
@@ -333,7 +333,7 @@ and even when the user believes that no complete source file was included.
 
 ### 8. PRIOR RIGHTS; NO RETROACTIVE REVOCATION; NO AUTOMATIC SUNSET
 
-8.1 This Addendum applies only to the Work and rights for which the relevant Rights Holder validly adopts this exact NA-STRICT-1.1.467 version, and only from the date that version is made available for the Work. It does not retroactively revoke, rewrite or terminate a valid, irrevocable grant made under an earlier license version.
+8.1 This Addendum applies only to the Work and rights for which the relevant Rights Holder validly adopts this exact NA-STRICT-1.1.468 version, and only from the date that version is made available for the Work. It does not retroactively revoke, rewrite or terminate a valid, irrevocable grant made under an earlier license version.
 
 8.2 The Rights Holder may publish a later version for new contributions, updates or releases, but may apply it only to rights the Rights Holder owns or is authorized to license. No automatic sunset or expiration date is implied. Any future withdrawal or relaxation must be stated in a new, explicit written version for future licensing and does not silently rewrite prior grants.
 
@@ -385,5 +385,5 @@ THE WORK AND THIS ADDENDUM ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, E
 
 ---
 
-**NA-STRICT-1.1.467 provenance:** The original license section in each template is reproduced from the corresponding official/SPDX source without alteration. The NA-STRICT-1.1.467 Addendum is the common, project-authored restriction text maintained by all_license_na. The exact text of this Addendum must be identical in every NA-STRICT-1.1.467 template.  
+**NA-STRICT-1.1.468 provenance:** The original license section in each template is reproduced from the corresponding official/SPDX source without alteration. The NA-STRICT-1.1.468 Addendum is the common, project-authored restriction text maintained by all_license_na. The exact text of this Addendum must be identical in every NA-STRICT-1.1.468 template.  
 **NA-edition author:** Qxw · **Upstream concept:** The Shop / MITNC · **Project:** https://github.com/48ytw4q7zg-sudo/all_license_na
