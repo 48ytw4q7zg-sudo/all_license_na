@@ -1,6 +1,6 @@
 # Upstream Review, Fork Comparison and Acknowledgements
 
-**Reviewed: 2026-12-21**  
+**Reviewed: 2026-12-29**  
 **Project:** [48ytw4q7zg-sudo/all_license_na](https://github.com/48ytw4q7zg-sudo/all_license_na)  
 **Upstream:** [the-shop/mitnc](https://github.com/the-shop/mitnc)
 
@@ -945,3 +945,39 @@ Fork and tool sampling remains representative rather than exhaustive. External a
 The project version is now **1.1.461** (upstream baseline 1.1 plus local maintenance revision 461). Its policy update withdraws the temporary cross-provider AI modules and adds the Anthropic-specific capital/personnel network addenda. The no-minimum investment test is intentionally broad and may include publicly traded portfolio companies; the scope guide explains the evidence standard and practical impact. This is a project-authored choice, not an upstream MITNC amendment.
 
 Fork and tooling review remains representative, not exhaustive. Acknowledgements are not endorsements, verified adoption totals or legal determinations.
+
+## 19. Incremental review — 2026-12-29 UTC: latest Fork proposal status and implementation boundaries
+
+**Snapshot:** the upstream official branch listing still contains only `main`, at [`ae1b101db4b537710ae8634c95a265a903932d22`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22). No newer official upstream branch or LICENSE-changing merge was found in this review. The current upstream root LICENSE remains MITNC-1.1; MITNC-1.0 remains frozen historical text. Fork branches below are contributor branches, not official upstream branches.
+
+### 19.1 New comments and status updates
+
+- **[Issue #234](https://github.com/the-shop/mitnc/issues/234)** remains open. Its latest comment, posted 2026-12-29, argues that the No-Claude identity should be explicit and suggests a separate child profile. This is a community opinion, not a merged amendment or maintainer-issued license version. This repository already retains an explicitly Anthropic-specific No-Anthropic / No-Claude policy and does not need to change its target in response to the comment.
+- **[Issue #235](https://github.com/the-shop/mitnc/issues/235)** asks what help the upstream maintainers need. It is a community coordination question, not a license drafting proposal.
+- **[Issue #233](https://github.com/the-shop/mitnc/issues/233)** still provides only a brief suggestion to include other companies such as OpenAI. It contains no covered-party definition, objective trigger, evidence standard, safe harbor, notice process or operative text. Do not expand the current Anthropic-specific LicenseRefs from this suggestion.
+- **[Issue #90](https://github.com/the-shop/mitnc/issues/90)** continues to host conflicting views. Recent comments usefully distinguish input-side permission for training/fine-tuning/distillation/RAG and related processing from separate post-deployment reciprocity such as weights-or-data disclosure. Those are distinct legal and policy modules; neither a blanket closed-model ban nor a weights/data obligation is adopted into NA-1.3 or NA-STRICT-1.0.
+- **[Issue #211](https://github.com/the-shop/mitnc/issues/211)** remains a separate behavioral-reciprocity proposal. It still lacks a complete objective comparator, defined covered parties/affiliates, attribution method, evidence burden, notice/cure process and jurisdiction-specific safe harbors. Do not merge its high-level idea into the present Anthropic network clauses.
+
+### 19.2 Open contributor branches and proposals
+
+| Item | Status / contribution checked | Project decision |
+|---|---|---|
+| [PR #54](https://github.com/the-shop/mitnc/pull/54), fork [`aya71404/mitnc:patch-1`](https://github.com/aya71404/mitnc/tree/patch-1) | Still open and unmerged; latest fork head checked as `e4ec69c7d751b77381ff7b1adc8e77a211a40554`. Its discussion and [no-claude/guard commit `837d17e`](https://github.com/no-claude/guard/commit/837d17e) document MITNC-1.1 support and a safer `scrub-history` flow: dry-run by default, refuse shallow clones/dirty worktrees, back up refs, preserve unaffected commit IDs/signatures, update refs atomically, verify tree hashes, report signature loss, print rollback and `--force-with-lease` instructions, and never auto-push. | Acknowledge and document the safeguards. Do not integrate the CLI or execute history rewriting. History rewrite is destructive, can invalidate commits/tags and downstream clones, and requires explicit rights-holder/operator authorization. |
+| [PR #195](https://github.com/the-shop/mitnc/pull/195), fork [`HezyyyCode/mitnc:clarify-mitnc-1.0`](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0) | Still open; proposes clearer party/product distinctions and grant/flow-down language for MITNC-1.0. The actual patch is not a safe source to copy wholesale because it combines inconsistent version context and conflicting license material. | The useful legal-person versus technical-system distinction is already implemented in the NA addenda. No unmerged text is copied or treated as upstream policy. |
+| [PR #214](https://github.com/the-shop/mitnc/pull/214), [PNAL-1.0](https://github.com/LoopyBrainie/PNAL) | Still open; a separate permissive No-Anthropic license architecture with its own processing/ZDR choices. | Not an official base license or a drop-in addendum. Its broader ZDR/session exception would weaken the current strict option; not adopted. |
+| [PR #201](https://github.com/the-shop/mitnc/pull/201) | Still open; proposes BSD/ISC/zlib/Boost additions and PatentNC. | ISC and zlib are already included after verification against pinned SPDX v3.29.0; BSD-2-Clause, BSD-3-Clause and Boost BSL-1.0 were already present. PatentNC is independently drafted and is not official Apache-2.0 text. |
+| [PR #217](https://github.com/the-shop/mitnc/pull/217) | Still open; proposes an automatic, reason-free appeal rejection clause with satirical wording. | Rejected as an operative clause: it lacks a fair notice/review process and is not a meaningful license remedy. |
+| [PR #229](https://github.com/the-shop/mitnc/pull/229) | Still open at review; proposes deleting the upstream LICENSE, README and version files without a replacement license. | Destructive and not a safe license amendment; not adopted. |
+
+### 19.3 What was adopted, and what was not turned into license text
+
+- The merged [PR #230](https://github.com/the-shop/mitnc/pull/230) remains documentation-only. Its practical TDMRep deployment, third-party SPDX preservation, platform-ToS separation and artifact-bound provenance ideas are reflected in this repository's adoption guidance. The TDMRep `tdm-policy` field is now documented as pointing to an HTML page or ODRL JSON/JSON-LD policy, not a raw `text/plain` URL under §5.2.
+- The PR #54 history-rewrite safety principles are recorded as an optional external practice. They do not authorize this repository to rewrite another adopter's repository, strip identities, rewrite signatures or bulk-relicense code.
+- The current repository's 15 SPDX families / 30 complete base templates, two canonical base addenda, and two optional Anthropic network modules remain the project's own selectable architecture. No community PR has been merged into the upstream LICENSE as a new operative restriction in this review.
+- The network modules remain deliberately broad: there is no minimum investment percentage or general passive-fund exception, and current/former personnel of qualifying network entities may be covered. Their evidence/notice limitations and public-company impact must remain conspicuous in the README and scope guide. No rule should infer a qualifying link solely from rumor, shared affiliation, a model brand, family or social contact.
+
+### 19.4 Maintainer and contributor acknowledgements
+
+Thanks to [lotar](https://github.com/lotar) for clarifying the published MITNC-1.1 text and for merging PR #230's documentation contribution; [yun1091724578](https://github.com/yun1091724578) for the TDMRep deployment proposal; [aya71404](https://github.com/aya71404) for the community adoption/history tool work; [ajowens001](https://github.com/ajowens001) for the shallow-clone, ref-backup, tree-hash and rollback review; [HezyyyCode](https://github.com/HezyyyCode) and [LoopyBrainie](https://github.com/LoopyBrainie) for alternative drafting/PNAL proposals; and [suiren0219](https://github.com/suiren0219) for the base-license family comparison. Acknowledgement means the contribution was reviewed, not that an open PR was merged, endorsed or adopted as license text.
+
+This remains a representative review, not an exhaustive audit of every fork, branch or comment. Open proposals may change; current status was checked on 2026-12-29.

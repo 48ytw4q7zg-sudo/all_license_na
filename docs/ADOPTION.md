@@ -67,6 +67,8 @@ For a site you control, a `/.well-known/tdmrep.json` file may publish a text-and
 
 The example is a site-wide reservation. For path-specific rules, follow the specification's matching and precedence rules rather than assuming every path inherits the root entry. Validate the deployed response, not only the file in Git:
 
+When using the optional `tdm-policy` property, point it to a human-readable HTML policy page (for example, the license page) or a machine-readable ODRL JSON/JSON-LD policy. Under TDMRep §5.2, a raw `text/plain` URL is not a valid policy representation. Keep the manifest's syntax aligned with the current Community Group specification.
+
 ~~~bash
 curl -fsSI https://<your-domain>/ | grep -i '^TDM-Reservation:'
 curl -fsS https://<your-domain>/.well-known/tdmrep.json | python -m json.tool
@@ -170,3 +172,11 @@ For releases that need stronger provenance, consider signing the actual archive 
 For adopters who want the existing Anthropic-specific exclusion to reach Anthropic's capital and personnel network, the project offers [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) for a complete NA-1.3 base template and [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) for a complete NA-STRICT-1.0 base template. Append one full matching module to one full base template, preserve both official source text and the existing NA addendum, and use a new composite LicenseRef.
 
 The extended network includes direct/indirect Anthropic investors, other portfolio companies in which those investors have held a qualifying interest, and current/former personnel in the defined network. There is no minimum investment percentage or general passive-fund exception; a small public-market interest may bring a portfolio company into scope. An unrelated AI provider is not excluded merely because its model is closed-weight. See [AI scope and investment-network decision](AI-SCOPE-AND-RECIPROCITY.md) and the [legal guide](LEGAL.md) before adoption.
+
+## 11. External adoption and history-rewrite tools
+
+The community [no-claude/guard](https://github.com/no-claude/guard) project is an optional, independent tool; it is not a dependency of this repository and is not an official upstream license component. Its `scrub-history` work demonstrates useful safeguards: preview/dry-run by default, refuse shallow clones and dirty worktrees, back up all refs, preserve unaffected commit identities where possible, verify resulting tree hashes, report dropped commit/tag signatures, update refs atomically, and print rollback / `--force-with-lease` instructions without pushing automatically. These safeguards are relevant whenever an adopter independently decides to rewrite repository history.
+
+This repository does not run identity removal, mass relicensing, or history rewriting for adopters. Rewriting Git history can invalidate commit IDs, signed commits/tags, branch protections and downstream clones. Never run a destructive mode merely because an automated contributor scan reports a possible identity or trailer; first inspect the exact commits and obtain the authority/consent needed for the affected repository. Back up the repository and every relevant ref, test the restore path, and review the diff before any push.
+
+Robots rules and provider-published IP/CIDR lists apply to the crawlers and network endpoints they identify. They do not block a model API invoked through a cloud reseller or another provider's platform, and they do not prove whether an API prompt was retained or used for training. Review the model provider's current retention and processing terms separately.
