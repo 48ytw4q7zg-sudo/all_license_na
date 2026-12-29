@@ -31,7 +31,7 @@ all_license_na 将 [the-shop/mitnc](https://github.com/the-shop/mitnc) 提出的
 
 当前 15 个标准 NA-1.3 模板覆盖：
 
-- **宽松许可证：** MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause 和 BSL-1.0。
+- **宽松许可证：** MIT、Apache-2.0、BSD-2-Clause、BSD-3-Clause、BSL-1.0、ISC 和 zlib。
 - **公有领域奉献 / 权利放弃类文本：** CC0-1.0 和 Unlicense。
 - **强 Copyleft：** GPL-2.0、GPL-3.0 和 AGPL-3.0。
 - **弱 Copyleft：** LGPL-2.1、MPL-2.0 和 EPL-2.0（MPL 和 EPL 采用文件级 Copyleft 机制）。
@@ -94,7 +94,6 @@ all_license_na 刻意采取不同的、明确针对 Anthropic 的路径：覆盖
 | 独立用户推理 | MITNC-1.1 第 2(d) 节允许独立用户对第三方 AI 服务进行狭义临时会话推理，不额外授予保留/训练权；MITNC-1.0 曾允许更宽的独立工具选择 | PNAL 提出不同的宽松许可架构和 ZDR 路径，不是上游标准修订 | NA-1.3 不允许独立用户明知地将本作品提交给 Anthropic 处理；与作品无关的 Claude 使用不会永久排除个人 |
 | 可选严格版本 | 当前 MITNC-1.1 没有同等的完整项目生命周期严格版；Strict 方案仍是独立提案 | LeonardoKidd / DeepSpaceGo Strict 提案及 PR #214 PNAL 采用不同结构，均非上游已合并规则 | NA-STRICT-1.0 是单独选择的完整模板，禁止在被许可项目全生命周期使用 Anthropic 产品/服务；NETWORK-STRICT 是独立可选附加模块 |
 | 投资/人员网络 | MITNC-1.1 不使用仅针对 Anthropic 的命名投资网络黑名单 | Issue #52 和新网络提案讨论对任何持股者的排除及其举证问题 | 可选 NA 网络模块不设最低投资比例，也无一般被动基金例外；具体证据要求和上市公司被覆盖的影响均已披露 |
-
 | 定向活动与中介 | 按上游原文覆盖 Anthropic 定向活动及定义中的相关主体 | 部分分支进一步明确委托、结果交付和中介活动 | NA-1.3 定义定向资助、委托、代理及中介活动，同时明确普通合作伙伴、供应商或客户身份本身不会自动触发排除 |
 | 源码共享扩展 | CS-1.0 源码共享不是 MITNC-1.0 的核心条件 | 部分提案探索更严格的选择加入义务 | 保留独立命名的历史 NA-1.2 + CS-1.0 材料，不将其悄悄加入当前 15 个 NA-1.3 模板 |
 | 安装与包元数据 | 上游 README 提供采用说明；PR #57 提出 Hub 元数据，PR #62 改进安全安装 | Fork 增加可选追踪端点、采用量统计，以及 license-switch 等工具 | 为整套模板提供 POSIX/PowerShell 防覆盖安装说明、可复现 SHA 指引、UTF-8 占位符处理、生态元数据和 Hugging Face 自定义许可证字段，并配套验证流程 |
