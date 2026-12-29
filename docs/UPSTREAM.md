@@ -944,3 +944,39 @@ Fork 和工具抽样仍是代表性样本，不是穷尽列表。外部采用者
 本项目版本现为 **1.1.461**（上游基线 1.1 + 本地维护修订 461）。本次政策更新撤回此前的跨供应商 AI 模块，新增针对 Anthropic 资本/人员网络的附加条款。无最低比例的投资测试刻意保持宽泛，可能涵盖公开上市投资组合公司；适用范围指南说明了证据标准和实际影响。这是本项目自行作出的政策选择，不是上游 MITNC 修订。
 
 Fork 和工具审查仍是代表性样本，不是穷尽调查。致谢不代表背书、经核验的采用总数或法律认定。
+
+## 19. 2026-12-29 UTC 增量复核：最新 Fork 提案状态与采用边界
+
+**快照：** 上游官方分支列表仍只有 `main`，位于 [`ae1b101db4b537710ae8634c95a265a903932d22`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。本轮未发现更新的官方上游分支或修改 LICENSE 的新合并。上游根目录当前许可证仍为 MITNC-1.1；MITNC-1.0 继续冻结为历史文本。下文的 Fork 分支均为贡献者分支，不是上游官方分支。
+
+### 19.1 新评论与状态更新
+
+- **[Issue #234](https://github.com/the-shop/mitnc/issues/234)** 仍开放。其最新评论发表于 2026-12-29，主张明确保留 No-Claude 目标，并提出可另设子版本。这是社区意见，不是已合并的许可证修订，也不是维护者发布的新版本。本项目已经保留明确针对 Anthropic 的 No-Anthropic / No-Claude 政策，不因该评论改变目标。
+- **[Issue #235](https://github.com/the-shop/mitnc/issues/235)** 询问上游维护者需要什么帮助，属于社区协作问题，不是许可证起草提案。
+- **[Issue #233](https://github.com/the-shop/mitnc/issues/233)** 仍只有一句建议扩大到 OpenAI 等其他公司；没有受覆盖主体定义、客观触发条件、证据标准、安全港、通知流程或可审查的条款正文。不得据此扩大当前 Anthropic 专项 LicenseRef。
+- **[Issue #90](https://github.com/the-shop/mitnc/issues/90)** 仍包含相互冲突的意见。近期评论有价值的一点，是区分输入侧训练/微调/蒸馏/RAG 等处理授权，与模型部署后的权重或数据披露等互惠义务。二者属于不同的法律与政策模块；NA-1.3 和 NA-STRICT-1.0 均未因此加入一概禁止闭源模型或必须公开权重/数据的规则。
+- **[Issue #211](https://github.com/the-shop/mitnc/issues/211)** 仍是独立的行为互惠提案，尚缺完整客观比较标准、受约束主体/关联方定义、归因方式、举证责任、通知/补救流程及依司法辖区适用的安全港。不得把其高层构想直接并入现有 Anthropic 网络条款。
+
+### 19.2 仍开放的贡献者分支与提案
+
+| 项目 | 本轮检查状态/贡献 | 本项目决定 |
+|---|---|---|
+| [PR #54](https://github.com/the-shop/mitnc/pull/54)，Fork [`aya71404/mitnc:patch-1`](https://github.com/aya71404/mitnc/tree/patch-1) | 仍开放、未合并；本轮核对的 Fork head 为 `e4ec69c7d751b77381ff7b1adc8e77a211a40554`。讨论及 [no-claude/guard 提交 `837d17e`](https://github.com/no-claude/guard/commit/837d17e) 记录了 MITNC-1.1 支持和更安全的 `scrub-history` 流程：默认 dry-run、拒绝浅克隆/脏工作区、备份 refs、保留未受影响的提交 ID/签名、原子更新 refs、验证 tree hash、报告签名损失、打印回滚与 `--force-with-lease` 指令，并且不自动推送。 | 致谢并记录安全设计；不集成 CLI，也不执行历史重写。历史重写具有破坏性，可能使提交/标签和下游克隆失效，需要采用者/运营者明确授权。 |
+| [PR #195](https://github.com/the-shop/mitnc/pull/195)，Fork [`HezyyyCode/mitnc:clarify-mitnc-1.0`](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0) | 仍开放；针对 MITNC-1.0 提议区分法律主体与产品，并澄清授权/逐级传递。实际补丁混有不一致版本上下文和相互冲突的许可证材料，不适合整份复制。 | 法律主体与技术系统的区分已体现在 NA 附加条款中；不复制未合并文本，也不称其为上游现行政策。 |
+| [PR #214](https://github.com/the-shop/mitnc/pull/214)，[PNAL-1.0](https://github.com/LoopyBrainie/PNAL) | 仍开放；独立的宽松 No-Anthropic 许可证架构，具有自己的处理/ZDR 选择。 | 不是官方基础许可证，也不是可直接插入的附加条款。其更宽的 ZDR/会话例外会削弱当前严格选项，因此不采纳。 |
+| [PR #201](https://github.com/the-shop/mitnc/pull/201) | 仍开放；提议增加 BSD/ISC/zlib/Boost 变体及 PatentNC。 | 本项目已从固定 SPDX v3.29.0 核实 ISC/zlib；BSD-2-Clause、BSD-3-Clause 与 Boost BSL-1.0 已在目录中。PatentNC 是独立起草文本，不是官方 Apache-2.0。 |
+| [PR #217](https://github.com/the-shop/mitnc/pull/217) | 仍开放；提出自动、不给理由的申诉拒绝条款，措辞具有讽刺性质。 | 不作为有效条款采用：缺少可靠通知/复核程序，也不是可执行的许可证救济设计。 |
+| [PR #229](https://github.com/the-shop/mitnc/pull/229) | 本轮检查时仍开放；提议删除上游 LICENSE、README 和版本文件，且不提供替代许可证。 | 具有破坏性，不是安全的许可证修订，不采纳。 |
+
+### 19.3 哪些内容被吸收，哪些没有成为许可证正文
+
+- 已合并的 [PR #230](https://github.com/the-shop/mitnc/pull/230) 仍仅是文档更新。其 TDMRep 部署、保留第三方 SPDX、区分平台服务条款和将来源证明绑定到实际发布产物等经验已反映在本项目采用指南。TDMRep 的 `tdm-policy` 字段现明确说明应指向 HTML 页面或 ODRL JSON/JSON-LD；依照 §5.2，不能用原始 `text/plain` URL 作为政策表示。
+- PR #54 的 Git 历史重写安全经验作为外部可选做法记录，不授权本仓库改写其他采用者的仓库、删除身份、重写签名或批量重新许可。
+- 本仓库现有 15 个 SPDX 家族、30 份完整基础模板、两份基础规范附加条款和两份可选 Anthropic 网络附加模块，仍属于本项目自行维护的选择体系。本轮没有任何社区 PR 被上游合并为新的有效许可证限制条款。
+- 网络附加模块仍是刻意宽泛的选项：不设最低投资比例或一般被动基金例外，符合定义的投资网络实体现任/前任人员也可能被覆盖。README 和范围指南必须显著提示其举证/通知边界及可能纳入上市公司的影响；不得仅凭传闻、共同社交关系、模型品牌、亲属或普通关联推定符合条件。
+
+### 19.4 维护者与贡献者致谢
+
+感谢 [lotar](https://github.com/lotar) 对已发布 MITNC-1.1 文本的解释并合并 PR #230 文档贡献；感谢 [yun1091724578](https://github.com/yun1091724578) 提出 TDMRep 部署文档；感谢 [aya71404](https://github.com/aya71404) 开发社区采用/历史工具；感谢 [ajowens001](https://github.com/ajowens001) 审查浅克隆、refs 备份、tree hash 和回滚安全；感谢 [HezyyyCode](https://github.com/HezyyyCode) 与 [LoopyBrainie](https://github.com/LoopyBrainie) 提出不同的起草/PNAL 方案；感谢 [suiren0219](https://github.com/suiren0219) 对基础许可证家族的比较建议。致谢表示相关贡献已被审阅，不代表 PR 已合并、已获背书或已作为许可证正文采纳。
+
+本次仍为代表性审查，并非对所有 Fork、分支或评论的穷尽审计。开放提案可能继续变化；状态按 2026-12-29 核对。
