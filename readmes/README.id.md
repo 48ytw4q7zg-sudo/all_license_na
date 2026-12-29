@@ -2,16 +2,16 @@
 
 # all_license_na
 
-**30 templat khusus lengkap untuk 15 keluarga lisensi resmi: 15 edisi NA-1.3 dan 15 edisi opsional yang lebih ketat, NA-STRICT-1.0.**
+**30 templat khusus lengkap untuk 15 keluarga lisensi resmi: 15 edisi NA-1.1.465 dan 15 edisi opsional yang lebih ketat, NA-STRICT-1.1.465.**
 
 [![Lisensi repositori: GPL-3.0-only](https://img.shields.io/badge/Repository%20license-GPL--3.0--only-blue.svg)](../LICENSE)
-[![Templat contoh: MITNA-1.3](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
-[![Versi](https://img.shields.io/badge/version-1.1.464-informational.svg)](../docs/VERSION)
+[![Templat contoh: MITNA-1.1.465](https://img.shields.io/badge/Example%20template-MITNA--1.3-red.svg)](../licenses/MIT_NA.md)
+[![Versi](https://img.shields.io/badge/version-1.1.465-informational.svg)](../docs/VERSION)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
-**Versi proyek:** 1.1.464 · **Templat dasar saat ini:** NA-1.3 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](../docs/CHANGELOG.md)
+**Versi proyek:** 1.1.465 · **Templat dasar saat ini:** NA-1.1.465 · **Varian legacy opsional:** NA-1.2 + CS-1.0 · **Penulis edisi NA ini:** Qxw · [Catatan perubahan](../docs/CHANGELOG.md)
 
-**Pembaruan 1.1.461 — pengecualian jaringan investasi Anthropic:** Proyek ini tetap secara khusus menargetkan Anthropic / Claude. Adendum [NA-ANTHROPIC-NETWORK-1.0](../licenses/NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md) memperluas jaringan Pihak yang Dikecualikan ke investor Anthropic, perusahaan portofolio lain milik investor tersebut, serta personel aktif maupun mantan personel entitas jaringan; adendum yang lebih ketat [NA-ANTHROPIC-NETWORK-STRICT-1.0](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md) dipasangkan dengan edisi dasar yang ketat. Tidak ada ambang minimum persentase investasi atau pengecualian umum untuk dana pasif: kepemilikan kecil yang memenuhi definisi dapat memasukkan perusahaan portofolio lain, termasuk perusahaan publik. Hubungan keluarga, pertemanan, atau sosial saja tidak cukup; harus ada hubungan investasi, kepemilikan, kontrol, tata kelola, pekerjaan, atau keagenan yang terdefinisi dan dapat dibuktikan. Tidak ada larangan menyeluruh terhadap semua AI tertutup: penyedia lain yang tidak terkait jaringan Anthropic tidak dikecualikan hanya karena bobot modelnya tertutup; aturan berlaku hanya jika penyedia itu memenuhi definisi jaringan atau dengan sadar merutekan Work ke Anthropic. Ini adalah adendum tambahan, bukan lisensi mandiri; pertahankan teks dasar sepenuhnya dan gunakan LicenseRef gabungan yang baru. Baca [panduan cakupan Anthropic dan jaringan investasi](../docs/AI-SCOPE-AND-RECIPROCITY.md).
+**Pembaruan 1.1.461 — pengecualian jaringan investasi Anthropic:** Proyek ini tetap secara khusus menargetkan Anthropic / Claude. Adendum [NA-ANTHROPIC-NETWORK-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md) memperluas jaringan Pihak yang Dikecualikan ke investor Anthropic, perusahaan portofolio lain milik investor tersebut, serta personel aktif maupun mantan personel entitas jaringan; adendum yang lebih ketat [NA-ANTHROPIC-NETWORK-STRICT-1.1.465](../licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md) dipasangkan dengan edisi dasar yang ketat. Tidak ada ambang minimum persentase investasi atau pengecualian umum untuk dana pasif: kepemilikan kecil yang memenuhi definisi dapat memasukkan perusahaan portofolio lain, termasuk perusahaan publik. Hubungan keluarga, pertemanan, atau sosial saja tidak cukup; harus ada hubungan investasi, kepemilikan, kontrol, tata kelola, pekerjaan, atau keagenan yang terdefinisi dan dapat dibuktikan. Tidak ada larangan menyeluruh terhadap semua AI tertutup: penyedia lain yang tidak terkait jaringan Anthropic tidak dikecualikan hanya karena bobot modelnya tertutup; aturan berlaku hanya jika penyedia itu memenuhi definisi jaringan atau dengan sadar merutekan Work ke Anthropic. Ini adalah adendum tambahan, bukan lisensi mandiri; pertahankan teks dasar sepenuhnya dan gunakan LicenseRef gabungan yang baru. Baca [panduan cakupan Anthropic dan jaringan investasi](../docs/AI-SCOPE-AND-RECIPROCITY.md).
 
 Tidak ada ambang minimum persentase investasi atau pengecualian umum untuk dana pasif: kepemilikan kecil yang memenuhi definisi dapat memasukkan perusahaan portofolio lain, termasuk perusahaan publik. Personel aktif maupun mantan personel entitas jaringan juga tercakup. Hubungan keluarga, pertemanan, atau sosial saja tidak cukup; harus ada hubungan investasi, kepemilikan, kontrol, tata kelola, pekerjaan, atau keagenan yang terdefinisi dan dapat dibuktikan.
 
@@ -21,13 +21,13 @@ Tidak ada ambang minimum persentase investasi atau pengecualian umum untuk dana 
 
 > Repositori ini menyediakan teks lisensi dan dokumentasi untuk penerapannya. Ini bukan alat runtime, pemblokir crawler, ataupun sistem kontrol akses teknis. Setiap templat NA adalah teks lisensi khusus bertipe **source-available**; bukan lisensi standar tanpa perubahan dan bukan lisensi open-source yang disetujui OSI. Baca berkas lengkap yang dipilih dan [LEGAL.md](../docs/LEGAL.md) sebelum menerapkannya.
 
-**Edisi ketat opsional:** kini tersedia satu templat lengkap NA-STRICT-1.0 untuk masing-masing dari 15 keluarga lisensi asli. Setiap templat mempertahankan teks lisensi resmi tanpa perubahan, dan semua 15 memakai [NA-STRICT-1.0 Addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md) yang sama. Lihat daftar lengkap pada [README bahasa Inggris](../README.md#3-license-matrix) atau [README Mandarin Sederhana](README.zh-CN.md#3-许可证矩阵). Untuk satu salinan yang sama, pilih hanya satu templat lengkap: NA-1.3 atau NA-STRICT-1.0.
+**Edisi ketat opsional:** kini tersedia satu templat lengkap NA-STRICT-1.1.465 untuk masing-masing dari 15 keluarga lisensi asli. Setiap templat mempertahankan teks lisensi resmi tanpa perubahan, dan semua 15 memakai [NA-STRICT-1.1.465 Addendum](../licenses/NA-STRICT-1.1.465-ADDENDUM.md) yang sama. Lihat daftar lengkap pada [README bahasa Inggris](../README.md#3-license-matrix) atau [README Mandarin Sederhana](README.zh-CN.md#3-许可证矩阵). Untuk satu salinan yang sama, pilih hanya satu templat lengkap: NA-1.1.465 atau NA-STRICT-1.1.465.
 
 ---
 
 ## 1. Apa itu proyek ini?
 
-all_license_na mengembangkan gagasan lisensi NO CLAUDE / NO ANTHROPIC yang diperkenalkan oleh [the-shop/mitnc](https://github.com/the-shop/mitnc) menjadi koleksi berbagai templat. Masing-masing dari 15 templat dasar saat ini mereproduksi teks lisensi asli yang sesuai secara verbatim, lalu menambahkan adendum NA-1.3 yang seragam. Pemberian izin asli dan pembatasan tambahan tetap dapat dibedakan sehingga pengguna dapat meninjau lisensi sumber, ketentuan khusus, pengenal, dan informasi asal-usul secara terpisah.
+all_license_na mengembangkan gagasan lisensi NO CLAUDE / NO ANTHROPIC yang diperkenalkan oleh [the-shop/mitnc](https://github.com/the-shop/mitnc) menjadi koleksi berbagai templat. Masing-masing dari 15 templat dasar saat ini mereproduksi teks lisensi asli yang sesuai secara verbatim, lalu menambahkan adendum NA-1.1.465 yang seragam. Pemberian izin asli dan pembatasan tambahan tetap dapat dibedakan sehingga pengguna dapat meninjau lisensi sumber, ketentuan khusus, pengenal, dan informasi asal-usul secara terpisah.
 
 Tiga belas templat saat ini mencakup keluarga lisensi berikut:
 
@@ -35,9 +35,9 @@ Tiga belas templat saat ini mencakup keluarga lisensi berikut:
 - **Copyleft kuat:** GPL-2.0, GPL-3.0, dan AGPL-3.0.
 - **Copyleft lemah atau tingkat berkas:** LGPL-2.1, MPL-2.0, dan EPL-2.0.
 
-### Perbedaan utama NA-1.3: pembatasan yang terkait dengan suatu Work tertentu
+### Perbedaan utama NA-1.1.465: pembatasan yang terkait dengan suatu Work tertentu
 
-NA-1.3 bukan aturan umum yang mendiskualifikasi selamanya setiap orang yang pernah menggunakan Claude. Ini adalah pembatasan yang terkait dengan Work tertentu dan hak-hak yang diatur oleh adendum.
+NA-1.1.465 bukan aturan umum yang mendiskualifikasi selamanya setiap orang yang pernah menggunakan Claude. Ini adalah pembatasan yang terkait dengan Work tertentu dan hak-hak yang diatur oleh adendum.
 
 Setiap orang atau entitas yang **dengan sadar menyerahkan, mengunggah, menghubungkan, mengambil, atau menyebabkan Work yang tercakup atau Protected Material diakses maupun diproses melalui Anthropic Product atau Service** menjadi Excluded Party sehubungan dengan Work tersebut. Tidak ada pengecualian bagi pengguna independen yang dengan sadar memproses Work yang tercakup melalui Claude atau Anthropic Product/Service lainnya. Sebaliknya, penggunaan produk Anthropic dalam konteks yang tidak terkait tidak dengan sendirinya dan secara permanen mengecualikan orang tersebut dari lisensi atas Work lain yang tidak terkait.
 
@@ -47,7 +47,7 @@ Aturan 1% dan uji kendali merupakan dua hal terpisah. Lebih dari 1% kepemilikan 
 
 Definisi Anthropic Product atau Service mencakup Claude, Claude Code, Claude API, Anthropic Console, Claude Desktop, serta layanan penerus atau layanan yang berganti nama. Nama seperti Opus, Sonnet, Haiku, Mythos, atau Fable hanya termasuk ketika merujuk pada model, produk, layanan, atau sistem Anthropic; nama-nama itu sendiri bukan bukti adanya afiliasi korporasi yang terpisah. Pemilik repositori, maintainer, pengunggah, pemberi kerja, kontributor, atau pemegang akun tidak otomatis menjadi Rights Holder untuk setiap item dalam repositori. Klaim kepemilikan tidak dengan sendirinya mengizinkan Excluded Party; izin terpisah harus berasal dari Rights Holder yang sebenarnya atau perwakilan dengan kewenangan terdokumentasi.
 
-NA-1.3 juga membahas:
+NA-1.1.465 juga membahas:
 
 - **Kepemilikan dan kendali:** kepemilikan manfaat, ekuitas, hak suara, keuntungan, atau kepentingan ekonomi langsung/tidak langsung di atas 1% diperlakukan terpisah dari kendali. Kendali aktual juga dapat timbul dari hak tata kelola, penunjukan dewan, veto, perjanjian manajemen, atau kewenangan setara, berapa pun persentasenya.
 - **Aktivitas terarah dan perantara:** pendanaan, penugasan, keagenan, pengadaan, arahan khusus proyek, dan aktivitas perantara sebagaimana didefinisikan; hubungan bisnis biasa saja tidak otomatis memicu pengecualian.
@@ -70,13 +70,13 @@ Definisi, ambang batas, pengecualian, dan kewajiban persisnya ada dalam berkas l
 
 ## 2. Mengapa memilih proyek ini dibandingkan MITNC upstream atau fork lain?
 
-Proyek ini tidak mengklaim bahwa semua fork lebih rendah, katalog lisensinya paling besar, atau ketentuannya dapat ditegakkan secara hukum di semua tempat. Penawaran praktisnya lebih spesifik: **15 pilihan lisensi dasar yang dikenal, satu adendum NA-1.3 bersama, pembatasan pemrosesan Claude khusus untuk tiap Work, serta praktik instalasi, provenance, dan validasi yang seragam.**
+Proyek ini tidak mengklaim bahwa semua fork lebih rendah, katalog lisensinya paling besar, atau ketentuannya dapat ditegakkan secara hukum di semua tempat. Penawaran praktisnya lebih spesifik: **15 pilihan lisensi dasar yang dikenal, satu adendum NA-1.1.465 bersama, pembatasan pemrosesan Claude khusus untuk tiap Work, serta praktik instalasi, provenance, dan validasi yang seragam.**
 
 ### Asal gagasan
 
 Lisensi upstream [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) menggunakan pemberian izin bergaya MIT sekaligus mempertahankan hak terhadap Anthropic, PBC, afiliasi yang didefinisikan, orang yang bertindak atas nama Anthropic, dan sistem yang dioperasikan untuk Anthropic. Bagian 2(c) secara tegas mempertahankan hak penerima lisensi independen untuk menggunakan Work dengan alat atau layanan pilihannya sendiri bagi tujuan mereka yang tidak terkait dengan Anthropic; penggunaan itu tidak memberikan hak atas Work kepada Anthropic.
 
-all_license_na mempertahankan tujuan upstream untuk melindungi hak terhadap Anthropic, tetapi mengadaptasi pendekatan tersebut ke koleksi templat multi-lisensi dan menggunakan aturan pemrosesan NA-1.3 yang saat ini bersifat Work-specific. Proyek ini tidak menyajikan proposal upstream yang belum digabungkan atau fork komunitas sebagai kebijakan resmi upstream.
+all_license_na mempertahankan tujuan upstream untuk melindungi hak terhadap Anthropic, tetapi mengadaptasi pendekatan tersebut ke koleksi templat multi-lisensi dan menggunakan aturan pemrosesan NA-1.1.465 yang saat ini bersifat Work-specific. Proyek ini tidak menyajikan proposal upstream yang belum digabungkan atau fork komunitas sebagai kebijakan resmi upstream.
 
 **Status upstream saat ini (27 Desember 2026):** proyek upstream merilis MITNC-1.1 / v1.1 pada 24 Desember 2026 dan membekukan MITNC-1.0 / v1.0 sebagai versi historis. MITNC-1.1 adalah lisensi “No Capture” yang berbasis perilaku dan tidak bergantung pada platform; ini bukan sekadar penggantian nama “No Claude”. Pengecualian dipicu oleh pelatihan atas karya publik pihak ketiga yang disertai pembatasan riset publik yang asimetris atau VIP-gating kapabilitas; teksnya juga memuat safe harbor dan masa pemulihan publik 30 hari. Beberapa definisi dan pengecualian inferensi sementara masih dipertanyakan dalam [Issue #227](https://github.com/the-shop/mitnc/issues/227). Lisensi NA di repositori ini tetap terpisah dan khusus Anthropic.
 
@@ -84,11 +84,11 @@ all_license_na mempertahankan tujuan upstream untuk melindungi hak terhadap Anth
 
 | Dimensi | Upstream the-shop/mitnc | Branch komunitas representatif / proyek terkait | all_license_na |
 |---|---|---|---|
-| Pilihan lisensi dasar | MITNC-1.0 berpusat pada pemberian izin bergaya MIT | Sebagian fork tetap dekat dengan MITNC; beberapa proyek independen menerbitkan katalog profil lisensi yang lebih luas | 15 keluarga lisensi dasar, masing-masing dengan templat NA-1.3 saat ini |
-| Entitas terkait Anthropic | Mendefinisikan Anthropic, afiliasi tertentu, perwakilan, dan sistem yang bertindak untuk Anthropic | Branch mengeksplorasi ambang batas, definisi kendali, dan pemicu tambahan berbasis penggunaan | NA-1.3 mendefinisikan Anthropic Group, ambang kepemilikan/kepentingan ekonomi, kendali, dan aktivitas terarah tertentu |
+| Pilihan lisensi dasar | MITNC-1.0 berpusat pada pemberian izin bergaya MIT | Sebagian fork tetap dekat dengan MITNC; beberapa proyek independen menerbitkan katalog profil lisensi yang lebih luas | 15 keluarga lisensi dasar, masing-masing dengan templat NA-1.1.465 saat ini |
+| Entitas terkait Anthropic | Mendefinisikan Anthropic, afiliasi tertentu, perwakilan, dan sistem yang bertindak untuk Anthropic | Branch mengeksplorasi ambang batas, definisi kendali, dan pemicu tambahan berbasis penggunaan | NA-1.1.465 mendefinisikan Anthropic Group, ambang kepemilikan/kepentingan ekonomi, kendali, dan aktivitas terarah tertentu |
 | Pemrosesan Claude oleh pengguna independen | MITNC-1.0 menyediakan jalur yang didefinisikan bagi pengguna independen untuk memakai Work dengan alat pilihan sendiri bagi tujuan non-Anthropic mereka | Branch Priestru menambahkan pengecualian yang dipicu oleh penggunaan, berlaku pada penggunaan bukan selamanya pada orangnya; branch CipherLaw mengembangkan redaksi MITNC-1.1 | Dengan sadar menyebabkan Work yang tercakup atau Protected Material diproses melalui Anthropic Product/Service dibatasi untuk Work tersebut; penggunaan Claude dalam konteks lain tidak menciptakan larangan identitas permanen |
-| Aktivitas terarah dan perantara | Meliputi aktivitas yang diarahkan Anthropic dan aktor yang didefinisikan dalam redaksi upstream | Sebagian branch memperjelas penugasan, penyerahan hasil, atau perantara | NA-1.3 mendefinisikan pendanaan terarah, penugasan, keagenan, dan aktivitas perantara; menjadi partner/vendor/customer biasa saja tidak cukup |
-| Perluasan source-sharing | Source-sharing CS-1.0 bukan syarat utama MITNC-1.0 | Beberapa proposal mengeksplorasi kewajiban opt-in yang lebih ketat | Materi lama NA-1.2 + CS-1.0 disimpan secara terpisah; tidak ditambahkan diam-diam ke 15 templat NA-1.3 saat ini |
+| Aktivitas terarah dan perantara | Meliputi aktivitas yang diarahkan Anthropic dan aktor yang didefinisikan dalam redaksi upstream | Sebagian branch memperjelas penugasan, penyerahan hasil, atau perantara | NA-1.1.465 mendefinisikan pendanaan terarah, penugasan, keagenan, dan aktivitas perantara; menjadi partner/vendor/customer biasa saja tidak cukup |
+| Perluasan source-sharing | Source-sharing CS-1.0 bukan syarat utama MITNC-1.0 | Beberapa proposal mengeksplorasi kewajiban opt-in yang lebih ketat | Materi lama NA-1.2 + CS-1.0 disimpan secara terpisah; tidak ditambahkan diam-diam ke 15 templat NA-1.1.465 saat ini |
 | Instalasi dan metadata paket | README upstream mencakup petunjuk penerapan, contoh, dan badge | Fork individual menambahkan fitur tertentu seperti catatan akses opsional, badge, atau metrik adopsi | Panduan instalasi bersama, contoh metadata ekosistem, panduan provenance, dan workflow validasi untuk seluruh set templat |
 | Pemeliharaan | Dipelihara di repositori upstream | Bervariasi menurut fork atau proyek independen | Templat berversi, skrip validasi, GitHub Actions, panduan kontribusi, dan catatan riset upstream terpisah |
 
@@ -120,32 +120,32 @@ Ini adalah proyek independen. Penyebutannya di sini untuk perbandingan dan apres
 ### Kapan memilih upstream, proyek ini, atau kontrol teknis?
 
 - **Pilih MITNC upstream** ketika satu pemberian izin bergaya MIT sudah cukup dan batas kebijakannya sesuai dengan penggunaan yang direncanakan.
-- **Pilih all_license_na** ketika Anda ingin mempertahankan keluarga lisensi dasar selain MIT, memerlukan pembatasan pemrosesan NA-1.3 khusus untuk suatu Work, atau menginginkan workflow templat, metadata, dan validasi bersama.
+- **Pilih all_license_na** ketika Anda ingin mempertahankan keluarga lisensi dasar selain MIT, memerlukan pembatasan pemrosesan NA-1.1.465 khusus untuk suatu Work, atau menginginkan workflow templat, metadata, dan validasi bersama.
 - **Gunakan juga kontrol akses teknis** ketika tujuan Anda mencegah agen, proses, atau layanan lokal membaca berkas. Lisensi tidak dapat secara teknis memblokir unduhan publik, scraping, atau pemrosesan model.
 
 ---
 
 ## 3. Matriks lisensi
 
-Tiga belas templat dasar saat ini menggunakan **NA-1.3**. Pengenal SPDX asli menjelaskan teks dasar yang direproduksi; pengenal LicenseRef menjelaskan keseluruhan templat khusus. Jangan mengidentifikasi templat NA secara lengkap hanya dengan pengenal SPDX standar aslinya.
+Tiga belas templat dasar saat ini menggunakan **NA-1.1.465**. Pengenal SPDX asli menjelaskan teks dasar yang direproduksi; pengenal LicenseRef menjelaskan keseluruhan templat khusus. Jangan mengidentifikasi templat NA secara lengkap hanya dengan pengenal SPDX standar aslinya.
 
 | Berkas | Lisensi asli | Pengenal SPDX asli | Pengenal khusus |
 |---|---|---|---|
-| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.3 |
-| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.3 |
-| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.3 |
-| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.3 |
-| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.3 |
-| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.3 |
-| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.3 |
-| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.3 |
-| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.3 |
-| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.3 |
-| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.3 |
-| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.3 |
-| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.3 |
-| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.3 |
-| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.3 |
+| [Apache-2.0_NA.md](../licenses/Apache-2.0_NA.md) | Apache License 2.0 | Apache-2.0 | LicenseRef-Apache-2.0NA-1.1.465 |
+| [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) | GNU General Public License v3.0 | GPL-3.0-only | LicenseRef-GPL-3.0NA-1.1.465 |
+| [MIT_NA.md](../licenses/MIT_NA.md) | MIT License | MIT | LicenseRef-MITNA-1.1.465 |
+| [BSD-2-Clause_NA.md](../licenses/BSD-2-Clause_NA.md) | BSD 2-Clause Simplified License | BSD-2-Clause | LicenseRef-BSD-2-Clause-NA-1.1.465 |
+| [BSD-3-Clause_NA.md](../licenses/BSD-3-Clause_NA.md) | BSD 3-Clause New / Revised License | BSD-3-Clause | LicenseRef-BSD-3-Clause-NA-1.1.465 |
+| [BSL-1.0_NA.md](../licenses/BSL-1.0_NA.md) | Boost Software License 1.0 | BSL-1.0 | LicenseRef-BSL-1.0NA-1.1.465 |
+| [CC0-1.0_NA.md](../licenses/CC0-1.0_NA.md) | Creative Commons Zero v1.0 Universal | CC0-1.0 | LicenseRef-CC0-1.0NA-1.1.465 |
+| [EPL-2.0_NA.md](../licenses/EPL-2.0_NA.md) | Eclipse Public License 2.0 | EPL-2.0 | LicenseRef-EPL-2.0NA-1.1.465 |
+| [AGPL-3.0_NA.md](../licenses/AGPL-3.0_NA.md) | GNU Affero General Public License v3.0 | AGPL-3.0-only | LicenseRef-AGPL-3.0NA-1.1.465 |
+| [GPL-2.0_NA.md](../licenses/GPL-2.0_NA.md) | GNU General Public License v2.0 | GPL-2.0-only | LicenseRef-GPL-2.0NA-1.1.465 |
+| [LGPL-2.1_NA.md](../licenses/LGPL-2.1_NA.md) | GNU Lesser General Public License v2.1 | LGPL-2.1-only | LicenseRef-LGPL-2.1NA-1.1.465 |
+| [ISC_NA.md](../licenses/ISC_NA.md) | ISC License | ISC | LicenseRef-ISCNA-1.1.465 |
+| [MPL-2.0_NA.md](../licenses/MPL-2.0_NA.md) | Mozilla Public License 2.0 | MPL-2.0 | LicenseRef-MPL-2.0NA-1.1.465 |
+| [Unlicense_NA.md](../licenses/Unlicense_NA.md) | The Unlicense | Unlicense | LicenseRef-Unlicense-NA-1.1.465 |
+| [Zlib_NA.md](../licenses/Zlib_NA.md) | zlib License | Zlib | LicenseRef-ZlibNA-1.1.465 |
 
 ### Konvensi penamaan
 
@@ -153,7 +153,7 @@ Nama berkas menggunakan pengenal singkat SPDX asli, diikuti na dan .md. Untuk MI
 
 ### Materi CS-1.0 lama yang dipisahkan
 
-[MITna-cs.md](../licenses/MITna-cs.md) dan [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) adalah materi lama terpisah yang didasarkan pada **NA-1.2 + CS-1.0**. Keduanya bukan bagian dari 15 templat dasar NA-1.3 saat ini. Addendum tersebut ditulis untuk teks dasar NA-1.2 dan tidak boleh ditambahkan ke templat NA-1.3 saat ini. Berkas lama mempertahankan LLM RESEARCH NOTICE; adopter harus memastikan pernyataan faktual tersebut benar sebelum menggunakan teks lama.
+[MITna-cs.md](../licenses/MITna-cs.md) dan [NA-CS-1.0-addendum.md](../licenses/NA-CS-1.0-addendum.md) adalah materi lama terpisah yang didasarkan pada **NA-1.2 + CS-1.0**. Keduanya bukan bagian dari 15 templat dasar NA-1.1.465 saat ini. Addendum tersebut ditulis untuk teks dasar NA-1.2 dan tidak boleh ditambahkan ke templat NA-1.1.465 saat ini. Berkas lama mempertahankan LLM RESEARCH NOTICE; adopter harus memastikan pernyataan faktual tersebut benar sebelum menggunakan teks lama.
 
 ---
 
@@ -170,13 +170,13 @@ curl -fsSL "$BASE/MIT_NA.md" -o MIT_NA.template.md
 
 Contoh ini menggunakan branch main yang dapat berubah dan hanya bersifat ilustratif. Ini bukan rilis yang dipatok. Jangan jalankan semua perintah unduhan templat secara berurutan: setiap perintah menulis ke tujuan yang sama, jadi pilih tepat satu templat yang berlaku. Periksa apakah berkas LICENSE sudah ada sebelum instalasi; gunakan prosedur aman dalam [INSTALLATION.md](../docs/INSTALLATION.md), bukan menimpanya secara diam-diam.
 
-Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.1.464**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.3 saat ini.
+Untuk penerapan yang dapat direproduksi, tinjau revisi sumber yang tepat dan patok SHA commit lengkap. Berkas VERSION repositori menyatakan **1.1.465**, tetapi string versi saja tidak membuktikan bahwa tag Git yang sesuai tersedia. Tag v1.3.0 bersifat historis dan menunjuk generasi NA-1.2 sebelumnya; jangan gunakan sebagai referensi tetap untuk templat NA-1.1.465 saat ini.
 
 ---
 
 ## 5. Validasi, pemeliharaan, dan kontribusi
 
-Repositori ini menyertakan skrip validasi dan workflow GitHub Actions. Validator memeriksa penanda templat NA-1.3 saat ini, integritas teks lisensi asli yang direproduksi, atribusi wajib, berkas lama CS-1.0, lisensi root GPL-3.0-only, dan pengantar proyek yang dilokalkan.
+Repositori ini menyertakan skrip validasi dan workflow GitHub Actions. Validator memeriksa penanda templat NA-1.1.465 saat ini, integritas teks lisensi asli yang direproduksi, atribusi wajib, berkas lama CS-1.0, lisensi root GPL-3.0-only, dan pengantar proyek yang dilokalkan.
 
 Kontribusi dipersilakan melalui alur fork biasa:
 
@@ -202,7 +202,7 @@ Jangan menghapus, menyembunyikan, atau menggambarkan secara keliru pemberitahuan
 
 ### Menambahkan templat lisensi dasar baru
 
-Dapatkan teks resmi lisensi asli dari [SPDX License List](https://spdx.org/licenses/) atau data sumbernya. Reproduksi teks sumber secara verbatim, tetapkan pengenal unik LicenseRef-...NA-1.3, tambahkan addendum NA-1.3 saat ini secara lengkap, pertahankan atribusi serta provenance yang diwajibkan, lalu daftarkan berkas tersebut dalam matriks bahasa Inggris dan Mandarin serta validator. Lihat [CONTRIBUTING.md](../docs/CONTRIBUTING.md) untuk prosedur lengkap.
+Dapatkan teks resmi lisensi asli dari [SPDX License List](https://spdx.org/licenses/) atau data sumbernya. Reproduksi teks sumber secara verbatim, tetapkan pengenal unik LicenseRef-...NA-1.1.465, tambahkan addendum NA-1.1.465 saat ini secara lengkap, pertahankan atribusi serta provenance yang diwajibkan, lalu daftarkan berkas tersebut dalam matriks bahasa Inggris dan Mandarin serta validator. Lihat [CONTRIBUTING.md](../docs/CONTRIBUTING.md) untuk prosedur lengkap.
 
 ---
 
@@ -213,7 +213,7 @@ Praktik teknis opsional dapat melengkapi lisensi, tetapi tidak mengubahnya dan t
 - **TDM opt-out dan preferensi crawler:** untuk situs web yang Anda kendalikan, [ADOPTION.md](../docs/ADOPTION.md) memuat contoh robots.txt, TDM Reservation Protocol, dan header respons. robots.txt tidak mengatur konten repositori yang di-host di GitHub.
 - **Catatan verifikasi yang di-host sendiri:** proyek ini secara default tidak menyematkan URL verifikasi pihak ketiga, pixel pelacakan, atau callback telemetri. Rights Holder dapat memilih catatan yang di-host sendiri, diberi label jelas, dan tidak mengikat. Permintaan yang mencapai suatu endpoint bukan bukti identitas, penyalinan, atau pelatihan.
 - **Watermarking sumber dan pemeriksaan integritas:** komentar, sidik jari struktural, dan pengenal distribusi dapat membantu meninjau provenance, tetapi dapat dihapus atau disalin dan tidak mencegah pembacaan, scraping, atau pemrosesan model. Semuanya juga tidak membuktikan bahwa pelatihan telah terjadi.
-- **Pemberitahuan pemrosesan LLM:** 15 templat dasar NA-1.3 saat ini menggunakan pemberitahuan pada Section 10 Addendum: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." Pernyataan itu menjelaskan pembatasan; adopter tidak diwajibkan mengklaim bahwa proyeknya melakukan riset LLM.
+- **Pemberitahuan pemrosesan LLM:** 15 templat dasar NA-1.1.465 saat ini menggunakan pemberitahuan pada Section 10 Addendum: "This license restricts the use of Anthropic/Claude systems to access or process the covered material." Pernyataan itu menjelaskan pembatasan; adopter tidak diwajibkan mengklaim bahwa proyeknya melakukan riset LLM.
 - **Pemberitahuan CS-1.0 lama:** dokumen NA-1.2 + CS-1.0 lama yang terpisah mempertahankan LLM RESEARCH NOTICE lama ("This project involves LLM research."). Jangan gunakan pernyataan faktual tersebut kecuali benar bagi proyek yang menerapkannya.
 
 Untuk pembahasan terperinci tentang issue dan pull request upstream, fork representatif, keputusan yang diterima atau ditolak, dan proyek terkait, lihat [UPSTREAM.en.md](../docs/UPSTREAM.en.md).
@@ -225,14 +225,14 @@ Untuk pembahasan terperinci tentang issue dan pull request upstream, fork repres
 ### GPL-3.0-only repositori dan templat GPL-3.0NA adalah dua jalur lisensi yang berbeda
 
 - **Lisensi repositori:** [LICENSE](../LICENSE) root adalah teks GNU GPL-3.0-only yang tidak dimodifikasi. Lisensi ini berlaku pada materi repositori sejauh hak terkait memang dimiliki oleh Rights Holder yang bersangkutan.
-- **Templat GPL-3.0NA:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) mereproduksi teks GPLv3 dan menambahkan NA-1.3 dengan pengenal khusus LicenseRef-GPL-3.0NA-1.3. Ini adalah opsi source-available khusus dan terpisah yang dapat dipilih Rights Holder untuk Work lain yang dimilikinya atau berwenang dilisensikan.
+- **Templat GPL-3.0NA:** [GPL-3.0_NA.md](../licenses/GPL-3.0_NA.md) mereproduksi teks GPLv3 dan menambahkan NA-1.1.465 dengan pengenal khusus LicenseRef-GPL-3.0NA-1.1.465. Ini adalah opsi source-available khusus dan terpisah yang dapat dipilih Rights Holder untuk Work lain yang dimilikinya atau berwenang dilisensikan.
 - **Tidak kumulatif pada salinan yang sama:** kedua berkas mewakili jalur lisensi yang berbeda; jangan menggambarkan GPL-3.0-only dan GPL-3.0NA sebagai ketentuan kumulatif bebas konflik untuk salinan yang sama. GPLv3 Section 7 dan 10 membatasi ketentuan tambahan dan pembatasan lanjutan.
 
-### NA-1.3 saat ini dan CS-1.0 lama tidak dapat dipertukarkan
+### NA-1.1.465 saat ini dan CS-1.0 lama tidak dapat dipertukarkan
 
-- Tiga belas templat dasar adalah NA-1.3.
+- Tiga belas templat dasar adalah NA-1.1.465.
 - MITna-cs.md dan NA-CS-1.0-addendum.md adalah materi terpisah dan lama NA-1.2 + CS-1.0.
-- Jangan menambahkan addendum lama ke templat NA-1.3 saat ini.
+- Jangan menambahkan addendum lama ke templat NA-1.1.465 saat ini.
 - Templat saat ini menggunakan LLM PROCESSING NOTICE; materi CS-1.0 lama mempertahankan LLM RESEARCH NOTICE.
 
 ### Hak, kompatibilitas, dan penegakan

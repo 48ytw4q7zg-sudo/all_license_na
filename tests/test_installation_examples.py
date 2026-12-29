@@ -6,8 +6,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GUIDE = ROOT / "docs" / "INSTALLATION.md"
 REVISION = "a" * 40
-STANDARD_ID = "LicenseRef-MITNA-1.3"
-STRICT_ID = "LicenseRef-MITNA-Strict-1.0"
+STANDARD_ID = "LicenseRef-MITNA-1.1.465"
+STRICT_ID = "LicenseRef-MITNA-Strict-1.1.465"
 
 def installer_script():
     text = GUIDE.read_text(encoding="utf-8")
@@ -60,7 +60,7 @@ class InstallerTests(unittest.TestCase):
             cwd=self.work, env=self.env(mode), text=True,
             capture_output=True, timeout=20)
 
-    def template(self, identifier=STANDARD_ID, marker="NA-1.3 Addendum"):
+    def template(self, identifier=STANDARD_ID, marker="NA-1.1.465 Addendum"):
         return (f"SPDX-License-Identifier: {identifier}\n"
             "Author of this NA edition: Qxw\n" f"{marker}\n"
             "Original License Text\n").encode("utf-8")
@@ -121,7 +121,7 @@ class InstallerTests(unittest.TestCase):
         self.assertFalse(list(self.work.glob(".license-download.*")))
 
     def test_strict_template_pair_is_validated_with_strict_marker(self):
-        self.fixture.write_bytes(self.template(STRICT_ID, "NA-STRICT-1.0 Addendum"))
+        self.fixture.write_bytes(self.template(STRICT_ID, "NA-STRICT-1.1.465 Addendum"))
         script = self.script.replace('FILE="MIT_NA.md"', 'FILE="MIT_NA_STRICT.md"', 1)
         script = script.replace(f'EXPECTED_LICENSE_REF="{STANDARD_ID}"',
             f'EXPECTED_LICENSE_REF="{STRICT_ID}"', 1)

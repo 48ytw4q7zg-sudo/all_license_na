@@ -48,4 +48,7 @@ NA 文件保留对应官方许可证原文，并追加额外限制。因此它�
 
 上游 PR #214 讨论 PNAL-1.0，并提醒部分扫描器可能通过定制名称中的“MIT”进行启发式匹配，从而把整个定制文本误认成普通 MIT。应将其视为已知的扫描器启发式风险。完整文件中的准确自定义 LicenseRef 才是权威身份；不得仅因标题或原始文本章节包含熟悉的许可证名称，就把自定义 LicenseRef 映射成未经修改的基础许可证。PNAL 是独立创作的定制文本，并非官方基础许可证来源，本项目不将其复制进目录。
 
-官方基础许可证目录现另包含固定 SPDX License List v3.29.0 的 ISC 与 zlib。新增标准版和严格版标识符分别为 LicenseRef-ISCNA-1.3、LicenseRef-ISCNA-Strict-1.0、LicenseRef-ZlibNA-1.3 和 LicenseRef-ZlibNA-Strict-1.0。
+官方基础许可证目录现另包含固定 SPDX License List v3.29.0 的 ISC 与 zlib。新增标准版和严格版标识符分别为 LicenseRef-ISCNA-1.1.465、LicenseRef-ISCNA-Strict-1.1、LicenseRef-ZlibNA-1.1.465 和 LicenseRef-ZlibNA-Strict-1.1。
+
+
+当前模板版本已升级为 NA-1.1.465 / NA-STRICT-1.1.465。扫描器必须将每个完整模板识别为其专属的 `LicenseRef-`；不得把它归一化成基础 SPDX 标识。请同时参阅[许可证家族兼容性矩阵](LICENSE-COMPATIBILITY-MATRIX.zh-CN.md)。

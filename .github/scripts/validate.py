@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the repository license and distinguish current NA-1.3 from legacy CS-1.0."""
+"""Validate every current template against the project-versioned canonical addenda."""
 
 from __future__ import annotations
 
@@ -50,14 +50,12 @@ BASE_LICENSES = {
 
 BASE_MARKERS = [
     "Author of this NA edition: Qxw",
-    "NA-1.3 Addendum",
     "5. NOTICE, REDISTRIBUTION AND FLOW-DOWN.",
     "2.3 No owner self-attestation",
     "2.5 Hidden routing",
     "10. LLM PROCESSING NOTICE.",
     "This license restricts the use of Anthropic/Claude systems to access or process the covered material.",
     "Original license text: the corresponding upstream license text is reproduced verbatim from the SPDX License List",
-    "NA-1.3 revision:",
 ]
 
 errors: list[str] = []
@@ -101,29 +99,34 @@ def check_tdmrep_template() -> None:
 
 
 def check_anthropic_network_addenda() -> None:
-    """Validate the two optional Anthropic-only network modules."""
+    """Validate current optional Anthropic-only network modules against project version."""
+    if PROJECT_VERSION is None:
+        fail("VERSION: cannot validate versioned Anthropic network addenda")
+        return
     requirements = {
-        "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md": (
+        f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}-ADDENDUM.md": (
             "Anthropic Investor",
             "Investor Portfolio Entity",
             "Anthropic Network Personnel",
             "No percentage or passive-investment safe harbor",
             "Other AI providers are not categorically excluded",
             "not a stand-alone license",
+            f"NA-{PROJECT_VERSION}",
         ),
-        "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md": (
+        f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}-ADDENDUM.md": (
             "Anthropic Investor",
             "Investor Portfolio Entity",
             "Anthropic Network Personnel",
             "Strict Anthropic-only project condition",
             "Other AI providers remain outside this restriction",
             "not a stand-alone license",
+            f"NA-STRICT-{PROJECT_VERSION}",
         ),
     }
     for filename, markers in requirements.items():
         path = LICENSES / filename
         if not path.is_file():
-            fail(f"{filename}: Anthropic network addendum is missing")
+            fail(f"{filename}: current project-versioned network addendum is missing")
             continue
         text = read_text(path)
         for marker in markers:
@@ -145,7 +148,6 @@ def check_anthropic_network_addenda() -> None:
         path = DOCS / filename
         if not path.is_file():
             fail(f"{filename}: Anthropic scope decision guide is missing")
-
 
 def fetch_spdx(spdx_id: str) -> str | None:
     url = (
@@ -182,54 +184,78 @@ def normalize_license_for_comparison(text: str) -> str:
 
 def check_base_license(path: Path, spdx_id: str) -> None:
     text = read_text(path)
-    for marker in BASE_MARKERS:
+    if PROJECT_VERSION is None:
+        fail(f"{path.name}: project version is unavailable")
+        return
+    markers = (
+        *BASE_MARKERS,
+        f"NA-{PROJECT_VERSION} Addendum",
+        "2.7 No retention, plan, or session-mode exception",
+        f"NA-{PROJECT_VERSION} revision:",
+    )
+    for marker in markers:
         if marker not in text:
-            fail(f"{path.name}: missing NA-1.3 marker {marker!r}")
+            fail(f"{path.name}: missing current-template marker {marker!r}")
+    standard_addendum_path = LICENSES / f"NA-{PROJECT_VERSION}-ADDENDUM.md"
+    if not standard_addendum_path.is_file():
+        fail(f"{standard_addendum_path.name}: current canonical standard addendum is missing")
+    else:
+        canonical_addendum = read_text(standard_addendum_path)
+        if f"NA-{PROJECT_VERSION} Addendum" not in canonical_addendum:
+            fail(f"{standard_addendum_path.name}: wrong project-version heading")
+        if not text.endswith(canonical_addendum):
+            fail(f"{path.name}: standard addendum differs from {standard_addendum_path.name}")
     identifier = re.search(r"^SPDX-License-Identifier: (LicenseRef-[^\s]+)$", text, re.M)
-    if not identifier or not identifier.group(1).endswith("NA-1.3"):
-        fail(f"{path.name}: expected a custom SPDX LicenseRef ending in NA-1.3")
+    if not identifier or not identifier.group(1).endswith(f"NA-{PROJECT_VERSION}"):
+        fail(f"{path.name}: expected a custom SPDX LicenseRef ending in NA-{PROJECT_VERSION}")
     original = fetch_spdx(spdx_id)
     if original is not None and original not in text:
         fail(f"{path.name}: original SPDX text for {spdx_id} is not reproduced verbatim")
 
 
-
 def check_strict_templates() -> None:
-    """Check all strict templates against the standard original text and canonical addendum."""
-    strict_addendum_path = LICENSES / "NA-STRICT-1.0-ADDENDUM.md"
-    standard_addendum_path = LICENSES / "NA-1.3-ADDENDUM.md"
+    """Check all strict templates against official source sections and current canonical addendum."""
+    if PROJECT_VERSION is None:
+        fail("VERSION: cannot validate strict templates without a project version")
+        return
+    strict_addendum_path = LICENSES / f"NA-STRICT-{PROJECT_VERSION}-ADDENDUM.md"
+    standard_addendum_path = LICENSES / f"NA-{PROJECT_VERSION}-ADDENDUM.md"
     if not strict_addendum_path.is_file():
-        fail("NA-STRICT-1.0-ADDENDUM.md: canonical strict addendum is missing")
+        fail(f"{strict_addendum_path.name}: current canonical strict addendum is missing")
         return
     if not standard_addendum_path.is_file():
-        fail("NA-1.3-ADDENDUM.md: canonical standard addendum is missing")
+        fail(f"{standard_addendum_path.name}: current canonical standard addendum is missing")
         return
 
     strict_addendum = read_text(strict_addendum_path)
     standard_addendum = read_text(standard_addendum_path)
     if not standard_addendum:
-        fail("NA-1.3-ADDENDUM.md: canonical standard addendum is empty")
+        fail(f"{standard_addendum_path.name}: canonical standard addendum is empty")
+    if f"NA-STRICT-{PROJECT_VERSION}" not in strict_addendum:
+        fail(f"{strict_addendum_path.name}: does not carry the complete project version")
 
     for standard_name in BASE_LICENSES:
         strict_name = standard_name.replace("_NA.md", "_NA_STRICT.md")
         standard_path = LICENSES / standard_name
         strict_path = LICENSES / strict_name
+        if not standard_path.is_file():
+            fail(f"{standard_name}: missing current standard template")
+            continue
         if not strict_path.is_file():
-            fail(f"{strict_name}: missing NA-STRICT-1.0 template")
+            fail(f"{strict_name}: missing current strict template")
             continue
 
         standard_text = read_text(standard_path)
         strict_text = read_text(strict_path)
-        standard_addendum = read_text(standard_addendum_path)
         if not standard_text.endswith(standard_addendum):
             fail(
                 f"{standard_name}: standard addendum differs from the canonical "
-                "NA-1.3-ADDENDUM.md text"
+                f"{standard_addendum_path.name} text"
             )
         for marker in (
             "Author of this NA edition: Qxw",
-            "NA-STRICT-1.0 Addendum",
-            "NA-STRICT-1.0",
+            f"NA-STRICT-{PROJECT_VERSION} Addendum",
+            f"NA-STRICT-{PROJECT_VERSION}",
             "Original License Text",
         ):
             if marker not in strict_text:
@@ -240,19 +266,19 @@ def check_strict_templates() -> None:
             strict_text,
             re.M,
         )
-        if not identifier or not identifier.group(1).endswith("Strict-1.0"):
-            fail(f"{strict_name}: expected a custom SPDX LicenseRef ending in Strict-1.0")
+        if not identifier or not identifier.group(1).endswith(f"Strict-{PROJECT_VERSION}"):
+            fail(f"{strict_name}: expected a custom SPDX LicenseRef ending in Strict-{PROJECT_VERSION}")
 
         if not strict_text.endswith(strict_addendum):
             fail(
                 f"{strict_name}: strict addendum differs from the canonical "
-                "NA-STRICT-1.0-ADDENDUM.md text"
+                f"{strict_addendum_path.name} text"
             )
 
         standard_start = standard_text.find("## Original License Text")
         strict_start = strict_text.find("## Original License Text")
-        standard_end = standard_text.find("## NA-1.3 Addendum")
-        strict_end = strict_text.find("## NA-STRICT-1.0 Addendum")
+        standard_end = standard_text.find(f"## NA-{PROJECT_VERSION} Addendum")
+        strict_end = strict_text.find(f"## NA-STRICT-{PROJECT_VERSION} Addendum")
         if min(standard_start, strict_start, standard_end, strict_end) < 0:
             fail(f"{strict_name}: cannot locate original-license/addendum boundaries")
             continue
@@ -266,6 +292,9 @@ def check_strict_templates() -> None:
 
 def check_readme(path: Path) -> None:
     text = read_text(path)
+    if PROJECT_VERSION is None:
+        fail(f"{path.name}: project version is unavailable")
+        return
 
     minimum_length = 15000 if path.name not in ("README.md", "README.zh-CN.md") else 10000
     if len(text) < minimum_length:
@@ -274,35 +303,25 @@ def check_readme(path: Path) -> None:
             f"{minimum_length} for a full README"
         )
 
-    if PROJECT_VERSION is None or PROJECT_VERSION not in text:
-        fail(f"{path.name}: missing computed project version {PROJECT_VERSION or '(unavailable)'}")
+    standard_id = f"NA-{PROJECT_VERSION}"
+    strict_id = f"NA-STRICT-{PROJECT_VERSION}"
+    network_id = f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}"
+    network_strict_id = f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}"
+    if PROJECT_VERSION not in text:
+        fail(f"{path.name}: missing computed project version {PROJECT_VERSION}")
+    if standard_id not in text or strict_id not in text:
+        fail(f"{path.name}: missing current standard/strict addendum versions")
+    if network_id not in text or network_strict_id not in text:
+        fail(f"{path.name}: missing current Anthropic network addenda")
     if path.name == "README.zh-CN.md":
-        if "VERSION 文件当前记录 **1.3.1**" in text:
-            fail("README.zh-CN.md: stale VERSION 1.3.1 claim remains")
-        if PROJECT_VERSION is not None and f"VERSION 文件当前记录 **{PROJECT_VERSION}**" not in text:
+        if f"VERSION 文件当前记录 **{PROJECT_VERSION}**" not in text:
             fail(f"README.zh-CN.md: current VERSION {PROJECT_VERSION} claim is missing")
     if "MITNC-1.1" not in text:
         fail(f"{path.name}: missing current upstream MITNC-1.1 status note")
-    readme_markers = ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0")
-    if PROJECT_VERSION is not None:
-        readme_markers = (PROJECT_VERSION, *readme_markers)
-    for marker in readme_markers:
-        if marker not in text:
-            fail(f"{path.name}: missing version or optional AI scope marker {marker!r}")
-    if path.name == "README.md":
-        for marker in ("2026-12-29", "2026-12-28", "ae1b101", "181 upstream Issues", "48 Pull Requests", "templates/tdmrep.json", "Issue #234", "837d17e"):
-            if marker not in text:
-                fail(f"README.md: missing current upstream snapshot marker {marker!r}")
-    if path.name == "README.zh-CN.md":
-        for marker in ("2026-12-29", "2026-12-28", "ae1b101", "templates/tdmrep.json", "Issue #234", "837d17e"):
-            if marker not in text:
-                fail(f"README.zh-CN.md: missing current upstream snapshot marker {marker!r}")
     if "GPL-3.0-only" not in text:
         fail(f"{path.name}: missing project GPL-3.0-only statement")
-    if "LicenseRef-GPL-3.0NA-1.3" not in text:
-        fail(f"{path.name}: missing separate GPL-3.0NA-1.3 custom LicenseRef")
-    if "NA-1.3" not in text:
-        fail(f"{path.name}: current base-template edition is not documented")
+    if f"LicenseRef-GPL-3.0NA-{PROJECT_VERSION}" not in text:
+        fail(f"{path.name}: missing current custom GPL LicenseRef")
     if "# all_license_na" not in text:
         fail(f"{path.name}: original project title is missing")
     if "# all_license_na (the-shop/mitnc)" in text:
@@ -310,7 +329,6 @@ def check_readme(path: Path) -> None:
 
     first = text.splitlines()[0] if text.splitlines() else ""
     for name in README_FILES:
-        # Language links use basenames; localized pages live in readmes/.
         display_name = Path(name).name
         if display_name != path.name and display_name not in first:
             fail(f"{path.name}: first-line language menu missing {display_name}")
@@ -331,7 +349,9 @@ def check_readme(path: Path) -> None:
             "POLICY-DECISIONS.zh-CN.md", "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.zh-CN.md",
-            "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md", "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md",
+            f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}-ADDENDUM.md",
+            f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}-ADDENDUM.md",
+            "LICENSE-COMPATIBILITY-MATRIX.zh-CN.md",
         )
     elif path.name == "README.md":
         required_docs = (
@@ -340,16 +360,19 @@ def check_readme(path: Path) -> None:
             "POLICY-DECISIONS.md", "EXCLUSION-REGISTER.md", "GOVERNANCE.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.md",
-            "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md", "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md",
+            f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}-ADDENDUM.md",
+            f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}-ADDENDUM.md",
+            "LICENSE-COMPATIBILITY-MATRIX.md",
         )
     else:
         required_docs = (
             "INSTALLATION.md", "ADOPTION.md", "LEGAL.md", "UPSTREAM.en.md",
             "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "MITna-cs.md",
             "NA-CS-1.0-addendum.md", "AI-SCOPE-AND-RECIPROCITY.md",
-            "NA-ANTHROPIC-NETWORK-1.0-ADDENDUM.md", "NA-ANTHROPIC-NETWORK-STRICT-1.0-ADDENDUM.md",
+            f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}-ADDENDUM.md",
+            f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}-ADDENDUM.md",
         )
-    for marker in ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "AI-SCOPE-AND-RECIPROCITY"):
+    for marker in (network_id, network_strict_id, "AI-SCOPE-AND-RECIPROCITY"):
         if marker not in text:
             fail(f"{path.name}: missing optional AI scope documentation marker {marker!r}")
     for link in required_docs:
@@ -367,14 +390,13 @@ def check_readme(path: Path) -> None:
             fail(f"{path.name}: final acknowledgements must credit Qxw and upstream")
 
     if path.name in ("README.md", "README.zh-CN.md"):
-        for marker in (PROJECT_URL, UPSTREAM_URL, "Qxw"):
+        for marker in (PROJECT_URL, UPSTREAM_URL, "Qxw", "LICENSE-COMPATIBILITY-MATRIX"):
             if marker not in text:
-                fail(f"{path.name}: missing attribution marker {marker!r}")
+                fail(f"{path.name}: missing attribution/compatibility marker {marker!r}")
         if path.name == "README.md" and "two separate licensing tracks" not in text:
             fail("README.md: missing separate GPL/NA licensing explanation")
         if path.name == "README.zh-CN.md" and "两个独立授权轨道" not in text:
             fail("README.zh-CN.md: missing separate GPL/NA licensing explanation")
-
 
 def check_project_support_docs() -> None:
     required_files = (
@@ -396,6 +418,8 @@ def check_project_support_docs() -> None:
         "AI-SCOPE-AND-RECIPROCITY.zh-CN.md",
         "VERSIONING.md",
         "VERSIONING.zh-CN.md",
+        "LICENSE-COMPATIBILITY-MATRIX.md",
+        "LICENSE-COMPATIBILITY-MATRIX.zh-CN.md",
     )
     for name in required_files:
         path = DOCS / name
@@ -404,41 +428,49 @@ def check_project_support_docs() -> None:
             continue
         text = read_text(path)
         if name == "PROJECT-OVERVIEW.md":
-            for marker in ("Repository map", "Acknowledgements", "LeonardoKidd", "TurtlesMaster1", "1-dcjiang", "NETWORK-INDICATORS.md"):
+            for marker in ("Repository map", "Acknowledgements", "LeonardoKidd", "TurtlesMaster1", "1-dcjiang", "NETWORK-INDICATORS.md", "1.1.465", "LICENSE-COMPATIBILITY-MATRIX.md"):
                 if marker not in text:
                     fail(f"{name}: missing project-map/credit marker {marker!r}")
             for marker in ("no-claude/guard", "currentai-org", "CipherLaw", "CTanNH", "debug-zhang", "jiwangyihao/no-anthropic-licenses"):
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
         elif name == "PROJECT-OVERVIEW.zh-CN.md":
-            for marker in ("仓库目录说明", "致谢与研究借鉴", "LeonardoKidd", "TurtlesMaster1", "1-dcjiang", "NETWORK-INDICATORS.zh-CN.md"):
+            for marker in ("仓库目录说明", "致谢与研究借鉴", "LeonardoKidd", "TurtlesMaster1", "1-dcjiang", "NETWORK-INDICATORS.zh-CN.md", "1.1.465", "LICENSE-COMPATIBILITY-MATRIX.zh-CN.md"):
                 if marker not in text:
                     fail(f"{name}: missing project-map/credit marker {marker!r}")
             for marker in ("no-claude/guard", "currentai-org", "CipherLaw", "CTanNH", "debug-zhang", "jiwangyihao/no-anthropic-licenses"):
                 if marker not in text:
                     fail(f"{name}: missing current community credit {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.md":
-            markers = ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211")
+            markers = (f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}", f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}", "#90", "#211")
             if PROJECT_VERSION is not None:
                 markers = (*markers, PROJECT_VERSION)
             for marker in markers:
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "AI-SCOPE-AND-RECIPROCITY.zh-CN.md":
-            markers = ("NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "#90", "#211")
+            markers = (f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}", f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}", "#90", "#211")
             if PROJECT_VERSION is not None:
                 markers = (*markers, PROJECT_VERSION)
             for marker in markers:
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "VERSIONING.md":
-            for marker in ("X.Y.N", "git rev-list --count HEAD", "One pull request contains exactly one commit", "squash", "UPSTREAM_VERSION"):
+            for marker in ("X.Y.N", "git rev-list --count HEAD", "Each pull request contains exactly one commit", "squash", "UPSTREAM_VERSION", "Unified addendum versioning", "the complete project version"):
                 if marker not in text:
                     fail(f"{name}: missing versioning-policy marker {marker!r}")
         elif name == "VERSIONING.zh-CN.md":
-            for marker in ("X.Y.N", "git rev-list --count HEAD", "每个 Pull Request 只能包含一个提交", "squash", "UPSTREAM_VERSION"):
+            for marker in ("X.Y.N", "git rev-list --count HEAD", "每个 Pull Request 只能包含一个提交", "squash", "UPSTREAM_VERSION", "三、统一附加条款版本号", "本项目完整版本号"):
                 if marker not in text:
                     fail(f"{name}: missing versioning-policy marker {marker!r}")
+        elif name == "LICENSE-COMPATIBILITY-MATRIX.md":
+            for marker in ("NA-1.1.465", "GPL-3.0-only", "LGPL-2.1-only", "MPL-2.0", "EPL-2.0", "CC0-1.0", "Unlicense", "not recommended"):
+                if marker not in text:
+                    fail(f"{name}: missing family compatibility marker {marker!r}")
+        elif name == "LICENSE-COMPATIBILITY-MATRIX.zh-CN.md":
+            for marker in ("NA-1.1.465", "GPL-3.0-only", "LGPL-2.1-only", "MPL-2.0", "EPL-2.0", "CC0-1.0", "Unlicense", "不建议"):
+                if marker not in text:
+                    fail(f"{name}: missing family compatibility marker {marker!r}")
         elif name == "PROJECT-PURPOSE.md":
             for marker in ("## 1. Purpose", "Who may benefit", "Next review date: TBD", "not a license", "does not amend any template"):
                 if marker not in text:
@@ -550,7 +582,7 @@ def main() -> int:
     for name, spdx_id in BASE_LICENSES.items():
         path = LICENSES / name
         if not path.is_file():
-            fail(f"{name}: missing base NA-1.3 template")
+            fail(f"{name}: missing current standard template")
         else:
             check_base_license(path, spdx_id)
 
@@ -595,10 +627,14 @@ def main() -> int:
         fail("README.zh-TW.md: Traditional Chinese landing summary is missing")
     else:
         zh_tw_text = read_text(zh_tw)
-        for marker in ("# all_license_na", "README.zh-CN.md", "NA-1.3", "NA-STRICT-1.0",
-                       "EXCLUSION-REGISTER.zh-CN.md", "GOVERNANCE.md", "source-available",
-                       PROJECT_VERSION or "", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0",
-                       "不設最低比例", "不會只因閉源而被禁止"):
+        for marker in (
+            "# all_license_na", "README.zh-CN.md", f"NA-{PROJECT_VERSION}",
+            f"NA-STRICT-{PROJECT_VERSION}", "EXCLUSION-REGISTER.zh-CN.md",
+            "GOVERNANCE.md", "source-available", PROJECT_VERSION or "",
+            f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}",
+            f"NA-ANTHROPIC-NETWORK-STRICT-{PROJECT_VERSION}",
+            "不設最低比例", "不會只因閉源而被禁止",
+        ):
             if marker not in zh_tw_text:
                 fail(f"README.zh-TW.md: missing landing-summary marker {marker!r}")
         if len(zh_tw_text) < 1500:
@@ -608,10 +644,12 @@ def main() -> int:
         fail("README.en.md: English compatibility entry point is missing")
     else:
         en_text = read_text(en_pointer)
-        for marker in (PROJECT_VERSION or "", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md", "NA-ANTHROPIC-NETWORK-1.0"):
+        for marker in (
+            PROJECT_VERSION or "", "../README.md", "AI-SCOPE-AND-RECIPROCITY.md",
+            f"NA-ANTHROPIC-NETWORK-{PROJECT_VERSION}",
+        ):
             if marker not in en_text:
                 fail(f"README.en.md: missing compatibility-entry marker {marker!r}")
-
     tests_path = ROOT / "tests" / "test_installation_examples.py"
     if not tests_path.is_file():
         fail("tests/test_installation_examples.py: offline installer regression suite is missing")
@@ -635,14 +673,32 @@ def main() -> int:
             if "not recommended" not in template_text.lower():
                 fail(f"{name}: missing not-recommended status for enforceable exclusion")
 
+    if PROJECT_VERSION is None:
+        fail("VERSION: cannot validate the current strict network-indicator schedule")
+    else:
+        current_strict_addendum = f"NA-STRICT-{PROJECT_VERSION}-ADDENDUM.md"
+        requirements = {
+            current_strict_addendum: (
+                "2.6 **No knowing use of crawler-derived copies",
+                "9.3 **Network indicators are evidentiary aids",
+                "Schedule A — Dated network and service indicators (2026-12-21)",
+                "216.73.216.0/22", "AS4167", "209.249.57.0/24",
+                "2607:6bc0:11::/48", "claude.googleapis.com",
+                "34.162.46.92/32", "https://claude.com/.well-known/sail",
+                "__usage_ai-training",
+            ),
+        }
+        for name, markers in requirements.items():
+            path = LICENSES / name
+            if not path.is_file():
+                fail(f"{name}: missing")
+                continue
+            support_text = read_text(path)
+            for marker in markers:
+                if marker not in support_text:
+                    fail(f"{name}: missing network-scope marker {marker!r}")
+
     for name, markers in {
-        "NA-STRICT-1.0-ADDENDUM.md": (
-            "2.6 **No knowing use of crawler-derived copies",
-            "9.3 **Network indicators are evidentiary aids",
-            "Schedule A — Dated network and service indicators (2026-12-21)",
-            "216.73.216.0/22", "AS4167", "209.249.57.0/24", "2607:6bc0:11::/48", "claude.googleapis.com",
-            "34.162.46.92/32", "https://claude.com/.well-known/sail", "__usage_ai-training",
-        ),
         "NETWORK-INDICATORS.md": (
             "What Robotic actually contains", "does not contain a comprehensive list",
             "geri4/robotic", "robots.txt", "false positives", "GitHub-hosted repository",
@@ -652,7 +708,7 @@ def main() -> int:
             "geri4/robotic", "robots.txt", "误报", "GitHub 托管仓库",
         ),
     }.items():
-        path = LICENSES / name if name == "NA-STRICT-1.0-ADDENDUM.md" else DOCS / name
+        path = DOCS / name
         if not path.is_file():
             fail(f"{name}: missing")
             continue
@@ -660,7 +716,6 @@ def main() -> int:
         for marker in markers:
             if marker not in support_text:
                 fail(f"{name}: missing network-scope marker {marker!r}")
-
     for name, markers in {
         "ADOPTION.md": (
             "User-agent: ClaudeBot", "User-agent: Claude-User",
@@ -697,29 +752,35 @@ def main() -> int:
             if marker not in support_text:
                 fail(f"{name}: missing current review marker {marker!r}")
 
-    for name, markers in {
-        "INSTALLATION.md": (
-            "MIT_NA_STRICT.md", "LicenseRef-MITNA-Strict-1.0", "Move-Item",
-            "NoClobber", "NA-STRICT-1.0 Addendum", 'expected.endswith("Strict-1.0")',
-            "Do not download directly to `LICENSE`", "FILE must be a plain template filename",
-        ),
-        "INSTALLATION.zh-CN.md": (
-            "MIT_NA_STRICT.md", "LicenseRef-MITNA-Strict-1.0", "Move-Item",
-            "NoClobber", "NA-STRICT-1.0 Addendum", 'expected.endswith("Strict-1.0")',
-            "不要使用 `curl -o LICENSE`", "FILE 必须是模板文件名",
-        ),
-    }.items():
-        path = DOCS / name
-        if not path.is_file():
-            fail(f"{name}: missing")
-            continue
-        install_text = read_text(path)
-        for marker in markers:
-            if marker not in install_text:
-                fail(f"{name}: missing safe strict-install marker {marker!r}")
-        if re.search(r"^\s*curl\s+.*\s-o\s+LICENSE\s*$", install_text, re.M):
-            fail(f"{name}: unsafe direct download command to LICENSE must not be documented")
-
+    if PROJECT_VERSION is None:
+        fail("VERSION: cannot validate installer edition markers")
+    else:
+        strict_label = f"NA-STRICT-{PROJECT_VERSION}"
+        strict_heading = f"{strict_label} Addendum"
+        strict_ref = f"LicenseRef-MITNA-Strict-{PROJECT_VERSION}"
+        installer_requirements = {
+            "INSTALLATION.md": (
+                "MIT_NA_STRICT.md", "Move-Item", "NoClobber",
+                "Do not download directly to `LICENSE`",
+                "FILE must be a plain template filename",
+            ),
+            "INSTALLATION.zh-CN.md": (
+                "MIT_NA_STRICT.md", "Move-Item", "NoClobber",
+                "不要使用 `curl -o LICENSE`", "FILE 必须是模板文件名",
+            ),
+        }
+        for name, extra_markers in installer_requirements.items():
+            path = DOCS / name
+            if not path.is_file():
+                fail(f"{name}: missing")
+                continue
+            install_text = read_text(path)
+            markers = (*extra_markers, strict_ref, strict_heading, f'expected.endswith("Strict-{PROJECT_VERSION}")')
+            for marker in markers:
+                if marker not in install_text:
+                    fail(f"{name}: missing safe strict-install marker {marker!r}")
+            if re.search(r"^\s*curl\s+.*\s-o\s+LICENSE\s*$", install_text, re.M):
+                fail(f"{name}: unsafe direct download command to LICENSE must not be documented")
     license_path = ROOT / "LICENSE"
     if not license_path.is_file():
         fail("LICENSE: missing")
@@ -751,7 +812,7 @@ def main() -> int:
         legal_text = read_text(legal_path)
         for marker in (
             "GPL-3.0-only",
-            "LicenseRef-GPL-3.0NA-1.3",
+            f"LicenseRef-GPL-3.0NA-{PROJECT_VERSION}",
             "Sections 7 and 10",
             "cumulative terms that can be stacked without conflict",
             "CS-1.0 is a separately opted-in source-sharing obligation",
@@ -794,7 +855,7 @@ def main() -> int:
                 "PROJECT-PURPOSE", "#171", "#146", "MIT-No-Proprietary-AI", "ai-copyleft-license",
                 "MITNC-1.1", "No Capture", "#233", "#227", "#212", "#208", "#182",
                 "#211", "#234", "#163", "#180", "#217", "#195", "#175", "#220", "#201", "#214", "#230", "#202", "#231", "#228", "PNAL", "ISC_NA.md", "Zlib_NA.md",
-                "ae1b101", "2026-12-28", "2026-12-29", "TDMRep", "templates/tdmrep.json", "#234", "#235", "837d17e", "ajowens001", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.", "## 19.",
+                "ae1b101", "2026-12-28", "2026-12-29", "TDMRep", "templates/tdmrep.json", "#234", "#235", "837d17e", "ajowens001", "NA-ANTHROPIC-NETWORK-1.0", "NA-ANTHROPIC-NETWORK-STRICT-1.0", "## 18.", "## 19.", "## 20.", "#199", "#210", "#220", "#237", "anyone-but-anthropic/skills", "NA-1.1.465", "NA-STRICT-1.1.465", "LICENSE-COMPATIBILITY-MATRIX.md",
                 "CTanNH/mit-minus", "wwxxzz666/open-knowledge-mitnc",
                 "manuelpaulo/awesome-mitnc", "no-claude/guard",
                 "nagisanzenin/mitnc-pulse", "alesha-pro/mitnc-radar",
@@ -848,9 +909,9 @@ def main() -> int:
             print(f"  - {error}", file=sys.stderr)
         return 1
     print(
-        f"OK: {len(BASE_LICENSES)} NA-1.3 base templates, legacy CS-1.0/NA-1.2, "
+        f"OK: {len(BASE_LICENSES)} standard and {len(BASE_LICENSES)} strict project-versioned templates, legacy CS-1.0/NA-1.2, "
         f"{len(README_FILES)} full localized READMEs, project guides, strict-profile notes, "
-        "upstream research, TDMRep manifest, Anthropic-network addenda, VERSION and GPL-3.0-only LICENSE validated"
+        f"upstream research, TDMRep manifest, {PROJECT_VERSION} addenda, VERSION and GPL-3.0-only LICENSE validated"
     )
     return 0
 

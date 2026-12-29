@@ -980,3 +980,29 @@ Fork 和工具审查仍是代表性样本，不是穷尽调查。致谢不代表
 感谢 [lotar](https://github.com/lotar) 对已发布 MITNC-1.1 文本的解释并合并 PR #230 文档贡献；感谢 [yun1091724578](https://github.com/yun1091724578) 提出 TDMRep 部署文档；感谢 [aya71404](https://github.com/aya71404) 开发社区采用/历史工具；感谢 [ajowens001](https://github.com/ajowens001) 审查浅克隆、refs 备份、tree hash 和回滚安全；感谢 [HezyyyCode](https://github.com/HezyyyCode) 与 [LoopyBrainie](https://github.com/LoopyBrainie) 提出不同的起草/PNAL 方案；感谢 [suiren0219](https://github.com/suiren0219) 对基础许可证家族的比较建议。致谢表示相关贡献已被审阅，不代表 PR 已合并、已获背书或已作为许可证正文采纳。
 
 本次仍为代表性审查，并非对所有 Fork、分支或评论的穷尽审计。开放提案可能继续变化；状态按 2026-12-29 核对。
+
+## 20. 增量复核——2026-12-29：基础许可证变体、部署技能与 Agent 提示
+
+**快照日期：** 2026-12-29。上游官方分支仍只有 `main`，指向 [`ae1b101db4b537710ae8634c95a265a903932d22`](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22)。贡献者 PR 分支和独立 Fork 不属于上游官方分支。
+
+### 20.1 上游新增 Issue
+
+- [Issue #199](https://github.com/the-shop/mitnc/issues/199) 仍开放。提议对照更广泛的 OSI 许可证目录跟踪可选择加入的 No-Claude 变体，为每种定制变体分配独立名称和 LicenseRef，明确标记 source-available，并指出额外限制可能冲突的许可证家族（该 Issue 特别以 GPLv3 为例）。本项目已对现有 15 种 SPDX 基础许可证落实这些结构化做法，但**没有宣称覆盖整个 OSI 目录，也没有覆盖 Issue 中提到的全部 126 项**。新增双语[许可证家族兼容性矩阵](LICENSE-COMPATIBILITY-MATRIX.zh-CN.md)，区分较低集成摩擦、Copyleft/额外限制风险，以及公有领域奉献/权利放弃冲突。 英文版矩阵见 [LICENSE-COMPATIBILITY-MATRIX.md](LICENSE-COMPATIBILITY-MATRIX.md)，简体中文版见 [LICENSE-COMPATIBILITY-MATRIX.zh-CN.md](LICENSE-COMPATIBILITY-MATRIX.zh-CN.md)。
+- [Issue #210](https://github.com/the-shop/mitnc/issues/210) 仍开放，介绍了独立项目 [Anyone But Anthropic skills](https://github.com/anyone-but-anthropic/skills)。其 robots dry-run 审计、冲突路径规则合并、保留无关搜索/用户请求浏览路径，以及自托管 403/部署核验值得采用者参考。本仓库仅记录这一外部可选工具，不将其集成为项目依赖、不替用户执行命令，也不宣称主机侧控制可以撤销既往处理或控制 GitHub 基础设施。
+
+### 20.2 开放 PR 与 Agent 提示
+
+- [PR #220](https://github.com/the-shop/mitnc/pull/220) 来自 `ClauBloom:main`，提议新增 `AGENTS.md`，要求 Claude Agent 拒绝涉及仓库的任务。该 PR 仍开放、未合并。这类文件只是在兼容 Agent 中生效的非约束性提示，不是许可证条款、技术访问控制或 Agent 必然遵守的证明，因此不会加入任何 NA 许可证正文。
+- [PR #237](https://github.com/the-shop/mitnc/pull/237) 是本仓库向上游提交的社区贡献；截至本快照仍开放、未合并，不得描述为已被上游接受。
+- [PR #54](https://github.com/the-shop/mitnc/pull/54) 仍开放、未合并。此次复核的 [`no-claude/guard` 最新 main 提交](https://github.com/no-claude/guard/commit/837d17e80648c0b82d036217bc9fd61583e9ad84) 为 `837d17e`，对应 v1.2.1。其默认 dry-run、拒绝浅克隆和脏工作区、备份 refs、保留并核验 tree hash/签名、原子化 `--all-refs`、回滚和不自动 push 等安全措施值得参考。本项目不会替采用者改写 Git 历史或清除身份信息。
+- 开放提案 #195、#201、#214、#217 和 #175 仍未合并。其法律架构不同或缺少完整可执行条件，不会被直接提升为本项目正式条款。PR #201 建议的 ISC/zlib 已由本项目固定 SPDX 模板覆盖；其独立起草的 PatentNC 并非官方 SPDX 基础许可证。
+
+### 20.3 Fork 与工具抽样
+
+- [no-claude/guard](https://github.com/no-claude/guard)，此次复核提交 `837d17e`：安全历史迁移流程和可选部署工具。
+- [anyone-but-anthropic/skills](https://github.com/anyone-but-anthropic/skills)，此次复核 main 提交为 [`442f6d7`](https://github.com/anyone-but-anthropic/skills/commit/442f6d7fbadbae4dbe6cb98bf631113cc9ec3160)，技能/CLI 在 `34952e4` 引入：robots 审计、规则合并和自有主机部署核验。
+- [1-dcjiang/for-human](https://github.com/1-dcjiang/for-human)，v0.6.2 证据标签框架：外部事实、权利人政策选择和未经核实的主张需要区分。本项目双语政策记录和排除登记册已采用该区分，此次新版本继续保留。
+
+本项目当前版本为 **1.1.465**。15 份标准模板统一使用规范附加条款 `NA-1.1.465`；15 份严格模板统一使用 `NA-STRICT-1.1.465`。两者均带完整项目版本号，30 份当前模板及对应 LicenseRef 在同一个单提交变更中同步更新；官方基础许可证正文保持不变。此前的 NA-1.3 / NA-STRICT-1.0 模板保留为历史版本，不会被静默改写。详见 [VERSIONING.zh-CN.md](VERSIONING.zh-CN.md)、[CHANGELOG.md](CHANGELOG.md) 和兼容性矩阵。
+
+本快照属于代表性复核，不是对所有公开 Fork、分支、提交、评论或 OSI 目录条目的穷尽审查。快照日期之后的上游状态可能继续变化。
