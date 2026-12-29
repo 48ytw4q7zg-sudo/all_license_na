@@ -13,7 +13,7 @@ X.Y.N
 - **`X.Y` is the current official upstream major.minor baseline.** It follows the official MITNC license baseline maintained by `the-shop/mitnc`. The currently reviewed upstream baseline is `1.1`.
 - **`N` is this repository's complete reachable Git commit count.** It is calculated by `git rev-list --count HEAD`. It counts the full history reachable from the versioned commit, including inherited upstream ancestry. It is not an independently maintained counter, date, tag, release number or count of only local changes.
 
-The current main branch baseline before this change is `1.1.464`. This change is exactly one commit after it, so the project version for this change is **`1.1.465`**.
+The current main branch baseline before this change is `1.1.465`. This change is exactly one commit after it, so the project version for this change is **`1.1.466`**.
 
 When upstream moves from `1.1` to `1.2`, the first two components become `1.2`; the third component continues to be the full reachable commit count and is never reset.
 

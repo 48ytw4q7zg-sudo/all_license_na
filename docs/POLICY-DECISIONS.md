@@ -1,7 +1,7 @@
 # Policy Decisions and Open Compatibility Risks
 
 **Review date:** 2026-12-27  
-**Scope:** all_license_na NA-1.1.465 / NA-STRICT-1.1.465 current policy design  
+**Scope:** all_license_na NA-1.1.466 / NA-STRICT-1.1.466 current policy design  
 **Status:** maintainer policy record; not legal advice and not an operative license.
 
 This record turns current repository and upstream discussions into explicit, auditable decisions. It does not claim that an issue comment establishes law or community consensus.
@@ -157,8 +157,8 @@ The four new complete templates have distinct LicenseRef identifiers and are inc
 **Decision:** withdraw the provider-neutral AI modules that were temporarily introduced in project version 1.1.461. Do not ban every closed-weight AI provider or every AI system. Keep the project specifically Anthropic-targeted and extend only the defined Anthropic corporate, capital-investment, portfolio and personnel network.
 
 Two optional append-only modules are maintained:
-- NA-ANTHROPIC-NETWORK-1.1.465 supplements one complete NA-1.1.465 template. It includes direct/indirect investors in Anthropic or an investment vehicle holding Anthropic, those investors' other portfolio companies, and the current/former personnel of those network entities.
-- NA-ANTHROPIC-NETWORK-STRICT-1.1.465 supplements one complete NA-STRICT-1.1.465 template. It applies the same network exclusion while retaining the strict Anthropic-only project-lifecycle restriction.
+- NA-ANTHROPIC-NETWORK-1.1.466 supplements one complete NA-1.1.465 template. It includes direct/indirect investors in Anthropic or an investment vehicle holding Anthropic, those investors' other portfolio companies, and the current/former personnel of those network entities.
+- NA-ANTHROPIC-NETWORK-STRICT-1.1.466 supplements one complete NA-STRICT-1.1.465 template. It applies the same network exclusion while retaining the strict Anthropic-only project-lifecycle restriction.
 
 There is no minimum investment percentage or generic diversified-fund/passive-holding exception. A covered investor's small public-market position may bring that portfolio company into the network. Relationships persist after divestment or departure. This is intentionally broad and may include large publicly traded portfolio companies; adopters must consider that consequence before use. Kinship, friendship, politics, nationality, common education or social association alone is not enough; the network connection must meet a defined investment, ownership, control, governance, employment, agency or representative test and be supported by verifiable evidence.
 
@@ -176,9 +176,22 @@ This decision supersedes the earlier Decision 3 text below only to the extent it
 The current version is **1.1.465**, corresponding to:
 - Standard canonical master: `NA-1.1.465-ADDENDUM.md`
 - Strict canonical master: `NA-STRICT-1.1.465-ADDENDUM.md`
-- Standard network extension: `NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md`
-- Strict network extension: `NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md`
+- Standard network extension: `NA-ANTHROPIC-NETWORK-1.1.466-ADDENDUM.md`
+- Strict network extension: `NA-ANTHROPIC-NETWORK-STRICT-1.1.466-ADDENDUM.md`
 
 All 15 standard templates and all 15 strict templates have been synchronized with their one canonical master, and their custom LicenseRef suffixes have been updated. Every future project commit must synchronize `docs/VERSION`, both canonical base masters, network extensions, all 30 templates, LicenseRefs, installer examples, all current READMEs, project/legal/adoption guides, validator and changelog. Updating only one license file is an incomplete change and CI must reject it.
 
 The old NA-1.1.465 / NA-STRICT-1.1.465 canonical base masters and 1.0 network extensions remain historical versions. Earlier complete template contents are retained in Git history; do not rewrite earlier commits or claim that the newer project version retroactively changes existing grants.
+
+
+## Decision 13 — Make results-only and derived-signal circumvention explicit in 1.1.466
+
+**Triggers:** upstream PR #58's strict-profile proposal; PR #89's later strict proposal; Issue #211's behavior-based reciprocity discussion; and the existing local anti-pass-through provisions.
+
+**Decision:** add explicit examples of synthetic corpora, prompt/response pairs, embeddings and indexes, tokenizer files, adapters and model weights, reinforcement-learning trajectories, preference/reward signals, evaluation traces, benchmark results, scores, error analyses, ablation results, red-team reports, patches, summaries, metadata and training recipes. Apply the restriction to a licensee that knowingly uses, commissions, funds, arranges or accepts processing involving the Work or Protected Material for an Excluded Party or Prohibited Processing, including cases where only metrics or results are delivered.
+
+**Boundary:** do not treat every output as a copyright derivative or property of the Rights Holder. The clause is framed as a condition on the licensee's knowing conduct, applies only to rights controlled by the Rights Holder and remains subject to applicable law. Independent facts, ideas, methods, research and independently created material are not automatically captured.
+
+**Deferred:** Issue #211's general behavior-based reciprocity clause and Issue #233's multi-vendor expansion are not part of the core terms. They lack sufficiently precise triggers, evidence rules, exceptions and scope safeguards for a universal license condition. Any future exploration must be a separately named opt-in rider, not an implicit amendment to this Anthropic-specific edition.
+
+PR #89 and PR #58 were closed unmerged. Their selected drafting concepts are locally adapted; neither PR's license text is upstream policy. Upstream PR #237 is open and unmerged as of this review; it has no effect on the official upstream license. Issue #234's call for explicit No-Claude naming is noted as community support, not consensus.

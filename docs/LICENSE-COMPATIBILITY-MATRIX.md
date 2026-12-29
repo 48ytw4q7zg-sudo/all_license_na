@@ -1,6 +1,6 @@
 # License-family compatibility and adoption matrix
 
-**Current template editions:** NA-1.1.465 and NA-STRICT-1.1.465  
+**Current template editions:** NA-1.1.466 and NA-STRICT-1.1.466  
 **Official base-text snapshot:** SPDX License List v3.29.0
 
 These combinations are not recommended when enforceable exclusion is the objective for high-risk license families. This matrix is an adoption warning, not a certification that a combination is legally compatible in every jurisdiction. Each complete template is a custom, source-available license: it reproduces an official base text unchanged and appends project-authored restrictions. The complete template must be identified by its own `LicenseRef-`, not by the upstream SPDX identifier alone.
@@ -24,7 +24,7 @@ These combinations are not recommended when enforceable exclusion is the objecti
 
 1. **Use only rights you own or are authorized to license.** A repository owner, maintainer, employer, uploader or account holder is not automatically the Rights Holder for every file in a repository.
 2. **Do not overwrite third-party or mixed-license material.** Keep existing notices and licenses for vendored code, dependencies, generated files and contributions unless the actual rights holders have authorized a change.
-3. **Select one complete current template.** Do not append the canonical addendum a second time, combine NA-1.1.465 with NA-STRICT-1.1.465, or combine either current edition with the historical NA-1.2 + CS-1.0 files.
+3. **Select one complete current template.** Do not append the canonical addendum a second time, combine NA-1.1.466 with NA-STRICT-1.1.466, or combine either current edition with the historical NA-1.2 + CS-1.0 files.
 4. **Preserve every original section verbatim.** The project validator checks the pinned SPDX source section and verifies that all 15 templates in each edition share one byte-identical canonical addendum.
 5. **Use the complete custom identifier.** Keep the full `LicenseRef-` printed in the template. Do not report the combined text as the original MIT, Apache, GPL, BSD, CC0, Unlicense, MPL or EPL license.
 6. **Understand that strictness is not enforceability.** The stricter text increases the stated contractual restrictions; it cannot restore waived rights, bind people who have not accepted a contract where assent is required, identify every actor, prevent public access or prove model training.
@@ -32,3 +32,8 @@ These combinations are not recommended when enforceable exclusion is the objecti
 The legacy `MITna-cs.md` and `NA-CS-1.0-addendum.md` files are preserved as historical NA-1.2 + CS-1.0 material. They are not part of the current 30-template matrix and must not be silently upgraded or appended to current templates.
 
 See [LEGAL.md](LEGAL.md), [POLICY-DECISIONS.md](POLICY-DECISIONS.md), [STRICT-PROFILE.md](STRICT-PROFILE.md), and the selected complete template before adoption.
+
+
+## 1.1.466 additional restriction note
+
+The revised common addenda make the result-only / derived-signal anti-circumvention language more explicit across all 30 templates. This does not cure compatibility conflicts in copyleft or public-domain instruments. In particular, the CC0-1.0 and Unlicense source sections remain unchanged, including their dedication/waiver language; an appended custom restriction cannot restore rights already waived or irrevocably granted. Do not adopt those combinations where enforceable exclusion is essential.

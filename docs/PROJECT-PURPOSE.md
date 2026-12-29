@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-all_license_na exists to provide rights holders with a reviewable set of **optional, custom source-available license templates** for works they own or are authorized to license. Each template is built by preserving the corresponding official/original base-license text and appending a separately identifiable, project-maintained addendum. The repository provides a standard NA-1.3 choice and a separately named, opt-in NA-STRICT-1.0 choice across 15 base-license families.
+all_license_na exists to provide rights holders with a reviewable set of **optional, custom source-available license templates** for works they own or are authorized to license. Each template is built by preserving the corresponding official/original base-license text and appending a separately identifiable, project-maintained addendum. The repository provides 15 standard NA-1.1.466 templates and 15 separately named, opt-in NA-STRICT-1.1.466 templates across 15 base-license families.
 
 The project is intended to make the added terms visible, consistent, versioned, attributable and easier to assess before adoption. It is not intended to represent these combined texts as unchanged MIT, Apache, BSD, GPL, CC0, Unlicense or other standard licenses; nor to represent them as OSI-approved open-source licenses.
 
@@ -64,8 +64,8 @@ Retirement may mean stopping new releases, recommending a different license arch
 
 ## 8. Related documents
 
-- [NA-1.3 canonical addendum](../licenses/NA-1.3-ADDENDUM.md)
-- [NA-STRICT-1.0 canonical addendum](../licenses/NA-STRICT-1.0-ADDENDUM.md)
+- [NA-1.1.466 canonical addendum](../licenses/NA-1.1.466-ADDENDUM.md)
+- [NA-STRICT-1.1.466 canonical addendum](../licenses/NA-STRICT-1.1.466-ADDENDUM.md)
 - [Optional adopter purpose worksheet](PURPOSE-TEMPLATE.md)
 - [Policy decisions and compatibility risks](POLICY-DECISIONS.md)
 - [Exclusion register](EXCLUSION-REGISTER.md)
@@ -80,3 +80,10 @@ Retirement may mean stopping new releases, recommending a different license arch
 The upstream policy-change review trigger in Section 6 occurred when `the-shop/mitnc` published MITNC-1.1 on 2026-12-24. This repository reviewed the new text and the related fork proposals. The current decision is to keep the existing NA-1.3 and NA-STRICT-1.0 editions unchanged because the new behavior-based No Capture model has materially different triggers, safe harbors and independent-user provisions. This is a documented scope decision, not a claim that the upstream model is inferior or that the current NA policy is legally required.
 
 The review also resulted in clearer adoption instructions, TDMRep deployment notes, platform-terms separation, release-provenance cautions and additional acknowledgements. The next review date remains TBD; the upstream change does not automatically amend existing grants or create a new license version.
+
+
+## 10. Review after community Issue #12 and version 1.1.466
+
+The optional adopter worksheet in `PURPOSE-TEMPLATE.md` implements the useful six-question structure discussed in repository Issue #12. It remains blank and optional so each adopting Rights Holder—not this repository—defines its intended beneficiaries, burdens, failure tests, alternatives and review/exit criteria. It is not part of any license, not an endorsement or certification, and cannot be used as proof that an exclusion benefits the public.
+
+Version 1.1.466 additionally makes results-only and derived-signal anti-circumvention examples more explicit. That change is a drafting clarification on known conduct involving the Work, not a claim that every generated artifact is owned or copyrightable. Issue #211's general behavioral reciprocity idea remains deferred because objective triggers, proof standards and exceptions are not yet sufficiently specified for the core license.
