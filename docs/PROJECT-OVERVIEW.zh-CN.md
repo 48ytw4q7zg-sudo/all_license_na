@@ -115,7 +115,7 @@ all_license_na/
 | **CTanNH** — [mit-minus](https://github.com/CTanNH/mit-minus) | 覆盖多个实体类别和基础许可证家族的逐公司政策生成器 | 展示限制政策可以模块化、按实体分类 | 不并入 NA 模板：本项目仍专门针对 Anthropic；扩大到多家厂商须另行命名并审查 |
 | **jiwangyihao** — [no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) | 独立的多许可证家族 No-Anthropic 套件 | 22 种参考许可证配置中的逐级传递和路由处理场景 | 作为独立、更严格的架构致谢；其许可证套件和同意机制并非本项目“所选官方原文 + 统一附加条款”的直接替代品，因此不复制 |
 | **Wu-u-u** — [PR #122](https://github.com/the-shop/mitnc/pull/122)、[Fork 分支](https://github.com/Wu-u-u/mitnc/tree/docs/readme-zh-hant) | 上游完整繁体中文 README 开放提案 | 母语导航、标题和代码示例一致性 | 感谢该提案；本项目继续将 `README.zh-TW.md` 明确标为 15 种基础许可/30 份模板目录的导览摘要，不把 MITNC 专用内容冒充为本项目完整译文 |
-| **yun1091724578** — [PR #230](https://github.com/the-shop/mitnc/pull/230)、[Fork 分支](https://github.com/yun1091724578/mitnc/tree/feat/anti-capture-countermeasures) | MITNC-1.1 的 TDMRep 部署文档提案（开放的 Fork PR） | 机器可读 TDM 保留声明、线上部署验证、第三方 SPDX 声明保留和发布产物来源证明 | 在本项目采用通用部署/验证和来源证明经验；不照搬 MITNC 专属法律结论，也不把未合并 PR 描述为上游现行规则 |
+| **yun1091724578** — [PR #230](https://github.com/the-shop/mitnc/pull/230)、[已合并提交](https://github.com/the-shop/mitnc/commit/ae1b101db4b537710ae8634c95a265a903932d22) | MITNC-1.1 TDMRep 部署文档提案（2026-12-28 已合并；仅文档变更） | 机器可读 TDM 保留声明、线上部署验证、第三方 SPDX 声明保留和发布产物来源证明 | 已吸收通用部署/验证和发布来源证明经验；该 PR 未修改上游 LICENSE，本项目不照搬其 MITNC 专属法律结论 |
 | **HezyyyCode** — [PR #195](https://github.com/the-shop/mitnc/pull/195)、[Fork 分支](https://github.com/HezyyyCode/mitnc/tree/clarify-mitnc-1.0) | 尚未合并的 MITNC-1.0 起草澄清提案 | 区分法律主体与产品/系统，并指出授权措辞、下游通知和公开托管边界的歧义 | 吸收起草审查思路；本项目附加条款已分别定义 Excluded Party 与 Product/Service，不复制未合并的上游文本 |
 | **LoopyBrainie / PNAL** — [PR #214](https://github.com/the-shop/mitnc/pull/214)、[PNAL 项目](https://github.com/LoopyBrainie/PNAL) | 独立的 Permissive No-Anthropic 许可证提案 | 提醒许可证名称中出现 “MIT” 可能导致扫描器把自定义许可证误识别为未修改的 MIT | 本项目已采用自定义 LicenseRef 标识并提供扫描器兼容性指南；PNAL 属于不同许可模型，不并入现有模板 |
 | **Felix-daoyu 与 Issue #211 讨论参与者** | [No Double-Standard 行为对等讨论](https://github.com/the-shop/mitnc/issues/211) | 探索以可核查行为而非公司名称作为触发条件，并讨论证据、对等性和范围 | 记录为独立政策方向；不将与作品无关的市场行为测试混入现有 NA-1.3 作品限制或 NA-STRICT-1.0 项目全周期限制 |
@@ -257,4 +257,4 @@ all_license_na/
 
 投资网络定义不设最低投资比例，也没有一般性的多元化基金/被动持有例外。因此，相关投资者持有符合定义的权益时，公开上市的投资组合公司也可能被覆盖。仅有亲属、社交或政治关系不足以触发；必须符合明确的法律/金融/任职关系标准并有可核验证据。详见双语[适用范围与互惠决策](AI-SCOPE-AND-RECIPROCITY.zh-CN.md)。
 
-上游最新快照（2026-12-28）：上游 main 仍是唯一官方分支，指向 ae1b101。PR #230 仅合并文档；Issue #227 在维护者解释后关闭。Issue #90 仍有争议，Issue #234 支持明确点名 No-Claude，Issue #233 仍未定义充分，PR #54 仍是开放的社区工具提案。这些内容不构成上游已采纳的“禁止所有闭源 AI”规则。代表性 Fork 和工具致谢见 [UPSTREAM.md](UPSTREAM.md)，样本并非穷尽。
+上游最新快照（2026-12-29）：上游 main 仍是唯一官方分支，指向 ae1b101。PR #230 已于 2026-12-28 合并且仅更新部署文档/TDMRep；Issue #227 在维护者解释后关闭。Issue #234 仍有社区意见主张明确点名 No-Claude，Issue #90 与 #211 仍有争议，Issue #233 仍缺少可执行定义，PR #54 仍是开放的社区工具提案。PR #195、#201、#214、#217、#229 均未合并。上述内容不构成上游已采纳的“禁止所有闭源 AI”规则或新的许可证正文。代表性 Fork 和工具致谢见 [UPSTREAM.md](UPSTREAM.md)，样本并非穷尽。
