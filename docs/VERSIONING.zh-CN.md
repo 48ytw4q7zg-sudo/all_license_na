@@ -7,29 +7,29 @@
 项目版本号固定为三个数字段：
 
 ```text
-X.Y.N
+X.Y.Z
 ```
 
 - **`X.Y`：当前官方上游主版本号和次版本号。** 跟随 `the-shop/mitnc` 官方维护的 MITNC 许可证基线。当前核对的上游基线为 `1.1`。
-- **`N`：本仓库完整 Git 历史中 HEAD 可到达的提交总数。** 使用 `git rev-list --count HEAD` 计算，包含 Fork 继承的全部上游祖先历史。它不是人工维护的本地修订号、日期、Tag、Release 编号，也不是只统计本地新增提交的数量。
+- **`Z`：由维护者明确维护的补丁/发布序号**，以 `docs/VERSION` 为唯一权威来源。它不再根据 Git 提交总数、日期、分支名称或提交数量计算；内部维护提交不会自动改变已发布的项目版本。
 
-本次变更前，main 分支的提交计数基线为 `1.1.465`。本次变更在其后恰好增加一个提交，因此本次项目版本号为 **`1.1.466`**。
+当前项目版本由 `docs/VERSION` 单独记录（当前为 `1.1.471`）。验证器、测试和文档维护提交不会自动改变许可证/项目版本；需要发布新版本时才按发布决策更新该文件。运行 `.github/scripts/sync_version.py --new-version X.Y.Z --date YYYY-MM-DD`，预检并同步四份规范附加条款、全部 30 份模板、LicenseRef 和当前文档；官方原始许可证正文保持原样。检查完整 diff 后，将整个版本矩阵作为一个发布提交提交。
 
-将来上游从 `1.1` 升级到 `1.2`，项目版本前两段随之变为 `1.2`；第三段仍使用本仓库完整可达提交总数，绝不清零或重新起算。
+将来上游基线从 `1.1` 升级到 `1.2`，项目版本前两段随之更新；补丁/发布序号由维护者根据下一次正式发布明确选择，不再根据 Git 历史计算。
 
-## 二、每次提交都必须递增项目版本
+## 二、版本更新与提交规则
 
-任何进入 `main` 的提交，都必须在同一个提交中更新 `docs/VERSION`。若父提交可达提交数为 `N`，新提交必须写入 `X.Y.(N+1)`。
+任何进入 `main` 的提交，都不再自动递增项目版本。项目准备正式发布时才更新 `docs/VERSION`，并在同一个发布提交中同步当前所有附加条款与面向用户的版本引用。
 
-所有类型的提交都必须执行：许可证正文、文档、翻译、测试、脚本、元数据、工作流、配置和仓库维护，没有任何豁免类别。
+版本升级时必须同步全部当前模板和语言；验证器、测试、翻译与文档维护提交本身不自动构成一次项目版本发布。
 
 固定采用以下流程，避免计数歧义：
 
 1. 每个 Pull Request 只能包含一个提交。
 2. 每个 Pull Request 必须使用 **squash merge** 合并。正常贡献流程不得使用 merge commit 或 rebase merge。
 3. Pull Request 必须基于最新的 `main`；过期或包含多个提交的 PR 必须先更新并整理为一个提交。
-4. 如果仓库设置允许直接推送 `main`，也必须一次只推送一个提交，并在同一提交中更新版本号。
-5. CI 必须获取完整 Git 历史、检查单提交规则，并拒绝任何不等于 `UPSTREAM_VERSION + git rev-list --count HEAD` 的 `docs/VERSION`。
+4. 如果仓库设置允许直接推送 `main`，也必须一次只推送一个提交；只有正式发布时才更新版本号。
+5. CI 检查 `docs/VERSION` 是否为合法的三段式版本，并检查其主/次版本前缀是否匹配 `UPSTREAM_VERSION`。每个 Pull Request 只能包含一个提交；提交数量规则与发布版本号相互独立。
 
 项目版本号不代表存在相同版本的 Git Tag、GitHub Release 或上游发布。
 
@@ -37,25 +37,25 @@ X.Y.N
 
 **本项目全部当前自编附加条款必须使用完全相同的本项目完整版本号**，不得自行使用独立的小版本号或补丁版本号。
 
-当本项目版本号为 `X.Y.N` 时，当前附加条款命名规则如下：
+当本项目版本号为 `X.Y.Z` 时，当前附加条款命名规则如下：
 
-- 标准版：`NA-X.Y.N`
-- 严格版：`NA-STRICT-X.Y.N`
-- 可选标准 Anthropic 网络扩展：`NA-ANTHROPIC-NETWORK-X.Y.N`
-- 可选严格 Anthropic 网络扩展：`NA-ANTHROPIC-NETWORK-STRICT-X.Y.N`
+- 标准版：`NA-X.Y.Z`
+- 严格版：`NA-STRICT-X.Y.Z`
+- 可选标准 Anthropic 网络扩展：`NA-ANTHROPIC-NETWORK-X.Y.Z`
+- 可选严格 Anthropic 网络扩展：`NA-ANTHROPIC-NETWORK-STRICT-X.Y.Z`
 
 本次版本对应的四份规范母本是：
 
-- `licenses/NA-1.1.465-ADDENDUM.md`
-- `licenses/NA-STRICT-1.1.465-ADDENDUM.md`
-- `licenses/NA-ANTHROPIC-NETWORK-1.1.465-ADDENDUM.md`
-- `licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.465-ADDENDUM.md`
+- `licenses/NA-1.1.471-ADDENDUM.md`
+- `licenses/NA-STRICT-1.1.471-ADDENDUM.md`
+- `licenses/NA-ANTHROPIC-NETWORK-1.1.471-ADDENDUM.md`
+- `licenses/NA-ANTHROPIC-NETWORK-STRICT-1.1.471-ADDENDUM.md`
 
 标准版与严格版仍然是由采用者分别选择的两个独立完整方案。二者使用相同的项目版本号，但不能叠加在同一份作品副本上。可选网络扩展是单独的追加模块，只能与对应的当前基础版本组合。
 
-## 四、每次提交必须原子化同步更新
+## 四、每次版本升级必须原子化同步更新
 
-每个项目提交都必须在同一个提交中同步所有受影响的版本引用。任何版本升级至少必须一并检查和更新：
+每次项目版本升级都必须在同一个提交中同步所有受影响的版本引用。任何版本升级至少必须一并检查和更新：
 
 - `docs/VERSION` 和 Changelog；
 - 两份规范基础附加条款母本及其版本化文件名；
@@ -78,14 +78,14 @@ X.Y.N
 
 ## 六、上游基线更新
 
-`.github/scripts/validate.py` 中的 `UPSTREAM_VERSION` 记录官方上游 `X.Y` 基线。只有核实上游官方许可证正文和当前发布状态后才能修改该值。基线变化时，必须在同一个单提交变更中更新本文以及所有当前项目版本引用；第三段 `N` 继续等于本仓库可达提交总数。
+`.github/scripts/validate.py` 中的 `UPSTREAM_VERSION` 记录官方上游 `X.Y` 基线。只有核实上游官方许可证正文和当前发布状态后才能修改该值。基线变化时，必须在同一个单提交变更中更新本文以及所有当前项目版本引用；项目版本号不得从 Git 提交总数推导。
 
 ## 七、权威文件与自动校验
 
 - `docs/VERSION`：当前唯一权威项目版本号。
 - `docs/VERSIONING.md` 与本文：英文和简体中文版本规则。
-- `licenses/NA-X.Y.N-ADDENDUM.md` 与 `licenses/NA-STRICT-X.Y.N-ADDENDUM.md`：当前标准版和严格版规范母本。
-- `.github/scripts/validate.py`：校验提交计数版本、全部 30 份模板、规范母本逐字一致性、LicenseRef、上游原始文本和项目文档。
+- `licenses/NA-X.Y.Z-ADDENDUM.md` 与 `licenses/NA-STRICT-X.Y.Z-ADDENDUM.md`：当前标准版和严格版规范母本。
+- `.github/scripts/validate.py`：校验 `docs/VERSION` 唯一权威版本、全部 30 份模板、规范母本逐字一致性、LicenseRef、上游原始文本和项目文档。
 - `.github/workflows/validate.yml`：获取完整历史并强制执行每次变更一个提交的规则。
 
 本规则约束本仓库的维护流程；它本身不是许可证授予，也不是法律意见。
