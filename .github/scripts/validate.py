@@ -3,11 +3,10 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
-import subprocess
-import urllib.request
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -20,6 +19,9 @@ UPSTREAM_URL = "https://github.com/the-shop/mitnc"
 UPSTREAM_VERSION = "1.1"
 PROJECT_VERSION: str | None = None
 SPDX_LIST_VERSION = "v3.29.0"
+SPDX_BASELINE_DIR = LICENSES / "spdx" / SPDX_LIST_VERSION
+SPDX_BASELINE_MANIFEST = SPDX_BASELINE_DIR / "SHA256SUMS.json"
+SPDX_BASELINE_MANIFEST_SHA256 = "c06302e1292de87bc0f21b33e3a4b8636565cf8c937b7cde8133f47310ed713c"
 
 README_FILES = [
     "README.md",
@@ -67,7 +69,11 @@ def fail(message: str) -> None:
 
 
 def read_text(path: Path) -> str:
-    data = path.read_bytes()
+    try:
+        data = path.read_bytes()
+    except OSError as exc:
+        fail(f"{path}: cannot read required file: {exc}")
+        return ""
     if data.startswith(b"\xef\xbb\xbf"):
         fail(f"{path.relative_to(ROOT)}: UTF-8 BOM found")
     if b"\r\n" in data:
@@ -149,23 +155,122 @@ def check_anthropic_network_addenda() -> None:
         if not path.is_file():
             fail(f"{filename}: Anthropic scope decision guide is missing")
 
-def fetch_spdx(spdx_id: str) -> str | None:
-    url = (
-        f"https://raw.githubusercontent.com/spdx/license-list-data/{SPDX_LIST_VERSION}/text/"
-        f"{spdx_id}.txt"
-    )
-    request = urllib.request.Request(
-        url, headers={"User-Agent": "all_license_na-validator"}
-    )
+def load_spdx_text(spdx_id: str) -> str | None:
+    """Load pinned SPDX text locally; a normal validation run never uses the network."""
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]*", spdx_id):
+        fail(f"SPDX baseline: invalid license identifier {spdx_id!r}")
+        return None
+
     try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            return response.read().decode("utf-8").rstrip("\n")
-    except Exception as exc:
-        warnings.append(
-            f"could not fetch {spdx_id} from SPDX ({exc}); verbatim check skipped"
+        manifest_bytes = SPDX_BASELINE_MANIFEST.read_bytes()
+    except OSError as exc:
+        fail(f"SPDX baseline: manifest is missing or unreadable: {exc}")
+        return None
+
+    actual_manifest_hash = hashlib.sha256(manifest_bytes).hexdigest()
+    if actual_manifest_hash != SPDX_BASELINE_MANIFEST_SHA256:
+        fail(
+            "SPDX baseline: SHA256SUMS.json does not match the validator's "
+            f"pinned digest (expected {SPDX_BASELINE_MANIFEST_SHA256}, "
+            f"got {actual_manifest_hash})"
         )
         return None
 
+    try:
+        manifest = json.loads(manifest_bytes.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        fail(f"SPDX baseline: invalid UTF-8 JSON manifest: {exc}")
+        return None
+
+    if not isinstance(manifest, dict) or manifest.get("spdx_list_version") != SPDX_LIST_VERSION:
+        fail(f"SPDX baseline: expected manifest version {SPDX_LIST_VERSION!r}")
+        return None
+
+    files = manifest.get("files")
+    entry = files.get(spdx_id) if isinstance(files, dict) else None
+    if not isinstance(entry, dict):
+        fail(f"SPDX baseline: {spdx_id} is missing from the pinned manifest")
+        return None
+
+    expected_name = f"{spdx_id}.txt"
+    if entry.get("file") != expected_name:
+        fail(f"SPDX baseline: {spdx_id} must map to the exact file {expected_name!r}")
+        return None
+
+    expected_hash = entry.get("sha256")
+    if not isinstance(expected_hash, str) or not re.fullmatch(r"[0-9a-f]{64}", expected_hash):
+        fail(f"SPDX baseline: {spdx_id} has an invalid SHA-256 entry")
+        return None
+
+    baseline_root = SPDX_BASELINE_DIR.resolve()
+    source_path = (SPDX_BASELINE_DIR / expected_name).resolve()
+    try:
+        source_path.relative_to(baseline_root)
+    except ValueError:
+        fail(f"SPDX baseline: {spdx_id} resolves outside the pinned baseline directory")
+        return None
+
+    try:
+        source_bytes = source_path.read_bytes()
+    except OSError as exc:
+        fail(f"SPDX baseline: {expected_name} is missing or unreadable: {exc}")
+        return None
+
+    actual_hash = hashlib.sha256(source_bytes).hexdigest()
+    if actual_hash != expected_hash:
+        fail(
+            f"SPDX baseline: {expected_name} failed SHA-256 verification "
+            f"(expected {expected_hash}, got {actual_hash})"
+        )
+        return None
+
+    if source_bytes.startswith(b"\xef\xbb\xbf"):
+        fail(f"SPDX baseline: {expected_name} must not contain a UTF-8 BOM")
+        return None
+    if b"\r\n" in source_bytes:
+        fail(f"SPDX baseline: {expected_name} must use LF line endings")
+        return None
+
+    try:
+        source_text = source_bytes.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        fail(f"SPDX baseline: {expected_name} is not valid UTF-8: {exc}")
+        return None
+
+    return source_text.rstrip("\n")
+
+
+def load_project_version() -> str | None:
+    """Read the explicit project version; Git commit count is not a release version."""
+    global PROJECT_VERSION
+
+    if not re.fullmatch(r"\d+\.\d+", UPSTREAM_VERSION):
+        fail(f"UPSTREAM_VERSION: invalid upstream X.Y value {UPSTREAM_VERSION!r}")
+        PROJECT_VERSION = None
+        return None
+
+    version_path = DOCS / "VERSION"
+    if not version_path.is_file():
+        fail("VERSION: missing")
+        PROJECT_VERSION = None
+        return None
+
+    version = read_text(version_path).strip()
+    if not re.fullmatch(r"\d+\.\d+\.\d+", version):
+        fail("VERSION: expected exactly three dot-separated numeric components")
+        PROJECT_VERSION = None
+        return None
+
+    if ".".join(version.split(".")[:2]) != UPSTREAM_VERSION:
+        fail(
+            f"VERSION: major/minor prefix must match UPSTREAM_VERSION "
+            f"{UPSTREAM_VERSION!r}; got {version!r}"
+        )
+        PROJECT_VERSION = None
+        return None
+
+    PROJECT_VERSION = version
+    return PROJECT_VERSION
 
 def normalize_license_for_comparison(text: str) -> str:
     """Normalize known GPL-3.0 notice/link variants and whitespace only."""
@@ -208,9 +313,28 @@ def check_base_license(path: Path, spdx_id: str) -> None:
     identifier = re.search(r"^SPDX-License-Identifier: (LicenseRef-[^\s]+)$", text, re.M)
     if not identifier or not identifier.group(1).endswith(f"NA-{PROJECT_VERSION}"):
         fail(f"{path.name}: expected a custom SPDX LicenseRef ending in NA-{PROJECT_VERSION}")
-    original = fetch_spdx(spdx_id)
-    if original is not None and original not in text:
-        fail(f"{path.name}: original SPDX text for {spdx_id} is not reproduced verbatim")
+    check_original_license_section(path, text, spdx_id)
+
+
+def check_original_license_section(path: Path, text: str, spdx_id: str) -> None:
+    """Require the complete original-license section to equal the pinned SPDX text."""
+    original = load_spdx_text(spdx_id)
+    if original is None:
+        return
+
+    heading = re.search(r"(?m)^## Original License Text[^\n]*\n", text)
+    addendum = re.search(r"(?m)^## NA-\d+\.\d+\.\d+ Addendum", text)
+    if not heading or not addendum or heading.end() >= addendum.start():
+        fail(f"{path.name}: cannot isolate the original SPDX license section")
+        return
+
+    original_section = text[heading.end():addendum.start()]
+    original_section = re.sub(r"\n\s*---\s*$", "", original_section).strip()
+    if original_section != original.strip():
+        fail(
+            f"{path.name}: original SPDX text for {spdx_id} is not an exact match "
+            "for the pinned official source"
+        )
 
 
 def check_strict_templates() -> None:
@@ -456,11 +580,11 @@ def check_project_support_docs() -> None:
                 if marker not in text:
                     fail(f"{name}: missing AI-scope decision marker {marker!r}")
         elif name == "VERSIONING.md":
-            for marker in ("X.Y.N", "git rev-list --count HEAD", "Each pull request contains exactly one commit", "squash", "UPSTREAM_VERSION", "Unified addendum versioning", "the complete project version"):
+            for marker in ("X.Y.Z", "`docs/VERSION` is the authoritative source", "Each pull request contains exactly one commit", "squash", "UPSTREAM_VERSION", "Unified addendum versioning", "the complete project version"):
                 if marker not in text:
                     fail(f"{name}: missing versioning-policy marker {marker!r}")
         elif name == "VERSIONING.zh-CN.md":
-            for marker in ("X.Y.N", "git rev-list --count HEAD", "每个 Pull Request 只能包含一个提交", "squash", "UPSTREAM_VERSION", "三、统一附加条款版本号", "本项目完整版本号"):
+            for marker in ("X.Y.Z", "docs/VERSION", "每个 Pull Request 只能包含一个提交", "squash", "UPSTREAM_VERSION", "三、统一附加条款版本号", "本项目完整版本号"):
                 if marker not in text:
                     fail(f"{name}: missing versioning-policy marker {marker!r}")
         elif name == "LICENSE-COMPATIBILITY-MATRIX.md":
@@ -551,33 +675,7 @@ def check_markdown_local_links() -> None:
 
 def main() -> int:
     global PROJECT_VERSION
-    try:
-        count_result = subprocess.run(
-            ["git", "rev-list", "--count", "HEAD"],
-            cwd=ROOT,
-            check=True,
-            capture_output=True,
-            text=True,
-        )
-        count_text = count_result.stdout.strip()
-        if not re.fullmatch(r"\d+", count_text):
-            raise ValueError(f"unexpected git commit count: {count_text!r}")
-        if not re.fullmatch(r"\d+\.\d+", UPSTREAM_VERSION):
-            raise ValueError(f"invalid UPSTREAM_VERSION: {UPSTREAM_VERSION!r}")
-        PROJECT_VERSION = f"{UPSTREAM_VERSION}.{int(count_text)}"
-    except (OSError, subprocess.CalledProcessError, ValueError) as exc:
-        fail(f"VERSION: cannot compute project version from full Git history: {exc}")
-        PROJECT_VERSION = None
-
-    version_path = DOCS / "VERSION"
-    if not version_path.is_file():
-        fail("VERSION: missing")
-    else:
-        version = read_text(version_path).strip()
-        if not re.fullmatch(r"\d+\.\d+\.\d+", version):
-            fail("VERSION: expected exactly three dot-separated numeric components")
-        if PROJECT_VERSION is not None and version != PROJECT_VERSION:
-            fail(f"VERSION: expected exactly {PROJECT_VERSION} from UPSTREAM_VERSION and git commit count; got {version!r}")
+    load_project_version()
 
     for name, spdx_id in BASE_LICENSES.items():
         path = LICENSES / name
@@ -795,7 +893,7 @@ def main() -> int:
                 fail(f"LICENSE: missing {marker!r}")
         if "GNU AFFERO GENERAL PUBLIC LICENSE" in license_text or "Version 3, 19 November 2007" in license_text:
             fail("LICENSE: root project license still contains AGPL-3.0")
-        official = fetch_spdx("GPL-3.0-only")
+        official = load_spdx_text("GPL-3.0-only")
         if official is not None and normalize_license_for_comparison(license_text) != normalize_license_for_comparison(official):
             fail("LICENSE: GPL-3.0-only text differs from official SPDX text beyond the explicitly normalized notice/link variants")
 
